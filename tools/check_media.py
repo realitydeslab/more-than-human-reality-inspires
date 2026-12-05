@@ -74,7 +74,7 @@ def check_url(url: str) -> dict:
 def check_doi(doi: str) -> dict:
     doi = re.sub(r"^https?://(dx\.)?doi\.org/", "", doi.strip())
     try:
-        with _open(f"https://api.crossref.org/works/{urllib.parse.quote(doi)}", {"User-Agent": "mth-inspire/1.0 (mailto:hello@reality.design)"}) as r:
+        with _open(f"https://api.crossref.org/works/{urllib.parse.quote(doi)}", {"User-Agent": "mth-inspire/1.0 (https://more-than-human.reality.design)"}) as r:
             m = json.loads(r.read())["message"]
         year = next((m[k]["date-parts"][0][0] for k in ("published-print", "published-online", "issued", "created") if m.get(k, {}).get("date-parts", [[None]])[0][0]), None)
         return {"doi": doi, "ok": True, "type": "doi", "title": htmllib.unescape(re.sub(r"<[^>]+>", "", (m.get("title") or [""])[0])),

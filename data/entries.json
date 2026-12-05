@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-24",
+ "generated": "2026-12-05",
  "taxonomy": {
   "fields": [
    {
@@ -1414,6 +1414,14 @@
  },
  "updates": [
   {
+   "date": "2026-12-05",
+   "en": "Early-December 2026 update",
+   "zh": "2026 年 12 月上旬更新",
+   "note_en": "37 new works: the ACI 2026 proceedings (a speech board for a steer, an ostrich-activated mist sprinkler, hands-free fish sorting, a magnetoreception vest, art for dogs), SIGGRAPH Asia 2026 and Expanded 2026 artworks (Botanical Intelligence, Trout Telephone, Listening with a Mealworm Beetle, Sympoietic), brain-organoid robots and organoid governance, gram-scale biohybrid muscle, and new preprints on dolphin whistles, animal re-identification, AI welfare and artificial life.",
+   "note_zh": "新增 37 件作品：ACI 2026 会议论文（给牛用的语音板、鸵鸟自己启动的喷雾、不用手碰的活鱼分拣、磁感背心、给狗的艺术），SIGGRAPH Asia 2026 与 Expanded 2026 的艺术作品（Botanical Intelligence、Trout Telephone、Listening with a Mealworm Beetle、Sympoietic），脑类器官机器人与类器官治理，克级生物混合肌肉，以及关于海豚哨声、动物个体识别、AI 福利和人工生命的新预印本。",
+   "n": 37
+  },
+  {
    "date": "2026-11-24",
    "en": "Late-November 2026 sweep",
    "zh": "2026 年 11 月下旬调研",
@@ -1521,7 +1529,7 @@
    "bio_zh": "研究者，为野生动物构建远程感知、实时声音和动物佩戴的系统，从森林里的鹿到福岛禁区都有涉及。",
    "why_zh": "他把动物-计算机交互延伸到野外：由动物携带传感器，甚至由动物组成网络。",
    "discovered_via": "seed",
-   "work_count": 6,
+   "work_count": 7,
    "disciplines": [
     "interaction"
    ]
@@ -1683,7 +1691,7 @@
    "bio_zh": "计算机科学家，把机器学习和传感技术用于狗的行为、福利和导盲犬选拔。",
    "why_zh": "他共同领导着规模最大、持续时间最长的工作犬传感研究项目之一。",
    "discovered_via": "alper-bozkurt",
-   "work_count": 3,
+   "work_count": 5,
    "disciplines": [
     "science"
    ]
@@ -1914,7 +1922,7 @@
    "bio_zh": "鹦鹉训练师和研究者，教会一只名叫 Ellie 的戈芬氏凤头鹦鹉使用平板语音板，并研究鹦鹉之间的视频通话。",
    "why_zh": "她的长期个案研究是鹦鹉如何使用辅助沟通设备的主要证据。",
    "discovered_via": "rebecca-kleinberger",
-   "work_count": 4,
+   "work_count": 6,
    "disciplines": [
     "science"
    ]
@@ -1960,7 +1968,7 @@
    "bio_zh": "工程师，与 Thad Starner 和 Melody Jackson 合作，为雪橇犬、水獭、大象和海豚制作传感系统。",
    "why_zh": "他在丰容物件里装入传感器，让饲养员看到动物长期如何使用它们。",
    "discovered_via": "thad-starner",
-   "work_count": 3,
+   "work_count": 4,
    "disciplines": [
     "interaction"
    ]
@@ -1983,7 +1991,7 @@
    "bio_zh": "研究者，为亚特兰大动物园的大象设计了音频丰容系统。",
    "why_zh": "她在大象的觅食墙上加入了由象鼻触发的声音。",
    "discovered_via": "charles-ramey",
-   "work_count": 1,
+   "work_count": 3,
    "disciplines": [
     "interaction"
    ]
@@ -2005,7 +2013,7 @@
    "bio_zh": "研究技术中的隐私与价值，批判性地讨论宠物可穿戴设备，以及“以动物为中心”应当意味着什么。",
    "why_zh": "他主张动物-计算机交互应当从关注动物的可用性转向关注动物的尊严。",
    "discovered_via": "anna-zamansky",
-   "work_count": 6,
+   "work_count": 7,
    "disciplines": [
     "interaction"
    ]
@@ -2067,7 +2075,7 @@
    "bio_zh": "设计研究者，把动物-计算机交互的原则用于奶牛的可穿戴健康传感器。",
    "why_zh": "她的案例研究把设计主导、福利优先的思路带进了家畜监测。",
    "discovered_via": "seed",
-   "work_count": 1,
+   "work_count": 2,
    "disciplines": [
     "interaction"
    ]
@@ -2087,7 +2095,7 @@
    "bio_zh": "哲学家、信息科学家，设计对动物友好的机器，以及能读取动物肢体语言的人工智能应用。",
    "why_zh": "他把对动物友好的机器人和人工智能当作机器伦理的设计案例来做。",
    "discovered_via": "seed",
-   "work_count": 1,
+   "work_count": 2,
    "disciplines": [
     "theory",
     "science"
@@ -12750,7 +12758,7 @@
    "why_zh": "他的实验室把培养组织当作机器人材料，也引出照料、触感和“恐怖谷”式相似的问题。",
    "based_zh": "东京，日本",
    "discovered_via": "seed",
-   "work_count": 8,
+   "work_count": 9,
    "disciplines": [
     "science"
    ]
@@ -17349,7 +17357,7 @@
    "bio_zh": "Madalina Nicolae 研究可生长的交互设备，把电子元件嵌入活的生物膜和细菌纤维素中，让设备的外壳“长”出来而不是模压出来。",
    "why_zh": "她把生物制造引入人机交互原型设计，提出以生长作为电子产品的制造方式。",
    "discovered_via": "seed",
-   "work_count": 3,
+   "work_count": 4,
    "disciplines": [
     "interaction",
     "material"
@@ -21882,6 +21890,294 @@
    ]
   },
   {
+   "id": "william-gaver",
+   "links": {},
+   "connected_to": [
+    "clara-mancini"
+   ],
+   "name": "William Gaver",
+   "kind": "person",
+   "role": "Design researcher; affiliated with The Open University and Northumbria University",
+   "role_zh": "设计研究者；隶属于 The Open University 与 Northumbria University",
+   "based": "UK",
+   "based_zh": "英国",
+   "bio": "William Gaver is a design researcher known for research through design, cultural probes and ludic design. He spent more than a year as a volunteer keeper in a UK zoo to prepare design work with its animals.",
+   "bio_zh": "William Gaver 是设计研究者，以“通过设计做研究”、文化探针和游戏性设计闻名。为了与动物园里的动物开展设计工作，他先在英国一家动物园做了一年多的饲养员志愿者。",
+   "why": "He brings long-established design research methods into multispecies settings, starting with patient fieldwork.",
+   "why_zh": "他把成熟的设计研究方法带进多物种环境，并从耐心的田野工作做起。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "jamie-mclaughlin",
+   "links": {},
+   "connected_to": [],
+   "name": "Jamie McLaughlin",
+   "kind": "person",
+   "role": "Author of Horse Re-ID (ACI 2026)",
+   "role_zh": "Horse Re-ID（ACI 2026）作者",
+   "based": "US",
+   "based_zh": "美国",
+   "bio": "Jamie McLaughlin works on applying AI animal re-identification and drones to the management of wild horses and burros on US public lands.",
+   "bio_zh": "Jamie McLaughlin 研究如何把 AI 动物个体识别和无人机用于美国公共土地上野马与野驴的管理。",
+   "why": "The proposal replaces round-ups with individual, remote fertility control.",
+   "why_zh": "这项提案用针对个体的远程避孕来代替围捕。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "peijing-mou",
+   "links": {},
+   "connected_to": [],
+   "name": "Peijing Mou",
+   "kind": "person",
+   "role": "Artist; University of California, Los Angeles",
+   "role_zh": "艺术家；加州大学洛杉矶分校",
+   "based": "Los Angeles, US",
+   "based_zh": "洛杉矶，美国",
+   "bio": "Peijing Mou is an artist working with telematic and kinetic installation on the relations between infrastructure and nonhuman life.",
+   "bio_zh": "Peijing Mou 是一位艺术家，用远程连线和机动装置探讨基础设施与非人类生命之间的关系。",
+   "why": "Trout Telephone treats a dammed river as a broken communication line and rebuilds it for the fish.",
+   "why_zh": "Trout Telephone 把被水坝截断的河流看作一条断掉的通信线路，并为鱼把它重新接上。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "caroline-vogel",
+   "links": {},
+   "connected_to": [],
+   "name": "Caroline Vogel",
+   "kind": "person",
+   "role": "Artist-researcher; University of Arts Linz",
+   "role_zh": "艺术研究者；林茨艺术大学",
+   "based": "Linz, Austria",
+   "based_zh": "林茨，奥地利",
+   "bio": "Caroline Vogel is an artist-researcher at the University of Arts Linz who works with listening and instrument-making; she ran the coral reef workshop with Juice Shuting Cui of the Royal College of Art.",
+   "bio_zh": "Caroline Vogel 是林茨艺术大学的艺术研究者，以聆听和乐器制作为方法；珊瑚礁工作坊由她与英国皇家艺术学院的 Juice Shuting Cui 共同主持。",
+   "why": "She uses hands-on instrument-making to turn marine bioacoustics into a shared practice of attention.",
+   "why_zh": "她用动手做乐器的方式，把海洋生物声学变成一种共同的关注练习。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "katerina-cerna",
+   "links": {},
+   "connected_to": [],
+   "name": "Kateřina Černá",
+   "kind": "person",
+   "role": "Researcher, Halmstad University",
+   "role_zh": "Halmstad University 研究者",
+   "based": "Halmstad, Sweden",
+   "based_zh": "哈尔姆斯塔德，瑞典",
+   "bio": "Kateřina Černá is a human-computer interaction researcher at Halmstad University and a member of the I.N.S.E.C.T. collective, which runs a yearly summer camp on more-than-human design.",
+   "bio_zh": "Kateřina Černá 是 Halmstad University 的人机交互研究者，也是 I.N.S.E.C.T. 团体的成员，该团体每年举办以超越人类的设计为主题的夏令营。",
+   "why": "She studies how a design community can organise itself around other species.",
+   "why_zh": "她研究一个设计社群怎样围绕其他物种来组织自己。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "yohta-kitagawa",
+   "links": {},
+   "connected_to": [],
+   "name": "Yohta Kitagawa",
+   "kind": "person",
+   "role": "Artist and researcher, Brown University",
+   "role_zh": "艺术家、研究者；布朗大学",
+   "based": "Providence, US",
+   "based_zh": "普罗维登斯，美国",
+   "bio": "Yohta Kitagawa makes performance interfaces for listening with insects and writes about the politics of such listening.",
+   "bio_zh": "Yohta Kitagawa 制作与昆虫一同聆听的表演界面，并撰文讨论这种聆听中的权力问题。",
+   "why": "The Contact Membrane keeps the doubt about speaking for an insect inside the work.",
+   "why_zh": "Contact Membrane 把“替昆虫发声”的疑虑保留在作品之中。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "jue-wang",
+   "links": {},
+   "connected_to": [],
+   "name": "Jue Wang",
+   "kind": "person",
+   "role": "Media artist; The Hong Kong University of Science and Technology (Guangzhou)",
+   "role_zh": "媒体艺术家；香港科技大学（广州）",
+   "based": "Guangzhou, China",
+   "based_zh": "广州，中国",
+   "bio": "Jue Wang is a media artist working with moving image, living organisms and simulation at HKUST (Guangzhou).",
+   "bio_zh": "Jue Wang 是香港科技大学（广州）的媒体艺术家，创作涉及影像、活体生物与模拟。",
+   "why": "Sympoietic uses editing rhythm to compare a slime mould with its algorithmic model.",
+   "why_zh": "Sympoietic 用剪辑的节奏来比较黏菌与它的算法模型。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "yuma-kishi",
+   "links": {},
+   "connected_to": [],
+   "name": "Yuma Kishi",
+   "kind": "person",
+   "role": "Artist",
+   "role_zh": "艺术家",
+   "based": "Tokyo, Japan",
+   "based_zh": "东京，日本",
+   "bio": "Yuma Kishi is a Tokyo-based artist who works with AI as an 'alien intelligence', often by building and training his own models.",
+   "bio_zh": "Yuma Kishi 是常驻东京的艺术家，把 AI 当作“异类智能”来创作，常常自己搭建和训练模型。",
+   "why": "Botanical Intelligence places small offline language models among trees and lets plant signals steer them.",
+   "why_zh": "Botanical Intelligence 把小型离线语言模型放进树林，让植物的信号来引导它们。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "lynn-de-rijk",
+   "links": {},
+   "connected_to": [],
+   "name": "Lynn de Rijk",
+   "kind": "person",
+   "role": "Researcher, Radboud University",
+   "role_zh": "Radboud University 研究者",
+   "based": "Nijmegen, Netherlands",
+   "based_zh": "奈梅亨，荷兰",
+   "bio": "Lynn de Rijk studies human–animal interaction with conversation analysis at Radboud University.",
+   "bio_zh": "Lynn de Rijk 在 Radboud University 用会话分析研究人与动物的互动。",
+   "why": "Her close video analysis shows how people leave room for a cat's answer.",
+   "why_zh": "她细致的录像分析展示了人怎样为猫的回应留出余地。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "giray-gunes",
+   "links": {},
+   "connected_to": [],
+   "name": "Giray Güneş",
+   "kind": "person",
+   "role": "Researcher",
+   "role_zh": "研究者",
+   "bio": "Giray Güneş writes on the governance of systems that couple neural organoids with recording, stimulation and computation.",
+   "bio_zh": "Giray Güneş 研究把神经类器官与记录、刺激和计算相连的系统应当如何治理。",
+   "why": "The layered framework ties oversight to what a system actually does.",
+   "why_zh": "这套分层框架把监管要求与系统实际所做的事情挂钩。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "andres-diaz-lantada",
+   "links": {},
+   "connected_to": [],
+   "name": "Andrés Díaz Lantada",
+   "kind": "person",
+   "role": "Professor, Universidad Politécnica de Madrid; IMDEA Materials",
+   "role_zh": "Universidad Politécnica de Madrid 教授；IMDEA Materials",
+   "based": "Madrid, Spain",
+   "based_zh": "马德里，西班牙",
+   "bio": "Andrés Díaz Lantada is a mechanical engineer at Universidad Politécnica de Madrid who works on biomedical devices and engineered living materials.",
+   "bio_zh": "Andrés Díaz Lantada 是 Universidad Politécnica de Madrid 的机械工程师，研究生物医学器件与工程活体材料。",
+   "why": "He proposes a common classification so that living materials can be compared and designed systematically.",
+   "why_zh": "他提出一套通用分类法，让活体材料可以被系统地比较和设计。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "roee-diamant",
+   "links": {},
+   "connected_to": [],
+   "name": "Roee Diamant",
+   "kind": "person",
+   "role": "Professor of marine technologies, University of Haifa",
+   "role_zh": "University of Haifa 海洋技术教授",
+   "based": "Haifa, Israel",
+   "based_zh": "海法，以色列",
+   "bio": "Roee Diamant leads underwater acoustics research at the University of Haifa, including detection and analysis of marine mammal sounds.",
+   "bio_zh": "Roee Diamant 在 University of Haifa 带领水下声学研究，包括海洋哺乳动物声音的检测与分析。",
+   "why": "His group builds signal-processing tools that let hydrophones count and follow dolphins and whales.",
+   "why_zh": "他的团队开发信号处理工具，让水听器能够统计并跟踪海豚和鲸。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "ross-gardiner",
+   "links": {},
+   "connected_to": [],
+   "name": "Ross J. Gardiner",
+   "kind": "person",
+   "role": "Researcher in machine learning for ecology",
+   "role_zh": "生态学机器学习研究者",
+   "based": "UK",
+   "based_zh": "英国",
+   "bio": "Ross J. Gardiner works on machine learning for biodiversity monitoring with Benno I. Simmons and Sareh Rowlands.",
+   "bio_zh": "Ross J. Gardiner 与 Benno I. Simmons、Sareh Rowlands 合作，研究用于生物多样性监测的机器学习。",
+   "why": "He adds place and time to biological foundation models, which helps most in regions with few observations.",
+   "why_zh": "他把地点和时间加入生物基础模型，这在观测稀少的地区帮助最大。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "fedor-zolotarev",
+   "links": {},
+   "connected_to": [],
+   "name": "Fedor Zolotarev",
+   "kind": "person",
+   "role": "Researcher, University of Helsinki",
+   "role_zh": "University of Helsinki 研究者",
+   "based": "Helsinki, Finland",
+   "based_zh": "赫尔辛基，芬兰",
+   "bio": "Fedor Zolotarev works on computer vision for wildlife, especially re-identification of individual animals from photographs.",
+   "bio_zh": "Fedor Zolotarev 研究面向野生动物的计算机视觉，尤其是从照片中重新识别动物个体。",
+   "why": "HardSpotter shows that label-free, interpretable matching can rival trained identification models.",
+   "why_zh": "HardSpotter 表明，不用标注、可解释的匹配方法可以与训练出来的识别模型相当。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "ryota-kanai",
+   "links": {},
+   "connected_to": [],
+   "name": "Ryota Kanai",
+   "kind": "person",
+   "role": "Neuroscientist; founder and CEO of Araya",
+   "role_zh": "神经科学家；Araya 创始人兼 CEO",
+   "based": "Tokyo, Japan",
+   "based_zh": "东京，日本",
+   "bio": "Ryota Kanai is a neuroscientist who studies consciousness and its possible realisation in artificial systems, and founded the Tokyo company Araya.",
+   "bio_zh": "Ryota Kanai 是神经科学家，研究意识及其在人工系统中实现的可能性，并在东京创办了 Araya 公司。",
+   "why": "He connects consciousness science with the question of whether AI systems could have interests of their own.",
+   "why_zh": "他把意识科学与“AI 系统是否可能拥有自身利益”这一问题联系起来。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "mauricio-munoz-arias",
+   "links": {},
+   "connected_to": [],
+   "name": "Mauricio Muñoz Arias",
+   "kind": "person",
+   "role": "Researcher in control and computational neuroscience",
+   "role_zh": "控制与计算神经科学研究者",
+   "bio": "Mauricio Muñoz Arias models embodied nervous systems, combining whole-brain fruit-fly connectomes with energy-based (port-Hamiltonian) models of actuators.",
+   "bio_zh": "Mauricio Muñoz Arias 研究具身神经系统的建模，把果蝇全脑连接组与基于能量的（端口哈密顿）执行器模型结合起来。",
+   "why": "The cyborg fly study tests, with careful controls, what a connectome alone can and cannot do in a body.",
+   "why_zh": "“赛博果蝇”研究用严格的对照检验了仅凭连接组在一个身体里能做到什么、做不到什么。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "iliya-zhechev",
+   "links": {
+    "site": "https://www.izhv.eu/field-life/",
+    "github": "https://github.com/ichko"
+   },
+   "connected_to": [],
+   "name": "Iliya Zhechev",
+   "kind": "person",
+   "role": "Artificial-life researcher and developer",
+   "role_zh": "人工生命研究者、开发者",
+   "bio": "Iliya Zhechev builds open artificial-life systems, including Field Life and neural cellular automata that compute digital logic.",
+   "bio_zh": "Iliya Zhechev 开发开放的人工生命系统，包括 Field Life 和能做数字逻辑运算的神经元胞自动机。",
+   "why": "He publishes playable simulations and saved 'worlds' that others can explore in a browser.",
+   "why_zh": "他公开可以直接玩的模拟程序和保存好的“世界”，任何人都能在浏览器里探索。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
    "id": "christena-nippert-eng",
    "links": {},
    "connected_to": [
@@ -21899,7 +22195,7 @@
    "bio_zh": "社会学家和民族志研究者，写过隐私、边界划分以及对大猩猩的近距离观察；她的团队研究如何让动物园里的动物拥有选择与控制。",
    "why_zh": "她的实验室追问：当动物—计算机交互为动物园、农场、实验室和伴侣动物做设计时，“选择”和“控制”到底指什么。",
    "discovered_via": "christopher-flynn-martin",
-   "work_count": 3,
+   "work_count": 4,
    "disciplines": [
     "theory"
    ]
@@ -22173,7 +22469,7 @@
    "bio_zh": "研究海洋哺乳动物认知，为人工照护下的海豚和海狮开发计算机化丰容。",
    "why_zh": "她的研究把个体性格与海洋哺乳动物玩电脑游戏的方式联系起来。",
    "discovered_via": "seed",
-   "work_count": 3,
+   "work_count": 4,
    "disciplines": [
     "science"
    ]
@@ -28329,7 +28625,7 @@
    "discovered_via": "seed",
    "based": "Milton Keynes, UK",
    "based_zh": "米尔顿凯恩斯，英国",
-   "work_count": 21,
+   "work_count": 24,
    "disciplines": [
     "interaction"
    ]
@@ -28419,7 +28715,7 @@
    "discovered_via": "ilyena-hirskyj-douglas",
    "based": "Boston, US",
    "based_zh": "波士顿，美国",
-   "work_count": 13,
+   "work_count": 14,
    "disciplines": [
     "interaction"
    ]
@@ -28574,7 +28870,7 @@
    "discovered_via": "thad-starner",
    "based": "Atlanta, US",
    "based_zh": "亚特兰大，美国",
-   "work_count": 14,
+   "work_count": 18,
    "disciplines": [
     "interaction"
    ]
@@ -28654,7 +28950,7 @@
    "discovered_via": "seed",
    "based": "Haifa, Israel",
    "based_zh": "海法，以色列",
-   "work_count": 11,
+   "work_count": 13,
    "disciplines": [
     "interaction"
    ]
@@ -31859,7 +32155,7 @@
    "why": "Her Cross-species Symbiosis Lives project prototypes laws for shared dwelling with other species.",
    "why_zh": "她的“跨物种共生生活”项目为与其他物种共居的法律做原型。",
    "discovered_via": "seed",
-   "work_count": 1,
+   "work_count": 2,
    "disciplines": [
     "speculative"
    ]
@@ -33027,7 +33323,7 @@
    "why_zh": "他把类器官从疾病模型推向具身的、类脑的系统，也把相关讨论带入公众视野。",
    "based_zh": "圣地亚哥，美国",
    "discovered_via": "seed",
-   "work_count": 2,
+   "work_count": 3,
    "disciplines": [
     "science"
    ]
@@ -40442,6 +40738,50 @@
    "added": "2026-09-27"
   },
   {
+   "id": "william-gaver--a-year-in-a-zoo",
+   "creator_ids": [
+    "william-gaver"
+   ],
+   "title": "A Year in a Zoo: Participant Observation in a Multispecies Organisation",
+   "year": 2026,
+   "field": "aci",
+   "sub": "aci-theory",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "An account of more than a year spent as a volunteer keeper in a mid-sized UK zoo before starting design research there. It describes care routines, relations between animals and staff, the zoo's wider ecology and the enrichment already in use.",
+   "description_zh": "作者在英国一家中型动物园做了一年多的饲养员志愿者，为之后在那里开展设计研究做准备。文章记录了照护日常、动物与工作人员的关系、动物园所处的生态环境以及已有的丰容做法。",
+   "idea_en": "Work the keeper's shift before designing anything for the animals.",
+   "idea_zh": "在为动物设计任何东西之前，先去值一轮饲养员的班。",
+   "method": "Ethnographic participant observation and conversations on site, written up as the institutional, temporal, behavioural and welfare conditions that shape what an artefact for a zoo can be.",
+   "method_zh": "以民族志式的参与观察和现场交谈为基础，总结出决定动物园设计物可能形态的制度、时间、行为与福利条件。",
+   "keywords": [
+    "zoo",
+    "ethnography",
+    "participant observation",
+    "enrichment",
+    "research through design"
+   ],
+   "also": [
+    "mth"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3859975.3859999",
+    "doi": "10.1145/3859975.3859999",
+    "arxiv": "",
+    "venue": "ACI 2026",
+    "title": "A Year in a Zoo: Participant Observation in a Multispecies Organisation"
+   },
+   "source_url": "https://doi.org/10.1145/3859975.3859999",
+   "collections": [
+    "aci-conference"
+   ],
+   "video": {},
+   "images": [],
+   "added": "2026-12-05"
+  },
+  {
    "id": "feng-guo--organoid-computing-benchmark",
    "creator_ids": [
     "feng-guo"
@@ -40831,6 +41171,57 @@
     "interaction"
    ],
    "added": "2026-10-18"
+  },
+  {
+   "id": "hill-hiroki-kobayashi--fukushima-wildlife-notification",
+   "creator_ids": [
+    "hill-hiroki-kobayashi"
+   ],
+   "title": "AI-Mediated Remote Perception of Wildlife in Inaccessible Ecology: Designing a Sensing-to-Notification Framework",
+   "year": 2026,
+   "field": "aci",
+   "sub": "wildlife",
+   "organisms": [
+    "animals",
+    "ecosystems"
+   ],
+   "kind": "prototype",
+   "description": "A system deployed in Fukushima's Difficult-to-Return Zone, where people may not stay but wildlife lives on. Cameras detect cattle, raccoon dogs, raccoons and foxes, record a short clip of each visit and email it to remote observers.",
+   "description_zh": "一套部署在福岛“归还困难区域”的系统：那里人不能久留，野生动物却照常生活。摄像头识别牛、貉、浣熊和狐狸，为每次出现录下一小段视频并用邮件发给远方的观察者。",
+   "idea_en": "Turn a place people cannot enter into episodes they can still witness.",
+   "idea_zh": "把一个人无法进入的地方，变成仍然可以被见证的一个个片段。",
+   "method": "A YOLO-based detector triggers highlight recording and automated notification; in a 14-day run it produced 25 confirmed wildlife events, 55 clips and 92 emails, with few false clips but many duplicate notifications.",
+   "method_zh": "基于 YOLO 的检测器触发片段录制和自动通知；14 天的运行中得到 25 次确认的野生动物事件、55 段视频和 92 封邮件，误录很少，但重复通知较多。",
+   "keywords": [
+    "Fukushima",
+    "exclusion zone",
+    "YOLO",
+    "camera",
+    "tanuki",
+    "University of Tokyo",
+    "Haoran Hong"
+   ],
+   "also": [
+    "hni",
+    "ai"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3859975.3859998",
+    "doi": "10.1145/3859975.3859998",
+    "arxiv": "",
+    "venue": "ACI 2026",
+    "title": "AI-Mediated Remote Perception of Wildlife in Inaccessible Ecology: Designing a Sensing-to-Notification Framework"
+   },
+   "source_url": "https://doi.org/10.1145/3859975.3859998",
+   "collections": [
+    "aci-conference"
+   ],
+   "video": {},
+   "images": [],
+   "disciplines": [
+    "interaction"
+   ],
+   "added": "2026-12-05"
   },
   {
    "id": "earth-species-project--zebra-finch-ai-playbacks",
@@ -42176,6 +42567,55 @@
     "science"
    ],
    "added": "2026-11-13"
+  },
+  {
+   "id": "christena-nippert-eng--as-the-crow-flies",
+   "creator_ids": [
+    "christena-nippert-eng"
+   ],
+   "title": "As the Crow Flies: A Magnetoreception-Simulating Vest for Humans",
+   "year": 2026,
+   "field": "hni",
+   "sub": "umwelt",
+   "organisms": [
+    "animals",
+    "humans"
+   ],
+   "kind": "prototype",
+   "description": "A vest that lets a person feel magnetic north. It vibrates continuously according to the wearer's heading, so navigation starts to feel like a sense instead of a calculation, as it may for birds that rely on the Earth's magnetic field.",
+   "description_zh": "一件让人“感觉到”磁北的背心：它根据穿戴者的朝向持续振动，让辨别方向变成一种感觉而不是计算，就像依靠地磁导航的鸟类那样。",
+   "idea_en": "Borrow another animal's sense for an hour to understand a life that depends on it.",
+   "idea_zh": "借用另一种动物的感官一小时，去理解依赖这种感官的生命。",
+   "method": "Electronics in an adjustable vest read orientation relative to magnetic north and drive vibration motors; early users found it intuitive and less mentally demanding than reading a compass. The authors propose it for zoo and sanctuary education.",
+   "method_zh": "可调节背心里的电子元件读取相对磁北的朝向并驱动振动马达；早期使用者觉得它直观，比看指南针更省脑力。作者设想把它用于动物园和庇护所的公众教育。",
+   "keywords": [
+    "magnetoreception",
+    "haptic vest",
+    "sensory substitution",
+    "Indiana University",
+    "Emma R. Wilson",
+    "Megan McNames"
+   ],
+   "also": [
+    "aci"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3859975.3859988",
+    "doi": "10.1145/3859975.3859988",
+    "arxiv": "",
+    "venue": "ACI 2026",
+    "title": "As the Crow Flies: A Magnetoreception-Simulating Vest for Humans"
+   },
+   "source_url": "https://doi.org/10.1145/3859975.3859988",
+   "collections": [
+    "aci-conference"
+   ],
+   "video": {},
+   "images": [],
+   "disciplines": [
+    "theory"
+   ],
+   "added": "2026-12-05"
   },
   {
    "id": "joanna-cheng--astrofeast",
@@ -44218,6 +44658,97 @@
    "added": "2026-11-13"
   },
   {
+   "id": "yuma-kishi--botanical-intelligence",
+   "creator_ids": [
+    "yuma-kishi"
+   ],
+   "title": "Botanical Intelligence: Infrastructure as Stance in a Distributed Forest of Small Machine Minds",
+   "year": 2026,
+   "field": "ai",
+   "sub": "nonhuman-agents",
+   "organisms": [
+    "plants",
+    "ecosystems"
+   ],
+   "kind": "artwork",
+   "description": "About a hundred offline machines stand in a Tokyo forest that citizens planted on a former landfill. Each runs a small language model that writes from the plants around it, and passes its phrase to its neighbours, so the forest produces a murmur with no single author.",
+   "description_zh": "大约一百台离线的机器被放在东京一片由市民在旧垃圾填埋场上种出的森林里。每台机器运行一个小型语言模型，根据身边的植物来写作，再把句子传给邻近的机器，于是森林发出一片没有单一作者的低语。",
+   "idea_en": "Let the plant's condition, not human text, steer what a language model says.",
+   "idea_zh": "让植物的状态而不是人类的文本，决定语言模型说什么。",
+   "method": "Sensors read the red fluorescence of photosynthesis and the ultrasonic clicks plants emit under drought; these steer on-device generation, so sentences break up under stress and lengthen when the plant thrives. Low-power, offline hardware is part of the work's argument.",
+   "method_zh": "传感器读取光合作用的红色荧光和植物在干旱下发出的超声“咔嗒”声，用来引导设备上的文本生成：植物受胁迫时句子破碎，生长良好时句子变长。低功耗、离线的硬件本身就是作品立场的一部分。",
+   "keywords": [
+    "on-device language model",
+    "chlorophyll fluorescence",
+    "plant ultrasound",
+    "Tokyo",
+    "Alien Intelligence",
+    "Tatsuya Takemori"
+   ],
+   "also": [
+    "ecoart",
+    "biohybrid"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3829215.3843694",
+    "doi": "10.1145/3829215.3843694",
+    "arxiv": "",
+    "venue": "SIGGRAPH Asia 2026 Art Papers",
+    "title": "Botanical Intelligence: Infrastructure as Stance in a Distributed Forest of Small Machine Minds"
+   },
+   "source_url": "https://doi.org/10.1145/3829215.3843694",
+   "video": {},
+   "images": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "alysson-muotri--brain-organoid-driven-robots",
+   "creator_ids": [
+    "alysson-muotri"
+   ],
+   "title": "Brain Organoid-Driven Robots: Defining the Next Frontier of Biohybrid Intelligence",
+   "year": 2026,
+   "field": "organoid",
+   "sub": "organoid-intelligence",
+   "organisms": [
+    "neurons"
+   ],
+   "kind": "paper",
+   "description": "A perspective that names a class of systems, brain organoid-driven robots, in which living human neural tissue is linked through bioelectronic interfaces to a robot body. It proposes benchmarks for showing that such tissue learns and adapts.",
+   "description_zh": "一篇观点文章，为一类系统命名：由脑类器官驱动的机器人，即把活的人类神经组织通过生物电子接口连到机器人身体上。文章还提出一套基准，用来证明这样的组织确实在学习和适应。",
+   "idea_en": "Before organoids drive robots, agree on how to tell learning from noise.",
+   "idea_zh": "在让类器官驱动机器人之前，先约定怎样区分学习与噪声。",
+   "method": "The paper lays out a framework for the organoid, the interface and the robot, lists engineering obstacles, defines objective tests of biological learning, and calls for ethical and regulatory guidelines alongside the engineering.",
+   "method_zh": "文章给出类器官、接口与机器人三部分的框架，列出工程障碍，定义检验生物学习的客观测试，并呼吁伦理与监管准则与技术同步推进。",
+   "keywords": [
+    "brain organoid",
+    "biohybrid robot",
+    "benchmarks",
+    "closed loop",
+    "Muhammad Kamal Hossain",
+    "Jeonbuk National University"
+   ],
+   "also": [
+    "biohybrid"
+   ],
+   "images": [
+    "https://pub.mdpi-res.com/biomimetics/biomimetics-11-00859/article_deploy/html/images/biomimetics-11-00859-g001.png"
+   ],
+   "paper": {
+    "url": "https://www.mdpi.com/2313-7673/11/12/859",
+    "doi": "10.3390/biomimetics11120859",
+    "arxiv": "",
+    "venue": "Biomimetics 11(12), 2026",
+    "title": "Brain Organoid-Driven Robots: Defining the Next Frontier of Biohybrid Intelligence"
+   },
+   "source_url": "https://www.mdpi.com/2313-7673/11/12/859",
+   "video": {},
+   "disciplines": [
+    "science"
+   ],
+   "added": "2026-12-05"
+  },
+  {
    "id": "feng-guo--brainobot",
    "creator_ids": [
     "feng-guo"
@@ -44601,6 +45132,49 @@
     "theory"
    ],
    "added": "2026-11-13"
+  },
+  {
+   "id": "andres-diaz-lantada--elm-design-language",
+   "creator_ids": [
+    "andres-diaz-lantada"
+   ],
+   "title": "Can we teach generative artificial intelligence the design language of engineered living materials?",
+   "year": 2026,
+   "field": "bio",
+   "sub": "synbio",
+   "organisms": [
+    "bacteria",
+    "cells",
+    "fungi"
+   ],
+   "kind": "paper",
+   "description": "An ontology and a short code for describing any engineered living material by its components. The scheme is applied to 100 published materials, and generative AI is shown to classify and encode materials with it.",
+   "description_zh": "一套本体和简短的编码方式，可以按组成部分描述任何一种工程活体材料。作者把它用于 100 种已发表的材料，并证明生成式 AI 能用它对材料进行分类和编码。",
+   "idea_en": "A shared notation lets people and AI compare living materials that were never described alike.",
+   "idea_zh": "有了共同的记法，人和 AI 才能比较那些从未被用同一种方式描述过的活体材料。",
+   "method": "Living components, scaffolds, functions and fabrication routes are organised into classes with codes; language models are then tested on describing and classifying materials both in natural language and in the code.",
+   "method_zh": "把活体成分、支架、功能和制造路线归入带编码的类别，再测试语言模型用自然语言和编码两种方式描述、分类材料的能力。",
+   "keywords": [
+    "engineered living materials",
+    "ontology",
+    "generative AI",
+    "classification",
+    "Universidad Politécnica de Madrid"
+   ],
+   "also": [
+    "ai"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.xcrp.2026.103674",
+    "doi": "10.1016/j.xcrp.2026.103674",
+    "arxiv": "",
+    "venue": "Cell Reports Physical Science (2026)",
+    "title": "Can we teach generative artificial intelligence the design language of engineered living materials?"
+   },
+   "source_url": "https://doi.org/10.1016/j.xcrp.2026.103674",
+   "video": {},
+   "images": [],
+   "added": "2026-12-05"
   },
   {
    "id": "bakhtawar-aurangzeb-khan--virtual-nature-review",
@@ -45448,6 +46022,48 @@
    "added": "2026-09-27"
   },
   {
+   "id": "lynn-de-rijk--presenting-hand-to-cat",
+   "creator_ids": [
+    "lynn-de-rijk"
+   ],
+   "title": "Coming Together in Interspecies Interaction: The Practice of Presenting Hand to Cat",
+   "year": 2026,
+   "field": "aci",
+   "sub": "companion",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "A conversation-analysis study of how people and cats begin an encounter, filmed in a cat café. It identifies a human practice, holding out a hand and waiting, that leaves the cat room and time to sniff, approach or turn away.",
+   "description_zh": "一项会话分析研究，在猫咖啡馆拍摄人和猫如何开始一次相遇。研究识别出一种人的做法：伸出手并等待，给猫留出空间和时间去嗅、靠近或转身离开。",
+   "idea_en": "A good opening move across species offers contact and waits for an answer.",
+   "idea_zh": "跨物种的好开场，是提出接触，然后等对方回应。",
+   "method": "Multimodal conversation analysis of video recordings shows the hand positioned for the cat's size and sense of smell, the cat's bodily alignment or disalignment as a reply, and the human's treatment of that reply.",
+   "method_zh": "对录像做多模态会话分析：手的位置照顾到猫的体型和嗅觉，猫以身体的迎合或回避作答，人再对这一回应作出反应。",
+   "keywords": [
+    "cat café",
+    "conversation analysis",
+    "greeting",
+    "agency",
+    "Radboud University",
+    "Wyke Stommel"
+   ],
+   "also": [
+    "mth"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1080/08351813.2026.2735177",
+    "doi": "10.1080/08351813.2026.2735177",
+    "arxiv": "",
+    "venue": "Research on Language and Social Interaction (2026)",
+    "title": "Coming Together in Interspecies Interaction: The Practice of Presenting Hand to Cat"
+   },
+   "source_url": "https://doi.org/10.1080/08351813.2026.2735177",
+   "video": {},
+   "images": [],
+   "added": "2026-12-05"
+  },
+  {
    "id": "kelley-winship--monk-seal-enrichment-visitors",
    "creator_ids": [
     "kelley-winship"
@@ -46103,6 +46719,49 @@
     "science"
    ],
    "added": "2026-11-24"
+  },
+  {
+   "id": "shoji-takeuchi--gram-scale-muscle-actuators",
+   "creator_ids": [
+    "shoji-takeuchi"
+   ],
+   "title": "Defined biochemical cocktail unlocks gram-scale contractility in C2C12-based biohybrid muscle actuators",
+   "year": 2026,
+   "field": "biohybrid",
+   "sub": "biohybrid-robots",
+   "organisms": [
+    "cells"
+   ],
+   "kind": "paper",
+   "description": "A recipe that makes lab-grown skeletal muscle strong enough for gram-scale work. A stack of 30 muscle tissues in a linear actuator module lifted a 5-gram coin by about 3.4 millimetres.",
+   "description_zh": "一种让实验室培养的骨骼肌强到足以做“克级”工作的配方。30 片肌肉组织叠成的线性驱动模块，把一枚 5 克的硬币抬起了约 3.4 毫米。",
+   "idea_en": "Feed cultured muscle better and stack it, and it starts to lift real loads.",
+   "idea_zh": "把培养的肌肉养得更好、再叠起来，它就能举起真实的重量。",
+   "method": "A defined, serum-free differentiation cocktail found by screening biochemical factors raised tetanic force 15.6-fold and allowed up to 15% shortening in C2C12 tissues; tissues run in parallel and stacked vertically produced 55.1 millinewtons.",
+   "method_zh": "通过筛选生化因子得到成分明确的无血清分化配方，使 C2C12 肌肉组织的强直收缩力提高 15.6 倍、缩短幅度可达 15%；把组织并联并垂直堆叠后，输出力达 55.1 毫牛。",
+   "keywords": [
+    "skeletal muscle",
+    "C2C12",
+    "serum-free",
+    "biohybrid actuator",
+    "University of Tokyo",
+    "Shota Noda"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1126/sciadv.aei9288",
+    "doi": "10.1126/sciadv.aei9288",
+    "arxiv": "",
+    "venue": "Science Advances (2026)",
+    "title": "Defined biochemical cocktail unlocks gram-scale contractility in C2C12-based biohybrid muscle actuators"
+   },
+   "source_url": "https://doi.org/10.1126/sciadv.aei9288",
+   "video": {},
+   "images": [],
+   "also": [],
+   "disciplines": [
+    "science"
+   ],
+   "added": "2026-12-05"
   },
   {
    "id": "elio-caccavale--design-beyond-the-human",
@@ -47518,6 +48177,53 @@
    "added": "2026-11-13"
   },
   {
+   "id": "melody-moore-jackson--equiform",
+   "creator_ids": [
+    "melody-moore-jackson"
+   ],
+   "title": "Equiform - Designing Horse Approved Gamified UI For Hippotherapy Patients",
+   "year": 2026,
+   "field": "aci",
+   "sub": "working",
+   "organisms": [
+    "animals",
+    "humans"
+   ],
+   "kind": "prototype",
+   "description": "Two interfaces for hippotherapy, where a horse's movement is part of a patient's therapy: a haptic vest that responds to how the rider's weight is distributed, and a weighted LED baton that encourages balance. Both are designed with the horse's experience in mind as well as the patient's.",
+   "description_zh": "为马辅助治疗设计的两种界面（马的运动是治疗的一部分）：一件根据骑乘者重心分布给出触觉反馈的背心，以及一根鼓励保持平衡的配重 LED 指挥棒。两者都同时考虑了马和患者的感受。",
+   "idea_en": "In therapy on horseback the horse is a user of the interface too.",
+   "idea_zh": "在马背上的治疗里，马也是界面的使用者。",
+   "method": "The vest gives vibration feedback from the rider's weight distribution and the baton turns balance into a simple game; the designs avoid sounds, lights and motions likely to disturb the horse.",
+   "method_zh": "背心根据骑乘者的重心分布给出振动反馈，指挥棒把保持平衡变成简单的游戏；设计上避开可能惊扰马的声音、光线和动作。",
+   "keywords": [
+    "hippotherapy",
+    "horse",
+    "haptic vest",
+    "gamification",
+    "Georgia Tech",
+    "Juliette McKinley"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3859975.3859993",
+    "doi": "10.1145/3859975.3859993",
+    "arxiv": "",
+    "venue": "ACI 2026",
+    "title": "Equiform - Designing Horse Approved Gamified UI For Hippotherapy Patients"
+   },
+   "source_url": "https://doi.org/10.1145/3859975.3859993",
+   "collections": [
+    "aci-conference"
+   ],
+   "video": {},
+   "images": [],
+   "also": [],
+   "disciplines": [
+    "interaction"
+   ],
+   "added": "2026-12-05"
+  },
+  {
    "id": "lomax-boyd--embodied-organoid-ethics",
    "creator_ids": [
     "lomax-boyd"
@@ -48095,6 +48801,54 @@
    "added": "2026-09-27"
   },
   {
+   "id": "jennifer-cunha--steer-speech-board",
+   "creator_ids": [
+    "jennifer-cunha",
+    "clara-mancini"
+   ],
+   "title": "Exploring the use of a Tablet-Based Speech Board with a Miniature Aberdeen Steer (Bos Taurus)",
+   "year": 2026,
+   "field": "aci",
+   "sub": "communication",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "A proof-of-concept study in which a miniature steer learned to press pictures on a tablet speech board with his muzzle or tongue to ask for foods, drinks, grooming brushes and places. It is the first report of such a board used with cattle.",
+   "description_zh": "一项概念验证研究：一头迷你阉牛学会用鼻吻或舌头按平板语音板上的图片，来要食物、饮水、刷毛或去某个地方。这是这类语音板首次用于牛。",
+   "idea_en": "A tool built for parrots may let a farm animal state a preference.",
+   "idea_zh": "为鹦鹉设计的工具，也许能让农场动物表达自己的偏好。",
+   "method": "Through associative learning the steer was taught picture–item pairs; 233 selections were logged over nine days, and the paper discusses ergonomics of the interface and how such choices could be assessed.",
+   "method_zh": "通过联结学习让牛掌握图片与物品的对应关系；9 天内记录了 233 次选择，论文讨论了界面的人体工学问题以及如何评估这些选择。",
+   "keywords": [
+    "cattle",
+    "AAC",
+    "speech board",
+    "tablet",
+    "welfare",
+    "Corinne C. Renguette"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3859975.3859991",
+    "doi": "10.1145/3859975.3859991",
+    "arxiv": "",
+    "venue": "ACI 2026",
+    "title": "Exploring the use of a Tablet-Based Speech Board with a Miniature Aberdeen Steer (Bos Taurus)"
+   },
+   "source_url": "https://doi.org/10.1145/3859975.3859991",
+   "collections": [
+    "aci-conference"
+   ],
+   "video": {},
+   "images": [],
+   "also": [],
+   "disciplines": [
+    "interaction",
+    "science"
+   ],
+   "added": "2026-12-05"
+  },
+  {
    "id": "liberty-severs--physarum-paired-conditioning",
    "creator_ids": [
     "liberty-severs"
@@ -48141,6 +48895,92 @@
     "theory"
    ],
    "added": "2026-11-24"
+  },
+  {
+   "id": "katerina-cerna--insect-living-labs",
+   "creator_ids": [
+    "katerina-cerna"
+   ],
+   "title": "Extending Living Labs towards More-than-Human Design: a Reflective Practice Interview Study with I.N.S.E.C.T. collective",
+   "year": 2026,
+   "field": "mth",
+   "sub": "methods",
+   "organisms": [
+    "insects",
+    "ecosystems"
+   ],
+   "kind": "paper",
+   "description": "A study of the I.N.S.E.C.T. Summercamp, a week in which an interdisciplinary collective works out a more-than-human design approach at one site. The authors ask whether calling it a living lab helps, and propose widening the definition of a living lab.",
+   "description_zh": "对 I.N.S.E.C.T. Summercamp 的研究：一个跨学科团体用一周时间在一处场地上摸索超越人类的设计方法。作者探讨把它称作“生活实验室”是否有帮助，并提出扩展生活实验室的定义。",
+   "idea_en": "A living lab can count other species among its participants.",
+   "idea_zh": "“生活实验室”的参与者里也可以有其他物种。",
+   "method": "Reflective-practice interviews with camp participants were analysed into three themes: allowing more-than-human co-creation, freedom within the collective, and making space for intimacy.",
+   "method_zh": "对营地参与者做反思性实践访谈，归纳出三个主题：容许超越人类的共同创造、团体内部的自由，以及为亲密感留出空间。",
+   "keywords": [
+    "living labs",
+    "I.N.S.E.C.T.",
+    "summer camp",
+    "co-creation",
+    "Halmstad University"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3843148.3843153",
+    "doi": "10.1145/3843148.3843153",
+    "arxiv": "",
+    "venue": "Academic Mindtrek 2026",
+    "title": "Extending Living Labs towards More-than-Human Design: a Reflective Practice Interview Study with I.N.S.E.C.T. collective"
+   },
+   "source_url": "https://doi.org/10.1145/3843148.3843153",
+   "video": {},
+   "images": [],
+   "also": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "david-l-roberts--fish-scale",
+   "creator_ids": [
+    "david-l-roberts"
+   ],
+   "title": "FISH-SCALE: Hands-Free, Low-Stress Sorting for Live Fish in Commercial Aquaculture",
+   "year": 2026,
+   "field": "aci",
+   "sub": "wildlife",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "prototype",
+   "description": "A prototype that sorts live farmed fish without touching them. Directed water currents use the fish's instinct to swim upstream, so each fish moves by itself into one of several channels.",
+   "description_zh": "一个不用手碰就能分拣活鱼的原型：用定向水流利用鱼逆流而上的本能，让每条鱼自己游进几条通道中的一条。",
+   "idea_en": "Replace handling with a current the fish chooses to follow.",
+   "idea_zh": "用一股鱼自己愿意跟随的水流，代替人手的抓取。",
+   "method": "Computer-controlled artificial currents trigger positive rheotaxis; a pilot study found the minimum current that works and showed fish making precise moves into a chosen channel when several are open.",
+   "method_zh": "由计算机控制的人工水流引发鱼的正趋流性；试验找出了有效的最小流速，并证明在多条通道开放时鱼能准确游入指定的那一条。",
+   "keywords": [
+    "aquaculture",
+    "rheotaxis",
+    "fish welfare",
+    "sorting",
+    "North Carolina State University",
+    "Alex Raposo"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3859975.3859996",
+    "doi": "10.1145/3859975.3859996",
+    "arxiv": "",
+    "venue": "ACI 2026",
+    "title": "FISH-SCALE: Hands-Free, Low-Stress Sorting for Live Fish in Commercial Aquaculture"
+   },
+   "source_url": "https://doi.org/10.1145/3859975.3859996",
+   "collections": [
+    "aci-conference"
+   ],
+   "video": {},
+   "images": [],
+   "also": [],
+   "disciplines": [
+    "science"
+   ],
+   "added": "2026-12-05"
   },
   {
    "id": "paolo-baragli--horses-android-faces",
@@ -48190,6 +49030,49 @@
     "science"
    ],
    "added": "2026-10-18"
+  },
+  {
+   "id": "caroline-vogel--falling-silent",
+   "creator_ids": [
+    "caroline-vogel"
+   ],
+   "title": "Falling Silent: Relational Listening, Mourning, and Multispecies Attunement To Coral Reefs Through Speculative Instrument Co-Making",
+   "year": 2026,
+   "field": "ecoart",
+   "sub": "eco-media",
+   "organisms": [
+    "animals",
+    "ecosystems"
+   ],
+   "kind": "paper",
+   "description": "A paper on the workshop 'Where There Is Singing, There You Will Settle Down', in which participants listen to hydrophone recordings of coral reefs and build simple instruments that interpret them. It starts from the finding that coral larvae and young fish steer toward the sound of a healthy reef.",
+   "description_zh": "论文介绍工作坊“Where There Is Singing, There You Will Settle Down”：参与者聆听珊瑚礁的水听器录音，并动手做出简单的乐器来诠释这些声音。它的出发点是一项发现：珊瑚幼体和幼鱼会朝着健康礁石的声音游去。",
+   "idea_en": "Making an instrument for a reef that is going quiet is a way to listen and to mourn.",
+   "idea_zh": "为一片正在变安静的珊瑚礁做一件乐器，是聆听也是哀悼。",
+   "method": "Group listening sessions are followed by low-tech, speculative instrument-making that translates reef soundscapes; the authors treat the making as situated, embodied knowledge about ecological loss.",
+   "method_zh": "先集体聆听，再用低技术、思辨的方式制作乐器来转译珊瑚礁声景；作者把这种制作视为关于生态丧失的在地、具身的知识。",
+   "keywords": [
+    "coral reef",
+    "bioacoustics",
+    "hydrophone",
+    "workshop",
+    "ecological grief",
+    "Juice Shuting Cui"
+   ],
+   "also": [
+    "mth"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3840416.3840449",
+    "doi": "10.1145/3840416.3840449",
+    "arxiv": "",
+    "venue": "Expanded 2026",
+    "title": "Falling Silent: Relational Listening, Mourning, and Multispecies Attunement To Coral Reefs Through Speculative Instrument Co-Making"
+   },
+   "source_url": "https://doi.org/10.1145/3840416.3840449",
+   "video": {},
+   "images": [],
+   "added": "2026-12-05"
   },
   {
    "id": "dominique-chen--fermenting-entanglements",
@@ -48245,6 +49128,49 @@
     "interaction"
    ],
    "added": "2026-10-18"
+  },
+  {
+   "id": "iliya-zhechev--field-life",
+   "creator_ids": [
+    "iliya-zhechev"
+   ],
+   "title": "Field Life: Particle Life as Interacting Chemical Fields",
+   "year": 2026,
+   "field": "ai",
+   "sub": "alife",
+   "organisms": [
+    "cells"
+   ],
+   "kind": "prototype",
+   "description": "An artificial-life system that turns Particle Life into a cellular automaton. Every cell holds a concentration of each colour, and colours attract or repel one another according to a matrix; random rules are often enough to produce gliders and bodies that split.",
+   "description_zh": "一个人工生命系统，把 Particle Life 改写成元胞自动机。每个格子里存着各种颜色的浓度，颜色之间按一张矩阵相互吸引或排斥；随机规则往往就足以产生滑翔体和会分裂的团块。",
+   "idea_en": "Swap particles for fields and lifelike motion still appears from a random table of attractions.",
+   "idea_zh": "把粒子换成场，逼真的运动仍然会从一张随机的吸引力表里冒出来。",
+   "method": "Each step convolves every colour with a ring-shaped kernel, combines the results through the interaction matrix into an attraction per colour, and moves mass toward higher attraction while conserving it; 120 saved rule sets are released with a browser demo.",
+   "method_zh": "每一步先用环形核对每种颜色做卷积，再经交互矩阵合成每种颜色的吸引力，然后让质量在守恒的前提下流向吸引力更高处；作者公开了 120 套保存的规则和一个浏览器演示。",
+   "keywords": [
+    "Particle Life",
+    "cellular automaton",
+    "mass conservation",
+    "gliders",
+    "open source"
+   ],
+   "images": [
+    "https://arxiv.org/html/2611.32844v1/gallery.png",
+    "https://arxiv.org/html/2611.32844v1/division.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.32844",
+    "doi": "",
+    "arxiv": "2611.32844",
+    "venue": "arXiv preprint (2026); accepted at IEEE SSCI 2027 (ALIFE-CIS)",
+    "title": "Field Life: Particle Life as Interacting Chemical Fields"
+   },
+   "source_url": "https://www.izhv.eu/field-life/",
+   "code_url": "https://github.com/ichko/field-life",
+   "video": {},
+   "also": [],
+   "added": "2026-12-05"
   },
   {
    "id": "tim-landgraf--robofish-approach-avoidance",
@@ -48752,6 +49678,92 @@
    "added": "2026-11-13"
   },
   {
+   "id": "wenjia-sun--boundary-accounting",
+   "creator_ids": [
+    "wenjia-sun"
+   ],
+   "title": "From niche experiments to governance: Designing more-than-human hybrids through boundary accounting",
+   "year": 2026,
+   "field": "mth",
+   "sub": "theory",
+   "organisms": [
+    "animals",
+    "plants",
+    "ecosystems"
+   ],
+   "kind": "paper",
+   "description": "A design-governance framework for projects that recruit living bodies and ecological processes as sensors, actuators or infrastructure. Comparing nine animal, plant, microbial and landscape hybrids, it treats an organism's refusal as a design property and offers a one-page audit canvas.",
+   "description_zh": "一套设计治理框架，针对那些把生命体和生态过程当作传感器、执行器或基础设施的项目。作者比较了九个动物、植物、微生物和景观的混合体，把生物的“拒绝”当作一种设计属性，并给出一页纸的审查画布。",
+   "idea_en": "A hybrid respects its organism only if the organism's divergence can change decisions.",
+   "idea_zh": "只有当生物的“不配合”能改变决策时，这个混合系统才算尊重了它。",
+   "method": "Four evaluative axes feed a risk-and-evidence matrix and a six-criterion governance gate, applied to cyborg insects, Roots & Wires and Living Breakwaters; the canvas records thresholds, witnesses, budgets and exits.",
+   "method_zh": "四条评估轴线汇入一个风险与证据矩阵和六项标准的治理关卡，并应用于赛博昆虫、Roots & Wires 和 Living Breakwaters；审查画布记录阈值、见证者、预算与退出方式。",
+   "keywords": [
+    "cyborg ecology",
+    "governance",
+    "biohybrid",
+    "audit canvas",
+    "Living Breakwaters"
+   ],
+   "also": [
+    "biohybrid",
+    "speculation"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1080/14606925.2026.2763736",
+    "doi": "10.1080/14606925.2026.2763736",
+    "arxiv": "",
+    "venue": "The Design Journal (2026)",
+    "title": "From niche experiments to governance: Designing more-than-human hybrids through boundary accounting"
+   },
+   "source_url": "https://doi.org/10.1080/14606925.2026.2763736",
+   "video": {},
+   "images": [],
+   "disciplines": [
+    "speculative"
+   ],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "ryota-kanai--functional-selves-ai-welfare",
+   "creator_ids": [
+    "ryota-kanai"
+   ],
+   "title": "Functional Selves and AI Welfare: Multiple Realization, Content Similarity, and Moral Considerability",
+   "year": 2026,
+   "field": "ai",
+   "sub": "minds",
+   "organisms": [
+    "humans"
+   ],
+   "kind": "paper",
+   "description": "A philosophical account of what a self is in an artificial agent and what lets it persist through interruption, migration or copying. It argues that systems with a well-developed 'functional self' should be treated as candidate moral patients while consciousness remains uncertain.",
+   "description_zh": "一篇哲学论文，讨论人工智能体中的“自我”是什么，以及它如何在中断、迁移或复制之后延续。作者认为，在意识问题尚无定论时，拥有成熟“功能性自我”的系统应被当作候选的道德受体。",
+   "idea_en": "A self can be defined by how memory, self-model and goals work together, whatever it runs on.",
+   "idea_zh": "自我可以由记忆、自我模型和目标如何协同来界定，而不取决于它运行在什么之上。",
+   "method": "The functional self has four parts (self-attribution, autobiographical memory, self-model and beliefs, goals and evaluations); identity follows similarity of present contents, and experiments with selective interventions, migration and branching are proposed as tests.",
+   "method_zh": "功能性自我由四部分组成（自我归属、自传式记忆、自我模型与信念、目标与评价）；同一性取决于当前内容的相似度，并提出用选择性干预、迁移和分叉实验来检验。",
+   "keywords": [
+    "AI welfare",
+    "moral patienthood",
+    "personal identity",
+    "autobiographical memory",
+    "Shun Yoshizawa"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.35539",
+    "doi": "",
+    "arxiv": "2611.35539",
+    "venue": "arXiv preprint (2026)",
+    "title": "Functional Selves and AI Welfare: Multiple Realization, Content Similarity, and Moral Considerability"
+   },
+   "source_url": "https://arxiv.org/abs/2611.35539",
+   "video": {},
+   "images": [],
+   "also": [],
+   "added": "2026-12-05"
+  },
+  {
    "id": "rikhil-jhaveri--functional-welfare-for-ai-safety",
    "creator_ids": [
     "rikhil-jhaveri"
@@ -49235,6 +50247,47 @@
     "science"
    ],
    "added": "2026-09-27"
+  },
+  {
+   "id": "giray-gunes--governing-organoid-interfaces",
+   "creator_ids": [
+    "giray-gunes"
+   ],
+   "title": "Governing neural organoid interface systems: a layered framework for control, biological context, and responsibility",
+   "year": 2026,
+   "field": "organoid",
+   "sub": "ethics",
+   "organisms": [
+    "neurons"
+   ],
+   "kind": "paper",
+   "description": "A governance framework for neural organoids connected to recording, stimulation, computers, other neural tissue or a host. Requirements are added in layers as a system moves from passive recording to adaptive closed-loop control, and from a dish to a graft.",
+   "description_zh": "一套治理框架，针对与记录、刺激、计算机、其他神经组织或宿主相连的神经类器官。随着系统从被动记录走向自适应闭环控制、从培养皿走向移植，要求逐层增加。",
+   "idea_en": "Oversight should grow with how much the tissue's own activity shapes what happens to it.",
+   "idea_zh": "组织自身的活动越能影响它接下来的遭遇，监管就应当越严。",
+   "method": "Two scales classify a system: Cybernetic Reciprocity (how biological activity feeds back into intervention) and Biological Integration Context (isolated, coupled, grafted into an animal, or implanted in a human); possible sentience is assessed separately.",
+   "method_zh": "用两个尺度给系统分类：Cybernetic Reciprocity（生物活动在多大程度上反馈到干预）和 Biological Integration Context（孤立、与其他组织耦合、移植到动物体内或植入人体）；可能的感知能力则单独评估。",
+   "keywords": [
+    "neural organoids",
+    "closed-loop",
+    "research governance",
+    "sentience",
+    "responsibility"
+   ],
+   "images": [
+    "https://www.frontiersin.org/files/Articles/1979172/xml-images/fncom-20-1979172-g001.webp"
+   ],
+   "paper": {
+    "url": "https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2026.1979172/full",
+    "doi": "10.3389/fncom.2026.1979172",
+    "arxiv": "",
+    "venue": "Frontiers in Computational Neuroscience (2026)",
+    "title": "Governing neural organoid interface systems: a layered framework for control, biological context, and responsibility"
+   },
+   "source_url": "https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2026.1979172/full",
+   "video": {},
+   "also": [],
+   "added": "2026-12-05"
   },
   {
    "id": "mike-y-chen--greenar",
@@ -50027,6 +51080,93 @@
     "art"
    ],
    "added": "2026-11-24"
+  },
+  {
+   "id": "jamie-mclaughlin--horse-re-id",
+   "creator_ids": [
+    "jamie-mclaughlin"
+   ],
+   "title": "Horse Re-ID in the Wild Wild West: Using AI Powered Drones for Wild Horse and Burro Management in the Western United States",
+   "year": 2026,
+   "field": "aci",
+   "sub": "wildlife",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "speculative",
+   "description": "A proposal to manage wild horses and burros on US public land with drones instead of round-ups. AI would recognise individual animals from the air so that a darting drone gives the contraceptive vaccine to the right mares.",
+   "description_zh": "一项提案：用无人机代替围捕来管理美国公共土地上的野马和野驴。AI 从空中识别每一匹个体，由飞镖无人机给正确的母马注射避孕疫苗。",
+   "idea_en": "Know each wild animal individually so the herd never has to be captured.",
+   "idea_zh": "认得每一匹野生动物，整个种群就不必被围捕。",
+   "method": "The paper sets out current practice and regulation, an animal re-identification pipeline, darting-drone prototypes and an evaluation model centred on the equids' welfare; the system is proposed, not yet field-tested.",
+   "method_zh": "论文梳理现行做法与法规，提出动物个体重识别流程、飞镖无人机原型和以马科动物福利为中心的评估模型；系统尚处于提案阶段，未做实地测试。",
+   "keywords": [
+    "wild horses",
+    "burros",
+    "animal re-identification",
+    "drones",
+    "fertility control",
+    "Noah Behrick"
+   ],
+   "also": [
+    "ai"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3859975.3859989",
+    "doi": "10.1145/3859975.3859989",
+    "arxiv": "",
+    "venue": "ACI 2026",
+    "title": "Horse Re-ID in the Wild Wild West: Using AI Powered Drones for Wild Horse and Burro Management in the Western United States"
+   },
+   "source_url": "https://doi.org/10.1145/3859975.3859989",
+   "collections": [
+    "aci-conference"
+   ],
+   "video": {},
+   "images": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "fedor-zolotarev--hardspotter",
+   "creator_ids": [
+    "fedor-zolotarev"
+   ],
+   "title": "HotSpotter to HardSpotter: Animal Re-Identification from Local Matches Above Chance",
+   "year": 2026,
+   "field": "ai",
+   "sub": "eco-ai",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "A method that recognises individual wild animals from photographs without any labelled identities. It matches local patterns between two images, keeps only the matches that are unlikely to be coincidence, and shows which patches made the decision.",
+   "description_zh": "一种不需要任何个体标注就能从照片中认出野生动物个体的方法。它在两张图之间匹配局部花纹，只保留不太可能是巧合的匹配，并能显示是哪些部位促成了判断。",
+   "idea_en": "Count only the matches that beat chance, and you can see why two photos show one animal.",
+   "idea_zh": "只数那些超过随机水平的匹配，就能看清为什么两张照片是同一只动物。",
+   "method": "HesAffNet features with HardNet8 descriptors are passed through a normalising flow fitted per species to estimate each match's chance level; DINOv3 tokens check that matches fall on the same body part. On 29 datasets it trails only one supervised model, by under 1%.",
+   "method_zh": "HesAffNet 特征与 HardNet8 描述子经过按物种拟合的归一化流来估计每个匹配的随机水平，再用 DINOv3 局部特征确认匹配落在同一身体部位；在 29 个数据集上仅以不到 1% 的差距落后于一个有监督模型。",
+   "keywords": [
+    "animal re-identification",
+    "WildlifeDatasets",
+    "interpretability",
+    "normalizing flow",
+    "Charles V. Stewart",
+    "University of Helsinki"
+   ],
+   "images": [
+    "https://arxiv.org/html/2611.36112v1/teaser.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.36112",
+    "doi": "",
+    "arxiv": "2611.36112",
+    "venue": "arXiv preprint (2026)",
+    "title": "HotSpotter to HardSpotter: Animal Re-Identification from Local Matches Above Chance"
+   },
+   "source_url": "https://arxiv.org/abs/2611.36112",
+   "video": {},
+   "also": [],
+   "added": "2026-12-05"
   },
   {
    "id": "jie-gao--goat-shape-discrimination",
@@ -51646,6 +52786,51 @@
    "added": "2026-11-13"
   },
   {
+   "id": "ross-gardiner--ecological-context-foundation-models",
+   "creator_ids": [
+    "ross-gardiner"
+   ],
+   "title": "Leveraging Ecological Context in Biological Foundation Models at Scale",
+   "year": 2026,
+   "field": "ai",
+   "sub": "eco-ai",
+   "organisms": [
+    "animals",
+    "plants",
+    "ecosystems"
+   ],
+   "kind": "paper",
+   "description": "A way to give species-recognition models what a field expert uses: where and when the organism was seen. Location, time of day and season are encoded into the same space as BioCLIP 2 and fused with the image evidence for each observation.",
+   "description_zh": "一种让物种识别模型用上野外专家所用信息的方法：这个生物是在哪里、什么时候被看到的。地点、一天中的时间和季节被编码到与 BioCLIP 2 相同的空间里，并与每条观测的图像证据融合。",
+   "idea_en": "Where and when you saw it is evidence about what it is.",
+   "idea_zh": "在哪里、什么时候看到它，本身就是判断它是什么的证据。",
+   "method": "An ecological context encoder is trained on more than 50 million observations and aligned to BioCLIP 2 text embeddings, with adaptive per-observation fusion; gains are largest on biodiversity-weighted benchmarks and at low and southern latitudes.",
+   "method_zh": "生态情境编码器在 5000 多万条观测上训练，并对齐到 BioCLIP 2 的文本嵌入，融合权重按每条观测自适应调整；在按生物多样性加权的基准以及低纬度和南半球地区提升最明显。",
+   "keywords": [
+    "BioCLIP 2",
+    "species recognition",
+    "geographic prior",
+    "biodiversity",
+    "Benno I. Simmons",
+    "Sareh Rowlands"
+   ],
+   "images": [
+    "https://arxiv.org/html/2612.03568v1/owls.png",
+    "https://arxiv.org/html/2612.03568v1/arch-2.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.03568",
+    "doi": "",
+    "arxiv": "2612.03568",
+    "venue": "arXiv preprint (2026)",
+    "title": "Leveraging Ecological Context in Biological Foundation Models at Scale"
+   },
+   "source_url": "https://arxiv.org/abs/2612.03568",
+   "video": {},
+   "also": [],
+   "added": "2026-12-05"
+  },
+  {
    "id": "fiona-bell--light-material-dialogues",
    "creator_ids": [
     "fiona-bell"
@@ -51942,6 +53127,49 @@
     "interaction"
    ],
    "added": "2026-11-24"
+  },
+  {
+   "id": "yohta-kitagawa--listening-with-a-mealworm-beetle",
+   "creator_ids": [
+    "yohta-kitagawa"
+   ],
+   "title": "Listening with a Mealworm Beetle: The Contact Membrane and the Politics of Umwelt-Centric Design",
+   "year": 2026,
+   "field": "ecoart",
+   "sub": "interspecies-art",
+   "organisms": [
+    "insects"
+   ],
+   "kind": "artwork",
+   "description": "A performance interface for listening to a mealworm beetle in real time. The beetle walks on a tensioned sheet of paper whose vibrations become a spatial soundscape, while the performer tilts the sheet to keep the insect on it.",
+   "description_zh": "一件用来实时聆听黄粉虫甲虫的表演界面：甲虫在一张绷紧的纸上行走，脚步的振动被变成空间化的声景，表演者则不断倾斜纸面，让甲虫留在上面。",
+   "idea_en": "Amplify an insect's footsteps and ask whose terms the listening is on.",
+   "idea_zh": "放大一只昆虫的脚步声，同时追问这场聆听是按谁的条件进行的。",
+   "method": "Contact microphones and an IMU on the paper membrane pick up footsteps and tilt and drive the sound; over three performances the audience's doubt about whether beauty hides the beetle's experience became the paper's finding.",
+   "method_zh": "纸膜上的接触式麦克风和 IMU 采集脚步与倾斜并驱动声音；三场表演中，观众怀疑这种美感是否掩盖了甲虫的真实处境，这种怀疑成为论文的发现。",
+   "keywords": [
+    "mealworm beetle",
+    "Tenebrio molitor",
+    "contact microphone",
+    "Umwelt",
+    "performance",
+    "Brown University"
+   ],
+   "also": [
+    "hni",
+    "mth"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3829215.3843678",
+    "doi": "10.1145/3829215.3843678",
+    "arxiv": "",
+    "venue": "SIGGRAPH Asia 2026 Art Papers",
+    "title": "Listening with a Mealworm Beetle: The Contact Membrane and the Politics of Umwelt-Centric Design"
+   },
+   "source_url": "https://doi.org/10.1145/3829215.3843678",
+   "video": {},
+   "images": [],
+   "added": "2026-12-05"
   },
   {
    "id": "yen-fu-chen--identifrog",
@@ -52594,6 +53822,101 @@
    "added": "2026-10-18"
   },
   {
+   "id": "clara-mancini--detection-dog-pressure-ml",
+   "creator_ids": [
+    "clara-mancini"
+   ],
+   "title": "Machine Learning Classification of Detection Dog Behaviour Using Pressure Sensor Data: A Comparative Study for Colorectal Cancer Biodetection",
+   "year": 2026,
+   "field": "aci",
+   "sub": "working",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "A study that reads a medical detection dog's judgement from how it presses its nose on a sample port. Models trained on 2,371 pressure recordings from one dog separate cancer-positive from negative samples above chance.",
+   "description_zh": "一项研究：从医学嗅探犬把鼻子按在样本口上的方式读出它的判断。用一只狗的 2,371 条压力记录训练的模型，能以高于随机的水平区分癌症阳性和阴性样本。",
+   "idea_en": "The way a dog sniffs carries its answer before any trained signal does.",
+   "idea_zh": "狗嗅闻的方式本身就带着答案，早于任何训练出来的示意动作。",
+   "method": "Pressure time series were cut into two-second windows after onset detection and five classifiers compared; logistic regression and SVM did best, and contact duration and sniffing dynamics were the most informative features.",
+   "method_zh": "压力时间序列在检测到起始点后切成两秒窗口，比较五种分类器；逻辑回归和 SVM 表现最好，接触时长和嗅闻动态是最有信息量的特征。",
+   "keywords": [
+    "medical detection dogs",
+    "colorectal cancer",
+    "pressure sensor",
+    "Open University",
+    "Kingsley Amoafo",
+    "Claire Guest"
+   ],
+   "also": [
+    "ai"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3859975.3859978",
+    "doi": "10.1145/3859975.3859978",
+    "arxiv": "",
+    "venue": "ACI 2026",
+    "title": "Machine Learning Classification of Detection Dog Behaviour Using Pressure Sensor Data: A Comparative Study for Colorectal Cancer Biodetection"
+   },
+   "source_url": "https://doi.org/10.1145/3859975.3859978",
+   "collections": [
+    "aci-conference"
+   ],
+   "video": {},
+   "images": [],
+   "disciplines": [
+    "interaction"
+   ],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "arianna-mastali--make-it-rain",
+   "creator_ids": [
+    "arianna-mastali",
+    "charles-ramey",
+    "melody-moore-jackson"
+   ],
+   "title": "Make It Rain: A Design of an Automated Mist Sprinkler for Ostriches",
+   "year": 2026,
+   "field": "aci",
+   "sub": "enrichment",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "prototype",
+   "description": "A design for a mist sprinkler that ostriches at Zoo Atlanta can switch on themselves. Zoo misting usually depends on a keeper holding a hose or leaving sprinklers always on; here the birds decide when to cool off.",
+   "description_zh": "为亚特兰大动物园的鸵鸟设计的可自行启动的喷雾装置。动物园的喷雾通常要靠饲养员拿水管或一直开着；这里由鸵鸟自己决定什么时候降温。",
+   "idea_en": "Hand the switch for a comfort to the animal who feels the heat.",
+   "idea_zh": "把舒适的开关交给真正感到热的动物。",
+   "method": "Developed with Zoo Atlanta care staff: an ostrich-activated trigger starts the mist, and the system logs use so that staff can see how the birds interact with it.",
+   "method_zh": "与亚特兰大动物园的照护人员共同设计：由鸵鸟触发喷雾，系统记录使用情况，便于工作人员了解鸵鸟如何使用它。",
+   "keywords": [
+    "ostrich",
+    "Zoo Atlanta",
+    "choice and control",
+    "misting",
+    "Georgia Tech"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3859975.3859992",
+    "doi": "10.1145/3859975.3859992",
+    "arxiv": "",
+    "venue": "ACI 2026",
+    "title": "Make It Rain: A Design of an Automated Mist Sprinkler for Ostriches"
+   },
+   "source_url": "https://doi.org/10.1145/3859975.3859992",
+   "collections": [
+    "aci-conference"
+   ],
+   "video": {},
+   "images": [],
+   "also": [],
+   "disciplines": [
+    "interaction"
+   ],
+   "added": "2026-12-05"
+  },
+  {
    "id": "hoyoung-youn--making-nonhumans-present",
    "creator_ids": [
     "hoyoung-youn"
@@ -52640,6 +53963,52 @@
     "theory"
    ],
    "added": "2026-11-13"
+  },
+  {
+   "id": "kelley-winship--marine-mammal-interfaces",
+   "creator_ids": [
+    "kelley-winship"
+   ],
+   "title": "Marine Mammal-Centric Interfaces for Cognitive Enrichment and Research",
+   "year": 2026,
+   "field": "aci",
+   "sub": "enrichment",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "prototype",
+   "description": "A report on three controllers that let marine mammals operate on-screen games. A four-button pad built for sea lions is now also used by a Hawaiian monk seal, and non-contact computer-vision controllers serve bottlenose dolphins and killer whales.",
+   "description_zh": "一份报告，介绍三种让海洋哺乳动物操作屏幕游戏的控制器：为海狮设计的四键按板如今也被一只夏威夷僧海豹使用，无接触的计算机视觉控制器则用于宽吻海豚和虎鲸。",
+   "idea_en": "Fit the controller to the body: buttons for flippers, cameras for whales.",
+   "idea_zh": "让控制器适应身体：鳍肢用按键，鲸豚用摄像头。",
+   "method": "The physical pad suits pinnipeds; for cetaceans, where a mechanical device risks harm to animal and equipment, computer vision tracks the animal so that it can steer the interface without touching anything.",
+   "method_zh": "实体按板适合鳍足类；对鲸豚来说机械装置可能伤到动物或设备，因此改用计算机视觉跟踪动物的动作，让它不必触碰任何东西就能操控界面。",
+   "keywords": [
+    "sea lion",
+    "monk seal",
+    "dolphin",
+    "killer whale",
+    "computer vision",
+    "National Marine Mammal Foundation"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3859975.3859981",
+    "doi": "10.1145/3859975.3859981",
+    "arxiv": "",
+    "venue": "ACI 2026",
+    "title": "Marine Mammal-Centric Interfaces for Cognitive Enrichment and Research"
+   },
+   "source_url": "https://doi.org/10.1145/3859975.3859981",
+   "collections": [
+    "aci-conference"
+   ],
+   "video": {},
+   "images": [],
+   "also": [],
+   "disciplines": [
+    "science"
+   ],
+   "added": "2026-12-05"
   },
   {
    "id": "klarenbeek-dros--mass-space-biomateriality",
@@ -55523,6 +56892,53 @@
    "added": "2026-10-18"
   },
   {
+   "id": "david-l-roberts--perceptances",
+   "creator_ids": [
+    "david-l-roberts",
+    "melody-moore-jackson"
+   ],
+   "title": "On the Capacity for Stimuli to Promote Understanding: Introducing Perceptances in Animal-Computer Interaction",
+   "year": 2026,
+   "field": "aci",
+   "sub": "aci-theory",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "A theory paper that names the counterpart of affordances. A 'perceptance' is the capacity of a stimulus to help a user understand what state a system is in, which matters most for animals who cannot rely on language to build a mental model.",
+   "description_zh": "一篇理论论文，为“可供性”找到了对应概念。“perceptance”指一个刺激帮助使用者理解系统当前状态的能力；对无法借助语言建立心智模型的动物来说，这一点尤其重要。",
+   "idea_en": "Ask what the animal can tell from the system's output, not only what it can do to the system.",
+   "idea_zh": "不只问动物能对系统做什么，也要问它能从系统的输出里读懂什么。",
+   "method": "The authors place the concept on the evaluation side of Norman's interaction model and work through examples from published ACI systems where stimuli were clear or misleading to the animal.",
+   "method_zh": "作者把这一概念放在 Norman 交互模型的“评估”一侧，并用已发表的 ACI 系统为例，分析刺激对动物是清楚的还是会造成误解。",
+   "keywords": [
+    "affordances",
+    "gulf of evaluation",
+    "feedback design",
+    "interaction theory",
+    "Alex Raposo"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3859975.3860000",
+    "doi": "10.1145/3859975.3860000",
+    "arxiv": "",
+    "venue": "ACI 2026",
+    "title": "On the Capacity for Stimuli to Promote Understanding: Introducing Perceptances in Animal-Computer Interaction"
+   },
+   "source_url": "https://doi.org/10.1145/3859975.3860000",
+   "collections": [
+    "aci-conference"
+   ],
+   "video": {},
+   "images": [],
+   "also": [],
+   "disciplines": [
+    "interaction",
+    "science"
+   ],
+   "added": "2026-12-05"
+  },
+  {
    "id": "jian-yu--open-weaving",
    "creator_ids": [
     "jian-yu",
@@ -56175,6 +57591,52 @@
     "material"
    ],
    "added": "2026-10-18"
+  },
+  {
+   "id": "fangyuan-chang--pawsitive-projection",
+   "creator_ids": [
+    "fangyuan-chang"
+   ],
+   "title": "Pawsitive Projection: A Formative Exploration of Tactile Projection for Shared Remote Human–Cat Play",
+   "year": 2026,
+   "field": "aci",
+   "sub": "play",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "prototype",
+   "description": "A system that turns a wall-mounted sisal scratching board into a surface for remote play between a cat and its owner. Projected images respond to the cat's pawing, and hanging toys give the cat something concrete to hit.",
+   "description_zh": "一套把墙上的剑麻猫抓板变成远程共玩界面的系统：投影画面会随猫的拍打而变化，悬挂的玩具则给猫一个明确的拍击目标，让主人和猫可以隔空一起玩。",
+   "idea_en": "Put remote play on a surface the cat already uses, and give light a physical anchor.",
+   "idea_zh": "把远程游戏放在猫本来就爱用的表面上，并给光影一个实体的落点。",
+   "method": "Contingent projection on a sisal board was first tested as a Wizard-of-Oz study in three homes, then rebuilt as an autonomous prototype with hanging toys and scene-based visuals and tried with one cat and owner in the lab.",
+   "method_zh": "先在三个家庭里用“绿野仙踪”方式测试猫抓板上的响应式投影，再做成带悬挂玩具和场景画面的自主原型，并在实验室与一只猫及其主人试用。",
+   "keywords": [
+    "cat",
+    "remote play",
+    "projection",
+    "sisal board",
+    "Wizard-of-Oz",
+    "Shanghai Jiao Tong University"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3859975.3859984",
+    "doi": "10.1145/3859975.3859984",
+    "arxiv": "",
+    "venue": "ACI 2026",
+    "title": "Pawsitive Projection: A Formative Exploration of Tactile Projection for Shared Remote Human–Cat Play"
+   },
+   "source_url": "https://doi.org/10.1145/3859975.3859984",
+   "collections": [
+    "aci-conference"
+   ],
+   "video": {},
+   "images": [],
+   "also": [],
+   "disciplines": [
+    "interaction"
+   ],
+   "added": "2026-12-05"
   },
   {
    "id": "lik-hang-lee--pawspective",
@@ -57963,6 +59425,55 @@
    "added": "2026-11-13"
   },
   {
+   "id": "oliver-bendel--robotic-quadrupeds-nature",
+   "creator_ids": [
+    "oliver-bendel"
+   ],
+   "title": "Robotic Quadrupeds for the Protection of Nature, Species, and Individuals",
+   "year": 2026,
+   "field": "aci",
+   "sub": "aci-theory",
+   "organisms": [
+    "animals",
+    "ecosystems"
+   ],
+   "kind": "paper",
+   "description": "An overview of how four-legged robots, both working machines and social robots, could be used for wildlife, companion and farm animals, and of the risks. It concludes that such robots can help nature but can also threaten it when built and deployed at scale.",
+   "description_zh": "一篇综述，讨论四足机器人（包括作业型和社交型）可以怎样用于野生动物、伴侣动物和农场动物，以及其中的风险。结论是：这类机器人可以帮助自然，但大规模制造和部署时也会成为威胁。",
+   "idea_en": "A robot dog sent to protect nature is also a new presence in it.",
+   "idea_zh": "被派去保护自然的机器狗，本身也是自然中的新来者。",
+   "method": "Conceptual analysis: definitions and a typology of robotic quadrupeds, a catalogue of possible deployments, and a discussion of opportunities and risks from an animal- and machine-ethics viewpoint.",
+   "method_zh": "概念分析：界定四足机器人并加以分类，列举可能的应用场景，再从动物伦理与机器伦理的角度讨论机会与风险。",
+   "keywords": [
+    "robot dog",
+    "conservation",
+    "machine ethics",
+    "animal ethics",
+    "FHNW"
+   ],
+   "also": [
+    "ai"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3859975.3859985",
+    "doi": "10.1145/3859975.3859985",
+    "arxiv": "",
+    "venue": "ACI 2026",
+    "title": "Robotic Quadrupeds for the Protection of Nature, Species, and Individuals"
+   },
+   "source_url": "https://doi.org/10.1145/3859975.3859985",
+   "collections": [
+    "aci-conference"
+   ],
+   "video": {},
+   "images": [],
+   "disciplines": [
+    "science",
+    "theory"
+   ],
+   "added": "2026-12-05"
+  },
+  {
    "id": "jun-shintake--mimosa-root-actuation",
    "creator_ids": [
     "jun-shintake"
@@ -58741,6 +60252,52 @@
    "added": "2026-11-13"
   },
   {
+   "id": "rebecca-kleinberger--shaping-sonic-worlds",
+   "creator_ids": [
+    "rebecca-kleinberger"
+   ],
+   "title": "Shaping Sonic Worlds: A Scoping Review of Interactive Audio Systems for Animals",
+   "year": 2026,
+   "field": "aci",
+   "sub": "play",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "A review of 41 interactive audio systems made for animals, from on/off sound triggers to instruments with continuous control over pitch, layering or volume. It proposes describing each system by the 'sonic agency' it gives the animal.",
+   "description_zh": "一篇综述，分析了 41 个为动物设计的互动声音系统，从简单的开关触发到能连续控制音高、叠加或音量的“乐器”，并提出用系统赋予动物的“声音能动性”来描述它们。",
+   "idea_en": "Rate a sound system by how much of the soundscape the animal can shape.",
+   "idea_zh": "衡量一个声音系统，要看动物能在多大程度上塑造自己的声音环境。",
+   "method": "The corpus is coded by interface type (objects, spatial interaction, touchscreens, wearables, sound-triggered) and by sound material such as human music, calls of the same species, environmental or synthesised sound.",
+   "method_zh": "按界面类型（实物、空间交互、触摸屏、可穿戴、声音触发）和声音素材（人类音乐、同类叫声、环境声、合成声等）对这些系统进行编码分析。",
+   "keywords": [
+    "sound",
+    "music",
+    "sonic agency",
+    "scoping review",
+    "Akito van Troyer",
+    "Northeastern University"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3859975.3860001",
+    "doi": "10.1145/3859975.3860001",
+    "arxiv": "",
+    "venue": "ACI 2026",
+    "title": "Shaping Sonic Worlds: A Scoping Review of Interactive Audio Systems for Animals"
+   },
+   "source_url": "https://doi.org/10.1145/3859975.3860001",
+   "collections": [
+    "aci-conference"
+   ],
+   "video": {},
+   "images": [],
+   "also": [],
+   "disciplines": [
+    "interaction"
+   ],
+   "added": "2026-12-05"
+  },
+  {
    "id": "kunal-masania--growth-driven-functionalization",
    "creator_ids": [
     "kunal-masania"
@@ -59477,6 +61034,49 @@
     "interaction"
    ],
    "added": "2026-10-18"
+  },
+  {
+   "id": "jue-wang--sympoietic",
+   "creator_ids": [
+    "jue-wang"
+   ],
+   "title": "Sympoietic: A Time-Based Audiovisual Installation of Slime Mold and Agent Simulation",
+   "year": 2026,
+   "field": "ecoart",
+   "sub": "eco-media",
+   "organisms": [
+    "slime-mold"
+   ],
+   "kind": "artwork",
+   "description": "A two-screen installation that sets time-lapse film of living slime mould against a computer simulation of slime-mould behaviour. Images of the organism are cut into the simulation at intervals following the Fibonacci sequence, leaving fading afterimages.",
+   "description_zh": "一件双屏装置，把活体黏菌的延时影像与模拟黏菌行为的计算机程序并置。黏菌的画面按斐波那契数列的间隔切入模拟画面，留下逐渐消退的残影。",
+   "idea_en": "Edit between an organism and its simulation to show two kinds of time.",
+   "idea_zh": "在生物与它的模拟之间剪辑，让两种时间同时显现。",
+   "method": "Time-lapse video of Physarum and an agent-based simulation run side by side; cuts at 1, 2, 3, 5, 8, 13… project the living image onto the simulation, setting irreversible biological time against reversible digital time.",
+   "method_zh": "Physarum 的延时影像与基于智能体的模拟并排播放；在 1、2、3、5、8、13……的间隔处把活体画面投到模拟画面上，让不可逆的生物时间与可逆的数字时间相对照。",
+   "keywords": [
+    "Physarum polycephalum",
+    "Fibonacci",
+    "time-lapse",
+    "agent simulation",
+    "HKUST (Guangzhou)",
+    "Clea T. Waite"
+   ],
+   "also": [
+    "biohybrid",
+    "ai"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3829215.3843702",
+    "doi": "10.1145/3829215.3843702",
+    "arxiv": "",
+    "venue": "SIGGRAPH Asia 2026 Art Papers",
+    "title": "Sympoietic: A Time-Based Audiovisual Installation of Slime Mold and Agent Simulation"
+   },
+   "source_url": "https://doi.org/10.1145/3829215.3843702",
+   "video": {},
+   "images": [],
+   "added": "2026-12-05"
   },
   {
    "id": "flora-talyigas--synpanz",
@@ -60425,6 +62025,53 @@
    "added": "2026-10-18"
   },
   {
+   "id": "anna-zamansky--data-behind-the-behavior",
+   "creator_ids": [
+    "anna-zamansky"
+   ],
+   "title": "The Data Behind the Behavior: Toward a Data Science Foundation for Animal Behavior Measurement in ACI",
+   "year": 2026,
+   "field": "aci",
+   "sub": "aci-theory",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "A position paper arguing that measuring animal behaviour should be treated as a discipline of its own within ACI. It offers a five-phase pipeline (plan, capture, pre-process, analyse, interpret) and six principles as a data science manifesto for the field.",
+   "description_zh": "一篇立场论文，主张把测量动物行为当作 ACI 中一门独立的学问。它提出五阶段流程（规划、采集、预处理、分析、解释）和六条原则，作为这个领域的数据科学宣言。",
+   "idea_en": "Every step from sensor to conclusion is a design choice that can lose the animal.",
+   "idea_zh": "从传感器到结论的每一步都是设计选择，都可能把动物弄丢。",
+   "method": "Three case studies are read through the pipeline to show where information is lost and how measurement and intervention become entangled when the capturing system is also the artefact being evaluated.",
+   "method_zh": "用这一流程重读三个案例，指出信息在哪里丢失，以及当采集系统本身就是被评估的设计物时，测量与干预如何纠缠在一起。",
+   "keywords": [
+    "data pipeline",
+    "behaviour measurement",
+    "methodology",
+    "University of Haifa",
+    "Nareed Farhat"
+   ],
+   "also": [
+    "ai"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3859975.3859994",
+    "doi": "10.1145/3859975.3859994",
+    "arxiv": "",
+    "venue": "ACI 2026",
+    "title": "The Data Behind the Behavior: Toward a Data Science Foundation for Animal Behavior Measurement in ACI"
+   },
+   "source_url": "https://doi.org/10.1145/3859975.3859994",
+   "collections": [
+    "aci-conference"
+   ],
+   "video": {},
+   "images": [],
+   "disciplines": [
+    "interaction"
+   ],
+   "added": "2026-12-05"
+  },
+  {
    "id": "shihan-zhang--department-of-species-services",
    "creator_ids": [
     "shihan-zhang"
@@ -60616,6 +62263,55 @@
     "interaction"
    ],
    "added": "2026-10-18"
+  },
+  {
+   "id": "dirk-van-der-linden--art-for-dogs",
+   "creator_ids": [
+    "dirk-van-der-linden",
+    "anna-zamansky"
+   ],
+   "title": "The Question of Art for Dogs",
+   "year": 2026,
+   "field": "aci",
+   "sub": "aci-theory",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "A position paper proposing 'art for dogs' as a way to address what welfare science places at its top tier: novelty, aesthetic stimulation and engagement with no practical purpose. The question is not whether dogs understand human art but whether they can have comparable experiences.",
+   "description_zh": "一篇立场论文，提出用“给狗的艺术”来回应福利科学中最高层次的需求：新奇感、审美刺激和没有实用目的的投入。问题不在于狗能否理解人类艺术，而在于它们能否拥有类似的体验。",
+   "idea_en": "Design for a dog's curiosity and pleasure, not only its safety and health.",
+   "idea_zh": "为狗的好奇与愉悦而设计，而不只是为它的安全与健康。",
+   "method": "Drawing on philosophy of art, biosemiotics and posthumanist theory, the authors set conditions for such experiences within the canine Umwelt and ethical rules for them, and describe a planned art-science exhibition as a test case.",
+   "method_zh": "作者借助艺术哲学、生物符号学和后人类理论，界定在狗的 Umwelt 中获得这类体验的条件及相应伦理原则，并介绍一个筹备中的艺术与科学展览作为检验。",
+   "keywords": [
+    "dogs",
+    "aesthetics",
+    "Umwelt",
+    "hedonic needs",
+    "posthumanism",
+    "Dasha Ilyashenko"
+   ],
+   "also": [
+    "ecoart"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3859975.3859987",
+    "doi": "10.1145/3859975.3859987",
+    "arxiv": "",
+    "venue": "ACI 2026",
+    "title": "The Question of Art for Dogs"
+   },
+   "source_url": "https://doi.org/10.1145/3859975.3859987",
+   "collections": [
+    "aci-conference"
+   ],
+   "video": {},
+   "images": [],
+   "disciplines": [
+    "interaction"
+   ],
+   "added": "2026-12-05"
   },
   {
    "id": "utrecht-myvi-team--regreen-hut",
@@ -60959,6 +62655,51 @@
    "added": "2026-10-18"
   },
   {
+   "id": "mauricio-munoz-arias--cyborg-fly",
+   "creator_ids": [
+    "mauricio-munoz-arias"
+   ],
+   "title": "The cyborg fly: reflexes survive engineered actuators, coordination needs stand-ins",
+   "year": 2026,
+   "field": "ai",
+   "sub": "alife",
+   "organisms": [
+    "insects",
+    "neurons"
+   ],
+   "kind": "paper",
+   "description": "A simulation study that runs two complete fruit-fly nervous-system wiring diagrams as spiking networks and connects them to simulated bodies, then swaps the muscles for engineered actuators. Reflexes and rhythms appear from the wiring; coordinated walking and stable flight do not.",
+   "description_zh": "一项模拟研究：把两份完整的果蝇中枢神经系统连接图当作脉冲神经网络来运行，接上模拟的身体，再把肌肉换成工程执行器。反射和节律能从连接中出现，协调的行走和稳定的飞行却不能。",
+   "idea_en": "A complete wiring diagram gives you reflexes, not yet behaviour.",
+   "idea_zh": "一份完整的连接图能给你反射，却还给不了行为。",
+   "method": "The BANC and MaleCNS connectomes run as leaky integrate-and-fire networks of about 160,000 neurons each with port-Hamiltonian actuators; shuffled null networks test dependence on wiring. A leg resistance reflex survived 39 of 40 actuator settings.",
+   "method_zh": "BANC 与 MaleCNS 两份连接组各以约 16 万个漏积分放电神经元运行，执行器采用端口哈密顿模型；用打乱连接的对照网络检验结果是否依赖于布线。腿部的抵抗反射在 40 种执行器设置中有 39 种得以保留。",
+   "keywords": [
+    "Drosophila",
+    "connectome",
+    "BANC",
+    "MaleCNS",
+    "spiking neural network",
+    "embodiment"
+   ],
+   "also": [
+    "biohybrid"
+   ],
+   "images": [
+    "https://arxiv.org/html/2611.31644v1/fig1.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.31644",
+    "doi": "",
+    "arxiv": "2611.31644",
+    "venue": "arXiv preprint (2026)",
+    "title": "The cyborg fly: reflexes survive engineered actuators, coordination needs stand-ins"
+   },
+   "source_url": "https://arxiv.org/abs/2611.31644",
+   "video": {},
+   "added": "2026-12-05"
+  },
+  {
    "id": "yi-sui--parliament-of-things",
    "creator_ids": [
     "yi-sui"
@@ -61199,6 +62940,54 @@
     "science"
    ],
    "added": "2026-11-13"
+  },
+  {
+   "id": "madalina-nicolae--threads-of-becoming",
+   "creator_ids": [
+    "madalina-nicolae"
+   ],
+   "title": "Threads of Becoming : From Microscopic Fibers to Living Interfaces",
+   "year": 2026,
+   "field": "bio",
+   "sub": "microbial",
+   "organisms": [
+    "bacteria"
+   ],
+   "kind": "artwork",
+   "description": "An art gallery piece that starts from one shop-bought bottle of kombucha culture. The cellulose that its bacteria spin from sugar, tea and oxygen is followed as a material lineage, from invisible fibres to sheets that can become interfaces.",
+   "description_zh": "一件美术馆作品，从一瓶市售的康普茶菌种开始。瓶中细菌用糖、茶和氧气纺出的纤维素被当作一条材料谱系来呈现：从看不见的纤维，到可以做成界面的薄片。",
+   "idea_en": "A whole way of making can start from a bottle on a supermarket shelf.",
+   "idea_zh": "一整套制造方式，可以从超市货架上的一瓶饮料开始。",
+   "method": "Bacterial cellulose is grown from commercial kombucha culture and processed into materials; the related research by the artists turns such sheets into electronic interfaces (likely shown as samples and process stages).",
+   "method_zh": "用市售康普茶菌种培养细菌纤维素并加工成材料；两位作者的相关研究把这类薄片做成电子界面（展出形式可能是样品与各个制作阶段）。",
+   "keywords": [
+    "kombucha",
+    "bacterial cellulose",
+    "SCOBY",
+    "biofabrication",
+    "Vivien Roussel"
+   ],
+   "also": [
+    "biohybrid"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3829214.3839402",
+    "doi": "10.1145/3829214.3839402",
+    "arxiv": "",
+    "venue": "SIGGRAPH Asia 2026 Art Gallery",
+    "title": "Threads of Becoming : From Microscopic Fibers to Living Interfaces"
+   },
+   "source_url": "https://doi.org/10.1145/3829214.3839402",
+   "collections": [
+    "siggraph-art-gallery"
+   ],
+   "video": {},
+   "images": [],
+   "disciplines": [
+    "interaction",
+    "material"
+   ],
+   "added": "2026-12-05"
   },
   {
    "id": "korey-wetherell--three-eyed-seeing",
@@ -61842,6 +63631,55 @@
    "added": "2026-11-13"
   },
   {
+   "id": "clara-mancini--translation-or-negotiation",
+   "creator_ids": [
+    "clara-mancini",
+    "jennifer-cunha"
+   ],
+   "title": "Translation or Negotiation? A Biosemiotics Approach to AI-enhanced Artificial Sign Systems for Interspecies Communication",
+   "year": 2026,
+   "field": "aci",
+   "sub": "communication",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "A position paper that compares two routes to talking with animals: AI that tries to decode their own signals, and speech boards that teach them artificial signs. It argues from biosemiotics that neither is translation, and proposes combining them in an AI-enhanced interface.",
+   "description_zh": "一篇立场论文，比较与动物“对话”的两条路线：用 AI 解码动物自己的信号，以及用语音板教它们人造符号。作者从生物符号学出发认为两者都不是翻译，并提出把两者结合成一个由 AI 增强的界面。",
+   "idea_en": "Communication across species is negotiated between two parties, not decoded by one.",
+   "idea_zh": "跨物种交流是双方协商出来的，而不是单方面解码出来的。",
+   "method": "The paper reviews how human language and animal sign systems have been analysed, critiques both approaches, and sets out principles for an interface that keeps both interlocutors engaged despite differences that cannot be removed.",
+   "method_zh": "论文回顾人类语言与动物符号系统的分析框架，对两种路线提出批评，并给出一套界面原则，让双方在无法消除的差异中仍能持续交流。",
+   "keywords": [
+    "biosemiotics",
+    "speech boards",
+    "AI translation",
+    "interspecies communication",
+    "Corinne C. Renguette"
+   ],
+   "also": [
+    "ai"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3859975.3859997",
+    "doi": "10.1145/3859975.3859997",
+    "arxiv": "",
+    "venue": "ACI 2026",
+    "title": "Translation or Negotiation? A Biosemiotics Approach to AI-enhanced Artificial Sign Systems for Interspecies Communication"
+   },
+   "source_url": "https://doi.org/10.1145/3859975.3859997",
+   "collections": [
+    "aci-conference"
+   ],
+   "video": {},
+   "images": [],
+   "disciplines": [
+    "interaction",
+    "science"
+   ],
+   "added": "2026-12-05"
+  },
+  {
    "id": "paul-fergus--trap-tracker-rt",
    "creator_ids": [
     "paul-fergus"
@@ -61943,6 +63781,49 @@
    "added": "2026-10-18"
   },
   {
+   "id": "peijing-mou--trout-telephone",
+   "creator_ids": [
+    "peijing-mou"
+   ],
+   "title": "Trout Telephone: A Telematic System for More-than-Human Communication Across Fragmented Habitats",
+   "year": 2026,
+   "field": "ecoart",
+   "sub": "interspecies-art",
+   "organisms": [
+    "animals",
+    "ecosystems"
+   ],
+   "kind": "artwork",
+   "description": "A telematic installation for trout whose route between a forest river and the sea in Los Angeles' Arroyo Seco was cut by dams. Two moving trout-tail sculptures, one upstream and one in a coastal lagoon, are linked over a network and answer each other.",
+   "description_zh": "一件为鳟鱼而做的远程连线装置：洛杉矶 Arroyo Seco 流域里，鳟鱼往返森林河流与大海的路线被水坝切断。两尾会摆动的鳟鱼尾雕塑分别放在上游和海边潟湖，通过网络相连、彼此应答。",
+   "idea_en": "Reconnect by signal a migration that concrete has cut.",
+   "idea_zh": "用信号重新接上被混凝土切断的洄游路线。",
+   "method": "Actuated tail sculptures at the two sites exchange movement in real time as call and response; the work exists as an on-site installation, an experimental film document and an indoor gallery version.",
+   "method_zh": "两地的机动鱼尾雕塑实时交换动作，形成一呼一应；作品有现场装置、实验性影像记录和室内展厅三个版本。",
+   "keywords": [
+    "trout",
+    "Arroyo Seco",
+    "dams",
+    "telematic art",
+    "Los Angeles",
+    "UCLA"
+   ],
+   "also": [
+    "speculation"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3840416.3840451",
+    "doi": "10.1145/3840416.3840451",
+    "arxiv": "",
+    "venue": "Expanded 2026",
+    "title": "Trout Telephone: A Telematic System for More-than-Human Communication Across Fragmented Habitats"
+   },
+   "source_url": "https://doi.org/10.1145/3840416.3840451",
+   "video": {},
+   "images": [],
+   "added": "2026-12-05"
+  },
+  {
    "id": "stella-kyratzi--trust-in-the-wild",
    "creator_ids": [
     "stella-kyratzi",
@@ -62039,6 +63920,51 @@
     "science"
    ],
    "added": "2026-10-18"
+  },
+  {
+   "id": "roee-diamant--dolphin-whistle-separation",
+   "creator_ids": [
+    "roee-diamant"
+   ],
+   "title": "Unsupervised Spatiotemporal Source Separation of Dolphin Whistles in Passive Acoustic Monitoring",
+   "year": 2026,
+   "field": "ai",
+   "sub": "eco-ai",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "A method for telling apart the overlapping whistles of a small dolphin pod so that the animals can be counted from sound. It separates whistles by where they come from, not by their shape, and needs no catalogue of signature whistles.",
+   "description_zh": "一种把小群海豚相互重叠的哨声区分开来的方法，从而可以凭声音估计海豚数量。它依据声音来自哪里而不是哨声的形状来分离，也不需要签名哨声的目录。",
+   "idea_en": "Sort voices by where they come from when you do not know what they sound like.",
+   "idea_zh": "不知道每个声音长什么样时，就按它们来自哪里来分。",
+   "method": "Bearing angle, time difference of arrival and slant delay are clustered with a local mixture model in short buffers; Hungarian assignment keeps labels consistent over time and a vote assigns each whistle. Tested in simulation, a sea experiment and real recordings.",
+   "method_zh": "对方位角、到达时间差和斜向时延在短时间窗内用局部混合模型聚类，再用匈牙利算法保持标签随时间一致，并通过投票给每条哨声归类；在仿真、海上实验和真实录音上做了测试。",
+   "keywords": [
+    "dolphin whistles",
+    "passive acoustic monitoring",
+    "source separation",
+    "clustering",
+    "University of Haifa",
+    "Lixing Chen"
+   ],
+   "also": [
+    "aci"
+   ],
+   "images": [
+    "https://arxiv.org/html/2611.38815v1/figs/dolphin_whistleparty.png",
+    "https://arxiv.org/html/2611.38815v1/figs/fig1b_spectrogram.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.38815",
+    "doi": "",
+    "arxiv": "2611.38815",
+    "venue": "arXiv preprint (2026)",
+    "title": "Unsupervised Spatiotemporal Source Separation of Dolphin Whistles in Passive Acoustic Monitoring"
+   },
+   "source_url": "https://arxiv.org/abs/2611.38815",
+   "video": {},
+   "added": "2026-12-05"
   },
   {
    "id": "utas-biodesign--upsurge",
@@ -62825,6 +64751,52 @@
     "science"
    ],
    "added": "2026-11-13"
+  },
+  {
+   "id": "melody-moore-jackson--why-not-reptiles",
+   "creator_ids": [
+    "melody-moore-jackson",
+    "arianna-mastali"
+   ],
+   "title": "Why Not Reptiles? Scaling Up Animal-Computer Interaction",
+   "year": 2026,
+   "field": "aci",
+   "sub": "aci-theory",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "A position paper asking why Animal-Computer Interaction has worked almost only with mammals. It argues that reptiles are left out because of cultural habits, aesthetic bias and wrong ideas about their cognition, and gives species-specific guidance for designing with them.",
+   "description_zh": "一篇立场论文：动物-计算机交互为什么几乎只研究哺乳动物？作者认为爬行动物被忽略并非因为它们能力不足，而是出于文化习惯、审美偏见和对其认知的误解，并给出针对爬行动物的设计建议。",
+   "idea_en": "The animals a field ignores show its biases; reptiles can be users too.",
+   "idea_zh": "一个领域忽略哪些动物，就暴露了它的偏见；爬行动物同样可以是用户。",
+   "method": "The authors review research on reptile cognition, behaviour, physiology and welfare and turn it into design considerations such as temperature, sensing and pace of interaction.",
+   "method_zh": "作者梳理爬行动物的认知、行为、生理与福利研究，并转化为温度、感知方式和交互节奏等设计考量。",
+   "keywords": [
+    "reptiles",
+    "species bias",
+    "welfare",
+    "Georgia Tech",
+    "Christine Taylor"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3859975.3859979",
+    "doi": "10.1145/3859975.3859979",
+    "arxiv": "",
+    "venue": "ACI 2026",
+    "title": "Why Not Reptiles? Scaling Up Animal-Computer Interaction"
+   },
+   "source_url": "https://doi.org/10.1145/3859975.3859979",
+   "collections": [
+    "aci-conference"
+   ],
+   "video": {},
+   "images": [],
+   "also": [],
+   "disciplines": [
+    "interaction"
+   ],
+   "added": "2026-12-05"
   },
   {
    "id": "benjamin-risse--wildbox",

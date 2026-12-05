@@ -50083,5 +50083,392 @@
   "ok": false,
   "type": "image",
   "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ "doi:10.1145/3859975.3859979": {
+  "doi": "10.1145/3859975.3859979",
+  "ok": true,
+  "type": "doi",
+  "title": "Why Not Reptiles? Scaling Up Animal-Computer Interaction",
+  "year": 2026,
+  "venue": "Proceedings of the ACM 13th International Conference on Animal-Computer Interaction",
+  "url": "https://doi.org/10.1145/3859975.3859979"
+ },
+ "doi:10.1145/3859975.3859984": {
+  "doi": "10.1145/3859975.3859984",
+  "ok": true,
+  "type": "doi",
+  "title": "Pawsitive Projection: A Formative Exploration of Tactile Projection for Shared Remote Human–Cat Play",
+  "year": 2026,
+  "venue": "Proceedings of the ACM 13th International Conference on Animal-Computer Interaction",
+  "url": "https://doi.org/10.1145/3859975.3859984"
+ },
+ "doi:10.1145/3859975.3859988": {
+  "doi": "10.1145/3859975.3859988",
+  "ok": true,
+  "type": "doi",
+  "title": "As the Crow Flies: A Magnetoreception-Simulating Vest for Humans",
+  "year": 2026,
+  "venue": "Proceedings of the ACM 13th International Conference on Animal-Computer Interaction",
+  "url": "https://doi.org/10.1145/3859975.3859988"
+ },
+ "doi:10.1145/3859975.3859991": {
+  "doi": "10.1145/3859975.3859991",
+  "ok": true,
+  "type": "doi",
+  "title": "Exploring the use of a Tablet-Based Speech Board with a Miniature Aberdeen Steer (Bos Taurus)",
+  "year": 2026,
+  "venue": "Proceedings of the ACM 13th International Conference on Animal-Computer Interaction",
+  "url": "https://doi.org/10.1145/3859975.3859991"
+ },
+ "doi:10.1145/3859975.3859992": {
+  "doi": "10.1145/3859975.3859992",
+  "ok": true,
+  "type": "doi",
+  "title": "Make It Rain: A Design of an Automated Mist Sprinkler for Ostriches",
+  "year": 2026,
+  "venue": "Proceedings of the ACM 13th International Conference on Animal-Computer Interaction",
+  "url": "https://doi.org/10.1145/3859975.3859992"
+ },
+ "doi:10.1145/3859975.3859996": {
+  "doi": "10.1145/3859975.3859996",
+  "ok": true,
+  "type": "doi",
+  "title": "FISH-SCALE: Hands-Free, Low-Stress Sorting for Live Fish in Commercial Aquaculture",
+  "year": 2026,
+  "venue": "Proceedings of the ACM 13th International Conference on Animal-Computer Interaction",
+  "url": "https://doi.org/10.1145/3859975.3859996"
+ },
+ "doi:10.1145/3859975.3859997": {
+  "doi": "10.1145/3859975.3859997",
+  "ok": true,
+  "type": "doi",
+  "title": "Translation or Negotiation? A Biosemiotics Approach to AI-enhanced Artificial Sign Systems for Interspecies Communication",
+  "year": 2026,
+  "venue": "Proceedings of the ACM 13th International Conference on Animal-Computer Interaction",
+  "url": "https://doi.org/10.1145/3859975.3859997"
+ },
+ "doi:10.1145/3859975.3859999": {
+  "doi": "10.1145/3859975.3859999",
+  "ok": true,
+  "type": "doi",
+  "title": "A Year in a Zoo: Participant Observation in a Multispecies Organisation",
+  "year": 2026,
+  "venue": "Proceedings of the ACM 13th International Conference on Animal-Computer Interaction",
+  "url": "https://doi.org/10.1145/3859975.3859999"
+ },
+ "doi:10.1145/3859975.3860000": {
+  "doi": "10.1145/3859975.3860000",
+  "ok": true,
+  "type": "doi",
+  "title": "On the Capacity for Stimuli to Promote Understanding: Introducing Perceptances in Animal-Computer Interaction",
+  "year": 2026,
+  "venue": "Proceedings of the ACM 13th International Conference on Animal-Computer Interaction",
+  "url": "https://doi.org/10.1145/3859975.3860000"
+ },
+ "doi:10.1145/3859975.3860001": {
+  "doi": "10.1145/3859975.3860001",
+  "ok": true,
+  "type": "doi",
+  "title": "Shaping Sonic Worlds: A Scoping Review of Interactive Audio Systems for Animals",
+  "year": 2026,
+  "venue": "Proceedings of the ACM 13th International Conference on Animal-Computer Interaction",
+  "url": "https://doi.org/10.1145/3859975.3860001"
+ },
+ "doi:10.1145/3859975.3859987": {
+  "doi": "10.1145/3859975.3859987",
+  "ok": true,
+  "type": "doi",
+  "title": "The Question of Art for Dogs",
+  "year": 2026,
+  "venue": "Proceedings of the ACM 13th International Conference on Animal-Computer Interaction",
+  "url": "https://doi.org/10.1145/3859975.3859987"
+ },
+ "doi:10.1145/3859975.3859989": {
+  "doi": "10.1145/3859975.3859989",
+  "ok": true,
+  "type": "doi",
+  "title": "Horse Re-ID in the Wild Wild West: Using AI Powered Drones for Wild Horse and Burro Management in the Western United States",
+  "year": 2026,
+  "venue": "Proceedings of the ACM 13th International Conference on Animal-Computer Interaction",
+  "url": "https://doi.org/10.1145/3859975.3859989"
+ },
+ "doi:10.1145/3859975.3859998": {
+  "doi": "10.1145/3859975.3859998",
+  "ok": true,
+  "type": "doi",
+  "title": "AI-Mediated Remote Perception of Wildlife in Inaccessible Ecology: Designing a Sensing-to-Notification Framework",
+  "year": 2026,
+  "venue": "Proceedings of the ACM 13th International Conference on Animal-Computer Interaction",
+  "url": "https://doi.org/10.1145/3859975.3859998"
+ },
+ "doi:10.1145/3859975.3859978": {
+  "doi": "10.1145/3859975.3859978",
+  "ok": true,
+  "type": "doi",
+  "title": "Machine Learning Classification of Detection Dog Behaviour Using Pressure Sensor Data: A Comparative Study for Colorectal Cancer Biodetection",
+  "year": 2026,
+  "venue": "Proceedings of the ACM 13th International Conference on Animal-Computer Interaction",
+  "url": "https://doi.org/10.1145/3859975.3859978"
+ },
+ "doi:10.1145/3859975.3859985": {
+  "doi": "10.1145/3859975.3859985",
+  "ok": true,
+  "type": "doi",
+  "title": "Robotic Quadrupeds for the Protection of Nature, Species, and Individuals",
+  "year": 2026,
+  "venue": "Proceedings of the ACM 13th International Conference on Animal-Computer Interaction",
+  "url": "https://doi.org/10.1145/3859975.3859985"
+ },
+ "doi:10.1145/3859975.3859981": {
+  "doi": "10.1145/3859975.3859981",
+  "ok": true,
+  "type": "doi",
+  "title": "Marine Mammal-Centric Interfaces for Cognitive Enrichment and Research",
+  "year": 2026,
+  "venue": "Proceedings of the ACM 13th International Conference on Animal-Computer Interaction",
+  "url": "https://doi.org/10.1145/3859975.3859981"
+ },
+ "doi:10.1145/3859975.3859994": {
+  "doi": "10.1145/3859975.3859994",
+  "ok": true,
+  "type": "doi",
+  "title": "The Data Behind the Behavior: Toward a Data Science Foundation for Animal Behavior Measurement in ACI",
+  "year": 2026,
+  "venue": "Proceedings of the ACM 13th International Conference on Animal-Computer Interaction",
+  "url": "https://doi.org/10.1145/3859975.3859994"
+ },
+ "doi:10.1145/3859975.3859993": {
+  "doi": "10.1145/3859975.3859993",
+  "ok": true,
+  "type": "doi",
+  "title": "Equiform - Designing Horse Approved Gamified UI For Hippotherapy Patients",
+  "year": 2026,
+  "venue": "Proceedings of the ACM 13th International Conference on Animal-Computer Interaction",
+  "url": "https://doi.org/10.1145/3859975.3859993"
+ },
+ "doi:10.1145/3840416.3840451": {
+  "doi": "10.1145/3840416.3840451",
+  "ok": true,
+  "type": "doi",
+  "title": "Trout Telephone: A Telematic System for More-than-Human Communication Across Fragmented Habitats",
+  "year": 2026,
+  "venue": "Proceedings of the Expanded 2026: Conference on Animation and Interactive Art",
+  "url": "https://doi.org/10.1145/3840416.3840451"
+ },
+ "doi:10.1145/3840416.3840449": {
+  "doi": "10.1145/3840416.3840449",
+  "ok": true,
+  "type": "doi",
+  "title": "Falling Silent: Relational Listening, Mourning, and Multispecies Attunement To Coral Reefs Through Speculative Instrument Co-Making",
+  "year": 2026,
+  "venue": "Proceedings of the Expanded 2026: Conference on Animation and Interactive Art",
+  "url": "https://doi.org/10.1145/3840416.3840449"
+ },
+ "doi:10.1145/3843148.3843153": {
+  "doi": "10.1145/3843148.3843153",
+  "ok": true,
+  "type": "doi",
+  "title": "Extending Living Labs towards More-than-Human Design: a Reflective Practice Interview Study with I.N.S.E.C.T. collective",
+  "year": 2026,
+  "venue": "Proceedings of the 29th International Academic Mindtrek Conference",
+  "url": "https://doi.org/10.1145/3843148.3843153"
+ },
+ "doi:10.1145/3829214.3839402": {
+  "doi": "10.1145/3829214.3839402",
+  "ok": true,
+  "type": "doi",
+  "title": "Threads of Becoming : From Microscopic Fibers to Living Interfaces",
+  "year": 2026,
+  "venue": "SIGGRAPH Asia 2026 Art Gallery",
+  "url": "https://doi.org/10.1145/3829214.3839402"
+ },
+ "doi:10.1145/3829215.3843678": {
+  "doi": "10.1145/3829215.3843678",
+  "ok": true,
+  "type": "doi",
+  "title": "Listening with a Mealworm Beetle: The Contact Membrane and the Politics of Umwelt-Centric Design",
+  "year": 2026,
+  "venue": "Proceedings of the SIGGRAPH Asia 2026 Art Papers",
+  "url": "https://doi.org/10.1145/3829215.3843678"
+ },
+ "doi:10.1145/3829215.3843702": {
+  "doi": "10.1145/3829215.3843702",
+  "ok": true,
+  "type": "doi",
+  "title": "Sympoietic: A Time-Based Audiovisual Installation of Slime Mold and Agent Simulation",
+  "year": 2026,
+  "venue": "Proceedings of the SIGGRAPH Asia 2026 Art Papers",
+  "url": "https://doi.org/10.1145/3829215.3843702"
+ },
+ "doi:10.1145/3829215.3843694": {
+  "doi": "10.1145/3829215.3843694",
+  "ok": true,
+  "type": "doi",
+  "title": "Botanical Intelligence: Infrastructure as Stance in a Distributed Forest of Small Machine Minds",
+  "year": 2026,
+  "venue": "Proceedings of the SIGGRAPH Asia 2026 Art Papers",
+  "url": "https://doi.org/10.1145/3829215.3843694"
+ },
+ "doi:10.1080/14606925.2026.2763736": {
+  "doi": "10.1080/14606925.2026.2763736",
+  "ok": true,
+  "type": "doi",
+  "title": "From niche experiments to governance: Designing more-than-human hybrids through boundary accounting",
+  "year": 2026,
+  "venue": "The Design Journal",
+  "url": "https://doi.org/10.1080/14606925.2026.2763736"
+ },
+ "doi:10.1080/08351813.2026.2735177": {
+  "doi": "10.1080/08351813.2026.2735177",
+  "ok": true,
+  "type": "doi",
+  "title": "Coming Together in Interspecies Interaction: The Practice of Presenting Hand to Cat",
+  "year": 2026,
+  "venue": "Research on Language and Social Interaction",
+  "url": "https://doi.org/10.1080/08351813.2026.2735177"
+ },
+ "img:https://pub.mdpi-res.com/biomimetics/biomimetics-11-00859/article_deploy/html/images/biomimetics-11-00859-g001.png": {
+  "url": "https://pub.mdpi-res.com/biomimetics/biomimetics-11-00859/article_deploy/html/images/biomimetics-11-00859-g001.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "doi:10.3390/biomimetics11120859": {
+  "doi": "10.3390/biomimetics11120859",
+  "ok": true,
+  "type": "doi",
+  "title": "Brain Organoid-Driven Robots: Defining the Next Frontier of Biohybrid Intelligence",
+  "year": 2026,
+  "venue": "Biomimetics",
+  "url": "https://doi.org/10.3390/biomimetics11120859"
+ },
+ "img:https://www.frontiersin.org/files/Articles/1979172/xml-images/fncom-20-1979172-g001.webp": {
+  "url": "https://www.frontiersin.org/files/Articles/1979172/xml-images/fncom-20-1979172-g001.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "doi:10.3389/fncom.2026.1979172": {
+  "doi": "10.3389/fncom.2026.1979172",
+  "ok": true,
+  "type": "doi",
+  "title": "Governing neural organoid interface systems: a layered framework for control, biological context, and responsibility",
+  "year": 2026,
+  "venue": "Frontiers in Computational Neuroscience",
+  "url": "https://doi.org/10.3389/fncom.2026.1979172"
+ },
+ "doi:10.1016/j.xcrp.2026.103674": {
+  "doi": "10.1016/j.xcrp.2026.103674",
+  "ok": true,
+  "type": "doi",
+  "title": "Can we teach generative artificial intelligence the design language of engineered living materials?",
+  "year": 2026,
+  "venue": "Cell Reports Physical Science",
+  "url": "https://doi.org/10.1016/j.xcrp.2026.103674"
+ },
+ "doi:10.1126/sciadv.aei9288": {
+  "doi": "10.1126/sciadv.aei9288",
+  "ok": true,
+  "type": "doi",
+  "title": "Defined biochemical cocktail unlocks gram-scale contractility in C2C12-based biohybrid muscle actuators",
+  "year": 2026,
+  "venue": "Science Advances",
+  "url": "https://doi.org/10.1126/sciadv.aei9288"
+ },
+ "img:https://arxiv.org/html/2611.38815v1/figs/dolphin_whistleparty.png": {
+  "url": "https://arxiv.org/html/2611.38815v1/figs/dolphin_whistleparty.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://arxiv.org/html/2611.38815v1/figs/fig1b_spectrogram.png": {
+  "url": "https://arxiv.org/html/2611.38815v1/figs/fig1b_spectrogram.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2611.38815": {
+  "arxiv": "2611.38815",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Unsupervised Spatiotemporal Source Separation of Dolphin Whistles in Passive Acoustic Monitoring",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2611.38815"
+ },
+ "img:https://arxiv.org/html/2612.03568v1/owls.png": {
+  "url": "https://arxiv.org/html/2612.03568v1/owls.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://arxiv.org/html/2612.03568v1/arch-2.png": {
+  "url": "https://arxiv.org/html/2612.03568v1/arch-2.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.03568": {
+  "arxiv": "2612.03568",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Leveraging Ecological Context in Biological Foundation Models at Scale",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.03568"
+ },
+ "img:https://arxiv.org/html/2611.36112v1/teaser.png": {
+  "url": "https://arxiv.org/html/2611.36112v1/teaser.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2611.36112": {
+  "arxiv": "2611.36112",
+  "ok": true,
+  "type": "arxiv",
+  "title": "HotSpotter to HardSpotter: Animal Re-Identification from Local Matches Above Chance",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2611.36112"
+ },
+ "arxiv:2611.35539": {
+  "arxiv": "2611.35539",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Functional Selves and AI Welfare: Multiple Realization, Content Similarity, and Moral Considerability",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2611.35539"
+ },
+ "img:https://arxiv.org/html/2611.31644v1/fig1.png": {
+  "url": "https://arxiv.org/html/2611.31644v1/fig1.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2611.31644": {
+  "arxiv": "2611.31644",
+  "ok": true,
+  "type": "arxiv",
+  "title": "The cyborg fly: reflexes survive engineered actuators, coordination needs stand-ins",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2611.31644"
+ },
+ "img:https://arxiv.org/html/2611.32844v1/gallery.png": {
+  "url": "https://arxiv.org/html/2611.32844v1/gallery.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://arxiv.org/html/2611.32844v1/division.png": {
+  "url": "https://arxiv.org/html/2611.32844v1/division.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2611.32844": {
+  "arxiv": "2611.32844",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Field Life: Particle Life as Interacting Chemical Fields",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2611.32844"
  }
 }

@@ -1688,6 +1688,54 @@
   "batch": "ikeya-2025"
  },
  {
+  "name": "ACI 2026 — papers not written up",
+  "why": "Dog rehoming profiles (10.1145/3859975.3859976), under-mattress canine rest monitoring (…3859980), pig behaviour near feeders (…3859982), agentic video–IMU alignment (…3859983), ACI teaching in vocational schools (…3859986), dog wearable data challenges (…3859995) and two workshops (…3860002, …3860003, …3860004).",
+  "link": "https://doi.org/10.1145/3859975",
+  "found_via": "clara-mancini",
+  "status": "open",
+  "batch": "latest-2026-12"
+ },
+ {
+  "name": "Enji Kim et al. — Advancing Organoid Computing Toward Personalized Biological Computing (Small, Dec 2026)",
+  "why": "Review from Yonsei / IBS proposing personalised organoid computing; DOI 10.1002/smll.77052 resolves, closed access, senior author not confirmed.",
+  "link": "https://doi.org/10.1002/smll.77052",
+  "found_via": "alysson-muotri",
+  "status": "open",
+  "batch": "latest-2026-12"
+ },
+ {
+  "name": "Kumar Biswajit Debnath — Mycelium-based composites from space farming waste",
+  "why": "Ganoderma grown on hydroponic wheatgrass roots as a closed-loop habitat material (Chem. Eng. Res. Des. 2026, 10.1016/j.cherd.2026.11.063); no image retrievable.",
+  "link": "https://doi.org/10.1016/j.cherd.2026.11.063",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12"
+ },
+ {
+  "name": "Ella Raidel & Benjamin Seide — No Path (Expanded 2026)",
+  "why": "VR installation on Singapore's vanishing Dover Forest using LiDAR and Gaussian splatting (10.1145/3840416.3840467).",
+  "link": "https://doi.org/10.1145/3840416.3840467",
+  "found_via": "peijing-mou",
+  "status": "open",
+  "batch": "latest-2026-12"
+ },
+ {
+  "name": "Salik Tariq & Laura Diana Cosio — Locomotion and Embodiment in Non-Human Avatars (Mindtrek 2026)",
+  "why": "VR study comparing a human climber, a flying squirrel and a bird avatar (10.1145/3843148.3859351); fits hni / umwelt.",
+  "link": "https://doi.org/10.1145/3843148.3859351",
+  "found_via": "katerina-cerna",
+  "status": "open",
+  "batch": "latest-2026-12"
+ },
+ {
+  "name": "Animal re-identification and bioacoustics preprints, Dec 2026",
+  "why": "OpenAnimals codebase (arXiv 2612.03107), 3-D passive acoustic tracking of sperm whales (2612.02946), taxonomy-guided sparse autoencoders (2612.04671), DNA-LIMIT storage (10.1038/s41598-026-80051-w).",
+  "link": "https://arxiv.org/abs/2612.03107",
+  "found_via": "fedor-zolotarev",
+  "status": "open",
+  "batch": "latest-2026-12"
+ },
+ {
   "name": "ACI 2026 accepted papers (Brugg-Windisch, 2–5 Dec 2026)",
   "why": "Decisions went out July–Sept 2026 but no accepted-paper list is public yet; the site says details come in November 2026. Sweep the ACM proceedings once out.",
   "link": "https://www.aciconf.org/conference-program",
