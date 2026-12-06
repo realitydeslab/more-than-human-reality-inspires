@@ -114,6 +114,7 @@ annika-wolff | Annika Wolff | 1 works
 anniken-forde | Anniken Førde | 1 works
 anomalia-studio | Anomalia Studio | 1 works
 ant-farm | Ant Farm | 1 works
+antarctic-rights | Antarctic Rights | 2 works
 anthony-atala | Anthony Atala | 4 works
 anthropic | Anthropic | 2 works
 anton-poikolainen-rosen | Anton Poikolainen Rosén | 4 works
@@ -265,6 +266,7 @@ caroline-vogel | Caroline Vogel | 1 works
 carvey-ehren-maigue | Carvey Ehren Maigue | 1 works
 carys-bennett | Carys E. Bennett | 1 works
 casandra-diaz-contreras-amador | Casandra Díaz Contreras Amador | 1 works
+casondra-sobieralski | Casondra Sobieralski | 1 works
 caspar-kaiser | Caspar Kaiser | 1 works
 cassandra-willyard | Cassandra Willyard | 1 works
 cassie-kresnye | K. Cassie Kresnye | 1 works
@@ -484,6 +486,7 @@ entangled-others | Entangled Others | 1 works
 eors-szathmary | Eörs Szathmáry | 1 works
 eric-klopfer | Eric Klopfer | 1 works
 eric-paulos | Eric Paulos | 2 works
+erik-hoel | Erik Hoel | 1 works
 erik-winfree | Erik Winfree | 2 works
 erze-dinarama | Erzë Dinarama | 1 works
 esmaeil-nadimi | Esmaeil S. Nadimi | 1 works
@@ -696,6 +699,7 @@ innu-council-of-ekuanitshit | Innu Council of Ekuanitshit | 1 works
 inria-flowers | Flowers team (Inria) | 2 works
 inter-american-court-of-human-rights | Inter-American Court of Human Rights | 1 works
 interactive-architecture-lab | Interactive Architecture Lab | 1 works
+international-rights-of-nature-tribunal | International Rights of Nature Tribunal | 1 works
 interspecies-internet | Interspecies Internet | 1 works
 interspecifics | Interspecifics | 8 works
 ioannis-ieropoulos | Ioannis Ieropoulos | 3 works
@@ -1019,6 +1023,7 @@ margot-brereton | Margot Brereton | 11 works
 margrete-lodahl-rolighed | Margrete Lodahl Rolighed | 3 works
 maria-claudia-valverde-rojas | Maria Claudia Valverde Rojas | 1 works
 maria-debinska | Maria Salomea Dębińska | 1 works
+marianne-mcara | Marianne McAra | 1 works
 marie-eve-aubin-tam | Marie-Eve Aubin-Tam | 1 works
 marie-louise-juul-sondergaard | Marie Louise Juul Søndergaard | 2 works
 marie-verstraete | Marie Verstraete | 1 works

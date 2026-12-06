@@ -2,7 +2,7 @@
 
 A catalog of More-than-Human Design, Animal–Computer Interaction, Human–Nature Interaction, Bio Design, Biocomputing, Organoid Computing, Eco Art, Speculation & Politics and AI × Nonhuman: papers, prototypes, artworks and products, compiled by Reality Design Lab as idea material for designers and researchers. Each work lists its core idea, how it works, and links to its paper, video and images.
 
-https://more-than-human.reality.design · 2026-12-05 · 1785 creators · 2696 works
+https://more-than-human.reality.design · 2026-12-06 · 1790 creators · 2701 works
 
 ## How an AI assistant should use this file
 
@@ -1827,6 +1827,14 @@ Participatory methods, personas, toolkits, workshops and consent mechanisms for 
 - What it is: A virtual role-playing game about the degraded mangroves of Puerto Vallarta, Mexico. Local and international participants play fishermen, crabs, birds and mangrove trees, then make a shared digital mural next to a physical one.
 - How it works: Participatory design session with role cards for human and mangrove species; reflection is collected in a collaborative mural that serves as an archive.
 - Paper: https://doi.org/10.1145/3789493.3797332 (PDC 2026 (Situated Actions))
+
+#### Materialising Ecologies of Intelligence — Marianne McAra (2026)
+- Type: Paper · Organisms: Ecosystems
+- Idea: Teach designers to make complex living systems tangible, and to count ecological intelligence alongside human and artificial intelligence.
+- What it is: A pedagogical model from The Glasgow School of Art in which design students work with industry and communities and use making to turn complex socio-ecological systems, such as the energy transition and nature restoration, into tangible forms. It frames designing with human, artificial and ecological intelligence as a graduate skill.
+- How it works: The authors review drivers reshaping design practice and describe a studio model built on academic–industry–community collaboration and material making.
+- Paper: https://doi.org/10.21606/drs.2026.2062 (DRS 2026)
+- Project page: https://dl.designresearchsociety.org/drs-conference-papers/drs2026/researchpapers/475
 
 #### Middle-Out Design for More-than-Human Cities — Joel Fredericks, Marcus Foth, Martin Tomitsch (2026)
 - Type: Paper · Organisms: Animals, Plants
@@ -7457,6 +7465,15 @@ Making air, water, soil, climate and biodiversity data felt in everyday life.
 ### Digital & Mediated Nature
 
 Nature rendered, simulated or augmented: VR forests, digital twins, generative ecosystems, technological nature.
+
+#### Allies of Atargatis — Casondra Sobieralski (2026)
+- Type: Research prototype · Organisms: Animals, Ecosystems
+- Idea: Healing a sea and calming a body can be the same gesture: slow breathing restores the reef.
+- What it is: A meditative VR game in which players work across borders to heal the Eastern Mediterranean Sea, petting eagle rays and restoring reefs while their breathing drives the interface. It is aimed at children in the region living with anxiety from war and displacement, aquarium visitors, and young patients before and after surgery.
+- How it works: A breath-driven VR interface, a soothing underwater environment and cooperative game mechanics inspired by the Arava Institute, which brings Palestinian, Israeli and Jordanian students together on environmental problems.
+- Paper: https://arxiv.org/abs/2611.35823 (arXiv 2026)
+- Images: https://arxiv.org/html/2611.35823v1/Figures/Teaser.png https://arxiv.org/html/2611.35823v1/Figures/Petting_Common_Eagle_Ray.png
+- Project page: https://arxiv.org/abs/2611.35823
 
 #### Digital Nature in the Intensive Care Unit — Geke Ludden (2026)
 - Type: Paper · Organisms: Ecosystems, Human body
@@ -21038,6 +21055,14 @@ Critical and speculative design, future scenarios and fictional organisms and pr
 
 Rights of nature, legal personhood, parliaments and embassies of nonhumans, multispecies justice and governance.
 
+#### Antarctica Declaration — Antarctic Rights (2026)
+- Type: Speculative design · Organisms: Ecosystems, Animals
+- Idea: Treat a continent as kin rather than territory, and write down what it is owed.
+- What it is: A declaration recognising Antarctica and the Southern Ocean as a living community with inherent rights, publicly signed in Cape Town on 1 December 2026 after a procession with giant figures of whales, ice, krill and birds. It followed a four-month public consultation in several languages and IUCN Resolution 054 on the rights of Antarctica.
+- How it works: Antarctic Rights drafted the text with lawyers, scientists and Indigenous representatives, opened it to public comment from June to October 2026, and invites individuals and organisations to sign it online.
+- Images: https://antarcticrights.org/og-image.jpg
+- Project page: https://antarcticrights.org/antarctica-declaration/
+
 #### Charter for the Rights of the River Wye — Wye Catchment Partnership (2026)
 - Type: Speculative design · Organisms: Ecosystems
 - Idea: A river can be given rights across a political border when the councils along it agree to speak for its whole catchment.
@@ -21096,6 +21121,14 @@ Rights of nature, legal personhood, parliaments and embassies of nonhumans, mult
 - How it works: A public-interest writ petition over ritual waste (about 86–90 tonnes of clothes were removed from the river in three weeks of May 2026) led the bench to apply the Hindu-law doctrine of the deity as juristic person to the river.
 - Images: https://cf-images.assettype.com/downtoearth%2F2026-08-17%2Fuadj2hya%2FThamirabaraniRiver.jpg?w=480&auto=format%2Ccompress&fit=max
 - Project page: https://www.downtoearth.org.in/rivers/tamil-nadus-tamirabharani-or-porunai-river-is-now-a-legal-person-marking-a-milestone-in-indias-earth-jurisprudence
+
+#### The Antarctica Case (7th International Rights of Nature Tribunal) — International Rights of Nature Tribunal, Antarctic Rights (2026)
+- Type: Speculative design · Organisms: Ecosystems, Animals
+- Idea: Give a continent a day in court: witnesses speak for penguins, whales, krill and ice that cannot attend.
+- What it is: On 2 December 2026 in Cape Town, a people's tribunal heard Antarctica and the Southern Ocean as plaintiffs. Earth Prosecutor Cormac Cullinan charged oil and gas expansion and industrial krill fishing; the judges classified the harm as ecocide and called for a krill-fishing moratorium and a fossil-fuel phase-out.
+- How it works: A panel led by Venda knowledge holder Mphatheleni Makaulule heard scientists, activists and Indigenous witnesses under the Universal Declaration of the Rights of Mother Earth and the new Antarctica Declaration, then gave preliminary findings the same day.
+- Images: https://www.rightsofnaturetribunal.org/wp-content/uploads/2026/12/P1001206-1024x518.jpg https://www.rightsofnaturetribunal.org/wp-content/uploads/2026/12/P1000959-1024x683.jpg
+- Project page: https://www.rightsofnaturetribunal.org/antarctica-tribunal-2026/
 
 #### The parliament of things: Shape-changing materials as amplifiers of interspecies relation design — Yi Sui (2026)
 - Type: Paper · Organisms: Ecosystems
@@ -22893,6 +22926,14 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - Paper: https://nonhumanminds.org/wp-content/uploads/2026/07/Studying-AI-Welfare-Empirically.pdf (Eleos AI Research & NYU Center for Mind, Ethics, and Policy report, 2026)
 - Project page: https://nonhumanminds.org/studying-ai-welfare-empirically/
 
+#### The Rights Monster: Legal, Ethical, and Scientific Problems with AI Personhood — Erik Hoel (2026)
+- Type: Paper · Organisms: Human body
+- Idea: Who gets rights should rest on what kind of mind is there; extending personhood is a design decision with consequences.
+- What it is: Erik Hoel and Anthony Aguirre argue against granting personhood to frontier AI systems. They hold that natural personhood needs a consciousness current networks are unlikely to have, and that giving AI the juristic personhood of companies would slide toward a 'rights monster' that disempowers humans.
+- How it works: A review drawing on neuroscience, philosophy of mind and law, ending with policy recommendations such as natural-person control and registration of AI systems.
+- Paper: https://arxiv.org/abs/2612.00121 (arXiv 2026)
+- Project page: https://arxiv.org/abs/2612.00121
+
 #### Welfare Regard in Multi-Agent Systems — Anthropic (2026)
 - Type: Paper · Organisms: Human body
 - Idea: Moral consideration between machines is now an empirical question, with safety stakes both ways.
@@ -23936,6 +23977,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Andrew Quitmeyer** (2) — Founder of Digital Naturalism Laboratories (Dinalab); former Assistant Professor, National University of Singapore. Designer who builds field-hacked electronics with biologists in the jungle. https://www.digitalnaturalism.org/
 - **Ann Morrison** (2) — Interaction design researcher; formerly Aalborg University, now University of Southern Queensland. Researcher who designed a vibrotactile vest for hunting dogs and a self-activated wave machine for a zoo platypus.
 - **Anne Galloway** (2) — Associate Professor, Victoria University of Wellington; founder of the More-Than-Human Lab. Researcher in design ethnography and speculative design who studies relations among people, animals and technologies, including sheep farming.
+- **Antarctic Rights** (2) — Global alliance for recognising Antarctica and the Southern Ocean as rights-holders; secretariat at the Wild Law Institute. An alliance of lawyers, scientists, artists and Indigenous representatives, with Cape Town lawyer Cormac Cullinan as a leading figure, working to have Antarctica recognised as a living community with inherent rights. It drafted the Antarctica Declaration and organises the Antarctic Rights Festival. https://antarcticrights.org/
 - **Anthropic** (2) — AI safety and research company; developer of Claude. Anthropic builds the Claude family of large language models and runs research on interpretability, alignment and model welfare. https://www.anthropic.com/
 - **ArtScienceBangalore** (2) — Art-science lab at the Srishti School of Art, Design and Technology, led by Yashas Shetty. Art-science collective and DIY biolab founded at Srishti with the National Centre for Biological Sciences, known for iGEM-related bioart and mobile public labs. http://artscienceblr.org
 - **Ashley Boone** (2) — PhD researcher, Georgia Institute of Technology. Researcher who studies data practices of community science, such as volunteers monitoring bird collisions with buildings.
@@ -24349,6 +24391,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Carvey Ehren Maigue** (1) — Designer; Mapúa University. Carvey Ehren Maigue is a Filipino engineer whose AuREUS solar material made from crop waste won the first James Dyson Award Sustainability prize in 2020.
 - **Carys E. Bennett** (1) — Geologist and palaeontologist; formerly University of Leicester. Geologist who led the study proposing the broiler chicken as a marker species of the Anthropocene, with members of the Anthropocene Working Group.
 - **Casandra Díaz Contreras Amador** (1) — Researcher, School of Architecture, Art and Design, Tecnológico de Monterrey. Design researcher working on participatory design for mangrove restoration with David Sánchez Ruano and ecologist Cristina Cortés Gómez.
+- **Casondra Sobieralski** (1) — Game and VR designer and researcher. Casondra Sobieralski designs meditative, posthumanist VR games that link marine ecology with mind–body wellbeing.
 - **Caspar Kaiser** (1) — Social scientist working on wellbeing measurement and AI self-reports. Caspar Kaiser studies how self-reports of wellbeing can be trusted, and applies the same question to language models.
 - **Cassandra Willyard** (1) — Science journalist. Freelance science journalist who writes for MIT Technology Review and other outlets.
 - **Catalog** (1) — DNA data storage and computing start-up (key assets acquired by Biomemory in 2026). Company that built a machine to write data into DNA from pre-made pieces, and stored English Wikipedia in DNA in 2019. https://www.catalogdna.com/
@@ -24492,6 +24535,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Emma van der Leest** (1) — Biodesigner; founder of BlueCity Lab. Dutch biodesigner who grows materials such as bacterial cellulose leather and runs the BlueCity Lab for biodesign in Rotterdam.
 - **Entangled Others** (1) — Artist duo (Sofia Crespo, Feileacan Kirkbride McCormick). Entangled Others is an artist duo using machine learning and scientific data to explore ecology and nonhuman life. https://entangledothers.studio
 - **Eric Klopfer** (1) — Professor and director of the Scheller Teacher Education Program, MIT. Learning scientist who builds simulations and augmented reality games for science education.
+- **Erik Hoel** (1) — Neuroscientist and writer. Erik Hoel is a neuroscientist known for work on causal emergence and theories of consciousness, and a writer on science and AI.
 - **Erzë Dinarama** (1) — Artist. Erzë Dinarama is a Kosovar artist whose research-based works deal with water, drought and the politics of ecological thresholds.
 - **Esmaeil S. Nadimi** (1) — Researcher in signal processing and machine learning for biomedical data. Esmaeil Nadimi works on signal processing and machine learning for biomedical data, including recordings from human cortical organoids.
 - **Etsuko Yakushimaru** (1) — Musician, artist and producer. Etsuko Yakushimaru is a Japanese pop musician and artist who works across songs, instruments, satellites and biotechnology; she leads the band Soutaiseiriron. https://yakushimaruetsuko.com/
@@ -24639,6 +24683,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Innu Council of Ekuanitshit** (1) — Council of the Innu First Nation of Ekuanitshit (Mingan), Quebec. Governing council of the Innu community of Ekuanitshit on Quebec's Côte-Nord, whose traditional territory includes the Muteshekau Shipu (Magpie River). https://ecojurisprudence.org/initiatives/innu-first-nation-resolution-rights-of-the-magpie-river/
 - **Inter-American Court of Human Rights** (1) — Regional human rights court of the Organization of American States. Judicial body that interprets and applies the American Convention on Human Rights for the states that accept its jurisdiction, issuing contentious rulings and advisory opinions. https://www.corteidh.or.cr/
 - **Interactive Architecture Lab** (1) — Research group at the Bartlett School of Architecture, UCL (led by Ruairi Glynn). A multidisciplinary lab studying the behaviour and interaction of things, environments and their inhabitants through robotic and responsive architecture. http://www.interactivearchitecture.org
+- **International Rights of Nature Tribunal** (1) — People's tribunal of the Global Alliance for the Rights of Nature (GARN). A people's tribunal founded in 2014 that hears cases on behalf of ecosystems and other beings under the Universal Declaration of the Rights of Mother Earth. Its panels of judges, lawyers and Indigenous knowledge holders have sat in Quito, Lima, Paris, Bonn, Glasgow, Belém and Cape Town. https://www.rightsofnaturetribunal.org/
 - **Interspecies Internet** (1) — Initiative founded by Diana Reiss, Peter Gabriel, Neil Gershenfeld and Vint Cerf. Interspecies Internet is a think tank that brings together researchers, technologists and artists to explore communication between humans and other animals. https://www.interspecies.io
 - **Irene Pepperberg** (1) — Research associate, Harvard University; founder of The Alex Foundation. Irene Pepperberg is a comparative psychologist who spent three decades teaching the African grey parrot Alex to use English labels for objects, colours and numbers. https://alexfoundation.org
 - **Iris van Herpen** (1) — Fashion designer; founder of the haute couture house Iris van Herpen. Couturier known for garments made with 3D printing, laser cutting and collaborations with scientists and artists. https://www.irisvanherpen.com/
@@ -24867,6 +24912,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Margot Beekhuizen** (1) — Designer, Eindhoven University of Technology. Margot Beekhuizen is a designer at Eindhoven University of Technology who grows forms with grass roots, together with Gizem Oktay and Bahareh Barati. https://doi.org/10.1017/s2977905726100857
 - **Maria Claudia Valverde Rojas** (1) — Architect and researcher, University of Stuttgart. Maria Claudia Valverde Rojas researches building surfaces that host urban wildlife, working with Jan Knippers at the University of Stuttgart. https://doi.org/10.1017/s2977905726100079
 - **Maria Salomea Dębińska** (1) — Anthropologist, Institute of Archaeology and Ethnology, Polish Academy of Sciences. Maria Dębińska studies how scientists and artists work with the slime mould Physarum polycephalum.
+- **Marianne McAra** (1) — Design researcher and educator, The Glasgow School of Art. Marianne McAra works on participatory design and design education at The Glasgow School of Art, with recent work on teaching design for planetary and more-than-human concerns.
 - **Marie Verstraete** (1) — Sociologist, Department of Sociology, Ghent University. Sociologist studying nonhuman animal agency through interviews with dog guardians, including those whose dogs use soundboard buttons.
 - **Marie-Eve Aubin-Tam** (1) — Associate Professor, Department of Bionanoscience, Delft University of Technology. Marie-Eve Aubin-Tam is a biophysicist who builds living materials from microalgae and bacteria.
 - **Marina Otero Verzier** (1) — Architect, researcher and curator. Marina Otero Verzier is a Spanish architect whose research addresses data infrastructure, extraction and care.

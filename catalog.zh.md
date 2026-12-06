@@ -2,7 +2,7 @@
 
 超越人类的设计、生物设计、人类 × 生物计算、类器官计算设计、动物-计算机交互与人与自然交互的作品目录：论文、研究原型、艺术作品和产品，由 Reality Design Lab 整理，作为设计师和研究者的灵感库。每件作品都列出核心想法、实现方式，以及论文、视频和图片链接。
 
-https://more-than-human.reality.design · 2026-12-05 · 1785 位创作者 · 2696 件作品
+https://more-than-human.reality.design · 2026-12-06 · 1790 位创作者 · 2701 件作品
 
 ## AI 助手应如何使用这个文件
 
@@ -1827,6 +1827,14 @@ https://more-than-human.reality.design · 2026-12-05 · 1785 位创作者 · 269
 - 作品内容: 一款围绕墨西哥巴亚尔塔港退化红树林的线上角色扮演游戏。本地和国际参与者扮演渔民、螃蟹、鸟和红树，随后共同创作一幅数字壁画，与当地的实体壁画相呼应。
 - 实现方式: 参与式设计活动，配有人类角色和红树林物种的角色卡；反思被汇集到一幅协作壁画中，作为档案保存。
 - 论文: https://doi.org/10.1145/3789493.3797332 (PDC 2026 (Situated Actions))
+
+#### Materialising Ecologies of Intelligence — Marianne McAra (2026)
+- 类型: 论文 · 生物: 生态系统
+- 核心想法: 教设计师把复杂的生命系统做成可触摸的东西，并把生态智能与人类、人工智能并列看待。
+- 作品内容: 格拉斯哥艺术学院提出的一种教学模式：设计学生与产业和社区合作，通过动手制作，把能源转型、自然修复这类复杂的社会生态系统变成可以触摸的形式。它把与人类、人工和生态智能一起设计视为毕业生应有的能力。
+- 实现方式: 作者梳理推动设计实践转变的因素，并介绍一种以学界、产业与社区协作和材料制作为基础的工作室教学模式。
+- 论文: https://doi.org/10.21606/drs.2026.2062 (DRS 2026)
+- 项目主页: https://dl.designresearchsociety.org/drs-conference-papers/drs2026/researchpapers/475
 
 #### Middle-Out Design for More-than-Human Cities — Joel Fredericks, Marcus Foth, Martin Tomitsch (2026)
 - 类型: 论文 · 生物: 动物, 植物
@@ -7457,6 +7465,15 @@ https://more-than-human.reality.design · 2026-12-05 · 1785 位创作者 · 269
 ### 数字与媒介化的自然
 
 被渲染、模拟或增强的自然：虚拟森林、数字孪生、生成式生态系统、技术化的自然。
+
+#### Allies of Atargatis — Casondra Sobieralski (2026)
+- 类型: 研究原型 · 生物: 动物, 生态系统
+- 核心想法: 修复一片海和安抚一个身体可以是同一个动作：放慢呼吸，礁石就会恢复。
+- 作品内容: 一款冥想式 VR 游戏：玩家跨越国界合作修复东地中海，抚摸鹰鳐、修复礁石，而呼吸本身就是操作界面。它面向这一地区因战争和流离失所而焦虑的儿童、水族馆的青少年访客，以及手术前后需要安抚的年轻患者。
+- 实现方式: 用呼吸驱动的 VR 界面、舒缓的水下环境和合作式游戏机制；灵感来自 Arava 环境研究所，它让巴勒斯坦、以色列和约旦学生一起解决环境问题。
+- 论文: https://arxiv.org/abs/2611.35823 (arXiv 2026)
+- 图片: https://arxiv.org/html/2611.35823v1/Figures/Teaser.png https://arxiv.org/html/2611.35823v1/Figures/Petting_Common_Eagle_Ray.png
+- 项目主页: https://arxiv.org/abs/2611.35823
 
 #### Digital Nature in the Intensive Care Unit — Geke Ludden (2026)
 - 类型: 论文 · 生物: 生态系统, 人体
@@ -21038,6 +21055,14 @@ https://more-than-human.reality.design · 2026-12-05 · 1785 位创作者 · 269
 
 自然权利、法律人格、非人类的议会与大使馆、多物种正义与治理。
 
+#### Antarctica Declaration — Antarctic Rights (2026)
+- 类型: 思辨设计 · 生物: 生态系统, 动物
+- 核心想法: 把一块大陆当作亲族而非领土，并写下它应得的权利。
+- 作品内容: 一份承认南极洲与南大洋为拥有固有权利的生命共同体的宣言，2026 年 12 月 1 日在开普敦公开签署；签署前有一场游行，人们举着鲸、冰、磷虾和鸟的巨型人偶。宣言此前经过四个月、多语种的公众咨询，并以 IUCN 关于南极洲权利的第 054 号决议为基础。
+- 实现方式: Antarctic Rights 与律师、科学家和原住民代表共同起草文本，2026 年 6 月至 10 月公开征求意见，并邀请个人和机构在线签署。
+- 图片: https://antarcticrights.org/og-image.jpg
+- 项目主页: https://antarcticrights.org/antarctica-declaration/
+
 #### Charter for the Rights of the River Wye — Wye Catchment Partnership (2026)
 - 类型: 思辨设计 · 生物: 生态系统
 - 核心想法: 当沿岸各地议会同意为整个流域发声时，一条河可以跨越政治边界获得权利。
@@ -21096,6 +21121,14 @@ https://more-than-human.reality.design · 2026-12-05 · 1785 位创作者 · 269
 - 实现方式: 一宗针对仪式废弃物的公益令状申请（2026 年 5 月的三周内从河里清出约 86 至 90 吨衣物）让法庭把印度教法中“神祇是法人”的原则用到这条河上。
 - 图片: https://cf-images.assettype.com/downtoearth%2F2026-08-17%2Fuadj2hya%2FThamirabaraniRiver.jpg?w=480&auto=format%2Ccompress&fit=max
 - 项目主页: https://www.downtoearth.org.in/rivers/tamil-nadus-tamirabharani-or-porunai-river-is-now-a-legal-person-marking-a-milestone-in-indias-earth-jurisprudence
+
+#### The Antarctica Case (7th International Rights of Nature Tribunal) — International Rights of Nature Tribunal, Antarctic Rights (2026)
+- 类型: 思辨设计 · 生物: 生态系统, 动物
+- 核心想法: 让一块大陆出庭一天：证人替无法到场的企鹅、鲸、磷虾和冰发言。
+- 作品内容: 2026 年 12 月 2 日，一场民间法庭在开普敦把南极洲与南大洋当作原告来审理。“地球检察官” Cormac Cullinan 指控油气扩张和工业化磷虾捕捞；法官们将这种伤害定性为生态灭绝，并呼吁暂停磷虾捕捞、逐步淘汰化石燃料。
+- 实现方式: 由 Venda 族知识持有者 Mphatheleni Makaulule 主持的审判团依据《地球母亲权利世界宣言》和新签署的《南极洲宣言》，听取科学家、行动者和原住民证人的陈述，并在当天给出初步裁定。
+- 图片: https://www.rightsofnaturetribunal.org/wp-content/uploads/2026/12/P1001206-1024x518.jpg https://www.rightsofnaturetribunal.org/wp-content/uploads/2026/12/P1000959-1024x683.jpg
+- 项目主页: https://www.rightsofnaturetribunal.org/antarctica-tribunal-2026/
 
 #### The parliament of things: Shape-changing materials as amplifiers of interspecies relation design — Yi Sui (2026)
 - 类型: 论文 · 生物: 生态系统
@@ -22893,6 +22926,14 @@ https://more-than-human.reality.design · 2026-12-05 · 1785 位创作者 · 269
 - 论文: https://nonhumanminds.org/wp-content/uploads/2026/07/Studying-AI-Welfare-Empirically.pdf (Eleos AI Research & NYU Center for Mind, Ethics, and Policy report, 2026)
 - 项目主页: https://nonhumanminds.org/studying-ai-welfare-empirically/
 
+#### The Rights Monster: Legal, Ethical, and Scientific Problems with AI Personhood — Erik Hoel (2026)
+- 类型: 论文 · 生物: 人体
+- 核心想法: 谁能获得权利，应取决于那里存在怎样的心智；扩展人格是一项会带来后果的设计决定。
+- 作品内容: Erik Hoel 与 Anthony Aguirre 反对赋予前沿 AI 系统人格。他们认为，自然人格需要一种当前神经网络不太可能具备的意识；而像公司那样赋予 AI 法人人格，则会滑向一个削弱人类权力的“权利怪物”。
+- 实现方式: 综合神经科学、心灵哲学与法学的论述，最后提出政策建议，例如 AI 系统须由自然人控制并登记注册。
+- 论文: https://arxiv.org/abs/2612.00121 (arXiv 2026)
+- 项目主页: https://arxiv.org/abs/2612.00121
+
 #### Welfare Regard in Multi-Agent Systems — Anthropic (2026)
 - 类型: 论文 · 生物: 人体
 - 核心想法: 机器之间的道德考量如今是一个经验问题，对安全而言利弊兼有。
@@ -23936,6 +23977,7 @@ https://more-than-human.reality.design · 2026-12-05 · 1785 位创作者 · 269
 - **Andrew Quitmeyer** (2) — Digital Naturalism Laboratories（Dinalab）创始人，前新加坡国立大学助理教授. 设计师，与生物学家一起在丛林里现场改造电子设备。 https://www.digitalnaturalism.org/
 - **Ann Morrison** (2) — 交互设计研究者，曾任职于奥尔堡大学，现任职于南昆士兰大学. 研究者，为猎犬设计了振动触觉背心，也为动物园里的鸭嘴兽做了可自主触发的造浪装置。
 - **Anne Galloway** (2) — 惠灵顿维多利亚大学副教授，More-Than-Human Lab 创始人. 设计民族志与思辨设计研究者，研究人、动物与技术之间的关系，包括养羊业。
+- **Antarctic Rights** (2) — 推动承认南极洲与南大洋为权利主体的全球联盟，秘书处设在 Wild Law Institute. 由律师、科学家、艺术家和原住民代表组成的联盟，开普敦律师 Cormac Cullinan 是核心人物之一，目标是让南极洲被承认为拥有固有权利的生命共同体。联盟起草了《南极洲宣言》，并主办南极权利节。 https://antarcticrights.org/
 - **Anthropic** (2) — AI 安全与研究公司；Claude 的开发者. Anthropic 开发 Claude 系列大语言模型，并开展可解释性、对齐与模型福祉研究。 https://www.anthropic.com/
 - **ArtScienceBangalore** (2) — Srishti 艺术设计与技术学院的艺术科学实验室，由 Yashas Shetty 领导. 在 Srishti 与国家生物科学中心（NCBS）合作下成立的艺术科学团体与 DIY 生物实验室，以 iGEM 相关生物艺术和移动公共实验室闻名。 http://artscienceblr.org
 - **Ashley Boone** (2) — 佐治亚理工学院博士研究者. 研究社区科学中的数据实践，例如志愿者监测鸟类撞击建筑。
@@ -24349,6 +24391,7 @@ https://more-than-human.reality.design · 2026-12-05 · 1785 位创作者 · 269
 - **Carvey Ehren Maigue** (1) — 设计师；马普阿大学. Carvey Ehren Maigue 是菲律宾工程师，他用农作物废料制成的太阳能材料 AuREUS 获得 2020 年首届詹姆斯·戴森设计奖可持续发展奖。
 - **Carys E. Bennett** (1) — 地质学家、古生物学家；曾任职于莱斯特大学. 地质学家，与人类世工作组成员一起主导了将肉鸡作为人类世标志物种的研究。
 - **Casandra Díaz Contreras Amador** (1) — 蒙特雷科技大学建筑、艺术与设计学院研究者. 设计研究者，与 David Sánchez Ruano 和生态学者 Cristina Cortés Gómez 一起，用参与式设计推动红树林修复。
+- **Casondra Sobieralski** (1) — 游戏与 VR 设计师、研究者. Casondra Sobieralski 设计冥想式、后人类主义的 VR 游戏，把海洋生态与身心健康联系在一起。
 - **Caspar Kaiser** (1) — 研究福祉测量与 AI 自我报告的社会科学家. Caspar Kaiser 研究福祉自我报告在多大程度上可信，并把同样的问题用在语言模型上。
 - **Cassandra Willyard** (1) — 科学记者. 自由科学记者，为《麻省理工科技评论》等媒体撰稿。
 - **Catalog** (1) — DNA 数据存储与计算初创公司（核心资产于 2026 年被 Biomemory 收购）. 公司开发了用预制 DNA 片段写入数据的机器，并在 2019 年把英文维基百科存进了 DNA。 https://www.catalogdna.com/
@@ -24492,6 +24535,7 @@ https://more-than-human.reality.design · 2026-12-05 · 1785 位创作者 · 269
 - **Emma van der Leest** (1) — 生物设计师；BlueCity Lab 创始人. 荷兰生物设计师，培育细菌纤维素皮革等材料，并在鹿特丹运营生物设计实验室 BlueCity Lab。
 - **Entangled Others** (1) — 艺术家双人组（Sofia Crespo、Feileacan Kirkbride McCormick）. Entangled Others 是一个艺术家双人组，利用机器学习和科学数据探索生态与非人类生命。 https://entangledothers.studio
 - **Eric Klopfer** (1) — 麻省理工学院教授，Scheller 教师教育项目主任. 学习科学家，为科学教育开发模拟和增强现实游戏。
+- **Erik Hoel** (1) — 神经科学家、作家. Erik Hoel 是神经科学家，以因果涌现与意识理论研究闻名，也撰写科学与 AI 方面的文章。
 - **Erzë Dinarama** (1) — 艺术家. Erzë Dinarama 是科索沃艺术家，以研究为基础的作品关注水、干旱以及生态阈值的政治。
 - **Esmaeil S. Nadimi** (1) — 生物医学数据的信号处理与机器学习研究者. Esmaeil Nadimi 研究面向生物医学数据的信号处理与机器学习，包括人类皮层类器官的记录数据。
 - **Etsuko Yakushimaru** (1) — 音乐人、艺术家、制作人. やくしまるえつこ（药师丸悦子）是日本流行音乐人和艺术家，作品横跨歌曲、乐器、卫星与生物技术，也是乐队“相对性理论”的核心成员。 https://yakushimaruetsuko.com/
@@ -24639,6 +24683,7 @@ https://more-than-human.reality.design · 2026-12-05 · 1785 位创作者 · 269
 - **Innu Council of Ekuanitshit** (1) — 魁北克 Ekuanitshit（Mingan）因努原住民的议会. 魁北克北岸地区 Ekuanitshit 因努社区的管理议会，其传统领地包括 Muteshekau Shipu（Magpie 河）。 https://ecojurisprudence.org/initiatives/innu-first-nation-resolution-rights-of-the-magpie-river/
 - **Inter-American Court of Human Rights** (1) — 美洲国家组织下属的区域人权法院. 解释和适用《美洲人权公约》的司法机构，对接受其管辖的国家作出诉讼判决和咨询意见。 https://www.corteidh.or.cr/
 - **Interactive Architecture Lab** (1) — 伦敦大学学院巴特莱特建筑学院的研究小组（由 Ruairi Glynn 领导）. 跨学科实验室，用机器人和响应式建筑研究物、环境及其居住者的行为与交互。 http://www.interactivearchitecture.org
+- **International Rights of Nature Tribunal** (1) — 全球自然权利联盟（GARN）发起的民间法庭. 2014 年成立的民间法庭，依据《地球母亲权利世界宣言》代表生态系统和其他生命审理案件。由法官、律师和原住民知识持有者组成的审判团先后在基多、利马、巴黎、波恩、格拉斯哥、贝伦和开普敦开庭。 https://www.rightsofnaturetribunal.org/
 - **Interspecies Internet** (1) — 由 Diana Reiss、Peter Gabriel、Neil Gershenfeld 和 Vint Cerf 发起的计划. Interspecies Internet 是一个智库，召集研究者、技术人员和艺术家探索人与其他动物之间的交流。 https://www.interspecies.io
 - **Irene Pepperberg** (1) — 哈佛大学研究员；The Alex Foundation 创始人. Irene Pepperberg 是比较心理学家，用了三十年时间教非洲灰鹦鹉 Alex 用英语词汇指称物体、颜色和数量。 https://alexfoundation.org
 - **Iris van Herpen** (1) — 时装设计师；高级定制品牌 Iris van Herpen 创始人. 以 3D 打印、激光切割以及与科学家和艺术家合作制衣而知名的高定设计师。 https://www.irisvanherpen.com/
@@ -24867,6 +24912,7 @@ https://more-than-human.reality.design · 2026-12-05 · 1785 位创作者 · 269
 - **Margot Beekhuizen** (1) — 设计师，埃因霍温理工大学. Margot Beekhuizen 是埃因霍温理工大学的设计师，与 Gizem Oktay 和 Bahareh Barati 一起用草根生长出形态。 https://doi.org/10.1017/s2977905726100857
 - **Maria Claudia Valverde Rojas** (1) — 建筑师、研究者，斯图加特大学. Maria Claudia Valverde Rojas 在斯图加特大学与 Jan Knippers 合作，研究能容纳城市野生动物的建筑表面。 https://doi.org/10.1017/s2977905726100079
 - **Maria Salomea Dębińska** (1) — 波兰科学院考古与民族学研究所人类学家. Maria Dębińska 研究科学家和艺术家如何与多头绒泡菌（Physarum polycephalum）一起工作。
+- **Marianne McAra** (1) — 格拉斯哥艺术学院设计研究者与教师. Marianne McAra 在格拉斯哥艺术学院从事参与式设计与设计教育研究，近年关注如何教授面向地球与超越人类议题的设计。
 - **Marie Verstraete** (1) — 根特大学社会学系社会学研究者. 社会学研究者，通过访谈狗的监护人（包括让狗使用按钮发声板的人）研究动物的能动性。
 - **Marie-Eve Aubin-Tam** (1) — 代尔夫特理工大学生物纳米科学系副教授. Marie-Eve Aubin-Tam 是生物物理学家，用微藻和细菌构建活体材料。
 - **Marina Otero Verzier** (1) — 建筑师、研究者、策展人. Marina Otero Verzier 是西班牙建筑师，研究数据基础设施、资源开采与照护。

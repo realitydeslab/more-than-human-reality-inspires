@@ -50470,5 +50470,60 @@
   "title": "Field Life: Particle Life as Interacting Chemical Fields",
   "year": 2026,
   "url": "https://arxiv.org/abs/2611.32844"
+ },
+ "img:https://www.rightsofnaturetribunal.org/wp-content/uploads/2026/12/P1001206-1024x518.jpg": {
+  "url": "https://www.rightsofnaturetribunal.org/wp-content/uploads/2026/12/P1001206-1024x518.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://www.rightsofnaturetribunal.org/wp-content/uploads/2026/12/P1000959-1024x683.jpg": {
+  "url": "https://www.rightsofnaturetribunal.org/wp-content/uploads/2026/12/P1000959-1024x683.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://antarcticrights.org/og-image.jpg": {
+  "url": "https://antarcticrights.org/og-image.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "doi:10.21606/drs.2026.2062": {
+  "doi": "10.21606/drs.2026.2062",
+  "ok": true,
+  "type": "doi",
+  "title": "Materialising Ecologies of Intelligence: learning to design with and within more-than-human systems",
+  "year": 2026,
+  "venue": "Proceedings of DRS",
+  "url": "https://doi.org/10.21606/drs.2026.2062"
+ },
+ "img:https://arxiv.org/html/2611.35823v1/Figures/Teaser.png": {
+  "url": "https://arxiv.org/html/2611.35823v1/Figures/Teaser.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://arxiv.org/html/2611.35823v1/Figures/Petting_Common_Eagle_Ray.png": {
+  "url": "https://arxiv.org/html/2611.35823v1/Figures/Petting_Common_Eagle_Ray.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2611.35823": {
+  "arxiv": "2611.35823",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Allies of Atargatis: A VR Game for Healing the Eastern Mediterranean Sea and the Self",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2611.35823"
+ },
+ "arxiv:2612.00121": {
+  "arxiv": "2612.00121",
+  "ok": true,
+  "type": "arxiv",
+  "title": "The Rights Monster: Legal, Ethical, and Scientific Problems with AI Personhood",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.00121"
  }
 }

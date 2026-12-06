@@ -1688,6 +1688,30 @@
   "batch": "ikeya-2025"
  },
  {
+  "name": "Biggs, Oogjes, Bardzell – 'Film in More-Than-Human Design: Using Film to Envision Beyond the Human' (Design Research Foundations, Springer 2026)",
+  "why": "DOI verified (10.1007/978-3-032-14200-9_7) but no abstract reachable; add once the chapter text is available.",
+  "link": "https://doi.org/10.1007/978-3-032-14200-9_7",
+  "found_via": "heidi-biggs",
+  "status": "open",
+  "batch": "latest-2026-12-06"
+ },
+ {
+  "name": "Melissa Gregg – 'A Land Ethic for AI' (Interactions 2026)",
+  "why": "DOI verified (10.1145/3848643) but article text not reachable to describe it.",
+  "link": "https://doi.org/10.1145/3848643",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12-06"
+ },
+ {
+  "name": "Antarctica Tribunal written Judgment (7th International Rights of Nature Tribunal)",
+  "why": "Preliminary findings given 2 Dec 2026; the formal written Judgment will follow in the Tribunal digital library.",
+  "link": "https://www.rightsofnaturetribunal.org/digital-library/",
+  "found_via": "international-rights-of-nature-tribunal",
+  "status": "open",
+  "batch": "latest-2026-12-06"
+ },
+ {
   "name": "ACI 2026 — papers not written up",
   "why": "Dog rehoming profiles (10.1145/3859975.3859976), under-mattress canine rest monitoring (…3859980), pig behaviour near feeders (…3859982), agentic video–IMU alignment (…3859983), ACI teaching in vocational schools (…3859986), dog wearable data challenges (…3859995) and two workshops (…3860002, …3860003, …3860004).",
   "link": "https://doi.org/10.1145/3859975",
@@ -4171,14 +4195,6 @@
   "name": "Vergara et al. – Adaptive gamification as a spatial interaction mechanism in citizen science (IJHCS 2026, 10.1016/j.ijhcs.2026.103957)",
   "why": "citizen science (illegal dumping reports), not biodiversity",
   "link": "https://doi.org/10.1016/j.ijhcs.2026.103957",
-  "found_via": "seed",
-  "status": "open",
-  "batch": "sweep-2026-11-mth-hni"
- },
- {
-  "name": "Melissa Gregg – 'A Land Ethic for AI' (Interactions 2026, 10.1145/3848643)",
-  "why": "for the AI × Nonhuman / speculation field",
-  "link": "https://doi.org/10.1145/3848643",
   "found_via": "seed",
   "status": "open",
   "batch": "sweep-2026-11-mth-hni"
