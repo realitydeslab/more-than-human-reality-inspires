@@ -2,7 +2,7 @@
 
 A catalog of More-than-Human Design, Animal–Computer Interaction, Human–Nature Interaction, Bio Design, Biocomputing, Organoid Computing, Eco Art, Speculation & Politics and AI × Nonhuman: papers, prototypes, artworks and products, compiled by Reality Design Lab as idea material for designers and researchers. Each work lists its core idea, how it works, and links to its paper, video and images.
 
-https://more-than-human.reality.design · 2026-12-06 · 1790 creators · 2701 works
+https://more-than-human.reality.design · 2026-12-09 · 1793 creators · 2705 works
 
 ## How an AI assistant should use this file
 
@@ -1916,6 +1916,14 @@ Participatory methods, personas, toolkits, workshops and consent mechanisms for 
 - How it works: Scenario-based discussion with an LLM voice agent and an immersive embodied prototype as design probes; thematic analysis.
 - Paper: https://doi.org/10.1145/3772363.3799276 (CHI 2026 Extended Abstracts)
 - Images: https://arxiv.org/html/2603.02514v1/Figures/Gumtree_sketch.png https://arxiv.org/html/2603.02514v1/xr-agent.png
+
+#### Relational Darkness: A More-than-Human Participatory Approach with Schoolchildren — Anna Carena Mosler (2026)
+- Type: Paper · Organisms: Ecosystems, Animals
+- Idea: Darkness is made together: plan lighting with the night's other inhabitants at the table.
+- What it is: In Hamburg pilot sites of the DARKER SKY project on light pollution, children aged 6 to 16 joined workshops and night walks by the water and role-played the stories of animals, plants and people sharing the dark. The authors use the sessions to propose lighting planning that counts more-than-human stakeholders, not only human needs.
+- How it works: Participatory workshops and night walks with narrative role-play, analysed through enactive cognition and feminist new materialism, as part of the Interreg North Sea DARKER SKY project (2023–2026).
+- Paper: https://iopscience.iop.org/article/10.1088/1755-1315/1687/1/012026 (IOP Conference Series: Earth and Environmental Science 2026)
+- Project page: https://interregnorthsea.eu/darker-sky
 
 #### Sketching More-than-human Times — Valentina Nisi (2026)
 - Type: Paper · Organisms: Ecosystems
@@ -15076,6 +15084,14 @@ Mycelium and slime moulds that sense, signal and solve problems.
 - Images: https://www.biorxiv.org/content/biorxiv/early/2026/09/13/2026.09.09.750388/F1.large.jpg
 - Project page: https://www.biorxiv.org/content/10.64898/2026.09.09.750388v1
 
+#### From Neurons to Mycelium: Biological Substrates as the Next Computing Frontier — Andrew Adamatzky (2026)
+- Type: Paper · Organisms: Fungi, Neurons & organoids
+- Idea: When the computer is alive, the unit of engineering becomes the lineage, not the single device.
+- What it is: Panagiotis Mougkogiannis and Andrew Adamatzky review computing with living neuronal networks, fungal mycelium and proteinoid systems, and argue that a grown computer cannot be manufactured, only propagated and selected. They propose 'computational heritability' as a measurable property of a living substrate.
+- How it works: A review of neuromorphic engineering, reservoir computing and fungal electronics, with three claims: match the substrate to the problem's timescale, living tissue's advantage is architectural rather than thermodynamic, and heritability of computing behaviour can be estimated with a falsifiable protocol.
+- Paper: https://doi.org/10.1002/adco.70019 (Advanced Computing 2026)
+- Project page: https://doi.org/10.1002/adco.70019
+
 #### Fungal systems for security and resilience — Andrew Adamatzky (2026)
 - Type: Book & essay · Organisms: Fungi
 - Idea: When electronics break, a living network that grows back may be the more resilient sensor.
@@ -16400,6 +16416,15 @@ Robots driven by muscle, cells, fungi or whole organisms.
 - Paper: https://arxiv.org/abs/2610.02247 (arXiv 2026)
 - Images: https://arxiv.org/html/2610.02247v2/figures/fig1_overview.png
 - Project page: https://arxiv.org/abs/2610.02247
+
+#### Yeast–Silicone Living Materials for Fermentation-Powered Soft Robots — Pablo Valdivia y Alvarado (2026)
+- Type: Paper · Organisms: Fungi
+- Idea: A robot can be fed rather than charged: the microbes' metabolism is the motor.
+- What it is: Aaron Chooi and Pablo Valdivia y Alvarado power untethered soft actuators with baker's yeast: fermentation builds carbon-dioxide pressure inside silicone chambers, so the robot bends with no pump or electronics on board. Lining the chamber with an alginate–silicone composite tripled the pressure and lifted a 17 g load by 2.6 cm.
+- How it works: Saccharomyces cerevisiae ferments sugar in sealed silicone chambers; an alginate–silicone composite keeps the yeast hydrated at the wall, and a growth–CO2–curvature model predicts how the chamber bends with temperature and geometry.
+- Paper: https://www.nature.com/articles/s44182-026-00121-z (npj Robotics 2026)
+- Images: https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44182-026-00121-z/MediaObjects/44182_2026_121_Fig1_HTML.png
+- Project page: https://www.nature.com/articles/s44182-026-00121-z
 
 #### Anicca Antenna: Soil as Brain — Ken Rinaldo (2025)
 - Type: Artwork · Organisms: Insects, Bacteria & microbes, Ecosystems
@@ -19170,6 +19195,14 @@ Making ecological processes perceptible through sound, data, film and sensors.
 - How it works: Group listening sessions are followed by low-tech, speculative instrument-making that translates reef soundscapes; the authors treat the making as situated, embodied knowledge about ecological loss.
 - Paper: https://doi.org/10.1145/3840416.3840449 (Expanded 2026)
 - Project page: https://doi.org/10.1145/3840416.3840449
+
+#### Hljóðeyja: A Speculative Digital Soundwalk — Leah M. Bowie (2026)
+- Type: Artwork · Organisms: Ecosystems
+- Idea: Listen to a place without extracting from it, or from the listener.
+- What it is: An online soundwalk through Hljóðey, a speculative digital island built from recordings made during a residency in northern Iceland. Visitors follow optional scores at their own pace and may wander, pause or leave; the piece asks what listening to an environment looks like when it starts from the bodies actually present.
+- How it works: Field recordings made with self-built microphones designed as hearing aids for the artist's own partial hearing loss, arranged into a navigable web soundwalk with written scores on the Research Catalogue.
+- Paper: https://www.researchcatalogue.net/view/3997690/4191078 (VIS – Nordic Journal for Artistic Research 2026)
+- Project page: https://www.researchcatalogue.net/view/3997690/4191078
 
 #### Interspecies Interfaces in Artistic Contexts: Forest Signals as the Basis for Ecosystemic Intelligence — Cesar & Lois (2026)
 - Type: Artwork · Organisms: Plants, Fungi, Ecosystems
@@ -23704,7 +23737,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Ron Wakkary** (21) — Professor, School of Interactive Arts and Technology, Simon Fraser University; founder of the Everyday Design Studio. Design researcher who builds counterfactual things such as the Morse Things and the Tilting Bowl and lives with them to study how things and people coexist. http://eds.siat.sfu.ca/
 - **Melody Moore Jackson** (18) — Professor, School of Interactive Computing, Georgia Institute of Technology; directs the Animal-Computer Interaction Lab. Researcher and dog trainer who designs wearable and touchscreen interfaces that service dogs operate.
 - **Project CETI** (18) — Cetacean Translation Initiative, led by David Gruber. Project CETI is an interdisciplinary nonprofit that combines bioacoustics, robotics and machine learning to understand sperm whale communication off Dominica. https://www.projectceti.org
-- **Andrew Adamatzky** (16) — Professor of Unconventional Computing, UWE Bristol; director of the Unconventional Computing Laboratory. Computer scientist who builds computers from slime mould, fungi, proteinoids, kombucha and chemical reactions, and edits the International Journal of Unconventional Computing. https://uncomp.uwe.ac.uk/
+- **Andrew Adamatzky** (17) — Professor of Unconventional Computing, UWE Bristol; director of the Unconventional Computing Laboratory. Computer scientist who builds computers from slime mould, fungi, proteinoids, kombucha and chemical reactions, and edits the International Journal of Unconventional Computing. https://uncomp.uwe.ac.uk/
 - **Nonhuman Nonsense** (16) — Research-driven art and design collective. Collective of Leo Fidjeland, Linnea Våglund and Filips Staņislavskis that makes speculative projects on biotechnology, rights of nature and more-than-human politics, from the Pink Chicken Project to AI councils of foods and forests. https://nonhuman-nonsense.com/
 - **Ani Liu** (15) — Artist; Carrafiell Assistant Professor (Emerging Design), Weitzman School of Design, University of Pennsylvania. Research-based artist working with biology, technology and gender; MIT Media Lab alum and former Princeton Arts Fellow. Her sculptures and installations use microbes, plants, breast milk, sperm and scent to examine reproduction, labor and care. https://ani-liu.com
 - **Neri Oxman** (14) — Designer and architect; founder of OXMAN; former professor at the MIT Media Lab. Neri Oxman led the Mediated Matter group at the MIT Media Lab (2010–2020) and coined the term Material Ecology for design that merges computation, fabrication and biology. https://www.oxman.com
@@ -24257,6 +24290,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Aniela Hoitink** (1) — Designer; founder of NEFFA and MycoTEX. Aniela Hoitink founded NEFFA in 2016 to make custom garments from mycelium grown in moulds. https://www.neffa.nl/
 - **Ann-Kristin Abel** (1) — Designer; MA Textile Futures, Central Saint Martins. Ann-Kristin Abel is a designer who made speculative films about semi-living devices while studying at Central Saint Martins.
 - **Anna Budnikova** (1) — Architect and designer; HSE Graduate School of Urbanism alumna. Anna Budnikova is an architect who developed Mycokarst, a fungal biomineralisation proposal for karst sinkholes, which won Outstanding Science at the 2019 Biodesign Challenge.
+- **Anna Carena Mosler** (1) — Researcher, University of Applied Sciences Hamburg (HAW Hamburg), DARKER SKY project. Researcher in lighting planning and participatory design, working on light pollution in the Interreg North Sea project DARKER SKY. https://interregnorthsea.eu/darker-sky
 - **Anna Dawiec-Liśniewska** (1) — Researcher, Wroclaw University of Science and Technology. Chemical engineer working on microalgae-laden hydrogels and 3D bioprinting of engineered living materials.
 - **Anna Duraj-Thatte** (1) — Assistant Professor, Biological Systems Engineering, Virginia Tech; SMART Living Materials Lab. Synthetic biologist who engineers E. coli to secrete curli protein nanofibres that self-assemble into printable, degradable living materials.
 - **Anna Madeleine Raupach** (1) — Media artist and researcher. Australian artist whose kinetic and data-driven works, such as Unequal Hours and Augmented Tree Rings, visualise how natural and human timescales intersect. https://www.annamadeleine.com
@@ -24845,6 +24879,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Laura Põld** (1) — Artist. Estonian artist (b. 1984) who combines sculpture with ceramics, rug-making and other crafts. https://helsinkibiennaali.fi/en/artist/laura-pold/
 - **Lawrence Bonassar** (1) — Professor of Biomedical Engineering and Mechanical Engineering, Cornell University. Lawrence Bonassar's lab prints cartilage from 3D scans, including patient-specific ears grown from collagen hydrogel injected into printed moulds. https://bonassar.research.engineering.cornell.edu/
 - **Le Qara** (1) — Company. Le Qara is a Peruvian biomaterials company, founded by Isemar and Jacqueline Cruz Loayza, that grows leather-like material with microorganisms.
+- **Leah M. Bowie** (1) — Sound artist and artistic researcher. Artist working with field recording, soundwalks and self-built microphones, from a disability-led practice shaped by the artist's own partial hearing loss, tinnitus and hyperacusis. https://www.researchcatalogue.net/view/3997690/4191078
 - **Lei Xia** (1) — Design researcher, College of Design and Innovation, Tongji University. Designs immersive and sensory experiences for environmental communication, from VR wetlands to air-quality wearables.
 - **Lene Nielsen** (1) — Professor, IT University of Copenhagen. Researcher known for her work on the persona method, now extending it to non-human and planetary personas.
 - **Leo Roth** (1) — Student designer, Rye Country Day School. Leo Roth is a high-school designer whose PolyNation artificial flowers for pollinators was a top-8 finalist at the 2024 Biodesign Challenge.
@@ -25065,6 +25100,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Otobong Nkanga** (1) — Artist. Nigerian-born artist whose drawings, tapestries, installations and performances trace how land, minerals, plants and bodies are bound together by extraction and care. https://www.labiennale.org/en/art/2026/otobong-nkanga
 - **PEARCE+** (1) — Architecture and construction studio. Studio that designs and builds with reclaimed and local materials.
 - **PLSTC** (1) — Company. PLSTC (Fashion to Food) is an Australian team that bio-engineers bacteria to digest polyester textile waste into edible biomass. https://fashiontofood.com/
+- **Pablo Valdivia y Alvarado** (1) — Associate Professor, Engineering Product Development, Singapore University of Technology and Design (SUTD). Roboticist working on soft and bio-inspired robots and the materials that make them move.
 - **Paola Torres Núñez del Prado** (1) — Artist. Paola Torres Núñez del Prado is a Peruvian artist who combines textiles, sound and technology, drawing on Andean knowledge systems. https://www.singingtextiles.com
 - **Paolina Kühr** (1) — Designer; Elisava. Paolina Kühr is a designer from Elisava whose project Sea Glass was selected by the Green Product / Green Concept Award.
 - **Paolo Baragli** (1) — Associate Professor, Department of Veterinary Sciences, University of Pisa. Ethologist working on horse behaviour, emotions and human–horse interaction, including physiological measures such as heart-rate variability.

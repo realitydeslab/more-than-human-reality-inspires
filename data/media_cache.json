@@ -50525,5 +50525,47 @@
   "title": "The Rights Monster: Legal, Ethical, and Scientific Problems with AI Personhood",
   "year": 2026,
   "url": "https://arxiv.org/abs/2612.00121"
+ },
+ "img:https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44182-026-00121-z/MediaObjects/44182_2026_121_Fig1_HTML.png": {
+  "url": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44182-026-00121-z/MediaObjects/44182_2026_121_Fig1_HTML.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "doi:10.1038/s44182-026-00121-z": {
+  "doi": "10.1038/s44182-026-00121-z",
+  "ok": true,
+  "type": "doi",
+  "title": "Biohybrid actuation of yeast silicone living materials for fermentation powered untethered soft robots",
+  "year": 2026,
+  "venue": "npj Robotics",
+  "url": "https://doi.org/10.1038/s44182-026-00121-z"
+ },
+ "doi:10.1002/adco.70019": {
+  "doi": "10.1002/adco.70019",
+  "ok": true,
+  "type": "doi",
+  "title": "From Neurons to Mycelium: Biological Substrates as the Next Computing Frontier",
+  "year": 2026,
+  "venue": "Advanced Computing",
+  "url": "https://doi.org/10.1002/adco.70019"
+ },
+ "doi:10.1088/1755-1315/1687/1/012026": {
+  "doi": "10.1088/1755-1315/1687/1/012026",
+  "ok": true,
+  "type": "doi",
+  "title": "Relational Darkness: A More-than-Human Participatory Approach with Schoolchildren",
+  "year": 2026,
+  "venue": "IOP Conference Series: Earth and Environmental Science",
+  "url": "https://doi.org/10.1088/1755-1315/1687/1/012026"
+ },
+ "doi:10.22501/vis.3997690": {
+  "doi": "10.22501/vis.3997690",
+  "ok": true,
+  "type": "doi",
+  "title": "Hljóðeyja: A Speculative Digital Soundwalk",
+  "year": 2026,
+  "venue": "VIS - Nordic Journal for Artistic Research",
+  "url": "https://doi.org/10.22501/vis.3997690"
  }
 }

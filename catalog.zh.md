@@ -2,7 +2,7 @@
 
 超越人类的设计、生物设计、人类 × 生物计算、类器官计算设计、动物-计算机交互与人与自然交互的作品目录：论文、研究原型、艺术作品和产品，由 Reality Design Lab 整理，作为设计师和研究者的灵感库。每件作品都列出核心想法、实现方式，以及论文、视频和图片链接。
 
-https://more-than-human.reality.design · 2026-12-06 · 1790 位创作者 · 2701 件作品
+https://more-than-human.reality.design · 2026-12-09 · 1793 位创作者 · 2705 件作品
 
 ## AI 助手应如何使用这个文件
 
@@ -1916,6 +1916,14 @@ https://more-than-human.reality.design · 2026-12-06 · 1790 位创作者 · 270
 - 实现方式: 以大语言模型语音代理和沉浸式具身原型作为设计探针，开展情景讨论并做主题分析。
 - 论文: https://doi.org/10.1145/3772363.3799276 (CHI 2026 Extended Abstracts)
 - 图片: https://arxiv.org/html/2603.02514v1/Figures/Gumtree_sketch.png https://arxiv.org/html/2603.02514v1/xr-agent.png
+
+#### Relational Darkness: A More-than-Human Participatory Approach with Schoolchildren — Anna Carena Mosler (2026)
+- 类型: 论文 · 生物: 生态系统, 动物
+- 核心想法: 黑暗是共同造就的：规划照明时，把夜晚的其他居民也请上桌。
+- 作品内容: 在光污染项目 DARKER SKY 的汉堡试点地，6 至 16 岁的孩子参加了水边的工作坊和夜间漫步，通过角色扮演讲述动物、植物和人共享黑暗的故事。作者借此提出一种把超越人类的利益相关方纳入考量、而不只服务人类需求的照明规划方法。
+- 实现方式: 结合叙事角色扮演的参与式工作坊与夜间漫步，以具身行动认知和女性主义新物质主义进行分析；属于 Interreg 北海 DARKER SKY 项目（2023–2026）。
+- 论文: https://iopscience.iop.org/article/10.1088/1755-1315/1687/1/012026 (IOP Conference Series: Earth and Environmental Science 2026)
+- 项目主页: https://interregnorthsea.eu/darker-sky
 
 #### Sketching More-than-human Times — Valentina Nisi (2026)
 - 类型: 论文 · 生物: 生态系统
@@ -15076,6 +15084,14 @@ https://more-than-human.reality.design · 2026-12-06 · 1790 位创作者 · 270
 - 图片: https://www.biorxiv.org/content/biorxiv/early/2026/09/13/2026.09.09.750388/F1.large.jpg
 - 项目主页: https://www.biorxiv.org/content/10.64898/2026.09.09.750388v1
 
+#### From Neurons to Mycelium: Biological Substrates as the Next Computing Frontier — Andrew Adamatzky (2026)
+- 类型: 论文 · 生物: 真菌, 神经元与类器官
+- 核心想法: 当计算机是活的，工程的单位就从单个器件变成了谱系。
+- 作品内容: Panagiotis Mougkogiannis 与 Andrew Adamatzky 综述了用活体神经网络、真菌菌丝体和类蛋白体系统进行计算的研究，并主张：生长出来的计算机无法被“制造”，只能被繁殖和筛选。他们提出“计算遗传力”，作为活体基质可测量的一项属性。
+- 实现方式: 综述神经形态工程、储备池计算和真菌电子学，并提出三个论点：按问题的时间尺度选择基质；活体组织的优势在于结构而非热力学；计算行为的可遗传性可以用一套可证伪的流程来估计。
+- 论文: https://doi.org/10.1002/adco.70019 (Advanced Computing 2026)
+- 项目主页: https://doi.org/10.1002/adco.70019
+
 #### Fungal systems for security and resilience — Andrew Adamatzky (2026)
 - 类型: 书与文章 · 生物: 真菌
 - 核心想法: 当电子设备损坏时，一个能重新长回来的活网络，可能是更有韧性的传感器。
@@ -16400,6 +16416,15 @@ https://more-than-human.reality.design · 2026-12-06 · 1790 位创作者 · 270
 - 论文: https://arxiv.org/abs/2610.02247 (arXiv 2026)
 - 图片: https://arxiv.org/html/2610.02247v2/figures/fig1_overview.png
 - 项目主页: https://arxiv.org/abs/2610.02247
+
+#### Yeast–Silicone Living Materials for Fermentation-Powered Soft Robots — Pablo Valdivia y Alvarado (2026)
+- 类型: 论文 · 生物: 真菌
+- 核心想法: 机器人可以被“喂食”而不是充电：微生物的新陈代谢就是马达。
+- 作品内容: Aaron Chooi 与 Pablo Valdivia y Alvarado 用面包酵母驱动无缆软体驱动器：发酵在硅胶腔体内产生二氧化碳压力，让机器人在没有泵和电子元件的情况下弯曲。在腔壁加入海藻酸盐–硅胶复合层后，压力提高到三倍，能把 17 克重物抬起 2.6 厘米。
+- 实现方式: 酿酒酵母在密封硅胶腔体中发酵糖分；海藻酸盐–硅胶复合层让腔壁处的酵母保持湿润，并用“酵母生长–CO2 产量–弯曲度”模型预测腔体在不同温度和几何形状下的弯曲。
+- 论文: https://www.nature.com/articles/s44182-026-00121-z (npj Robotics 2026)
+- 图片: https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44182-026-00121-z/MediaObjects/44182_2026_121_Fig1_HTML.png
+- 项目主页: https://www.nature.com/articles/s44182-026-00121-z
 
 #### Anicca Antenna: Soil as Brain — Ken Rinaldo (2025)
 - 类型: 艺术作品 · 生物: 昆虫, 细菌与微生物, 生态系统
@@ -19170,6 +19195,14 @@ https://more-than-human.reality.design · 2026-12-06 · 1790 位创作者 · 270
 - 实现方式: 先集体聆听，再用低技术、思辨的方式制作乐器来转译珊瑚礁声景；作者把这种制作视为关于生态丧失的在地、具身的知识。
 - 论文: https://doi.org/10.1145/3840416.3840449 (Expanded 2026)
 - 项目主页: https://doi.org/10.1145/3840416.3840449
+
+#### Hljóðeyja: A Speculative Digital Soundwalk — Leah M. Bowie (2026)
+- 类型: 艺术作品 · 生物: 生态系统
+- 核心想法: 聆听一个地方，但不向它、也不向聆听者索取。
+- 作品内容: 一场穿行于虚构数字岛屿 Hljóðey 的线上声音漫步，岛屿由作者在冰岛北部驻留期间的录音构成。访客按自己的节奏参考可选的“乐谱”，可以游荡、停留或离开；作品追问：如果从在场的真实身体出发，聆听环境会是什么样子。
+- 实现方式: 用艺术家为自身部分听力损失而自制的“助听”麦克风进行田野录音，在 Research Catalogue 上编排成可导航的网页声音漫步，并配有文字乐谱。
+- 论文: https://www.researchcatalogue.net/view/3997690/4191078 (VIS – Nordic Journal for Artistic Research 2026)
+- 项目主页: https://www.researchcatalogue.net/view/3997690/4191078
 
 #### Interspecies Interfaces in Artistic Contexts: Forest Signals as the Basis for Ecosystemic Intelligence — Cesar & Lois (2026)
 - 类型: 艺术作品 · 生物: 植物, 真菌, 生态系统
@@ -23704,7 +23737,7 @@ https://more-than-human.reality.design · 2026-12-06 · 1790 位创作者 · 270
 - **Ron Wakkary** (21) — 西蒙菲莎大学交互艺术与技术学院教授，Everyday Design Studio 创始人. 设计研究者，制作 Morse Things、Tilting Bowl 这类“反事实”物件，并让人与它们长期共同生活，研究物与人如何共处。 http://eds.siat.sfu.ca/
 - **Melody Moore Jackson** (18) — 佐治亚理工学院交互计算学院教授，负责动物-计算机交互实验室. 研究者兼训犬师，设计服务犬能够操作的可穿戴设备和触摸屏界面。
 - **Project CETI** (18) — 鲸类翻译计划，由 David Gruber 领导. Project CETI 是一个跨学科非营利组织，结合生物声学、机器人和机器学习，研究多米尼克海域抹香鲸的交流。 https://www.projectceti.org
-- **Andrew Adamatzky** (16) — 英国西英格兰大学（UWE Bristol）非常规计算教授，非常规计算实验室主任. 计算机科学家，用黏菌、真菌、类蛋白、康普茶菌膜和化学反应搭建计算机，并主编《国际非常规计算期刊》。 https://uncomp.uwe.ac.uk/
+- **Andrew Adamatzky** (17) — 英国西英格兰大学（UWE Bristol）非常规计算教授，非常规计算实验室主任. 计算机科学家，用黏菌、真菌、类蛋白、康普茶菌膜和化学反应搭建计算机，并主编《国际非常规计算期刊》。 https://uncomp.uwe.ac.uk/
 - **Nonhuman Nonsense** (16) — 研究驱动的艺术与设计团体. 由 Leo Fidjeland、Linnea Våglund 和 Filips Staņislavskis 组成的团体，围绕生物技术、自然权利和超越人类的政治制作思辨项目，从“粉红鸡计划”到由 AI 驱动的食物议会和森林议会。 https://nonhuman-nonsense.com/
 - **Ani Liu** (15) — 艺术家；宾夕法尼亚大学韦茨曼设计学院 Carrafiell 助理教授（新兴设计方向）. 以研究为基础的艺术家，工作横跨生物学、技术与性别议题；毕业于 MIT 媒体实验室，曾任普林斯顿艺术学者。她的雕塑和装置用微生物、植物、母乳、精子和气味来探讨生育、劳动与照护。 https://ani-liu.com
 - **Neri Oxman** (14) — 设计师、建筑师；OXMAN 创始人；前 MIT 媒体实验室教授. Neri Oxman 曾在 MIT 媒体实验室领导 Mediated Matter 研究组（2010–2020），提出“材料生态学”（Material Ecology），把计算、制造和生物学融为一体。 https://www.oxman.com
@@ -24257,6 +24290,7 @@ https://more-than-human.reality.design · 2026-12-06 · 1790 位创作者 · 270
 - **Aniela Hoitink** (1) — 设计师；NEFFA 与 MycoTEX 创始人. Aniela Hoitink 于 2016 年创立 NEFFA，用模具中生长的菌丝体制作定制服装。 https://www.neffa.nl/
 - **Ann-Kristin Abel** (1) — 设计师；Central Saint Martins 纺织未来硕士. Ann-Kristin Abel 是设计师，在 Central Saint Martins 求学期间拍摄了关于半活体装置的思辨影片。
 - **Anna Budnikova** (1) — 建筑师、设计师；莫斯科高等经济大学城市规划研究生院. Anna Budnikova 是建筑师，她的 Mycokarst 提出用真菌矿化来加固喀斯特塌陷区，获得 2019 年 Biodesign Challenge 杰出科学奖。
+- **Anna Carena Mosler** (1) — 汉堡应用科学大学（HAW Hamburg）研究人员，参与 DARKER SKY 项目. 从事照明规划与参与式设计研究，在 Interreg 北海项目 DARKER SKY 中研究光污染问题。 https://interregnorthsea.eu/darker-sky
 - **Anna Dawiec-Liśniewska** (1) — 弗罗茨瓦夫理工大学研究人员. 研究载有微藻的水凝胶和工程活体材料 3D 生物打印的化学工程学者。
 - **Anna Duraj-Thatte** (1) — 弗吉尼亚理工大学生物系统工程系助理教授；SMART Living Materials Lab. 合成生物学家，改造大肠杆菌分泌 curli 蛋白纳米纤维，让其自组装成可打印、可降解的活体材料。
 - **Anna Madeleine Raupach** (1) — 媒体艺术家、研究者. 澳大利亚艺术家，其动态与数据作品（如 Unequal Hours、Augmented Tree Rings）呈现自然时间尺度与人类时间尺度的交织。 https://www.annamadeleine.com
@@ -24845,6 +24879,7 @@ https://more-than-human.reality.design · 2026-12-06 · 1790 位创作者 · 270
 - **Laura Põld** (1) — 艺术家. 爱沙尼亚艺术家（1984 年生），把雕塑与陶艺、织毯等手工艺结合起来。 https://helsinkibiennaali.fi/en/artist/laura-pold/
 - **Lawrence Bonassar** (1) — 康奈尔大学生物医学工程与机械工程教授. Lawrence Bonassar 的实验室根据三维扫描打印软骨，包括把胶原水凝胶注入打印模具、培养出与病人匹配的耳朵。 https://bonassar.research.engineering.cornell.edu/
 - **Le Qara** (1) — 公司. Le Qara 是秘鲁生物材料公司，由 Isemar 与 Jacqueline Cruz Loayza 创立，用微生物培养类皮革材料。
+- **Leah M. Bowie** (1) — 声音艺术家、艺术研究者. 以田野录音、声音漫步和自制麦克风创作的艺术家，其实践以残障经验为出发点，源于艺术家自身的部分听力损失、耳鸣和听觉过敏。 https://www.researchcatalogue.net/view/3997690/4191078
 - **Lei Xia** (1) — 同济大学设计创意学院设计研究者. 为环境传播设计沉浸式与多感官体验，从虚拟现实湿地到空气质量可穿戴设备。
 - **Lene Nielsen** (1) — 哥本哈根信息技术大学教授. 以人物角色（persona）方法研究闻名，如今把这一方法扩展到非人类与行星角色。
 - **Leo Roth** (1) — 学生设计师，Rye Country Day School. Leo Roth 是一名高中生设计师，他为传粉者设计的人造花 PolyNation 入围 2024 年 Biodesign Challenge 前八名。
@@ -25065,6 +25100,7 @@ https://more-than-human.reality.design · 2026-12-06 · 1790 位创作者 · 270
 - **Otobong Nkanga** (1) — 艺术家. 出生于尼日利亚的艺术家，用绘画、挂毯、装置和表演追踪土地、矿物、植物与身体如何被开采与照料联结在一起。 https://www.labiennale.org/en/art/2026/otobong-nkanga
 - **PEARCE+** (1) — 建筑与建造工作室. 使用回收与在地材料进行设计和建造的工作室。
 - **PLSTC** (1) — 公司. PLSTC（Fashion to Food）是澳大利亚团队，改造细菌来把涤纶纺织废料消化成可食用的生物质。 https://fashiontofood.com/
+- **Pablo Valdivia y Alvarado** (1) — 新加坡科技设计大学（SUTD）工程产品开发系副教授. 研究软体机器人、仿生机器人以及驱动它们运动的材料的机器人学者。
 - **Paola Torres Núñez del Prado** (1) — 艺术家. Paola Torres Núñez del Prado 是秘鲁艺术家，结合纺织、声音与技术，并借鉴安第斯知识体系。 https://www.singingtextiles.com
 - **Paolina Kühr** (1) — 设计师；Elisava 设计学院. Paolina Kühr 是来自Elisava 设计学院的设计师，项目 Sea Glass 入选绿色产品奖 / 绿色概念奖。
 - **Paolo Baragli** (1) — 比萨大学兽医科学系副教授. 动物行为学家，研究马的行为、情绪和人马互动，常用心率变异性等生理指标。

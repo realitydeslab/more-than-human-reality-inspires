@@ -80,7 +80,7 @@ andrea-wiggins | Andrea Wiggins | 1 works
 andreas-komninos | Andreas Komninos | 1 works
 andres-diaz-lantada | Andrés Díaz Lantada | 1 works
 andres-jaque | Andrés Jaque | 7 works
-andrew-adamatzky | Andrew Adamatzky | 16 works
+andrew-adamatzky | Andrew Adamatzky | 17 works
 andrew-j-barnhart | Andrew J. Barnhart | 1 works
 andrew-pelling | Andrew Pelling | 2 works
 andrew-quitmeyer | Andrew Quitmeyer | 2 works
@@ -95,6 +95,7 @@ ann-kristin-abel | Ann-Kristin Abel | 1 works
 ann-light | Ann Light | 5 works
 ann-morrison | Ann Morrison | 2 works
 anna-budnikova | Anna Budnikova | 1 works
+anna-carena-mosler | Anna Carena Mosler | 1 works
 anna-dawiec-lisniewska | Anna Dawiec-Liśniewska | 1 works
 anna-dumitriu | Anna Dumitriu | 7 works
 anna-duraj-thatte | Anna Duraj-Thatte | 1 works
@@ -935,6 +936,7 @@ laura-pold | Laura Põld | 1 works
 lawrence-bonassar | Lawrence Bonassar | 1 works
 le-qara | Le Qara | 1 works
 leah-barclay | Leah Barclay | 3 works
+leah-m-bowie | Leah M. Bowie | 1 works
 lei-xia | Lei Xia | 1 works
 lely | Lely | 2 works
 lena-smirnova | Lena Smirnova | 5 works
@@ -1248,6 +1250,7 @@ oskar-juhlin | Oskar Juhlin | 3 works
 other-matter | Other Matter | 1 works
 otobong-nkanga | Otobong Nkanga | 1 works
 oxman | OXMAN | 3 works
+pablo-valdivia-y-alvarado | Pablo Valdivia y Alvarado | 1 works
 paola-torres-nunez-del-prado | Paola Torres Núñez del Prado | 1 works
 paolina-kuhr | Paolina Kühr | 1 works
 paolo-baragli | Paolo Baragli | 1 works

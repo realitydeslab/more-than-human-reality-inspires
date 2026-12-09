@@ -1712,6 +1712,38 @@
   "batch": "latest-2026-12-06"
  },
  {
+  "name": "Rendell et al. – 'Anthropocentric comparisons with human language impede our understanding of whale communication' (PNAS, 18 Nov 2026)",
+  "why": "Critique of language framings in whale-communication AI; published before this window and missed by earlier sweeps.",
+  "link": "https://doi.org/10.1073/pnas.2609992123",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12-09"
+ },
+ {
+  "name": "van den Hengel, Cornips & Hellmann – 'Piet & Soya the Cow: A Queer Interspecies Encounter' (Humanimalia, 2026)",
+  "why": "Interspecies performance between an intersex bovine and drag persona Soya the Cow (2024), filmed by De Transketeers; find film or images.",
+  "link": "https://doi.org/10.52537/humanimalia.28007",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12-09"
+ },
+ {
+  "name": "Laura Maria Gonzalez – 'BioProtopia: Designing the Built Environment with Living Organisms' (TAD, 2026)",
+  "why": "Living-organism architecture paper; no abstract reachable yet.",
+  "link": "https://doi.org/10.1080/24751448.2026.2743312",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12-09"
+ },
+ {
+  "name": "Strange, Koro & Amdam – 'Speculating Relations With Honeybees: A Posthuman Inquiry in Environmental Arts Education' (Studies in Art Education, 2026)",
+  "why": "Part of a more-than-human art education issue; no abstract reachable yet.",
+  "link": "https://doi.org/10.1080/00393541.2026.2724480",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12-09"
+ },
+ {
   "name": "ACI 2026 — papers not written up",
   "why": "Dog rehoming profiles (10.1145/3859975.3859976), under-mattress canine rest monitoring (…3859980), pig behaviour near feeders (…3859982), agentic video–IMU alignment (…3859983), ACI teaching in vocational schools (…3859986), dog wearable data challenges (…3859995) and two workshops (…3860002, …3860003, …3860004).",
   "link": "https://doi.org/10.1145/3859975",
