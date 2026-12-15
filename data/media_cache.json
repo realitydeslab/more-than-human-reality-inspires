@@ -50567,5 +50567,360 @@
   "year": 2026,
   "venue": "VIS - Nordic Journal for Artistic Research",
   "url": "https://doi.org/10.22501/vis.3997690"
+ },
+ "img:https://www.frontiersin.org/files/Articles/1924893/xml-images/fbioe-14-1924893-g001.webp": {
+  "url": "https://www.frontiersin.org/files/Articles/1924893/xml-images/fbioe-14-1924893-g001.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://www.frontiersin.org/files/Articles/1924893/xml-images/fbioe-14-1924893-g005.webp": {
+  "url": "https://www.frontiersin.org/files/Articles/1924893/xml-images/fbioe-14-1924893-g005.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "doi:10.3389/fbioe.2026.1924893": {
+  "doi": "10.3389/fbioe.2026.1924893",
+  "ok": true,
+  "type": "doi",
+  "title": "Self-folding origami as a 3D biofabrication strategy for bioengineered bacterial cellulose",
+  "year": 2026,
+  "venue": "Frontiers in Bioengineering and Biotechnology",
+  "url": "https://doi.org/10.3389/fbioe.2026.1924893"
+ },
+ "img:https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-80209-0/MediaObjects/41467_2026_80209_Fig1_HTML.png": {
+  "url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-80209-0/MediaObjects/41467_2026_80209_Fig1_HTML.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "doi:10.1038/s41467-026-80209-0": {
+  "doi": "10.1038/s41467-026-80209-0",
+  "ok": true,
+  "type": "doi",
+  "title": "Unlocking bacterial cellulose functionalisation: comparative genetic and co-culture strategies in Komagataeibacter",
+  "year": 2026,
+  "venue": "Nature Communications",
+  "url": "https://doi.org/10.1038/s41467-026-80209-0"
+ },
+ "img:https://www.frontiersin.org/files/Articles/1973896/xml-images/fbioe-14-1973896-g001.webp": {
+  "url": "https://www.frontiersin.org/files/Articles/1973896/xml-images/fbioe-14-1973896-g001.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://www.frontiersin.org/files/Articles/1973896/xml-images/fbioe-14-1973896-g002.webp": {
+  "url": "https://www.frontiersin.org/files/Articles/1973896/xml-images/fbioe-14-1973896-g002.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "doi:10.3389/fbioe.2026.1973896": {
+  "doi": "10.3389/fbioe.2026.1973896",
+  "ok": true,
+  "type": "doi",
+  "title": "4D printing of mycelium-based composites: quantifying shape-change via 3D-DIC",
+  "year": 2026,
+  "venue": "Frontiers in Bioengineering and Biotechnology",
+  "url": "https://doi.org/10.3389/fbioe.2026.1973896"
+ },
+ "arxiv:2612.19201": {
+  "arxiv": "2612.19201",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Living Mechanical Metamaterials Access an Inverse-Ashby Regime, Self-heal, and Power Wireless Sensing",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.19201"
+ },
+ "img:https://static-2026.dezeen.com/uploads/2026/12/VA_dezeen_2364_col_10.jpg": {
+  "url": "https://static-2026.dezeen.com/uploads/2026/12/VA_dezeen_2364_col_10.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://static-2026.dezeen.com/uploads/2026/11/VA_dezeen_2364_col_5.jpg": {
+  "url": "https://static-2026.dezeen.com/uploads/2026/11/VA_dezeen_2364_col_5.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2612.14641": {
+  "arxiv": "2612.14641",
+  "ok": true,
+  "type": "arxiv",
+  "title": "GromBorg: Navigation Performance of Terrestrial Cyborg Cockroach in Real-World Terrains",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.14641"
+ },
+ "doi:10.64898/2026.12.08.772181": {
+  "doi": "10.64898/2026.12.08.772181",
+  "ok": true,
+  "type": "doi",
+  "title": "Biocomputing and neural network-like capabilities of miRNA networks",
+  "year": 2026,
+  "venue": "",
+  "url": "https://doi.org/10.64898/2026.12.08.772181"
+ },
+ "doi:10.64898/2026.12.11.773230": {
+  "doi": "10.64898/2026.12.11.773230",
+  "ok": true,
+  "type": "doi",
+  "title": "Nonlinear Scaling of Functional Properties in Designable Brain Organoid Networks",
+  "year": 2026,
+  "venue": "",
+  "url": "https://doi.org/10.64898/2026.12.11.773230"
+ },
+ "doi:10.1002/smll.77052": {
+  "doi": "10.1002/smll.77052",
+  "ok": true,
+  "type": "doi",
+  "title": "Advancing Organoid Computing Toward Personalized Biological Computing",
+  "year": 2026,
+  "venue": "Small",
+  "url": "https://doi.org/10.1002/smll.77052"
+ },
+ "doi:10.2139/ssrn.7786299": {
+  "doi": "10.2139/ssrn.7786299",
+  "ok": true,
+  "type": "doi",
+  "title": "Dynamic Emergence in Brain Organoid Biocomputing: Governing a New Class of Phenotypic Information",
+  "year": 2026,
+  "venue": "",
+  "url": "https://doi.org/10.2139/ssrn.7786299"
+ },
+ "img:https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41597-026-09095-x/MediaObjects/41597_2026_9095_Fig1_HTML.png": {
+  "url": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41597-026-09095-x/MediaObjects/41597_2026_9095_Fig1_HTML.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "doi:10.1038/s41597-026-09095-x": {
+  "doi": "10.1038/s41597-026-09095-x",
+  "ok": true,
+  "type": "doi",
+  "title": "An annotated bioacoustic dataset of dog vocalizations and related sounds during dog-human social play",
+  "year": 2026,
+  "venue": "Scientific Data",
+  "url": "https://doi.org/10.1038/s41597-026-09095-x"
+ },
+ "img:https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41597-026-09047-5/MediaObjects/41597_2026_9047_Fig1_HTML.png": {
+  "url": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41597-026-09047-5/MediaObjects/41597_2026_9047_Fig1_HTML.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "doi:10.1038/s41597-026-09047-5": {
+  "doi": "10.1038/s41597-026-09047-5",
+  "ok": true,
+  "type": "doi",
+  "title": "An open global dataset of mosquito sounds",
+  "year": 2026,
+  "venue": "Scientific Data",
+  "url": "https://doi.org/10.1038/s41597-026-09047-5"
+ },
+ "img:https://arxiv.org/html/2612.19543v1/DeerAI_Pipeline_Figure.png": {
+  "url": "https://arxiv.org/html/2612.19543v1/DeerAI_Pipeline_Figure.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://arxiv.org/html/2612.19543v1/label-example-heli.png": {
+  "url": "https://arxiv.org/html/2612.19543v1/label-example-heli.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.19543": {
+  "arxiv": "2612.19543",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Deer AI: Supporting Invasive Axis Deer Mitigation with Automated Detection from Aerial Videos in Maui County, Hawaii",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.19543"
+ },
+ "doi:10.71389/8qt2rn94": {
+  "doi": "10.71389/8qt2rn94",
+  "ok": true,
+  "type": "doi",
+  "title": "Tiger ID:  AI-Powered Animal Re-Identification and the Big Cat Public Safety Act",
+  "year": 2026,
+  "venue": "The Global Journal of Animal Law",
+  "url": "https://doi.org/10.71389/8qt2rn94"
+ },
+ "doi:10.1073/pnas.2609992123": {
+  "doi": "10.1073/pnas.2609992123",
+  "ok": true,
+  "type": "doi",
+  "title": "Anthropocentric comparisons with human language impede our understanding of whale communication",
+  "year": 2026,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "url": "https://doi.org/10.1073/pnas.2609992123"
+ },
+ "img:https://arxiv.org/html/2612.19509v1/figures/fig01_human_reference.png": {
+  "url": "https://arxiv.org/html/2612.19509v1/figures/fig01_human_reference.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.19509": {
+  "arxiv": "2612.19509",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Mind and Moral Status Attribution in Large Language Models",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.19509"
+ },
+ "img:https://arxiv.org/html/2612.21481v1/fig1.png": {
+  "url": "https://arxiv.org/html/2612.21481v1/fig1.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.21481": {
+  "arxiv": "2612.21481",
+  "ok": true,
+  "type": "arxiv",
+  "title": "RiverBio: Benchmark for Biodiversity Understanding and Ecological Reasoning",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.21481"
+ },
+ "img:https://images.tandf.co.uk/common/jackets/crclarge/978100339/9781003392637.jpg": {
+  "url": "https://images.tandf.co.uk/common/jackets/crclarge/978100339/9781003392637.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "doi:10.4324/9781003392637": {
+  "doi": "10.4324/9781003392637",
+  "ok": true,
+  "type": "doi",
+  "title": "Designing Multispecies Neighbourhoods in Urban Seascapes",
+  "year": 2026,
+  "venue": "",
+  "url": "https://doi.org/10.4324/9781003392637"
+ },
+ "img:https://media.springernature.com/w316/springer-static/cover-hires/book/978-3-032-35231-6": {
+  "url": "https://media.springernature.com/w316/springer-static/cover-hires/book/978-3-032-35231-6",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "doi:10.1007/978-3-032-35231-6": {
+  "doi": "10.1007/978-3-032-35231-6",
+  "ok": true,
+  "type": "doi",
+  "title": "Postdigital Nature Connection",
+  "year": 2027,
+  "venue": "Postdigital Science and Education",
+  "url": "https://doi.org/10.1007/978-3-032-35231-6"
+ },
+ "doi:10.1017/pub.2026.10318": {
+  "doi": "10.1017/pub.2026.10318",
+  "ok": true,
+  "type": "doi",
+  "title": "Integral Environmental Constitutionalism: The Rights of Nature Reach Europe",
+  "year": 2026,
+  "venue": "Public Humanities",
+  "url": "https://doi.org/10.1017/pub.2026.10318"
+ },
+ "img:https://media.springernature.com/w316/springer-static/cover-hires/book/978-3-032-25054-4": {
+  "url": "https://media.springernature.com/w316/springer-static/cover-hires/book/978-3-032-25054-4",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "doi:10.1007/978-3-032-25054-4": {
+  "doi": "10.1007/978-3-032-25054-4",
+  "ok": true,
+  "type": "doi",
+  "title": "Multispecies Climate Justice",
+  "year": 2026,
+  "venue": "Springer Climate",
+  "url": "https://doi.org/10.1007/978-3-032-25054-4"
+ },
+ "doi:10.1016/j.lanplh.2026.101562": {
+  "doi": "10.1016/j.lanplh.2026.101562",
+  "ok": true,
+  "type": "doi",
+  "title": "Multispecies justice for planetary health",
+  "year": 2026,
+  "venue": "The Lancet Planetary Health",
+  "url": "https://doi.org/10.1016/j.lanplh.2026.101562"
+ },
+ "doi:10.1002/pan3.70484": {
+  "doi": "10.1002/pan3.70484",
+  "ok": true,
+  "type": "doi",
+  "title": "Empowering environmental stewardship through community co‐designed\n                    GIS",
+  "year": 2027,
+  "venue": "People and Nature",
+  "url": "https://doi.org/10.1002/pan3.70484"
+ },
+ "img:https://static-2026.dezeen.com/uploads/2026/12/reefline-miami-art-week-2026_dezeen_2364_col_16.jpg": {
+  "url": "https://static-2026.dezeen.com/uploads/2026/12/reefline-miami-art-week-2026_dezeen_2364_col_16.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://static-2026.dezeen.com/uploads/2026/12/reefline-miami-art-week-2026_dezeen_2364_col_14.jpg": {
+  "url": "https://static-2026.dezeen.com/uploads/2026/12/reefline-miami-art-week-2026_dezeen_2364_col_14.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://static-2026.dezeen.com/uploads/2026/12/reefline-miami-art-week-2026_dezeen_2364_col_9.jpg": {
+  "url": "https://static-2026.dezeen.com/uploads/2026/12/reefline-miami-art-week-2026_dezeen_2364_col_9.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://static-2026.dezeen.com/uploads/2026/12/reefline-miami-art-week-2026_dezeen_2364_hero.jpg": {
+  "url": "https://static-2026.dezeen.com/uploads/2026/12/reefline-miami-art-week-2026_dezeen_2364_hero.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://www.uarctic.org/media/n5mj0g2r/lindsay-mcintery_tuktuit.jpg": {
+  "url": "https://www.uarctic.org/media/n5mj0g2r/lindsay-mcintery_tuktuit.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://www.uarctic.org/media/pihj2mpq/timo-jokela_metson-jaeljillae1.jpg": {
+  "url": "https://www.uarctic.org/media/pihj2mpq/timo-jokela_metson-jaeljillae1.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://www.uarctic.org/media/0ojn2phy/timo-jokela_metson-jaeljillae2.jpg": {
+  "url": "https://www.uarctic.org/media/0ojn2phy/timo-jokela_metson-jaeljillae2.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://humanimalia.org/public/journals/8/submission_28007_28072_coverImage_en.png": {
+  "url": "https://humanimalia.org/public/journals/8/submission_28007_28072_coverImage_en.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "doi:10.52537/humanimalia.28007": {
+  "doi": "10.52537/humanimalia.28007",
+  "ok": true,
+  "type": "doi",
+  "title": "Piet & Soya the Cow: A Queer Interspecies Encounter",
+  "year": 2026,
+  "venue": "Humanimalia",
+  "url": "https://doi.org/10.52537/humanimalia.28007"
+ },
+ "doi:10.1080/00393541.2026.2724480": {
+  "doi": "10.1080/00393541.2026.2724480",
+  "ok": true,
+  "type": "doi",
+  "title": "Speculating Relations With Honeybees: A Posthuman Inquiry in Environmental Arts Education",
+  "year": 2026,
+  "venue": "Studies in Art Education",
+  "url": "https://doi.org/10.1080/00393541.2026.2724480"
  }
 }

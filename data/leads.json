@@ -1744,6 +1744,86 @@
   "batch": "latest-2026-12-09"
  },
  {
+  "name": "Ella Hetherington – Papyrus V (V&A Biocolour, 2026)",
+  "why": "Poster screen-printed with bacteria-grown ink and an A4 sheet from an inkjet printer hacked to print bacterial ink; no image of the piece itself found yet.",
+  "link": "https://www.vam.ac.uk/event/q6NX8Ob2mMz/biocolour-2026-2027",
+  "found_via": "bento-architecture",
+  "status": "open",
+  "batch": "latest-2026-12-15"
+ },
+ {
+  "name": "Zeefier & Nienke Hoogvliet – Dulsea (V&A Biocolour, 2026)",
+  "why": "Screen-printed textile coloured with a pink ink extracted from red seaweed; Zeefier's seaweed dyes are already in the gallery, add when an image of this piece is confirmed.",
+  "link": "https://www.dezeen.com/2026/12/11/va-biocolour-exhibition-natural-alternatives-toxic-industrial-colourants/",
+  "found_via": "bento-architecture",
+  "status": "open",
+  "batch": "latest-2026-12-15"
+ },
+ {
+  "name": "Tao Boerstra – 'Decolonial bioaesthetics: The role of bioart in more-than-human crisis times' (Image & Text, 2026)",
+  "why": "South African bioart (Leora Farber, Miliswa Ndziba's Ocean in a box); organisms and images of the case-study works still to be checked.",
+  "link": "https://doi.org/10.17159/2617-3255/2026/n40a20",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12-15"
+ },
+ {
+  "name": "Leandro Lopez – Honouring the mana of an agriculturally constrained river (Victoria University of Wellington thesis, 2026)",
+  "why": "Practice-based landscape design on the Waingawa River using LiDAR and bodily encounters, in the context of river legal personhood; thesis text and images not yet reachable.",
+  "link": "https://doi.org/10.26686/krb8-m5v2",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12-15"
+ },
+ {
+  "name": "Thomas Chung – self-portrait with a dead whale (With Other Species, Oulu, December 2026)",
+  "why": "Photograph in the same exhibition as Tuktuit: Caribou; title and year not given on the exhibition page.",
+  "link": "https://www.uarctic.org/news/2026/12/with-other-species-exhibition",
+  "found_via": "lindsay-mcintyre",
+  "status": "open",
+  "batch": "latest-2026-12-15"
+ },
+ {
+  "name": "Heather Dewey-Hagborg – Hybrid: An Interspecies Opera, live at Jersey City Theater Center (20 December 2026)",
+  "why": "Live staging scheduled after this window; check for documentation once it has been performed.",
+  "link": "https://creative-capital.org/",
+  "found_via": "heather-dewey-hagborg",
+  "status": "open",
+  "batch": "latest-2026-12-15"
+ },
+ {
+  "name": "Palomino, Opdensteinen, Hild, Steinmetz & Pokorski – 'Polymer–Plant Interfaces for Functional Living Materials' (Current Opinion in Colloid & Interface Science, 2026)",
+  "why": "Review of plant-based living materials from UC San Diego; no abstract reachable yet.",
+  "link": "https://doi.org/10.1016/j.cocis.2026.102103",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12-15"
+ },
+ {
+  "name": "Li, Gong & Raji – 'Smart clothing and technologies for animal care: a review of wearable and non-wearable systems' (Sensor Review, 2026)",
+  "why": "Review of animal wearables; closed access, only the structured abstract seen.",
+  "link": "https://doi.org/10.1108/sr-04-2026-0420",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12-15"
+ },
+ {
+  "name": "Nöth, Bergler, Barnhill et al. – 'Whale Hello There!' killer whale research at the Pattern Recognition Lab (LNCS, 2026)",
+  "why": "Retrospective on a decade of orca bioacoustics and photo-identification at FAU Erlangen (ORCA-SPOT and after); check which systems are not yet in the gallery.",
+  "link": "https://doi.org/10.1007/978-3-032-43539-2_15",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12-15"
+ },
+ {
+  "name": "Ni & Akan – tri-channel OECT receiver for hybrid molecular communication toward brain organoid interfaces (IEEE TMBMC, 2026)",
+  "why": "Chemical (dopamine / serotonin) read-out for organoid interfaces; technical, add if a figure can be linked.",
+  "link": "https://doi.org/10.1109/tmbmc.2026.3762769",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12-15"
+ },
+ {
   "name": "ACI 2026 — papers not written up",
   "why": "Dog rehoming profiles (10.1145/3859975.3859976), under-mattress canine rest monitoring (…3859980), pig behaviour near feeders (…3859982), agentic video–IMU alignment (…3859983), ACI teaching in vocational schools (…3859986), dog wearable data challenges (…3859995) and two workshops (…3860002, …3860003, …3860004).",
   "link": "https://doi.org/10.1145/3859975",
