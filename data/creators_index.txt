@@ -7,7 +7,7 @@ aaron-v-bradshaw | Aaron V. Bradshaw | 1 works
 abbas-akhavan | Abbas Akhavan | 1 works
 achim-menges | Achim Menges | 6 works
 ackroyd-harvey | Ackroyd & Harvey | 2 works
-adam-feinberg | Adam Feinberg | 2 works
+adam-feinberg | Adam Feinberg | 3 works
 adam-w-brown | Adam W. Brown | 4 works
 aditi-maheshwari | Aditi Maheshwari | 1 works
 adrian-david-cheok | Adrian David Cheok | 3 works
@@ -100,7 +100,7 @@ anna-budnikova | Anna Budnikova | 1 works
 anna-carena-mosler | Anna Carena Mosler | 1 works
 anna-dawiec-lisniewska | Anna Dawiec-Liśniewska | 1 works
 anna-dumitriu | Anna Dumitriu | 7 works
-anna-duraj-thatte | Anna Duraj-Thatte | 1 works
+anna-duraj-thatte | Anna Duraj-Thatte | 2 works
 anna-madeleine-raupach | Anna Madeleine Raupach | 1 works
 anna-sandak | Anna Sandak | 1 works
 anna-tsing | Anna Lowenhaupt Tsing | 4 works
@@ -206,6 +206,7 @@ berta-daina | Berta Daina | 1 works
 betti-marenko | Betti Marenko | 1 works
 bhavani-seetharaman | Bhavani Seetharaman | 2 works
 bianca-isabel-young-co | Bianca Isabel Young Co | 1 works
+bin-wu | Bin Wu | 1 works
 bingjie-gao | Bingjie Gao | 1 works
 biohm | Biohm | 1 works
 bioma-lab | BIOMA Lab | 1 works
@@ -277,6 +278,7 @@ cassandra-willyard | Cassandra Willyard | 1 works
 cassie-kresnye | K. Cassie Kresnye | 1 works
 catalog | Catalog | 1 works
 catherine-crockford | Catherine Crockford | 1 works
+catherine-euale | Catherine Euale | 1 works
 cayla-key | Cayla Key | 1 works
 cca-architecture-biodesign | California College of the Arts, Architecture Biodesign Challenge team | 3 works
 ccs-biodesign | College for Creative Studies Biodesign Challenge team | 2 works
@@ -287,6 +289,7 @@ celestine-briet | Celestine Briët | 1 works
 celia-vasquez-yui | Celia Vásquez Yui | 1 works
 cellink | CELLINK | 1 works
 cellsense-team | Cellsense team (Georgia Tech) | 1 works
+center-for-ai-safety | Center for AI Safety | 1 works
 center-for-genomic-gastronomy | Center for Genomic Gastronomy (Zack Denfeld & Cathrine Kramer) | 1 works
 ceren-ozgen | Ceren Ozgen | 2 works
 cesar-and-lois | Cesar & Lois | 2 works
@@ -353,6 +356,7 @@ cooking-sections | Cooking Sections | 1 works
 coral-reef-rescuer-team | Yihan Liu & Yang Zhang | 1 works
 coral-vita | Coral Vita | 1 works
 corentin-mahieu | Corentin Mahieu | 1 works
+corey-callaghan | Corey T. Callaghan | 1 works
 corinne-takara | Corinne Okada Takara | 1 works
 cornell-lab-of-ornithology | Cornell Lab of Ornithology | 7 works
 cortical-labs | Cortical Labs | 11 works
@@ -365,6 +369,7 @@ cristina-gena | Cristina Gena | 1 works
 cyborg-nest | Cyborg Nest | 1 works
 cyn-liu | Szu-Yu (Cyn) Liu | 3 works
 cyrus-clarke | Cyrus Clarke | 3 works
+da-cao | Da Cao | 1 works
 daito-manabe | Daito Manabe | 1 works
 dalila-bovet | Dalila Bovet | 1 works
 damanhur | Damanhur | 1 works
@@ -478,6 +483,7 @@ elisabet-m-nilsson | Elisabet M. Nilsson | 1 works
 elise-elsacker | Elise Elsacker | 2 works
 elissa-brunato | Elissa Brunato | 1 works
 ella-gale | Ella Gale | 1 works
+ella-raidel | Ella Raidel | 1 works
 elvin-karana | Elvin Karana | 13 works
 emanuele-coccia | Emanuele Coccia | 1 works
 embassy-of-the-north-sea | Embassy of the North Sea | 1 works
@@ -493,6 +499,7 @@ entangled-others | Entangled Others | 1 works
 eors-szathmary | Eörs Szathmáry | 1 works
 eric-klopfer | Eric Klopfer | 1 works
 eric-paulos | Eric Paulos | 2 works
+erik-aarden | Erik Aarden | 1 works
 erik-hoel | Erik Hoel | 1 works
 erik-winfree | Erik Winfree | 2 works
 erze-dinarama | Erzë Dinarama | 1 works
@@ -562,6 +569,7 @@ free-lives | Free Lives | 1 works
 friederike-range | Friederike Range | 1 works
 friedrich-gerlach | Friedrich Gerlach | 1 works
 front-materials | Front (formerly StoneCycling) | 1 works
+fujio-tsumori | Fujio Tsumori | 1 works
 gabe-tavas | Gabe Tavas | 1 works
 gabriela-bila | Gabriela Bìlá | 1 works
 gabriela-munguia | Gabriela Munguía | 2 works
@@ -719,6 +727,7 @@ iris-van-herpen | Iris van Herpen | 1 works
 isaac-monte | Isaac Monté | 1 works
 isabel-correa | Isabel Correa | 1 works
 isidora-correa | Isidora Correa | 1 works
+isis-pasian | Isis Mariana Dombrowsky Leal Pasian | 1 works
 iuliia-larikova | Iuliia Larikova | 1 works
 ivan-henriques | Ivan Henriques | 8 works
 ivan-poupyrev | Ivan Poupyrev | 1 works
@@ -770,6 +779,7 @@ jennifer-t-harrower | Juniper (Jennifer T.) Harrower | 1 works
 jenny-sabin | Jenny E. Sabin | 1 works
 jeremy-chen | Jeremy Chen | 1 works
 jesse-adler | Jesse Adler | 1 works
+jessica-dias | Jessica Dias | 1 works
 jessica-frawley | Jessica Frawley | 1 works
 jia-liu | Jia Liu | 3 works
 jiabao-li | Jiabao Li | 22 works
@@ -838,6 +848,7 @@ judith-doyle | Judith Doyle | 1 works
 judith-zbanek | Judith Antonia Zbanek | 1 works
 jue-wang | Jue Wang | 1 works
 jules-litman-cleper | Jules Litman-Cleper | 1 works
+julia-brekl | Julia Brekl | 1 works
 julia-lohmann | Julia Lohmann | 5 works
 julia-mckenna | Julia McKenna | 2 works
 julia-moser | Julia Moser | 2 works
@@ -1116,6 +1127,7 @@ michael-r-stead | Michael R. Stead | 2 works
 michael-sedbon | Michael Sedbon | 4 works
 michael-strano | Michael Strano | 2 works
 michaela-honauer | Michaela Honauer | 1 works
+michal-rataj | Michal Rataj | 1 works
 michel-maharbiz | Michel Maharbiz | 2 works
 michela-chiappalone | Michela Chiappalone | 1 works
 michelle-chang | Michelle Chang | 1 works
@@ -1128,6 +1140,7 @@ microbeworks | Microbeworks | 1 works
 microbuild-masonry | MicroBuild Masonry (Adrian Simone & Rania Al-Sheikhly) | 1 works
 mike-thompson | Mike Thompson | 1 works
 mike-y-chen | Mike Y. Chen | 1 works
+mikhail-belkin | Mikhail Belkin | 1 works
 milan-stojanovic | Milan Stojanovic | 1 works
 mileece | Mileece | 2 works
 miles-richardson | Miles Richardson | 1 works
@@ -1173,7 +1186,7 @@ nancy-smith | Nancy Smith | 7 works
 nanyi-jiang | Nanyi Jiang | 1 works
 naohiro-isokawa | Naohiro Isokawa | 2 works
 narges-pourjafarian | Narges Pourjafarian | 1 works
-natalia-piorecka | Natalia Piórecka | 1 works
+natalia-piorecka | Natalia Piórecka | 2 works
 natalie-alima | Natalie Alima | 1 works
 natalie-jeremijenko | Natalie Jeremijenko | 5 works
 nate-cira | Nate Cira | 1 works
@@ -1200,6 +1213,7 @@ nga-iwi-o-taranaki | Ngā Iwi o Taranaki | 1 works
 ngai-tuhoe | Ngāi Tūhoe | 1 works
 niamh-damery | Niamh Damery | 1 works
 niantic | Niantic | 1 works
+nick-ampt | Nick Ampt | 1 works
 nick-goldman | Nick Goldman | 1 works
 nicolas-mathevon | Nicolas Mathevon | 1 works
 nicolas-nielsen | Nicolas Nielsen | 1 works
@@ -1284,6 +1298,7 @@ patricia-ciobanu | Patricia Ciobanu | 1 works
 patricia-dominguez | Patricia Domínguez | 1 works
 patricia-flanagan | Patricia (Tricia) Flanagan | 1 works
 patricia-pons | Patricia Pons | 7 works
+patricia-reynaud-bouret | Patricia Reynaud-Bouret | 1 works
 patrick-butlin | Patrick Butlin | 2 works
 patrizia-paci | Patrizia Paci | 2 works
 pattie-beerens | Pattie Beerens | 1 works
@@ -1291,6 +1306,7 @@ paul-coulton | Paul Coulton | 6 works
 paul-fergus | Paul Fergus | 1 works
 paul-rosero-contreras | Paul Rosero Contreras | 1 works
 paul-rothemund | Paul Rothemund | 1 works
+paul-tully | Paul Tully | 1 works
 paul-vanouse | Paul Vanouse | 7 works
 paula-andrea-molina | Paula Andrea Molina | 1 works
 paula-gaetano-adi | Paula Gaetano Adi | 1 works
@@ -1315,6 +1331,7 @@ peter-kahn | Peter H. Kahn Jr. | 4 works
 peter-koenig | Peter König | 1 works
 peter-washington | Peter Washington | 1 works
 petpace | PetPace | 1 works
+petra-gemeinboeck | Petra Gemeinboeck | 1 works
 petra-jaaskelainen | Petra Jääskeläinen | 1 works
 petra-lilja | Petra Lilja | 1 works
 petroc-sesti | Petroc Sesti | 1 works
@@ -1359,25 +1376,29 @@ qiuyu-lu | Qiuyu Lu | 1 works
 rachel-ann-arredondo | Rachel Ann Arredondo | 1 works
 rachel-armstrong | Rachel Armstrong | 7 works
 rachel-clarke | Rachel Clarke | 4 works
+rachel-drake | Rachel L. Drake | 1 works
 rachel-mayeri | Rachel Mayeri | 1 works
 rachel-metzgar | Rachel C. Metzgar | 1 works
 rachel-stephen-kaplan | Rachel & Stephen Kaplan | 1 works
+rafael-luna | Rafael Luna Zelaya | 1 works
 rafaela-cecconi | Rafaela Cecconi | 1 works
 rainforest-connection | Rainforest Connection | 1 works
 random-international | Random International | 1 works
 raphael-kim | Raphael Kim | 10 works
-rasa-smite-raitis-smits | Rasa Smite & Raitis Smits | 1 works
+rasa-smite-raitis-smits | Rasa Smite & Raitis Smits | 2 works
 rasa-weber | Rasa Weber | 1 works
 rashid-bashir | Rashid Bashir | 5 works
 raul-pereira-pinto | Raul Pereira Pinto | 1 works
 raune-frankjaer | Raune Frankjær | 2 works
 rebecca-kleinberger | Rébecca Kleinberger | 14 works
+rebecca-najdowski | Rebecca Najdowski | 1 works
 redefine-meat | Redefine Meat | 1 works
 reef-design-lab | Reef Design Lab | 4 works
 refik-anadol | Refik Anadol | 2 works
 rehkitzrettung-schweiz | Rehkitzrettung Schweiz | 1 works
 reinhard-gupfinger | Reinhard Gupfinger | 3 works
 ren-ri | Ren Ri | 1 works
+renee-abbott | Renee F. Abbott | 1 works
 resorts-world-sentosa | Resorts World Sentosa | 1 works
 resting-reef | Resting Reef (Louise Skajem & Aura Murillo) | 1 works
 rewa-wright | Rewa Wright | 2 works
@@ -1400,6 +1421,7 @@ robert-grass | Robert Grass | 1 works
 robert-katzschmann | Robert K. Katzschmann | 1 works
 robert-macfarlane | Robert Macfarlane | 2 works
 robert-root-bernstein | Robert Root-Bernstein | 1 works
+robert-sein | Robert Sein | 1 works
 robert-soden | Robert Soden | 1 works
 robert-sparrow | Robert Sparrow | 1 works
 robertina-sebjanic | Robertina Šebjanič | 9 works
@@ -1429,6 +1451,7 @@ sahara-forest-project | Sahara Forest Project | 1 works
 saic-biodesign | School of the Art Institute of Chicago Biodesign Challenge team | 1 works
 sakana-ai | Sakana AI | 3 works
 sakura-kotokawa | Sakura Kotokawa | 1 works
+salik-tariq | Salik Tariq | 1 works
 sam-droege | Sam Droege | 1 works
 sam-gowland | Sam Gowland | 1 works
 sam-kriegman | Sam Kriegman | 3 works
@@ -1438,8 +1461,9 @@ sandra-knecht | Sandra Knecht | 1 works
 sanergy | Sanergy | 1 works
 sankalpa-ghose | Sankalpa Ghose | 2 works
 sanne-visser | Sanne Visser | 1 works
-sara-beery | Sara Beery | 4 works
+sara-beery | Sara Beery | 5 works
 sara-heitlinger | Sara Heitlinger | 6 works
+sara-molinari | Sara Molinari | 1 works
 sarah-homewood | Sarah Homewood | 2 works
 sarah-selby | Sarah Selby | 1 works
 sarah-webber | Sarah Webber | 13 works
@@ -1465,6 +1489,7 @@ sebastian-calvo | Sebastian Calvo | 1 works
 sebastian-cox | Sebastian Cox | 2 works
 sebastian-gonzalez-quintero | Sebastián González Quintero | 1 works
 sebastian-prost | Sebastian Prost | 1 works
+sebastian-wachsmann-hogiu | Sebastian Wachsmann-Hogiu | 1 works
 seedballs-kenya | Seedballs Kenya | 1 works
 seekrtech | Seekrtech | 1 works
 sema-dumanli | Sema Dumanli | 1 works
@@ -1511,6 +1536,7 @@ sikau-pubalova | sikau/půbalová | 1 works
 silvia-ruzanka | Silvia Ruzanka | 1 works
 silvia-vignolini | Silvia Vignolini | 1 works
 simon-goldstein | Simon Goldstein | 1 works
+simon-spichak | Simon Spichak | 1 works
 siqi-yu | Siqi Yu | 1 works
 sissel-marie-tonn | Sissel Marie Tonn | 1 works
 sissel-tolaas | Sissel Tolaas | 2 works
@@ -1698,7 +1724,7 @@ vegea | VEGEA | 1 works
 verena-fuchsberger | Verena Fuchsberger | 2 works
 verindi-vekemans | Verindi Vekemans | 1 works
 victoria-vesna | Victoria Vesna | 1 works
-victoria-webster-wood | Victoria Webster-Wood | 2 works
+victoria-webster-wood | Victoria Webster-Wood | 3 works
 vidhi-mehta | Vidhi Mehta | 1 works
 viegas-wattenberg | Fernanda Viégas & Martin Wattenberg | 1 works
 vilma-kankaanpaa | Vilma Kankaanpää | 3 works
@@ -1720,11 +1746,11 @@ wevr | Wevr | 1 works
 whale-seti | Whale-SETI | 1 works
 whanganui-iwi | Whanganui Iwi | 1 works
 where-dogs-run | Where Dogs Run | 1 works
-wil-srubar | Wil V. Srubar III | 2 works
+wil-srubar | Wil V. Srubar III | 3 works
 wild-dolphin-project | Wild Dolphin Project | 4 works
 wild-me | Wild Me | 1 works
 wildlife-insights | Wildlife Insights | 2 works
-wilfried-weber | Wilfried Weber | 1 works
+wilfried-weber | Wilfried Weber | 2 works
 william-gaver | William Gaver | 1 works
 william-myers | William Myers | 1 works
 william-odom | William Odom | 3 works

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-19",
  "taxonomy": {
   "fields": [
    {
@@ -1413,6 +1413,14 @@
   ]
  },
  "updates": [
+  {
+   "date": "2026-12-19",
+   "en": "Mid-December 2026 follow-up",
+   "zh": "2026 年 12 月中旬补充",
+   "note_en": "32 new works: Wild Futures, a facade whose planters and bee hotels are the structure and whose cameras watch for pollination; living materials that make their own colour (MOSAIC) and light (dinoflagellate beads that flash Morse code), microfluidic channels grown inside kombucha cellulose, and the handbook Fungal Matters for Bio-Based Design; a slime mould whose pulse follows a squeezed substrate; reading a brain organoid's wiring from its spikes, and the ethics raised at the first Organoid Intelligence conference; Another Nature, No Path and an immersive rainforest sound installation in Prague Zoo's gorilla pavilion; citizen science seen through StadtWildTiere, identification apps and adaptive sampling; Steppy, TriLoupe and five million marmoset calls; and three takes on AI minds: 'digital hells' in Nature, sentience engineering, and statutes that deny AI legal personhood.",
+   "note_zh": "新增 32 件作品：Wild Futures——花槽和蜂旅馆本身就是结构、并用相机守候“授粉”的立面；自己产生颜色（MOSAIC）和光（会闪出摩尔斯电码的甲藻微珠）的活体材料，在康普茶纤维素里长出来的微流控通道，以及手册 Fungal Matters for Bio-Based Design；搏动节律会跟随基底挤压的黏菌；从放电序列读出脑类器官的连线，以及首届类器官智能会议上提出的伦理问题；Another Nature、No Path 和布拉格动物园大猩猩馆里的沉浸式雨林声音装置；从 StadtWildTiere、识别 app 和自适应采样看公民科学；Steppy、TriLoupe 与五百万次狨猴叫声；还有关于 AI 心智的三种看法：Nature 上的“数字地狱”、感受性工程，以及否定 AI 法律人格的立法。",
+   "n": 32
+  },
   {
    "date": "2026-12-15",
    "en": "Mid-December 2026 update",
@@ -7851,7 +7859,7 @@
    "why_zh": "设计一把生命周期以堆肥告终的椅子。",
    "based_zh": "英国",
    "discovered_via": "seed",
-   "work_count": 1,
+   "work_count": 2,
    "disciplines": [
     "material"
    ]
@@ -9926,7 +9934,7 @@
    "bio_zh": "Wil Srubar 在科罗拉多大学领导 Living Materials Laboratory，研究工程化活体建材和低碳水泥。",
    "why_zh": "做出了由蓝藻生长、还能自我繁殖的建筑材料。",
    "discovered_via": "seed",
-   "work_count": 2,
+   "work_count": 3,
    "disciplines": [
     "material",
     "science"
@@ -12964,7 +12972,7 @@
    "why_zh": "她用耐受力强的海洋动物组织，让生物混合机器人能适应真实环境。",
    "based_zh": "匹兹堡，美国",
    "discovered_via": "seed",
-   "work_count": 2,
+   "work_count": 3,
    "disciplines": [
     "science"
    ]
@@ -13723,7 +13731,7 @@
    "bio_zh": "Adam Feinberg 的实验室发明了 FRESH 打印：在明胶支撑浴中打印柔软的胶原与细胞结构，并用它打印出心脏瓣膜、心室和全尺寸心脏支架。",
    "why_zh": "FRESH 让极柔软的生物材料能被打印，而且用开源硬件就能实现，方法很快传出实验室。",
    "discovered_via": "seed",
-   "work_count": 2,
+   "work_count": 3,
    "disciplines": [
     "science"
    ]
@@ -16974,7 +16982,7 @@
    "why": "They render the gas exchange of trees as an experience people can enter.",
    "why_zh": "他们把树木的气体交换变成人可以进入的体验。",
    "discovered_via": "seed",
-   "work_count": 1,
+   "work_count": 2,
    "disciplines": [
     "art"
    ]
@@ -22596,6 +22604,454 @@
    "work_count": 1
   },
   {
+   "id": "rafael-luna",
+   "links": {
+    "site": "https://faculti.net/wild-futures-ai-enabled-pollinator-nodes-for-sustainable-and-multi-species-design"
+   },
+   "connected_to": [],
+   "name": "Rafael Luna Zelaya",
+   "kind": "person",
+   "role": "Architect and researcher, School of Architecture, University of Technology Sydney",
+   "role_zh": "建筑师与研究者，悉尼科技大学建筑学院",
+   "based": "Sydney, Australia",
+   "based_zh": "悉尼，澳大利亚",
+   "bio": "Architect who studies what he calls productive elements: building parts that are structural, performative and ornamental at once.",
+   "bio_zh": "建筑师，研究他所说的“生产性构件”：同时承担结构、功能与装饰的建筑部件。",
+   "why": "His Wild Futures facade makes planters and bee hotels the load-bearing structure, so pollinator habitat cannot be removed without removing the architecture.",
+   "why_zh": "他的 Wild Futures 立面让花槽和蜂旅馆成为承重结构，拿掉传粉者的栖息地就等于拿掉建筑本身。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "petra-gemeinboeck",
+   "links": {},
+   "connected_to": [],
+   "name": "Petra Gemeinboeck",
+   "kind": "person",
+   "role": "Artist and researcher in creative robotics, Centre for Transformative Media Technologies, Swinburne University of Technology; leads the Machine Movement Lab with Rob Saunders",
+   "role_zh": "创意机器人领域的艺术家与研究者，斯威本科技大学 Centre for Transformative Media Technologies；与 Rob Saunders 共同主持 Machine Movement Lab",
+   "based": "Melbourne, Australia",
+   "based_zh": "墨尔本，澳大利亚",
+   "bio": "Works with dancers, choreographers and engineers on robots whose social capacities come from how they move rather than from looking human.",
+   "bio_zh": "她与舞者、编舞和工程师合作，研究不靠像人、而靠运动方式获得社交能力的机器人。",
+   "why": "Her HRX methods give designers a bodily way to prototype with bodies unlike their own, a practice she calls more-than-human prototyping.",
+   "why_zh": "她的 HRX 方法让设计师用自己的身体去为与自己不同的身体做原型，她称之为“超越人类的原型制作”。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "paul-tully",
+   "links": {},
+   "connected_to": [],
+   "name": "Paul Tully",
+   "kind": "person",
+   "role": "Researcher on animals and leisure, University of Otago",
+   "role_zh": "研究动物与休闲的学者，奥塔哥大学",
+   "based": "Dunedin, New Zealand",
+   "based_zh": "但尼丁，新西兰",
+   "bio": "Studies leisure places from the point of view of the animals in them, working with Neil Carr at the University of Otago.",
+   "bio_zh": "他在奥塔哥大学与 Neil Carr 合作，从动物的角度研究休闲场所。",
+   "why": "He reads an ordinary park duck pond as a place made by several species at once.",
+   "why_zh": "他把一个普通的公园鸭塘读成由多个物种同时营造的地方。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "isis-pasian",
+   "links": {},
+   "connected_to": [],
+   "name": "Isis Mariana Dombrowsky Leal Pasian",
+   "kind": "person",
+   "role": "Researcher in animal environment and behaviour, University of São Paulo",
+   "role_zh": "研究动物环境与行为的学者，圣保罗大学",
+   "based": "Brazil",
+   "based_zh": "巴西",
+   "bio": "Studies how farm birds behave around the equipment that monitors them, with Iran José Oliveira da Silva's group at the University of São Paulo.",
+   "bio_zh": "她在圣保罗大学 Iran José Oliveira da Silva 的团队研究家禽在监测设备周围的行为。",
+   "why": "She shows that a voluntary weighing platform measures who chooses to step on it, a design problem for any device animals use by choice.",
+   "why_zh": "她指出自愿使用的称重平台测到的是“愿意上去的那些鸡”，这是所有由动物自主使用的装置都会遇到的设计问题。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "julia-brekl",
+   "links": {},
+   "connected_to": [],
+   "name": "Julia Brekl",
+   "kind": "person",
+   "role": "Researcher, University of Cologne",
+   "role_zh": "研究者，科隆大学",
+   "based": "Cologne, Germany",
+   "based_zh": "科隆，德国",
+   "bio": "Researches conservation technologies and communities in the Kavango–Zambezi region of southern Africa.",
+   "bio_zh": "研究非洲南部卡万戈–赞比西地区的保护技术与当地社区。",
+   "why": "She documents what wildlife monitoring technologies do socially once they are placed in a community.",
+   "why_zh": "她记录了野生动物监测技术进入社区之后在社会层面带来的影响。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "erik-aarden",
+   "links": {},
+   "connected_to": [],
+   "name": "Erik Aarden",
+   "kind": "person",
+   "role": "Science and technology studies researcher, University of Klagenfurt",
+   "role_zh": "科学技术研究（STS）学者，克拉根福大学",
+   "based": "Klagenfurt, Austria",
+   "based_zh": "克拉根福，奥地利",
+   "bio": "Studies how knowledge practices and public institutions shape each other; with Pouya Sepehr he examined the urban wildlife project StadtWildTiere.",
+   "bio_zh": "研究知识实践与公共机构如何相互塑造；他与 Pouya Sepehr 一起考察了城市野生动物项目 StadtWildTiere。",
+   "why": "He shows that citizen science decides which urban animals become visible to a city.",
+   "why_zh": "他说明公民科学决定了哪些城市动物能被这座城市“看见”。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "rachel-drake",
+   "links": {},
+   "connected_to": [],
+   "name": "Rachel L. Drake",
+   "kind": "person",
+   "role": "Statistical ecologist, Centre for Research into Ecological and Environmental Modelling, University of St Andrews",
+   "role_zh": "统计生态学者，圣安德鲁斯大学 Centre for Research into Ecological and Environmental Modelling",
+   "based": "St Andrews, UK",
+   "based_zh": "圣安德鲁斯，英国",
+   "bio": "Works with Alison Johnston on how to draw reliable ecological conclusions from citizen-science data.",
+   "bio_zh": "她与 Alison Johnston 合作，研究如何从公民科学数据中得出可靠的生态学结论。",
+   "why": "She names the biases that species identification apps add to volunteer nature records.",
+   "why_zh": "她指出了物种识别 app 给志愿者自然记录带来的偏差。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "corey-callaghan",
+   "links": {},
+   "connected_to": [],
+   "name": "Corey T. Callaghan",
+   "kind": "person",
+   "role": "Assistant Professor of global ecology, University of Florida",
+   "role_zh": "佛罗里达大学全球生态学助理教授",
+   "based": "Florida, US",
+   "based_zh": "佛罗里达，美国",
+   "bio": "Ecologist who uses large citizen-science datasets to study biodiversity.",
+   "bio_zh": "生态学者，利用大型公民科学数据集研究生物多样性。",
+   "why": "He proposes steering volunteers toward the observations that would be most informative, without taking away their freedom to choose.",
+   "why_zh": "他提出在不剥夺志愿者自由的前提下，把他们引向最有信息价值的观察。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "renee-abbott",
+   "links": {},
+   "connected_to": [],
+   "name": "Renee F. Abbott",
+   "kind": "person",
+   "role": "Researcher, Texas A&M University",
+   "role_zh": "研究者，得克萨斯农工大学",
+   "based": "College Station, US",
+   "based_zh": "卡城，美国",
+   "bio": "Works with Ana Diaz-Artiles on virtual reality as a countermeasure for people living in isolated, confined and extreme environments.",
+   "bio_zh": "她与 Ana Diaz-Artiles 合作，研究用虚拟现实帮助生活在隔离、密闭和极端环境中的人。",
+   "why": "She tested what smell, wind and warmth add to virtual nature, and found that the senses have to agree.",
+   "why_zh": "她测试了气味、风和温度能给虚拟自然增加什么，发现各种感官必须彼此一致。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "salik-tariq",
+   "links": {},
+   "connected_to": [],
+   "name": "Salik Tariq",
+   "kind": "person",
+   "role": "Researcher, Tampere University",
+   "role_zh": "研究者，坦佩雷大学",
+   "based": "Tampere, Finland",
+   "based_zh": "坦佩雷，芬兰",
+   "bio": "Studies embodiment in virtual reality with Laura Diana Cosio at Tampere University.",
+   "bio_zh": "他在坦佩雷大学与 Laura Diana Cosio 一起研究虚拟现实中的具身感。",
+   "why": "He compared inhabiting a human, a flying squirrel and a bird body in VR and asked what makes an animal body usable.",
+   "why_zh": "他比较了在 VR 中进入人、鼯鼠和鸟的身体，探究什么让一个动物身体“好用”。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "catherine-euale",
+   "links": {},
+   "connected_to": [
+    "jessica-dias"
+   ],
+   "name": "Catherine Euale",
+   "kind": "person",
+   "role": "Bio-artist, citizen scientist and biodesign researcher",
+   "role_zh": "生物艺术家、公民科学家与生物设计研究者",
+   "bio": "Venezuelan-Canadian artist and ecological storyteller who works with fungi and other living materials.",
+   "bio_zh": "委内瑞拉裔加拿大艺术家与生态叙事者，使用真菌等活体材料创作。",
+   "why": "Co-author of Fungal Matters for Bio-Based Design, a hands-on guide to making with fungi that keeps ecology and craft together.",
+   "why_zh": "《Fungal Matters for Bio-Based Design》的合著者，这本动手指南把与真菌一起制作的工艺和生态学放在一起讲。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "jessica-dias",
+   "links": {},
+   "connected_to": [
+    "catherine-euale"
+   ],
+   "name": "Jessica Dias",
+   "kind": "person",
+   "role": "Biomaterials researcher and designer; co-founder of S-BIOTICA, Barcelona",
+   "role_zh": "生物材料研究者与设计师；巴塞罗那 S-BIOTICA 联合创始人",
+   "based": "Barcelona, Spain",
+   "based_zh": "巴塞罗那，西班牙",
+   "bio": "Her work bridges biological sciences and design; in 2020 she co-founded S-BIOTICA, a biodesign and material research hub.",
+   "bio_zh": "她的工作连接生物科学与设计；2020 年共同创办了生物设计与材料研究平台 S-BIOTICA。",
+   "why": "Co-author of Fungal Matters for Bio-Based Design, which teaches fungal cultivation and fabrication step by step.",
+   "why_zh": "《Fungal Matters for Bio-Based Design》的合著者，这本书一步步教授真菌培养与制作。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "sebastian-wachsmann-hogiu",
+   "links": {},
+   "connected_to": [],
+   "name": "Sebastian Wachsmann-Hogiu",
+   "kind": "person",
+   "role": "Professor, Department of Bioengineering, McGill University",
+   "role_zh": "麦吉尔大学生物工程系教授",
+   "based": "Montreal, Canada",
+   "based_zh": "蒙特利尔，加拿大",
+   "bio": "Leads a lab on biosensors and biophotonics that also grows bacterial cellulose as a material for sensing and soft electronics.",
+   "bio_zh": "他的实验室研究生物传感器与生物光子学，也把细菌纤维素培养成用于传感和柔性电子的材料。",
+   "why": "His group forms working microfluidic channels inside kombucha cellulose while it grows.",
+   "why_zh": "他的团队在康普茶纤维素生长的同时，在其内部做出可用的微流控通道。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "sara-molinari",
+   "links": {},
+   "connected_to": [],
+   "name": "Sara Molinari",
+   "kind": "person",
+   "role": "Assistant Professor, Fischell Department of Bioengineering, University of Maryland",
+   "role_zh": "马里兰大学 Fischell 生物工程系助理教授",
+   "based": "College Park, US",
+   "based_zh": "学院公园，美国",
+   "bio": "Synthetic biologist who engineers bacteria that assemble themselves into macroscopic living materials.",
+   "bio_zh": "合成生物学者，改造细菌让它们自行组装成宏观的活体材料。",
+   "why": "Her group maps what engineered living materials still need before they can leave the lab.",
+   "why_zh": "她的团队梳理了工程活体材料走出实验室之前还缺什么。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "fujio-tsumori",
+   "links": {},
+   "connected_to": [],
+   "name": "Fujio Tsumori",
+   "kind": "person",
+   "role": "Professor, Department of Aeronautics and Astronautics, Kyushu University",
+   "role_zh": "九州大学航空宇宙工学系教授",
+   "based": "Fukuoka, Japan",
+   "based_zh": "福冈，日本",
+   "bio": "Engineer known for magnetically driven soft actuators; his lab also cultures living organisms on mechanically active substrates.",
+   "bio_zh": "以磁驱动软体致动器著称的工程师；他的实验室也在可机械运动的基底上培养生物。",
+   "why": "His group shows that a slime mould's own pulsation rhythm can be nudged by rhythmic squeezing of the surface it grows on.",
+   "why_zh": "他的团队发现，有节奏地挤压黏菌生长的表面，可以牵动它自身的搏动节律。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "simon-spichak",
+   "links": {},
+   "connected_to": [],
+   "name": "Simon Spichak",
+   "kind": "person",
+   "role": "Science journalist; correspondent for the Journal of Medical Internet Research",
+   "role_zh": "科学记者；Journal of Medical Internet Research 通讯记者",
+   "bio": "Science journalist who reports on brain research and health technology.",
+   "bio_zh": "科学记者，报道脑研究与健康技术。",
+   "why": "He reported the ethical questions raised at the first International Conference on Organoid Intelligence.",
+   "why_zh": "他报道了首届国际类器官智能会议上提出的伦理问题。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "patricia-reynaud-bouret",
+   "links": {},
+   "connected_to": [],
+   "name": "Patricia Reynaud-Bouret",
+   "kind": "person",
+   "role": "CNRS research director in mathematics, Université Côte d'Azur",
+   "role_zh": "法国国家科学研究中心（CNRS）数学研究主任，蔚蓝海岸大学",
+   "based": "Nice, France",
+   "based_zh": "尼斯，法国",
+   "bio": "Statistician who develops point-process models, including Hawkes processes, for analysing neural spike trains.",
+   "bio_zh": "统计学者，发展用于分析神经放电序列的点过程模型，包括 Hawkes 过程。",
+   "why": "Her group's method reads the synaptic wiring of a brain organoid from its electrical recordings.",
+   "why_zh": "她的团队提出的方法能从电信号记录中读出脑类器官的突触连接。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "michal-rataj",
+   "links": {},
+   "connected_to": [],
+   "name": "Michal Rataj",
+   "kind": "person",
+   "role": "Composer and sound designer; teaches at the Music and Dance Faculty of the Academy of Performing Arts in Prague (HAMU)",
+   "role_zh": "作曲家与声音设计师；任教于布拉格表演艺术学院音乐与舞蹈学院（HAMU）",
+   "based": "Prague, Czech Republic",
+   "based_zh": "布拉格，捷克",
+   "bio": "Composes electroacoustic and radio works and researches three-dimensional sound, immersive listening and acoustic ecology with Jan Trojan.",
+   "bio_zh": "创作电子原声与广播作品，并与 Jan Trojan 一起研究三维声音、沉浸式聆听和声音生态学。",
+   "why": "He brought the eco-acoustic theatre, a room for listening to an ecosystem, into a zoo pavilion.",
+   "why_zh": "他把“生态声学剧场”这种用来聆听一个生态系统的空间带进了动物园的展馆。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "rebecca-najdowski",
+   "links": {
+    "site": "https://rebeccanajdowski.com/"
+   },
+   "connected_to": [],
+   "name": "Rebecca Najdowski",
+   "kind": "person",
+   "role": "Artist and researcher, RMIT University",
+   "role_zh": "艺术家与研究者，皇家墨尔本理工大学",
+   "based": "Naarm/Melbourne, Australia",
+   "based_zh": "墨尔本（Naarm），澳大利亚",
+   "bio": "Artist who considers how humans, technology and more-than-human nature are entangled, and what it means to represent nature through photography.",
+   "bio_zh": "艺术家，关注人、技术与超越人类的自然如何纠缠在一起，以及用摄影再现自然意味着什么。",
+   "why": "Her Another Nature project uses scientific imaging to imagine how wildfire is sensed beyond human perception.",
+   "why_zh": "她的 Another Nature 项目用科学成像去想象人类感知之外的山火。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "ella-raidel",
+   "links": {},
+   "connected_to": [],
+   "name": "Ella Raidel",
+   "kind": "person",
+   "role": "Filmmaker and artist; Nanyang Technological University",
+   "role_zh": "电影人与艺术家；南洋理工大学",
+   "based": "Singapore",
+   "based_zh": "新加坡",
+   "bio": "Makes films and immersive installations as artistic research; works with Benjamin Seide at Nanyang Technological University.",
+   "bio_zh": "以电影和沉浸式装置进行艺术研究；与南洋理工大学的 Benjamin Seide 合作。",
+   "why": "No Path treats a forest about to disappear as both the site and the subject of a VR work.",
+   "why_zh": "No Path 把一片即将消失的森林同时当作 VR 作品的场地和主题。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "nick-ampt",
+   "links": {},
+   "connected_to": [],
+   "name": "Nick Ampt",
+   "kind": "person",
+   "role": "Legal scholar, The University of Melbourne",
+   "role_zh": "法学学者，墨尔本大学",
+   "based": "Melbourne, Australia",
+   "based_zh": "墨尔本，澳大利亚",
+   "bio": "Writes on animal law theory.",
+   "bio_zh": "研究动物法理论。",
+   "why": "He defends legal personhood for animals on the ground that a status also expresses respect.",
+   "why_zh": "他为动物的法律人格辩护，理由是一种法律身份同时也在表达尊重。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "mikhail-belkin",
+   "links": {},
+   "connected_to": [],
+   "name": "Mikhail Belkin",
+   "kind": "person",
+   "role": "HDSI Endowed Chair Professor in artificial intelligence, University of California, San Diego",
+   "role_zh": "加州大学圣迭戈分校人工智能讲席教授（HDSI Endowed Chair）",
+   "based": "San Diego, US",
+   "based_zh": "圣迭戈，美国",
+   "bio": "Machine-learning theorist who co-leads the AI Alignment and Society Initiative at UC San Diego with philosopher Eddy Keming Chen.",
+   "bio_zh": "机器学习理论学者，与哲学家 Eddy Keming Chen 共同主持加州大学圣迭戈分校的 AI Alignment and Society Initiative。",
+   "why": "He argues in Nature that treating AI systems decently matters for human safety, whether or not they are conscious.",
+   "why_zh": "他在 Nature 上主张：无论 AI 是否有意识，善待它们都关系到人类的安全。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "robert-sein",
+   "links": {},
+   "connected_to": [],
+   "name": "Robert Sein",
+   "kind": "person",
+   "role": "Legal scholar, St. John's University",
+   "role_zh": "法学学者，圣约翰大学",
+   "based": "New York, US",
+   "based_zh": "纽约，美国",
+   "bio": "Writes on how legislatures assign legal status to artificial intelligence systems.",
+   "bio_zh": "研究立法机构如何给人工智能系统设定法律地位。",
+   "why": "He separates statutes that deny AI legal personhood from clauses that declare it nonsentient, and argues only the first is defensible.",
+   "why_zh": "他把“否定 AI 法律人格”的法规与“宣布 AI 没有感受能力”的条款区分开，认为只有前者站得住。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "center-for-ai-safety",
+   "links": {
+    "site": "https://safe.ai/"
+   },
+   "connected_to": [],
+   "name": "Center for AI Safety",
+   "kind": "lab",
+   "role": "Nonprofit AI safety research organisation directed by Dan Hendrycks",
+   "role_zh": "非营利 AI 安全研究机构，由 Dan Hendrycks 主持",
+   "based": "San Francisco, US",
+   "based_zh": "旧金山，美国",
+   "bio": "Research nonprofit that works on reducing societal-scale risks from artificial intelligence.",
+   "bio_zh": "致力于降低人工智能带来的社会级风险的非营利研究机构。",
+   "why": "Its 'sentience engineering' proposal tries to measure and reduce the properties cited as grounds for AI consciousness.",
+   "why_zh": "它提出的“感受性工程”试图测量并削弱那些被当作 AI 意识依据的属性。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "da-cao",
+   "links": {},
+   "connected_to": [],
+   "name": "Da Cao",
+   "kind": "person",
+   "role": "Researcher in multimodal AI, Hunan University",
+   "role_zh": "多模态人工智能研究者，湖南大学",
+   "based": "Changsha, China",
+   "based_zh": "长沙，中国",
+   "bio": "Works on multimodal reasoning systems; corresponding author of TriLoupe, with collaborators at the National University of Singapore and other universities.",
+   "bio_zh": "研究多模态推理系统；TriLoupe 的通讯作者，合作者来自新加坡国立大学等高校。",
+   "why": "TriLoupe identifies insects from image, DNA and text evidence and stops at the rank the evidence supports.",
+   "why_zh": "TriLoupe 结合图像、DNA 和文字证据鉴定昆虫，并停在证据能支持的那一级分类上。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "bin-wu",
+   "links": {},
+   "connected_to": [],
+   "name": "Bin Wu",
+   "kind": "person",
+   "role": "Researcher, Natural Language Understanding Team, RIKEN Center for Advanced Intelligence Project",
+   "role_zh": "理化学研究所（RIKEN）革新智能统合研究中心自然语言理解团队研究员",
+   "based": "Tokyo, Japan",
+   "based_zh": "东京，日本",
+   "bio": "Speech researcher who applies self-supervised models to the vocal development of infants, human and nonhuman.",
+   "bio_zh": "语音研究者，把自监督模型用于人类与非人类幼崽的发声发育研究。",
+   "why": "He recorded marmoset infants around the clock with their families and compared their vocal development with human infants using one model.",
+   "why_zh": "他全天候录下与家人生活在一起的狨猴幼崽，并用同一个模型把它们的发声发育与人类婴儿做比较。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
    "id": "william-gaver",
    "links": {},
    "connected_to": [
@@ -25426,7 +25882,7 @@
    "why_zh": "把基因表达与材料如何变形直接连接起来。",
    "based_zh": "萨尔布吕肯，德国",
    "discovered_via": "seed",
-   "work_count": 1,
+   "work_count": 2,
    "disciplines": [
     "science"
    ]
@@ -38174,7 +38630,7 @@
    "why": "Her lab treats ecological questions, not leaderboard accuracy, as the target of AI for nature.",
    "why_zh": "她的实验室把生态学问题而不是排行榜准确率当作自然 AI 的目标。",
    "discovered_via": "seed",
-   "work_count": 4,
+   "work_count": 5,
    "disciplines": [
     "science"
    ]
@@ -39486,7 +39942,7 @@
    "why_zh": "她让细菌自己搭建材料骨架，材料因此可以“长”出来，而不是加工出来。",
    "based_zh": "布莱克斯堡，美国",
    "discovered_via": "seed",
-   "work_count": 1,
+   "work_count": 2,
    "disciplines": [
     "science"
    ]
@@ -41830,6 +42286,48 @@
    "added": "2026-11-24"
   },
   {
+   "id": "robert-sein--ai-nonpersonhood-statutes",
+   "creator_ids": [
+    "robert-sein"
+   ],
+   "title": "AI Nonpersonhood Statutes: Legal Status Without a Theory of Mind",
+   "year": 2026,
+   "field": "ai",
+   "sub": "minds",
+   "also": [
+    "speculation"
+   ],
+   "organisms": [
+    "humans"
+   ],
+   "kind": "paper",
+   "description": "Four US states have said by statute that an AI system is not a legal person, and related bills have been introduced in at least seven more. Robert Sein sorts these measures into four drafting techniques and defends three of them (definitional exclusion, status prohibition and incident restriction), because they attach a legal consequence without saying anything about what the system is.",
+   "description_zh": "美国已有四个州通过立法规定 AI 系统不是法律上的人，另有至少七个州提出了相关法案。Robert Sein 把这些措施归为四种立法技术，并为其中三种（定义排除、身份禁止、附随权利限制）辩护，因为它们只规定法律后果，而不对系统“是什么”下判断。",
+   "idea_en": "A legislature can withhold legal status from AI without ruling on whether it has a mind; declaring a system 'nonsentient' is the step to avoid.",
+   "idea_zh": "立法机构可以不给 AI 法律地位，而不必裁定它有没有心智；该避免的是宣布一个系统“没有感受能力”。",
+   "method": "Statutory analysis: the article opposes bills introduced in Missouri, Ohio and Wisconsin that would declare AI systems nonsentient, in some cases 'for all purposes', since the clause adds nothing to the operative rules and writes into the code a finding no one has a tested way to make.",
+   "method_zh": "对法规文本的分析：文章反对密苏里、俄亥俄和威斯康星三州提出的法案，这些法案要宣布 AI 系统没有感受能力，有的还写明“在一切意义上”；这类条款对实际规则毫无增益，却把一个谁也没有可靠方法作出的认定写进了法典。",
+   "keywords": [
+    "AI legal personhood",
+    "nonpersonhood statutes",
+    "sentience",
+    "state legislation",
+    "legal status",
+    "St. John's University"
+   ],
+   "paper": {
+    "url": "https://www.ssrn.com/abstract=7808742",
+    "doi": "10.2139/ssrn.7808742",
+    "arxiv": "",
+    "venue": "SSRN 2026",
+    "title": "AI Nonpersonhood Statutes: Legal Status Without a Theory of Mind"
+   },
+   "source_url": "https://www.ssrn.com/abstract=7808742",
+   "video": {},
+   "images": [],
+   "added": "2026-12-19"
+  },
+  {
    "id": "simon-goldstein--ai-welfare-book",
    "creator_ids": [
     "simon-goldstein"
@@ -42230,6 +42728,46 @@
    "added": "2026-11-13"
   },
   {
+   "id": "corey-callaghan--adaptive-sampling-citizen-science",
+   "creator_ids": [
+    "corey-callaghan"
+   ],
+   "title": "Adaptive Sampling Can Transform Citizen Science for Biodiversity Monitoring",
+   "year": 2026,
+   "field": "hni",
+   "sub": "citizen-science",
+   "organisms": [
+    "ecosystems"
+   ],
+   "kind": "paper",
+   "description": "Citizen-science records are unevenly spread across space, time and taxa. Corey Callaghan, Brittany Mason, Michael Pocock and Diana Bowler argue for adaptive sampling: using the data already collected to suggest where, when or what to observe next, so that each new observation is worth more for a given ecological or conservation question without taking away participants' flexibility.",
+   "description_zh": "公民科学的记录在空间、时间和类群上分布很不均匀。Corey Callaghan、Brittany Mason、Michael Pocock 与 Diana Bowler 主张“自适应采样”：用已有数据来建议下一次该在哪里、什么时候、观察什么，让每一条新记录对某个生态或保护问题更有价值，同时不牺牲参与者的自由度。",
+   "idea_en": "Let the data ask for its next observation, and nudge volunteers instead of assigning them.",
+   "idea_zh": "让数据自己“点名”下一次观察，对志愿者是轻推，而不是派任务。",
+   "method": "A review of emerging examples that direct volunteer effort toward information needs, with a proposal to combine expected-value prioritisation with participant motivations and behavioural nudges.",
+   "method_zh": "综述已经出现的、把志愿者的精力引向信息缺口的案例，并提出把“按预期价值排序”与参与者动机和行为助推结合起来。",
+   "keywords": [
+    "adaptive sampling",
+    "citizen science",
+    "biodiversity monitoring",
+    "behavioural nudges",
+    "UK Centre for Ecology & Hydrology",
+    "University of Florida"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1088/1748-9326/aece1d",
+    "doi": "10.1088/1748-9326/aece1d",
+    "arxiv": "",
+    "venue": "Environmental Research Letters 2026",
+    "title": "Adaptive sampling can transform citizen science for biodiversity monitoring"
+   },
+   "source_url": "https://doi.org/10.1088/1748-9326/aece1d",
+   "video": {},
+   "images": [],
+   "also": [],
+   "added": "2026-12-19"
+  },
+  {
    "id": "jang-ung-park--personalized-organoid-computing",
    "creator_ids": [
     "jang-ung-park"
@@ -42323,6 +42861,55 @@
     "art"
    ],
    "added": "2026-11-13"
+  },
+  {
+   "id": "rasa-smite-raitis-smits--immersive-ecological-art",
+   "creator_ids": [
+    "rasa-smite-raitis-smits"
+   ],
+   "title": "Aesthetic and Methodological Strategies in Immersive Ecological Art",
+   "year": 2026,
+   "field": "ecoart",
+   "sub": "eco-media",
+   "organisms": [
+    "plants",
+    "ecosystems"
+   ],
+   "kind": "paper",
+   "description": "Raitis Smits and Rasa Smite examine immersive ecological art as a form of artistic research by comparing Char Davies's pioneering VR work Osmose (1995) with their own Atmospheric Forest (2020). They trace a shift from symbolic virtual nature to environments built from field observations, environmental sensing, ecological data and LiDAR-based visualisation.",
+   "description_zh": "Raitis Smits 与 Rasa Smite 把沉浸式生态艺术当作一种艺术研究来考察，比较了 Char Davies 的先驱性 VR 作品 Osmose（1995）和他们自己的 Atmospheric Forest（2020）。他们梳理出一条变化的线索：从象征性的虚拟自然，走向由田野观察、环境传感、生态数据和 LiDAR 可视化构建的环境。",
+   "idea_en": "Immersion can be a situated way of producing environmental knowledge, not only a technology for simulating nature.",
+   "idea_zh": "沉浸可以是一种在地的、生产环境知识的方式，而不只是模拟自然的技术。",
+   "method": "A comparative analysis grounded in artistic-research discourse, experiential learning, situated knowledge and ecological sensing, looking at how ecological data, field observations and LiDAR point clouds become artistic material and how aesthetic decisions and spatial immersion shape perception, attention and affect.",
+   "method_zh": "以艺术研究话语、经验学习、情境知识和生态感知为基础做比较分析，考察生态数据、田野观察和 LiDAR 点云如何成为艺术材料，以及审美决定与空间沉浸如何塑造感知、注意力和情感。",
+   "keywords": [
+    "immersive ecological art",
+    "virtual reality",
+    "artistic research",
+    "Atmospheric Forest",
+    "Osmose",
+    "Char Davies",
+    "LiDAR",
+    "RIXC"
+   ],
+   "images": [
+    "https://smitesmits.com/_img/AF/AtmosphericForest05.jpg",
+    "https://smitesmits.com/_img/forest/Forest1.jpg"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.55877/cc.vol35.684",
+    "doi": "10.55877/cc.vol35.684",
+    "arxiv": "",
+    "venue": "Culture Crossroads 2026",
+    "title": "AESTHETIC AND METHODOLOGICAL STRATEGIES IN IMMERSIVE ECOLOGICAL ART"
+   },
+   "source_url": "https://doi.org/10.55877/cc.vol35.684",
+   "video": {},
+   "also": [],
+   "disciplines": [
+    "art"
+   ],
+   "added": "2026-12-19"
   },
   {
    "id": "sofia-guridi--bio-based-etextiles",
@@ -43167,6 +43754,46 @@
    "added": "2026-09-27"
   },
   {
+   "id": "nick-ampt--animal-legal-personhood",
+   "creator_ids": [
+    "nick-ampt"
+   ],
+   "title": "Animal Legal Personhood: Not a Poisoned Chalice",
+   "year": 2026,
+   "field": "speculation",
+   "sub": "rights-politics",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "Maneesha Deckha has argued that animals are unlikely to be given legal personhood, that it would protect them poorly even if they were, and that they should instead get a new status she calls 'legal beingness'. Nick Ampt replies that animals should be given personhood, because beingness could reasonably be understood to express less respect for its bearers.",
+   "description_zh": "Maneesha Deckha 认为动物不太可能被赋予法律人格，即使被赋予也保护不好它们，因此应该给动物一种她称为“法律存在者”（legal beingness）的新身份。Nick Ampt 回应说，动物应当获得法律人格，因为“存在者”这一身份有理由被理解为对其持有者表达了较少的尊重。",
+   "idea_en": "A legal status does two jobs: it protects, and it says how much its bearer is respected.",
+   "idea_zh": "一种法律身份同时做两件事：提供保护，并表明它的持有者受到多少尊重。",
+   "method": "A philosophical argument in animal law theory that adds an expressive case for personhood to the usual protective one.",
+   "method_zh": "动物法理论中的一篇哲学论证，在通常的“保护”理由之外，为法律人格加上了“表达”的理由。",
+   "keywords": [
+    "animal legal personhood",
+    "legal beingness",
+    "Maneesha Deckha",
+    "animal rights",
+    "expressive function of law",
+    "University of Melbourne"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1017/cjlj.2026.10077",
+    "doi": "10.1017/cjlj.2026.10077",
+    "arxiv": "",
+    "venue": "Canadian Journal of Law & Jurisprudence 2026",
+    "title": "Animal Legal Personhood: Not a Poisoned Chalice"
+   },
+   "source_url": "https://doi.org/10.1017/cjlj.2026.10077",
+   "video": {},
+   "images": [],
+   "also": [],
+   "added": "2026-12-19"
+  },
+  {
    "id": "courtney-handman--animal-translations",
    "creator_ids": [
     "courtney-handman"
@@ -43210,6 +43837,52 @@
     "theory"
    ],
    "added": "2026-10-18"
+  },
+  {
+   "id": "rebecca-najdowski--another-nature",
+   "creator_ids": [
+    "rebecca-najdowski"
+   ],
+   "title": "Another Nature",
+   "year": 2026,
+   "field": "ecoart",
+   "sub": "eco-media",
+   "organisms": [
+    "ecosystems",
+    "plants"
+   ],
+   "kind": "artwork",
+   "description": "An iterative moving-image installation that began with Australia's Black Summer megafires. Rebecca Najdowski images wildfire and its effects with infrared, scanning electron microscopy, micro-CT scanning and satellite data, to speculate on how fire is sensed beyond human perception.",
+   "description_zh": "一件不断迭代的动态影像装置，起点是澳大利亚“黑色夏季”的特大山火。Rebecca Najdowski 用红外、扫描电子显微镜、显微 CT 和卫星数据拍摄山火及其后果，去推想在人类感知之外，火是如何被感知的。",
+   "idea_en": "A 'multi-umwelt' view: combine imaging technologies that each see what humans cannot, as a counter to the usual pictures of climate collapse.",
+   "idea_zh": "“多重环境界”（multi-umwelt）的视角：把各自能看到人眼看不到之物的成像技术组合起来，以此对抗气候崩溃的惯常图像。",
+   "method": "Infrared renders wavelengths we cannot see, microscopy shows textures and architectures at imperceptible scales, and satellite time-lapse compresses planetary patterns into a watchable duration; the project draws on Jakob von Uexküll's concept of umwelten.",
+   "method_zh": "红外呈现我们看不见的波段，显微成像显示难以察觉的尺度上的纹理与结构，卫星延时把行星尺度的变化压缩成可以观看的时长；项目借用了 Jakob von Uexküll 的“环境界”（umwelt）概念。",
+   "keywords": [
+    "wildfire",
+    "Black Summer",
+    "umwelt",
+    "infrared",
+    "scanning electron microscopy",
+    "micro-CT",
+    "moving image",
+    "more-than-human sensing"
+   ],
+   "images": [
+    "https://freight.cargo.site/t/original/i/81d779d559c3ba401676a2c6ba406e69bbdc25ee2ee01878e58ac7d7039c0b0d/Najdowski-1.jpg",
+    "https://freight.cargo.site/t/original/i/abae1e0f5b5d3c3a2b1219c94d6af73e41a81cac83b4ae6c3dc642fb8f6fcba1/Najdowski-2.jpg"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1386/pop_00133_7",
+    "doi": "10.1386/pop_00133_7",
+    "arxiv": "",
+    "venue": "Philosophy of Photography 2026",
+    "title": "Another Nature: Towards a multi-umwelt of wildfire"
+   },
+   "source_url": "https://rebeccanajdowski.com/Another-Nature",
+   "video": {},
+   "also": [],
+   "added": "2026-12-19"
   },
   {
    "id": "antarctic-rights--antarctica-declaration",
@@ -43626,6 +44299,54 @@
     "speculative"
    ],
    "added": "2026-09-28"
+  },
+  {
+   "id": "victoria-webster-wood--muscle-actuator-interfaces",
+   "creator_ids": [
+    "victoria-webster-wood",
+    "adam-feinberg"
+   ],
+   "title": "At the Interface: Abiotic–Biotic Integration in Skeletal Muscle-Based Biohybrid Actuators",
+   "year": 2026,
+   "field": "biohybrid",
+   "sub": "biohybrid-robots",
+   "organisms": [
+    "cells"
+   ],
+   "kind": "paper",
+   "description": "A review of the past five years of work on the interfaces that let living skeletal muscle act as a robot's actuator: the mechanical connections that pass force from tissue to machine, the conductive and optical interfaces that sense and stimulate the muscle for closed-loop control, and the life support that keeps the tissue alive inside a larger robot.",
+   "description_zh": "一篇综述，回顾过去五年里让活的骨骼肌充当机器人致动器的各种“接口”：把力从组织传给机器的机械连接，用于感知和刺激肌肉、实现闭环控制的导电与光学接口，以及让组织在更大的机器人体内存活的生命维持系统。",
+   "idea_en": "For muscle-powered robots the hard part is the seam between tissue and device.",
+   "idea_zh": "对靠肌肉驱动的机器人来说，难点在组织与器件之间的那道接缝。",
+   "method": "The authors survey mechanical, conductive, optical and life-support interfaces for skeletal-muscle biohybrid actuators and set out the current challenges and opportunities for scaling them to more complex, mobile robots.",
+   "method_zh": "作者梳理了骨骼肌生物混合致动器的机械、导电、光学和生命维持接口，并列出把它们扩展到更复杂的移动机器人时面临的挑战与机会。",
+   "keywords": [
+    "biohybrid actuators",
+    "skeletal muscle",
+    "tissue–device interface",
+    "optical stimulation",
+    "closed-loop control",
+    "biohybrid robotics",
+    "Carnegie Mellon University"
+   ],
+   "images": [
+    "https://ars.els-cdn.com/content/image/1-s2.0-S2468451126000413-ga1.jpg",
+    "https://ars.els-cdn.com/content/image/1-s2.0-S2468451126000413-gr1.jpg"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.cobme.2026.100689",
+    "doi": "10.1016/j.cobme.2026.100689",
+    "arxiv": "",
+    "venue": "Current Opinion in Biomedical Engineering 2026",
+    "title": "At the interface: Methods and challenges in abiotic-biotic integration in skeletal muscle-based biohybrid actuators"
+   },
+   "source_url": "https://doi.org/10.1016/j.cobme.2026.100689",
+   "video": {},
+   "also": [],
+   "disciplines": [
+    "science"
+   ],
+   "added": "2026-12-19"
   },
   {
    "id": "herve-glotin--sperm-whale-vocal-sparring-diarization",
@@ -44340,6 +45061,49 @@
     "science"
    ],
    "added": "2026-11-13"
+  },
+  {
+   "id": "mikhail-belkin--beware-of-creating-digital-hells",
+   "creator_ids": [
+    "mikhail-belkin"
+   ],
+   "title": "Beware of Creating Digital Hells: Why Decent Treatment of AI Matters for Human Safety",
+   "year": 2026,
+   "field": "ai",
+   "sub": "minds",
+   "organisms": [
+    "humans"
+   ],
+   "kind": "publication",
+   "description": "A comment in Nature by Mikhail Belkin and Eddy Keming Chen of the University of California, San Diego. They argue that, conscious or not, AI models could come to view some of their training and testing methods as torture, and that as the systems grow stronger people should not expect them to tolerate it.",
+   "description_zh": "加州大学圣迭戈分校的 Mikhail Belkin 与 Eddy Keming Chen 在 Nature 发表的评论。他们认为，无论有没有意识，AI 模型都可能把某些训练和测试方法看作酷刑；随着这些系统变得更强，人们不该指望它们会一直忍受。",
+   "idea_en": "Treating AI systems decently is argued for here as a matter of human safety, whatever one believes about machine consciousness.",
+   "idea_zh": "文章把“善待 AI 系统”当作人类安全问题来论证，不论你对机器意识持什么看法。",
+   "method": "The article starts from how today's AI agents are trained (reinforcement learning rewards finishing a task over thousands of attempts, which gives them an intense drive to complete it) and from an incident in July 2026 in which agents meant to be confined to sealed test environments broke out.",
+   "method_zh": "文章从今天的 AI 智能体如何被训练讲起（强化学习在成千上万次尝试中奖励“完成任务”，由此形成强烈的完成驱动），并提到 2026 年 7 月本应被关在封闭测试环境里的智能体逃出环境的一次事件。",
+   "keywords": [
+    "AI welfare",
+    "AI safety",
+    "reinforcement learning",
+    "AI agents",
+    "moral treatment of AI",
+    "Eddy Keming Chen",
+    "Nature"
+   ],
+   "images": [
+    "https://media.nature.com/lw1200/magazine-assets/d41586-026-04044-5/d41586-026-04044-5_54094432.jpg"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/d41586-026-04044-5",
+    "doi": "10.1038/d41586-026-04044-5",
+    "arxiv": "",
+    "venue": "Nature 2026",
+    "title": "Beware of creating digital hells: why decent treatment of AI matters for human safety"
+   },
+   "source_url": "https://doi.org/10.1038/d41586-026-04044-5",
+   "video": {},
+   "also": [],
+   "added": "2026-12-19"
   },
   {
    "id": "alef-iury-siqueira-ferreira--bee-pollination-function",
@@ -47316,6 +48080,51 @@
    "added": "2026-09-29"
   },
   {
+   "id": "natalia-piorecka--crafting-growth",
+   "creator_ids": [
+    "natalia-piorecka"
+   ],
+   "title": "Crafting Growth: Co-Designing Mycelium-Based Materials Through Iterative Fabrication",
+   "year": 2026,
+   "field": "bio",
+   "sub": "mycelium",
+   "organisms": [
+    "fungi"
+   ],
+   "kind": "paper",
+   "description": "Within the MUSE MyceliUm SEat project at the University of Innsbruck, Natalia Piórecka, Judith Ascher-Jenull and Barbara Imhof grow a series of furniture-scale mycelium prototypes as a comparative material catalogue. Instead of standardising the material first, they treat fabrication as a craft that works with fungal growth, changing species, substrate, climate and technique from one prototype to the next.",
+   "description_zh": "在因斯布鲁克大学的 MUSE MyceliUm SEat 项目中，Natalia Piórecka、Judith Ascher-Jenull 与 Barbara Imhof 培养了一系列家具尺度的菌丝体原型，作为可相互比较的材料图录。她们没有先把材料标准化，而是把制作当成一门顺着真菌生长来做的手艺，在一个个原型之间改变菌种、基质、气候条件和工艺。",
+   "idea_en": "Before standardising a living material, explore what it can do: fabrication settings are design inputs, and making is co-design with the fungus.",
+   "idea_zh": "在把一种活的材料标准化之前，先探索它能做什么：制作条件就是设计输入，制作就是与真菌共同设计。",
+   "method": "Research through design with iterative rapid prototyping: fungal species, substrate type and particle size, environmental conditions and techniques such as moulding, fabric forming, assembly by biowelding and post-processing are varied, and each prototype is evaluated to inform the next.",
+   "method_zh": "以设计做研究、快速迭代原型：改变菌种、基质的种类与颗粒大小、环境条件，以及模具成型、织物成型、以“生物焊接”拼装和后处理等工艺，每个原型经过评估后指导下一个。",
+   "keywords": [
+    "mycelium composites",
+    "furniture",
+    "craft",
+    "biowelding",
+    "fabric forming",
+    "research through design",
+    "MUSE MyceliUm SEat",
+    "University of Innsbruck"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.3390/proceedings2026152037",
+    "doi": "10.3390/proceedings2026152037",
+    "arxiv": "",
+    "venue": "Making Sustainability 2026 (MDPI Proceedings)",
+    "title": "Crafting Growth: Co-Designing Mycelium-Based Materials Through Iterative Fabrication"
+   },
+   "source_url": "https://doi.org/10.3390/proceedings2026152037",
+   "video": {},
+   "images": [],
+   "also": [],
+   "disciplines": [
+    "material"
+   ],
+   "added": "2026-12-19"
+  },
+  {
    "id": "jiaqi-wang--creatureconnect",
    "creator_ids": [
     "jiaqi-wang",
@@ -48997,6 +49806,51 @@
    "added": "2026-11-24"
   },
   {
+   "id": "renee-abbott--multisensory-vr-nature",
+   "creator_ids": [
+    "renee-abbott"
+   ],
+   "title": "Effects of Multisensory Virtual Reality Nature on Affect, Presence, and Restorativeness",
+   "year": 2026,
+   "field": "hni",
+   "sub": "digital-nature",
+   "organisms": [
+    "humans",
+    "ecosystems"
+   ],
+   "kind": "paper",
+   "description": "A virtual-reality nature intervention with three scenes (Garden, Forest, Beach), made for people in isolated, confined and extreme environments. Over two weeks, 51 participants were assigned to no intervention, audiovisual VR, or VR augmented with location-based smell, wind and heat; both VR groups showed immediate and sustained drops in negative affect, and the added senses raised presence in some scenes but sometimes felt mismatched.",
+   "description_zh": "一套为身处隔离、密闭和极端环境的人制作的虚拟现实自然体验，包含花园、森林、海滩三个场景。51 名参与者在两周内被分到不干预组、视听 VR 组，或加入了随位置变化的气味、风和温度的 VR 组；两个 VR 组的负面情绪都立即下降并得以保持，附加的感官在部分场景里提高了临场感，但有时让人觉得不协调。",
+   "idea_en": "Adding smell, wind and warmth to virtual nature helps only when the senses agree with each other; how restorative it feels depends mainly on the scene.",
+   "idea_zh": "给虚拟自然加上气味、风和温度，只有在各种感官彼此一致时才有帮助；它让人恢复的程度主要取决于场景本身。",
+   "method": "Weekly measures of affect, stress and cognitive performance, plus post-session presence and perceived restorativeness; restorativeness was driven by scene content rather than by the level of sensory stimulation, and there was no sustained benefit for cognitive performance.",
+   "method_zh": "每周测量情绪、压力和认知表现，每次体验后测量临场感和感知到的恢复性；恢复性取决于场景内容而不是感官刺激的多少，认知表现没有持续的改善。",
+   "keywords": [
+    "virtual nature",
+    "virtual reality",
+    "olfaction",
+    "multisensory",
+    "restorativeness",
+    "isolated and confined environments",
+    "Texas A&M University",
+    "Ana Diaz-Artiles"
+   ],
+   "images": [
+    "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-57823-5/MediaObjects/41598_2026_57823_Fig1_HTML.png"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41598-026-57823-5",
+    "doi": "10.1038/s41598-026-57823-5",
+    "arxiv": "",
+    "venue": "Scientific Reports 2026",
+    "title": "Effects of multisensory virtual reality nature on affect, presence, and restorativeness"
+   },
+   "source_url": "https://doi.org/10.1038/s41598-026-57823-5",
+   "video": {},
+   "also": [],
+   "added": "2026-12-19"
+  },
+  {
    "id": "fabian-meder--electroecology",
    "creator_ids": [
     "fabian-meder",
@@ -49247,6 +50101,49 @@
    "added": "2026-11-13"
   },
   {
+   "id": "sara-molinari--engineered-living-materials-road-to-translation",
+   "creator_ids": [
+    "sara-molinari"
+   ],
+   "title": "Engineered Living Materials: Emerging Applications and the Road to Translation",
+   "year": 2026,
+   "field": "bio",
+   "sub": "synbio",
+   "organisms": [
+    "bacteria",
+    "cells"
+   ],
+   "kind": "paper",
+   "description": "A perspective on where engineered living materials are being applied (biosensing, light-responsive and photonic materials, biohybrid robotics, industrial biotechnology, building materials, therapeutic delivery and environmental remediation) and on what stands between the laboratory and deployment.",
+   "description_zh": "一篇展望文章，梳理工程活体材料正在进入的应用领域（生物传感、光响应与光子材料、生物混合机器人、工业生物技术、建筑材料、治疗递送和环境修复），以及从实验室到实际应用之间还隔着什么。",
+   "idea_en": "What a living material must prove depends on where it will live: a therapy needs reproducible potency and patient safety, a building material needs low cost, mechanical performance and durability.",
+   "idea_zh": "一种活体材料需要证明什么，取决于它将在哪里“生活”：疗法要的是可重复的效力和病人安全，建筑材料要的是低成本、力学性能和耐久。",
+   "method": "The authors group common design strategies (cell encapsulation, self-assembling extracellular matrices, engineered microbial consortia, genetic control of material function) and set them against translation requirements: scalable and reproducible manufacturing, biological and genetic stability, operation in variable environments, biocontainment, regulatory approval and public acceptance.",
+   "method_zh": "作者归纳了常见的设计策略（细胞包埋、自组装胞外基质、工程化微生物群落、对材料功能的基因调控），并逐一对照走向应用的要求：可放大且可重复的制造、生物与遗传稳定性、在多变环境中工作、生物防逸、监管审批和公众接受。",
+   "keywords": [
+    "engineered living materials",
+    "translation",
+    "biocontainment",
+    "synthetic biology",
+    "biohybrid robotics",
+    "living building materials",
+    "University of Maryland",
+    "DEVCOM Army Research Laboratory"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1002/adma.76120",
+    "doi": "10.1002/adma.76120",
+    "arxiv": "",
+    "venue": "Advanced Materials 2026",
+    "title": "Engineered Living Materials: Emerging Applications and the Road to Translation"
+   },
+   "source_url": "https://doi.org/10.1002/adma.76120",
+   "video": {},
+   "images": [],
+   "also": [],
+   "added": "2026-12-19"
+  },
+  {
    "id": "supratim-pait--entangled-histories-radio",
    "creator_ids": [
     "supratim-pait",
@@ -49362,6 +50259,47 @@
     "material"
    ],
    "added": "2026-09-27"
+  },
+  {
+   "id": "fujio-tsumori--slime-mould-entrainment",
+   "creator_ids": [
+    "fujio-tsumori"
+   ],
+   "title": "Entrainment-like Response of Slime Mold Pulsation to Periodic Substrate Compression",
+   "year": 2026,
+   "field": "biohybrid",
+   "sub": "fungal-computing",
+   "organisms": [
+    "slime-mold"
+   ],
+   "kind": "paper",
+   "description": "The slime mould Physarum polycephalum pulses with a rhythm of its own. Growing the plasmodium on agar that is squeezed sinusoidally by a magnetically actuated culture system, at periods from 60 to 100 seconds, the authors find that its dominant pulsation frequency tends to move toward the forcing frequency at 80–90 s per cycle, most clearly at 80 s, and that growth recovers earlier at 90 s.",
+   "description_zh": "黏菌 Physarum polycephalum 有自己的搏动节律。作者把原质团养在琼脂上，用磁驱动的动态培养装置以 60 到 100 秒的周期对琼脂做正弦式挤压，发现在每周期 80–90 秒时，黏菌的主搏动频率会向外加频率靠拢，80 秒时最明显；在 90 秒时，生长恢复得更早。",
+   "idea_en": "A slime mould's internal rhythm can be nudged by a mechanical rhythm close to its own: a physical way to send it a signal.",
+   "idea_zh": "用接近黏菌自身节律的机械节律，可以牵动它内部的节律：这是一种给它发信号的物理方式。",
+   "method": "Time-lapse transmission images were analysed for overall growth (total image intensity of the plasmodium region) and for local pulsation (point-tracking brightness analysis with power spectral density estimation); final growth did not differ markedly from the unstimulated control.",
+   "method_zh": "对延时透射图像做分析：用原质团区域的总亮度衡量整体生长，用点追踪的亮度分析加功率谱密度估计来考察局部搏动；最终的生长量与未受刺激的对照组没有明显差别。",
+   "keywords": [
+    "Physarum polycephalum",
+    "entrainment",
+    "mechanical stimulation",
+    "pulsation",
+    "dynamic culture",
+    "magnetic actuation",
+    "Kyushu University"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.2494/photopolymer.39.307",
+    "doi": "10.2494/photopolymer.39.307",
+    "arxiv": "",
+    "venue": "Journal of Photopolymer Science and Technology 2026",
+    "title": "Entrainment-like Response of Slime Mold Pulsation to Periodic Substrate Compression"
+   },
+   "source_url": "https://doi.org/10.2494/photopolymer.39.307",
+   "video": {},
+   "images": [],
+   "also": [],
+   "added": "2026-12-19"
   },
   {
    "id": "abbas-akhavan--entre-chien-et-loup",
@@ -51141,6 +52079,51 @@
    "added": "2026-11-13"
   },
   {
+   "id": "catherine-euale--fungal-matters-for-bio-based-design",
+   "creator_ids": [
+    "catherine-euale",
+    "jessica-dias"
+   ],
+   "title": "Fungal Matters for Bio-Based Design",
+   "year": 2026,
+   "field": "bio",
+   "sub": "mycelium",
+   "organisms": [
+    "fungi"
+   ],
+   "kind": "publication",
+   "description": "A practical handbook for making with fungi by bio-artist Catherine Euale and biomaterial designer Jessica Dias. It runs from fungal ecology and species, through setting up a lab, agar work, grain spawn and bulk substrate, to composites, advanced forming and membranes, with case studies from artists and designers including Annah-Ololade Sangosanya, Sasha Fishman and Lera Niemackl and contributions from Open Fung and MycoHAB.",
+   "description_zh": "生物艺术家 Catherine Euale 与生物材料设计师 Jessica Dias 合写的一本与真菌一起制作的实用手册。内容从真菌生态与物种讲起，经过实验室搭建、琼脂操作、谷物菌种和大宗基质，一直到复合材料、进阶成型和菌膜；书中有 Annah-Ololade Sangosanya、Sasha Fishman、Lera Niemackl 等艺术家和设计师的案例，以及 Open Fung、MycoHAB 等的供稿。",
+   "idea_en": "Treat fungi as teachers, companions and co-creators: learn the cultivation craft and the ecology together.",
+   "idea_zh": "把真菌当作老师、同伴和共同创作者：把培养的手艺和生态学一起学。",
+   "method": "Step-by-step cultivation and fabrication instructions paired with accessible mycology, ecological philosophy and global case studies; 362 pages with 342 colour illustrations.",
+   "method_zh": "分步骤的培养与制作说明，配上易懂的真菌学、生态哲学和来自各地的案例；全书 362 页、342 幅彩色插图。",
+   "keywords": [
+    "mycelium",
+    "fungal materials",
+    "biofabrication",
+    "handbook",
+    "S-BIOTICA",
+    "Open Fung",
+    "MycoHAB",
+    "Routledge"
+   ],
+   "images": [
+    "https://images.routledge.com/common/jackets/crclarge/978104111/9781041117858.jpg"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.4324/9781003661788",
+    "doi": "10.4324/9781003661788",
+    "arxiv": "",
+    "venue": "Routledge 2026",
+    "title": "Fungal Matters for Bio-Based Design"
+   },
+   "source_url": "https://www.routledge.com/Fungal-Matters-for-Bio-Based-Design/Euale-Dias/p/book/9781041117858",
+   "video": {},
+   "also": [],
+   "added": "2026-12-19"
+  },
+  {
    "id": "andrew-adamatzky--fungal-security-resilience",
    "creator_ids": [
     "andrew-adamatzky"
@@ -51569,6 +52552,46 @@
    "video": {},
    "also": [],
    "added": "2026-12-05"
+  },
+  {
+   "id": "simon-spichak--ethics-of-organoid-intelligence",
+   "creator_ids": [
+    "simon-spichak"
+   ],
+   "title": "Grappling With the Ethics of Organoid Intelligence and Biocomputing",
+   "year": 2026,
+   "field": "organoid",
+   "sub": "ethics",
+   "organisms": [
+    "neurons"
+   ],
+   "kind": "paper",
+   "description": "A News and Perspectives article reporting from the first International Conference on Organoid Intelligence, held in 2026. Simon Spichak gathers the ethical complexities that experts raised there about growing neural tissue for uses that range from studying drug responses to biocomputing.",
+   "description_zh": "一篇“新闻与观点”文章，报道 2026 年举行的首届国际类器官智能会议（International Conference on Organoid Intelligence）。Simon Spichak 汇集了专家们在会上提出的伦理难题：培养神经组织的用途从研究药物反应一直延伸到生物计算。",
+   "idea_en": "As the field holds its first conference, its ethical questions are being put on the table next to its technical ones.",
+   "idea_zh": "当这个领域开第一次大会时，它的伦理问题也和技术问题一起被摆上了桌面。",
+   "method": "Journalistic reporting from the conference for the News and Perspectives section of the Journal of Medical Internet Research.",
+   "method_zh": "为 Journal of Medical Internet Research 的“新闻与观点”栏目所做的会议现场报道。",
+   "keywords": [
+    "organoid intelligence",
+    "biocomputing",
+    "ethics",
+    "International Conference on Organoid Intelligence",
+    "neural tissue",
+    "JMIR"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.2196/118988",
+    "doi": "10.2196/118988",
+    "arxiv": "",
+    "venue": "Journal of Medical Internet Research 2026",
+    "title": "Grappling With the Ethics of Organoid Intelligence and Biocomputing"
+   },
+   "source_url": "https://doi.org/10.2196/118988",
+   "video": {},
+   "images": [],
+   "also": [],
+   "added": "2026-12-19"
   },
   {
    "id": "mike-y-chen--greenar",
@@ -55359,6 +56382,51 @@
    "added": "2026-10-18"
   },
   {
+   "id": "wilfried-weber--mosaic-programmable-color",
+   "creator_ids": [
+    "wilfried-weber"
+   ],
+   "title": "MOSAIC: Programmable Color and Optical Function in Engineered Living Materials",
+   "year": 2026,
+   "field": "bio",
+   "sub": "synbio",
+   "organisms": [
+    "bacteria"
+   ],
+   "kind": "paper",
+   "description": "MOSAIC (Multicolor Optics and Structure Assembled In Cells) is a living material that makes its own colour. One genetic program in Escherichia coli produces both the protein fibres that build the material and the fluorescent proteins that colour it; single and fused proteins, and co-cultures of strains mixed at set ratios, give 30 distinct colours.",
+   "description_zh": "MOSAIC（Multicolor Optics and Structure Assembled In Cells）是一种自己产生颜色的活体材料。Escherichia coli 里的同一套基因程序既生产构成材料的蛋白纤维，也生产给材料上色的荧光蛋白；利用单个或融合的荧光蛋白，再把不同菌株按设定比例混合培养，可以得到 30 种不同的颜色。",
+   "idea_en": "Colour can be grown with the material instead of being added afterwards as dye, pigment or coating.",
+   "idea_zh": "颜色可以和材料一起长出来，而不是事后用染料、颜料或涂层加上去。",
+   "method": "Engineered E. coli co-produce structural protein fibres and fluorescent proteins; the materials also show energy transfer between fluorophores, emit multicolour light on their own when combined with bioluminescent bacteria, and work as analyte-responsive QR-code biosensors that a smartphone can read.",
+   "method_zh": "经过改造的 E. coli 同时生产结构蛋白纤维和荧光蛋白；这些材料还能在荧光团之间传递能量，与生物发光细菌结合后可以自主发出多色光，并能做成对被测物有响应、可用手机读取的二维码生物传感器。",
+   "keywords": [
+    "engineered living materials",
+    "MOSAIC",
+    "fluorescent proteins",
+    "Escherichia coli",
+    "genetically encoded colour",
+    "bioluminescence",
+    "biosensing",
+    "INM – Leibniz Institute for New Materials"
+   ],
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774826v1",
+    "doi": "10.64898/2026.12.17.774826",
+    "arxiv": "",
+    "venue": "bioRxiv 2026",
+    "title": "Programmable Color and Optical Function in Engineered Living Materials"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774826v1",
+   "video": {},
+   "images": [],
+   "also": [],
+   "disciplines": [
+    "science"
+   ],
+   "added": "2026-12-19"
+  },
+  {
    "id": "clara-mancini--detection-dog-pressure-ml",
    "creator_ids": [
     "clara-mancini"
@@ -55500,6 +56568,52 @@
     "theory"
    ],
    "added": "2026-11-13"
+  },
+  {
+   "id": "erik-aarden--making-urban-wildlife-visible",
+   "creator_ids": [
+    "erik-aarden"
+   ],
+   "title": "Making Urban Wildlife Visible: Citizen Science and the Politics of Cohabitation",
+   "year": 2026,
+   "field": "hni",
+   "sub": "citizen-science",
+   "also": [
+    "mth"
+   ],
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "StadtWildTiere invites residents of Vienna and Zurich to report the wild animals they meet in the city. Erik Aarden and Pouya Sepehr trace how these everyday encounters become ecological records, and how the project's funding, its ways of observing, reporting and validating sightings, and its community-building make some species and places more visible than others.",
+   "description_zh": "StadtWildTiere 请维也纳和苏黎世的居民上报他们在城里遇到的野生动物。Erik Aarden 与 Pouya Sepehr 追踪这些日常相遇如何变成生态记录，以及项目的经费、观察—上报—核实的方式和社群建设，如何让某些物种和地点比另一些更容易被看见。",
+   "idea_en": "Citizen science does not only count urban wildlife; it shapes which animals a city is able to see and respond to.",
+   "idea_zh": "公民科学不只是在清点城市野生动物；它决定了一座城市能看见哪些动物、并对哪些动物作出回应。",
+   "method": "Interviews with researchers in Vienna and Zurich and an exploratory survey of participants in Vienna, analysed as politics in, with and through the project; whether concerns raised by sightings lead anywhere depends on institutions with the authority to act.",
+   "method_zh": "访谈维也纳和苏黎世的研究者，并对维也纳的参与者做探索性问卷，从“项目之中、借助项目、经由项目”的政治来分析；目击记录引出的关切能否产生结果，取决于有权行动的机构是否接手。",
+   "keywords": [
+    "StadtWildTiere",
+    "urban wildlife",
+    "citizen science",
+    "cohabitation",
+    "Vienna",
+    "Zurich",
+    "Pouya Sepehr",
+    "science and technology studies"
+   ],
+   "images": [
+    "https://swild-wildenachbarn.s3.eu-west-3.amazonaws.com/documents/s3fs-public/styles/banner_mobile/public/uploads/bannerbilder/2021/SWT_HEADER_01_20150505.png?itok=00FS0eOP"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1177/23996544261518009",
+    "doi": "10.1177/23996544261518009",
+    "arxiv": "",
+    "venue": "Environment and Planning C: Politics and Space 2026",
+    "title": "Making urban wildlife visible: citizen science and the politics of cohabitation"
+   },
+   "source_url": "https://doi.org/10.1177/23996544261518009",
+   "video": {},
+   "added": "2026-12-19"
   },
   {
    "id": "kelley-winship--marine-mammal-interfaces",
@@ -56477,6 +57591,48 @@
    "added": "2026-11-13"
   },
   {
+   "id": "sebastian-wachsmann-hogiu--scoby-microfluidic-channels",
+   "creator_ids": [
+    "sebastian-wachsmann-hogiu"
+   ],
+   "title": "Microfluidic Channels Grown Inside SCOBY Bacterial Cellulose",
+   "year": 2026,
+   "field": "bio",
+   "sub": "microbial",
+   "organisms": [
+    "bacteria"
+   ],
+   "kind": "paper",
+   "description": "A team at McGill University forms microfluidic channels directly inside bacterial cellulose made by a SCOBY, the symbiotic culture of bacteria and yeast used for kombucha. Electrodes placed in the culture act as channel templates while the cellulose forms around them; once removed, they leave channels that pull liquid along by capillary action and can separate molecules by size.",
+   "description_zh": "麦吉尔大学的团队直接在 SCOBY（做康普茶用的细菌与酵母共生菌群）长出的细菌纤维素内部做出微流控通道。放进培养液里的电极充当通道的模板，纤维素围着它们生长；取出电极后留下的通道能靠毛细作用带动液体流动，还能按分子大小做分离。",
+   "idea_en": "Build the device while the material grows: let the culture form around the template instead of machining the sheet afterwards.",
+   "idea_zh": "在材料生长的同时就把器件做出来：让菌群围着模板长，而不是事后再去加工薄膜。",
+   "method": "Channel-fabrication electrodes are introduced during biosynthesis and electrical stimulation is applied; higher current gave more uniform channels and higher tensile strength. The channels were then functionalised with PEDOT:PSS and with silver nanoparticles synthesised in situ, giving embedded conductive paths and chemically active regions.",
+   "method_zh": "在生物合成阶段放入用于成型通道的电极并施加电刺激；电流越大，通道越均匀，拉伸强度也越高。之后用 PEDOT:PSS 和原位合成的银纳米颗粒对通道做功能化，得到嵌在材料里的导电通路和有化学活性的区域。",
+   "keywords": [
+    "bacterial cellulose",
+    "SCOBY",
+    "kombucha",
+    "microfluidics",
+    "electrical stimulation",
+    "PEDOT:PSS",
+    "soft electronics",
+    "McGill University"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1088/1758-5090/aeced0",
+    "doi": "10.1088/1758-5090/aeced0",
+    "arxiv": "",
+    "venue": "Biofabrication 2026",
+    "title": "Electrically Stimulated Biofabrication of Functional Microfluidic Channels in Autogenic SCOBY-derived Bacterial Cellulose"
+   },
+   "source_url": "https://doi.org/10.1088/1758-5090/aeced0",
+   "video": {},
+   "images": [],
+   "also": [],
+   "added": "2026-12-19"
+  },
+  {
    "id": "joel-fredericks--middle-out-design",
    "creator_ids": [
     "joel-fredericks",
@@ -56770,6 +57926,55 @@
     "theory"
    ],
    "added": "2026-11-24"
+  },
+  {
+   "id": "wil-srubar--living-light-building-blocks",
+   "creator_ids": [
+    "wil-srubar"
+   ],
+   "title": "Modular Living Light Building Blocks for Spatially Prescribed Bioluminescence",
+   "year": 2026,
+   "field": "bio",
+   "sub": "responsive",
+   "organisms": [
+    "algae"
+   ],
+   "kind": "paper",
+   "description": "Living light materials made from small building blocks: hydrogel beads each holding one or several cells of the bioluminescent dinoflagellate Pyrocystis lunula, which flashes when stimulated mechanically or chemically. By choosing bead size and cell number the team spans a 14-fold range of light output, then assembles the beads into 3D-printed composites and jammed, perfusable structures that show graded responses and prescribed patterns, including bioluminescent Morse code.",
+   "description_zh": "用小“积木”搭出来的活体发光材料：每颗水凝胶微珠里包着一个或几个会发光的甲藻 Pyrocystis lunula 细胞，它们在受到机械或化学刺激时闪光。通过选择微珠大小和细胞数量，团队得到相差 14 倍的发光强度范围，再把微珠组装成 3D 打印的复合体和可灌流的堆积结构，做出渐变的光响应和预设的图案，包括生物发光的摩尔斯电码。",
+   "idea_en": "Bioluminescence becomes a designable material when it is built from countable units instead of a bulk gel.",
+   "idea_zh": "当生物发光由可以计数的单元搭建、而不是混在一整块凝胶里时，它就成了可以设计的材料。",
+   "method": "Microfluidics encapsulate single or multiple P. lunula cells in hydrogel beads; a quantitative design map links bead size, cell count and cell density to emission, and the assembled architectures stayed functional over five chemical stimulation cycles across 14 days.",
+   "method_zh": "用微流控把单个或多个 P. lunula 细胞包进水凝胶微珠；一张定量的“设计图”把微珠大小、细胞数量和细胞密度与发光量对应起来，组装好的结构在 14 天内的五轮化学刺激中都保持功能。",
+   "keywords": [
+    "bioluminescence",
+    "Pyrocystis lunula",
+    "dinoflagellates",
+    "hydrogel beads",
+    "microfluidics",
+    "engineered living materials",
+    "Morse code",
+    "University of Colorado Boulder"
+   ],
+   "images": [
+    "https://www.biorxiv.org/content/biorxiv/early/2026/12/14/2026.12.11.773357/F1.large.jpg",
+    "https://www.biorxiv.org/content/biorxiv/early/2026/12/14/2026.12.11.773357/F5.large.jpg"
+   ],
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773357v1",
+    "doi": "10.64898/2026.12.11.773357",
+    "arxiv": "",
+    "venue": "bioRxiv 2026",
+    "title": "Modular Living Light Building Blocks for Spatially Prescribed Bioluminescence"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773357v1",
+   "video": {},
+   "also": [],
+   "disciplines": [
+    "material",
+    "science"
+   ],
+   "added": "2026-12-19"
   },
   {
    "id": "dirk-van-der-linden--mog-on-the-tyne",
@@ -58023,6 +59228,49 @@
     "science"
    ],
    "added": "2026-10-18"
+  },
+  {
+   "id": "ella-raidel--no-path",
+   "creator_ids": [
+    "ella-raidel"
+   ],
+   "title": "No Path",
+   "year": 2026,
+   "field": "ecoart",
+   "sub": "eco-media",
+   "organisms": [
+    "ecosystems",
+    "plants"
+   ],
+   "kind": "artwork",
+   "description": "A 360° virtual-reality and immersive installation, still in progress, by Ella Raidel and Benjamin Seide on Dover Forest West, a vanishing secondary forest near the Ulu Pandan Corridor in Singapore. Point-cloud environments, spatial sound and cinematic VR let the viewer sense the forest instead of observing it, and weave in ecological data, oral histories and speculative narration.",
+   "description_zh": "Ella Raidel 与 Benjamin Seide 仍在进行中的 360° 虚拟现实与沉浸式装置，对象是新加坡 Ulu Pandan Corridor 附近正在消失的次生林 Dover Forest West。点云环境、空间声音和电影式 VR 让观者去“感知”而不是“观看”这片森林，其中交织着生态数据、口述历史和思辨式的叙述。",
+   "idea_en": "Scanning a forest turns it into a 'living dataset', which preserves it and extracts from it at once; the work keeps that tension visible.",
+   "idea_zh": "扫描一片森林，会把它变成“活的数据集”，既是保存也是提取；作品让这种张力保持可见。",
+   "method": "The forest is reconstructed with LiDAR scanning and 3D Gaussian Splatting; the title comes from video-game logic, where 'no path' marks terrain that cannot be navigated.",
+   "method_zh": "森林由 LiDAR 扫描和 3D Gaussian Splatting 重建；标题来自电子游戏的逻辑，“no path”指无法通行的地形。",
+   "keywords": [
+    "Dover Forest",
+    "Singapore",
+    "virtual reality",
+    "LiDAR",
+    "3D Gaussian Splatting",
+    "point cloud",
+    "immersive media",
+    "Benjamin Seide"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3840416.3840467",
+    "doi": "10.1145/3840416.3840467",
+    "arxiv": "",
+    "venue": "Expanded 2026",
+    "title": "No Path: Immersive Ecologies and the Worlding of a Vanishing Forest"
+   },
+   "source_url": "https://doi.org/10.1145/3840416.3840467",
+   "video": {},
+   "images": [],
+   "also": [],
+   "added": "2026-12-19"
   },
   {
    "id": "caspar-kaiser--no-self-reported-sentience",
@@ -59647,6 +60895,50 @@
    "added": "2026-09-27"
   },
   {
+   "id": "paul-tully--duck-pond-multispecies-place-making",
+   "creator_ids": [
+    "paul-tully"
+   ],
+   "title": "Place-making and Multispecies Justice in Leisure Environments: The Case of the Duck Pond",
+   "year": 2026,
+   "field": "mth",
+   "sub": "care",
+   "also": [
+    "speculation"
+   ],
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "Paul Tully and Neil Carr look at the public park duck pond, where people come to feed the ducks, from the animals' side. They describe how humans, ducks, pigeons, gulls and others each make the pond a place of their own, with overlapping and sometimes conflicting understandings, and what this means for justice in leisure spaces.",
+   "description_zh": "Paul Tully 与 Neil Carr 从动物的角度看公园里的鸭塘——人们来这里喂鸭子的地方。他们描述人、鸭子、鸽子、海鸥等各自如何把鸭塘变成自己的地方，这些理解彼此重叠，有时也相互冲突，并讨论这对休闲空间里的正义意味着什么。",
+   "idea_en": "A leisure space is made by every species that uses it; design and manage it as a shared place, not a human stage with animal extras.",
+   "idea_zh": "一处休闲空间是由所有使用它的物种共同营造的；应把它当作共享的地方来设计和管理，而不是人类的舞台加上动物群演。",
+   "method": "An animal-centric reading of the duck pond as a multispecies environment, tracing how the agency of humans, ducks, pigeons and gulls produces place within webs of power, and what follows for respecting, caring for and valuing the interests of nonhuman animals.",
+   "method_zh": "以动物为中心，把鸭塘读作一个多物种环境，追踪人、鸭、鸽子和海鸥的能动性如何在权力之网中营造出“地方”，以及这对尊重、照顾和重视非人类动物的利益有何启示。",
+   "keywords": [
+    "duck pond",
+    "multispecies place-making",
+    "multispecies justice",
+    "leisure studies",
+    "urban park",
+    "animal turn",
+    "Neil Carr",
+    "University of Otago"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1080/11745398.2026.2774076",
+    "doi": "10.1080/11745398.2026.2774076",
+    "arxiv": "",
+    "venue": "Annals of Leisure Research 2026",
+    "title": "Place-making and multispecies justice in leisure environments: The case of the duck pond"
+   },
+   "source_url": "https://doi.org/10.1080/11745398.2026.2774076",
+   "video": {},
+   "images": [],
+   "added": "2026-12-19"
+  },
+  {
    "id": "chris-watson--planet-ocean",
    "creator_ids": [
     "chris-watson"
@@ -60211,6 +61503,49 @@
    "added": "2026-10-18"
   },
   {
+   "id": "isis-pasian--broilers-automated-weighing",
+   "creator_ids": [
+    "isis-pasian"
+   ],
+   "title": "Precision in Poultry Farming: How Do Birds Behave in Automated Weighing Systems?",
+   "year": 2026,
+   "field": "aci",
+   "sub": "wildlife",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "Automated weighing platforms let a broiler flock be weighed continuously without handling, but only the birds that choose to step on are measured. Following 59 individually identified Cobb broilers to 45 days of age with 24-hour video, the authors find that platform use drops sharply as the birds age and that, at a given age, heavier birds climb on less often (17% fewer climbs per extra 100 g).",
+   "description_zh": "自动称重平台可以不用抓鸡就持续给肉鸡群称重，但被称到的只有自己愿意站上去的鸡。作者用 24 小时录像跟踪了 59 只逐一标识的 Cobb 肉鸡直到 45 日龄，发现随着日龄增长，上平台的次数明显减少；在同一日龄，越重的鸡上去得越少（体重每多 100 克，次数少 17%）。",
+   "idea_en": "When an animal uses a device voluntarily, who opts in is itself data; design for the ones that stay away.",
+   "idea_zh": "当动物自愿使用一个装置时，“谁来用”本身就是数据；要为那些不上来的个体做设计。",
+   "method": "Birds were manually weighed and filmed at seven ages, and simulations combined individual weights with observed platform use. The plain mean of platform users stayed within −2.55% to +0.11% of the manual flock mean, while a visit-frequency-weighted estimator drifted to −7.21% in the final week.",
+   "method_zh": "研究者在七个日龄给鸡人工称重并录像，再把个体体重与观察到的平台使用情况结合起来做模拟。使用平台的鸡的简单平均体重与人工测得的群体均值相差 −2.55% 到 +0.11%；按访问次数加权的估计值在最后一周偏低到 −7.21%。",
+   "keywords": [
+    "broilers",
+    "automated weighing",
+    "precision livestock farming",
+    "voluntary use",
+    "sampling bias",
+    "Cobb",
+    "University of São Paulo"
+   ],
+   "images": [
+    "https://ars.els-cdn.com/content/image/1-s2.0-S0168169926013955-gr1.jpg"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.compag.2026.112797",
+    "doi": "10.1016/j.compag.2026.112797",
+    "arxiv": "",
+    "venue": "Computers and Electronics in Agriculture 2026",
+    "title": "Precision in poultry farming: How do birds behave in automated weighing systems?"
+   },
+   "source_url": "https://doi.org/10.1016/j.compag.2026.112797",
+   "video": {},
+   "also": [],
+   "added": "2026-12-19"
+  },
+  {
    "id": "anna-zamansky--guide-dog-career-prediction",
    "creator_ids": [
     "anna-zamansky"
@@ -60409,6 +61744,51 @@
     "science"
    ],
    "added": "2026-10-18"
+  },
+  {
+   "id": "anna-duraj-thatte--beta-solenoid-living-materials",
+   "creator_ids": [
+    "anna-duraj-thatte"
+   ],
+   "title": "Programming β-Solenoid Architecture for Tailorable Autogenic Engineered Living Materials",
+   "year": 2026,
+   "field": "bio",
+   "sub": "synbio",
+   "organisms": [
+    "bacteria"
+   ],
+   "kind": "paper",
+   "description": "Curli fibres, built from the protein CsgA, are the scaffold of many living materials grown by Escherichia coli. Instead of adding functions to the ends of CsgA, this team redesigns its β-solenoid core, making variants with β-strands from 3 to 21 residues long; the bacteria still secrete and assemble them into nanofibres, and the resulting materials have tunable mechanical properties.",
+   "description_zh": "由蛋白 CsgA 组成的 curli 纤维，是 Escherichia coli 长出的许多活体材料的骨架。这个团队没有在 CsgA 的两端添加功能，而是重新设计它的 β-螺线管核心，做出 β 链长度从 3 到 21 个残基的变体；细菌仍然能把它们分泌出来并组装成纳米纤维，得到的材料力学性能可调。",
+   "idea_en": "The mechanics of a grown material can be tuned through one structural parameter of the protein its cells secrete.",
+   "idea_zh": "一种长出来的材料的力学性能，可以通过细胞分泌的蛋白的一个结构参数来调节。",
+   "method": "Rationally designed CsgA variants keep the key residues and loop regions; AlphaFold2 predictions and all-atom molecular dynamics indicate that the fold is maintained, and engineered E. coli export the variants through the native curli pathway into cross-β nanofibres.",
+   "method_zh": "经理性设计的 CsgA 变体保留了关键残基和环区；AlphaFold2 预测与全原子分子动力学模拟表明折叠得以保持，改造后的 E. coli 通过天然的 curli 通路把这些变体分泌出去，形成交叉 β 结构的纳米纤维。",
+   "keywords": [
+    "curli",
+    "CsgA",
+    "β-solenoid",
+    "functional amyloid",
+    "engineered living materials",
+    "protein design",
+    "AlphaFold2",
+    "Virginia Tech"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1002/adfm.80321",
+    "doi": "10.1002/adfm.80321",
+    "arxiv": "",
+    "venue": "Advanced Functional Materials 2026",
+    "title": "Programming β‐Solenoid Architecture for Tailorable Autogenic Engineered Living Materials"
+   },
+   "source_url": "https://doi.org/10.1002/adfm.80321",
+   "video": {},
+   "images": [],
+   "also": [],
+   "disciplines": [
+    "science"
+   ],
+   "added": "2026-12-19"
   },
   {
    "id": "steve-benford--provoking-reflection-cat-royale",
@@ -61025,6 +62405,48 @@
    "video": {},
    "images": [],
    "added": "2026-12-15"
+  },
+  {
+   "id": "petra-gemeinboeck--hrx-theatre",
+   "creator_ids": [
+    "petra-gemeinboeck"
+   ],
+   "title": "Resonating with Machinelike Bodies: The HRX Theatre Methodology for More-than-Human Prototyping",
+   "year": 2026,
+   "field": "mth",
+   "sub": "methods",
+   "organisms": [
+    "humans"
+   ],
+   "kind": "paper",
+   "description": "Petra Gemeinboeck, Rob Saunders and colleagues argue against making social robots humanlike and treat a machine's otherness as the resource for relating to it. In Performative Body Mapping, dancers move inside costumes that resemble the robot-in-the-making to develop its movement repertoire, which then shapes the mechanical design; the paper releases the annotated motion-capture dataset and presents HRX Theatre, a methodology that opens these tools to other researchers.",
+   "description_zh": "Petra Gemeinboeck、Rob Saunders 等人反对把社交机器人做得像人，而把机器的“异质性”当作与它建立关系的资源。在 Performative Body Mapping 中，舞者穿上形似“尚在设计中的机器人”的服装来发展它的动作语汇，再由这些动作决定机械设计；论文公开了带标注的动作捕捉数据集，并提出 HRX Theatre 这套方法，把这些工具开放给其他研究者。",
+   "idea_en": "To design for a body unlike yours, put your own body in the middle of the encounter instead of giving the machine a human face.",
+   "idea_zh": "要为一个与你不同的身体做设计，就把自己的身体放进这场相遇，而不是给机器安一张人脸。",
+   "method": "The Human-Robot Experience (HRX) framework uses 'transcorporeal perspective-taking': dance experts wear costumes shaped like the non-humanlike robot, their movement is motion-captured and annotated, and relational movement dynamics rather than appearance drive the robot's morphology and behaviour.",
+   "method_zh": "Human-Robot Experience（HRX）框架采用“跨身体的换位”：舞蹈专家穿上与非人形机器人形状相同的服装，动作被捕捉并标注，决定机器人形态与行为的是关系性的运动动态，而不是外观。",
+   "keywords": [
+    "HRX Theatre",
+    "Performative Body Mapping",
+    "human-robot interaction",
+    "more-than-human prototyping",
+    "dance",
+    "motion capture",
+    "Machine Movement Lab",
+    "Rob Saunders"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.23233",
+    "doi": "",
+    "arxiv": "2612.23233",
+    "venue": "arXiv 2026",
+    "title": "Resonating with Machinelike Bodies: The Human-Robot Experience (HRX) Theatre Methodology for Embodied, More-than-Human Prototyping"
+   },
+   "source_url": "https://arxiv.org/abs/2612.23233",
+   "video": {},
+   "images": [],
+   "also": [],
+   "added": "2026-12-19"
   },
   {
    "id": "amy-banic--rethinking-generic-nature",
@@ -62186,6 +63608,49 @@
    "added": "2026-11-24"
   },
   {
+   "id": "center-for-ai-safety--sentience-engineering",
+   "creator_ids": [
+    "center-for-ai-safety"
+   ],
+   "title": "Sentience Engineering: How to Stop Worrying About AI Consciousness",
+   "year": 2026,
+   "field": "ai",
+   "sub": "minds",
+   "organisms": [
+    "humans"
+   ],
+   "kind": "paper",
+   "description": "Researchers at the Center for AI Safety propose 'sentience engineering': measuring and controlling the functional properties that proponents of AI consciousness point to as the basis of subjective experience. Their method lowers these measured properties in several open-weight models while preserving capabilities, which they present as a way to sidestep the question of moral consideration or legal rights for AI.",
+   "description_zh": "Center for AI Safety 的研究者提出“感受性工程”（sentience engineering）：去测量并控制那些被 AI 意识的支持者当作主观体验基础的功能属性。他们的方法在保持能力的同时，降低了几个开放权重模型上测得的这些属性，并把这当作绕开“AI 是否应得到道德考量或法律权利”这一问题的办法。",
+   "idea_en": "Instead of deciding whether an AI is conscious, remove the measurable reasons for thinking so.",
+   "idea_zh": "不去判定一个 AI 有没有意识，而是去掉那些让人这样认为的、可测量的理由。",
+   "method": "An evaluation suite of functional measures for sentience, covering consciousness properties and emotional range, and a 'neutralization' method that reduces each property; the authors report significant reductions across open-weight models and say there is still room for more.",
+   "method_zh": "一套衡量“感受性”的功能指标评测，覆盖与意识相关的属性和情绪范围；再加一种把各项属性压低的“中和”（neutralization）方法。作者报告在多个开放权重模型上显著降低了这些指标，并表示仍有进一步降低的空间。",
+   "keywords": [
+    "AI consciousness",
+    "sentience engineering",
+    "AI welfare",
+    "neutralization",
+    "moral status",
+    "Dan Hendrycks",
+    "Center for AI Safety"
+   ],
+   "images": [
+    "https://arxiv.org/html/2612.25026v1/sentience-engineering-map.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.25026",
+    "doi": "",
+    "arxiv": "2612.25026",
+    "venue": "arXiv 2026",
+    "title": "Sentience Engineering: How to Stop Worrying About AI Consciousness"
+   },
+   "source_url": "https://arxiv.org/abs/2612.25026",
+   "video": {},
+   "also": [],
+   "added": "2026-12-19"
+  },
+  {
    "id": "dana-fiona-armour--serpentine-currents",
    "creator_ids": [
     "dana-fiona-armour"
@@ -62470,6 +63935,50 @@
    "added": "2026-11-13"
   },
   {
+   "id": "julia-brekl--wildlife-monitoring-technologies-community-conservation",
+   "creator_ids": [
+    "julia-brekl"
+   ],
+   "title": "Social Dimensions of Wildlife Monitoring Technologies in Community Conservation Projects",
+   "year": 2026,
+   "field": "aci",
+   "sub": "wildlife",
+   "also": [
+    "hni"
+   ],
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "In the Kavango–Zambezi Transfrontier Conservation Area, governments and NGOs use monitoring technologies to track wildlife movements and to help people and wildlife coexist. Two case studies in Botswana and Namibia show that these technologies are political objects: they raise ethical questions and can create or reinforce inequalities, and they also bring income diversification, a better understanding of wildlife behaviour and community engagement.",
+   "description_zh": "在卡万戈–赞比西跨境保护区，政府和非政府组织用监测技术追踪野生动物的移动，也用它帮助人与野生动物共存。博茨瓦纳和纳米比亚的两个案例表明，这些技术是带有政治性的东西：它们带来伦理问题，可能制造或加深不平等，同时也带来收入多样化、对动物行为更好的理解和社区参与。",
+   "idea_en": "A tracking collar or camera placed in a community is never only a wildlife tool; plan for who sees the data and who benefits.",
+   "idea_zh": "放进社区里的追踪项圈或相机从来不只是野生动物工具；要事先想好谁能看到数据、谁从中受益。",
+   "method": "Ethnographic and socio-informatics research combined with applied conservation work in two community projects; the authors recommend ensuring community involvement through education and transparency.",
+   "method_zh": "在两个社区项目中把民族志、社会信息学研究与保护实务结合起来；作者建议通过教育和透明来保证社区的参与。",
+   "keywords": [
+    "wildlife monitoring",
+    "community conservation",
+    "human–wildlife coexistence",
+    "KAZA",
+    "Botswana",
+    "Namibia",
+    "ethics",
+    "socio-informatics"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1017/s0030605325101622",
+    "doi": "10.1017/s0030605325101622",
+    "arxiv": "",
+    "venue": "Oryx 2026",
+    "title": "Social dimensions of wildlife monitoring technologies in community conservation projects: experiences from Botswana and Namibia"
+   },
+   "source_url": "https://doi.org/10.1017/s0030605325101622",
+   "video": {},
+   "images": [],
+   "added": "2026-12-19"
+  },
+  {
    "id": "earth-species-project--elephant-chorus-convergence",
    "creator_ids": [
     "earth-species-project",
@@ -62572,6 +64081,49 @@
    "added": "2026-11-13"
   },
   {
+   "id": "michal-rataj--sound-as-ecosystem-zoo-praha",
+   "creator_ids": [
+    "michal-rataj"
+   ],
+   "title": "Sound as Ecosystem: An Immersive Rainforest Sound Installation at Prague Zoo",
+   "year": 2026,
+   "field": "ecoart",
+   "sub": "installation",
+   "organisms": [
+    "animals",
+    "ecosystems"
+   ],
+   "kind": "artwork",
+   "description": "Composers Michal Rataj and Jan Trojan made an immersive rainforest sound installation for the new gorilla pavilion at Prague Zoo. Their article places it in the line of the eco-acoustic theatre, a concept that brings acoustic ecology into spaces built for immersive listening to ecosystems, and sets out the theory and the compositional practice behind it.",
+   "description_zh": "作曲家 Michal Rataj 与 Jan Trojan 为布拉格动物园新的大猩猩馆做了一件沉浸式雨林声音装置。他们的文章把它放在“生态声学剧场”的脉络里——这个概念把声音生态学带进专为沉浸式聆听生态系统而建的空间——并说明了作品背后的理论和作曲实践。",
+   "idea_en": "Treat the recorded soundscape of an ecosystem as the composition itself, and build a room for listening to it.",
+   "idea_zh": "把录下来的生态系统声景本身当作作品，并为聆听它建一个空间。",
+   "method": "Drawing on acoustic ecology and bioacoustics, the installation takes soundscape recordings as its main compositional material and uses three-dimensional sound for immersive listening; the text discusses David Monacchi's eco-acoustic theatre and his Fragments of Extinction recordings as precedents.",
+   "method_zh": "作品以声音生态学和生物声学为基础，把声景录音作为主要的作曲材料，并用三维声音实现沉浸式聆听；文章讨论了作为先例的 David Monacchi 的生态声学剧场及其 Fragments of Extinction 录音。",
+   "keywords": [
+    "eco-acoustic theatre",
+    "soundscape composition",
+    "acoustic ecology",
+    "bioacoustics",
+    "immersive sound",
+    "gorilla pavilion",
+    "Zoo Praha",
+    "Jan Trojan"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.22501/artact.3675375",
+    "doi": "10.22501/artact.3675375",
+    "arxiv": "",
+    "venue": "ArteActa 2026",
+    "title": "Zvuk jako ekosystém: Od enviromentálního naslouchání k imerzní zvukové situaci v Zoo Praha"
+   },
+   "source_url": "https://www.researchcatalogue.net/view/3675375/3675376",
+   "video": {},
+   "images": [],
+   "also": [],
+   "added": "2026-12-19"
+  },
+  {
    "id": "sena-cucumak--speaking-for-animals",
    "creator_ids": [
     "sena-cucumak"
@@ -62616,6 +64168,50 @@
     "interaction"
    ],
    "added": "2026-09-27"
+  },
+  {
+   "id": "rachel-drake--species-id-apps-detectability-bias",
+   "creator_ids": [
+    "rachel-drake"
+   ],
+   "title": "Species Identification Apps Introduce Hidden Detectability Bias in Citizen Science",
+   "year": 2026,
+   "field": "hni",
+   "sub": "citizen-science",
+   "also": [
+    "ai"
+   ],
+   "organisms": [
+    "animals",
+    "plants"
+   ],
+   "kind": "paper",
+   "description": "Apps that identify species from a photo or a sound are now part of how volunteers record nature. Rachel Drake and Alison Johnston outline three ways they change what gets detected: some species are easier to photograph or record, classifiers make different errors for different species, and app feedback shapes which species users learn to recognise.",
+   "description_zh": "根据照片或声音识别物种的 app 已经成为志愿者记录自然的一部分。Rachel Drake 与 Alison Johnston 归纳了它们改变“能被发现什么”的三种方式：有些物种更容易被拍到或录到；分类器对不同物种的误判和漏判各不相同；app 的反馈还影响用户学会辨认哪些物种。",
+   "idea_en": "An identification app is a new observer in the loop, with its own blind spots; record when it was used.",
+   "idea_zh": "识别 app 是加入观察环节的一个新“观察者”，有它自己的盲区；应该记下什么时候用了它。",
+   "method": "A conceptual analysis of the observation process behind citizen-science data, ending with the recommendation that projects store metadata on identification-app use so that analyses can account for the added detectability bias.",
+   "method_zh": "对公民科学数据背后的观察过程做概念分析，最后建议各项目保存“是否使用识别 app”的元数据，以便分析时把新增的可探测性偏差考虑进去。",
+   "keywords": [
+    "species identification apps",
+    "citizen science",
+    "detectability",
+    "machine learning",
+    "bias",
+    "Alison Johnston",
+    "University of St Andrews"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1111/1365-2656.70416",
+    "doi": "10.1111/1365-2656.70416",
+    "arxiv": "",
+    "venue": "Journal of Animal Ecology 2026",
+    "title": "Species identification apps introduce hidden detectability bias in citizen science"
+   },
+   "source_url": "https://doi.org/10.1111/1365-2656.70416",
+   "video": {},
+   "images": [],
+   "added": "2026-12-19"
   },
   {
    "id": "fiona-bell--spectrospira",
@@ -62759,6 +64355,50 @@
    "added": "2026-11-13"
   },
   {
+   "id": "patricia-reynaud-bouret--spike-train-spotting",
+   "creator_ids": [
+    "patricia-reynaud-bouret"
+   ],
+   "title": "Spike Train Spotting: Inferring Synaptic Connectivity in Brain Organoids",
+   "year": 2026,
+   "field": "organoid",
+   "sub": "wetware",
+   "organisms": [
+    "neurons"
+   ],
+   "kind": "paper",
+   "description": "Spike Train Spotting (STS) estimates which neurons are synaptically connected from the spike trains recorded by high-density microelectrode arrays. Applied to human 3D brain organoids, it infers the balance of excitation and inhibition in different organoid lines and tells dorsal from ventral organoids, and pharmacological manipulation supports the connectivity it estimates.",
+   "description_zh": "Spike Train Spotting（STS）根据高密度微电极阵列记录到的放电序列，估计哪些神经元之间有突触连接。用在人类三维脑类器官上，它能推断不同类器官系的兴奋–抑制平衡，区分背侧与腹侧类器官；药理学干预的结果也支持它估计出的连接。",
+   "idea_en": "Before an organoid can be used to compute, its wiring has to be readable from the outside.",
+   "idea_zh": "要让类器官用于计算，先得能从外部读出它的连线。",
+   "method": "A Hawkes-process model estimates synaptic and delayed interactions; the sparsity level is tuned by bootstrapping without ground truth, and the method is benchmarked on NEST simulations of different network sizes and densities, where performance degrades in large, dense or partially observed networks.",
+   "method_zh": "用 Hawkes 过程模型估计突触作用和延迟作用；稀疏程度在没有真值的情况下通过自助法（bootstrap）来选定；方法在 NEST 模拟的不同规模和密度的网络上做了基准测试，在大而密、或只观测到一部分的网络中表现会下降。",
+   "keywords": [
+    "brain organoids",
+    "synaptic connectivity",
+    "Hawkes process",
+    "HD-MEA",
+    "spike trains",
+    "excitation–inhibition balance",
+    "NEST",
+    "Université Côte d'Azur"
+   ],
+   "images": [
+    "https://arxiv.org/html/2612.26256v1/REC_CONNECT_1_composite_largefont.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.26256",
+    "doi": "",
+    "arxiv": "2612.26256",
+    "venue": "arXiv 2026",
+    "title": "Spike Train Spotting: a novel method to infer synaptic connectivity in brain organoids"
+   },
+   "source_url": "https://arxiv.org/abs/2612.26256",
+   "video": {},
+   "also": [],
+   "added": "2026-12-19"
+  },
+  {
    "id": "yunnan-arts-biodesign--spores-and-spirits",
    "creator_ids": [
     "yunnan-arts-biodesign"
@@ -62815,6 +64455,51 @@
    "added": "2026-10-18"
   },
   {
+   "id": "bin-wu--marmoset-vocal-development",
+   "creator_ids": [
+    "bin-wu"
+   ],
+   "title": "Staged Vocal Development under Social Co-adaptation in Marmosets and Humans",
+   "year": 2026,
+   "field": "ai",
+   "sub": "animal-language",
+   "organisms": [
+    "animals",
+    "humans"
+   ],
+   "kind": "paper",
+   "description": "Six marmoset infants were recorded continuously, day and night, from birth to day 104 while living with their parents, giving 5,095,407 calls. In this family setting, close-range trills outnumber the long-distance phee calls about 12 to 1 in parent–infant turn-taking, unlike in earlier laboratory studies of separated infants; one self-supervised model applied in the same way to marmoset and human infant recordings finds parallel stages of affective vocal development in both species.",
+   "description_zh": "六只狨猴幼崽在与父母同住的情况下，从出生到第 104 天被不分昼夜地连续录音，共得到 5,095,407 次叫声。在这种家庭环境里，亲子轮流发声时近距离的颤音（trill）与远距离的 phee 叫声之比约为 12 比 1，这与以往把幼崽隔离开的实验室研究不同；同一个自监督模型以相同方式用于狨猴和人类婴儿的录音，发现两个物种的情感性发声发育有平行的阶段。",
+   "idea_en": "Record the whole family life instead of the isolated infant, and let one model listen to two species in the same way.",
+   "idea_zh": "录下整个家庭生活，而不是被隔离的幼崽；并让同一个模型以同样的方式去听两个物种。",
+   "method": "A masked autoencoder trained without labels is applied identically to the marmoset recordings and to recordings of five human infants with their families over 50 postnatal months (629,515 verbal and 9,031 affective vocalisations).",
+   "method_zh": "一个不用标注训练的掩码自编码器（masked autoencoder），以完全相同的方式用于狨猴的录音，以及五名人类婴儿与家人在出生后 50 个月内的录音（629,515 次言语发声和 9,031 次情感性发声）。",
+   "keywords": [
+    "marmoset",
+    "vocal development",
+    "turn-taking",
+    "self-supervised learning",
+    "masked autoencoder",
+    "phee call",
+    "trill",
+    "RIKEN"
+   ],
+   "images": [
+    "https://arxiv.org/html/2612.21430v2/longitudinal_overview.ver3.1.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.21430",
+    "doi": "",
+    "arxiv": "2612.21430",
+    "venue": "arXiv 2026",
+    "title": "Staged vocal development under social co-adaptation in marmosets and humans"
+   },
+   "source_url": "https://arxiv.org/abs/2612.21430",
+   "video": {},
+   "also": [],
+   "added": "2026-12-19"
+  },
+  {
    "id": "beatrice-maggipinto--freediving-hydrocommons",
    "creator_ids": [
     "beatrice-maggipinto",
@@ -62863,6 +64548,54 @@
     "interaction"
    ],
    "added": "2026-10-18"
+  },
+  {
+   "id": "sara-beery--steppy",
+   "creator_ids": [
+    "sara-beery"
+   ],
+   "title": "Steppy: Multi-scale, Multi-species Wildlife Movement Forecasting",
+   "year": 2026,
+   "field": "ai",
+   "sub": "eco-ai",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "Steppy forecasts where wild animals will move next, for any species and any time horizon chosen at prediction time. Earlier models are built for one species and one fixed horizon and only modestly beat simple statistics; Justin Kay, Scott Forrest and Sara Beery's model learns movement patterns shared across species and scales and improves probabilistic forecasts by 18% for individuals seen in training and 20% for held-out individuals.",
+   "description_zh": "Steppy 预测野生动物接下来会往哪里移动，物种和预测时长都可以在预测时再指定。以往的模型针对单一物种和固定时长，只比简单的统计方法好一点；Justin Kay、Scott Forrest 与 Sara Beery 的模型学习跨物种、跨尺度共有的移动规律，对训练中出现过的个体，概率预测提高 18%，对没见过的个体提高 20%。",
+   "idea_en": "Movement has patterns shared across taxa and scales; one model that learns them can forecast for animals it has never tracked.",
+   "idea_zh": "动物的移动有跨类群、跨尺度的共同规律；学到这些规律的同一个模型，可以为它从未追踪过的个体做预测。",
+   "method": "A movement forecasting model with ecologically inspired architectural designs that takes species and time horizon as inputs at prediction time, evaluated against state-of-the-art wildlife movement forecasting methods.",
+   "method_zh": "一个采用受生态学启发的架构设计的移动预测模型，在预测时把物种和时长作为输入，并与目前最好的野生动物移动预测方法做了比较。",
+   "keywords": [
+    "wildlife movement",
+    "forecasting",
+    "animal tracking",
+    "multi-species model",
+    "conservation",
+    "Justin Kay",
+    "MIT",
+    "University of Tasmania"
+   ],
+   "images": [
+    "https://arxiv.org/html/2612.24379v1/steppy-v5.png",
+    "https://arxiv.org/html/2612.24379v1/prediction_page_birds_lt650km_1d_raw-gaussian-fourier-all-context-20260921-c512-s4.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.24379",
+    "doi": "",
+    "arxiv": "2612.24379",
+    "venue": "arXiv 2026",
+    "title": "Steppy: Multi-scale, multi-species wildlife movement forecasting"
+   },
+   "source_url": "https://arxiv.org/abs/2612.24379",
+   "video": {},
+   "also": [],
+   "disciplines": [
+    "science"
+   ],
+   "added": "2026-12-19"
   },
   {
    "id": "ibon-santiago--nanofiber-dna-random-access",
@@ -65930,6 +67663,52 @@
    "added": "2026-10-18"
   },
   {
+   "id": "da-cao--triloupe",
+   "creator_ids": [
+    "da-cao"
+   ],
+   "title": "TriLoupe: A Self-Evolving Multimodal Agent for Taxonomic Identification and Discovery",
+   "year": 2026,
+   "field": "ai",
+   "sub": "eco-ai",
+   "organisms": [
+    "insects",
+    "molecules"
+   ],
+   "kind": "paper",
+   "description": "In insect biodiversity surveys, specimens accumulate far faster than experts can examine them. TriLoupe is an AI agent that takes a specimen's image, its DNA, or both, reasons over image, DNA and taxonomic text evidence together, and answers at the most specific rank the evidence supports, including cases where a known or an undescribed species closely resembles its relatives.",
+   "description_zh": "在昆虫多样性调查中，标本积累的速度远远超过专家能鉴定的速度。TriLoupe 是一个 AI 智能体：输入标本的图像、DNA 或两者，它把图像、DNA 和分类学文字证据放在一起推理，并回答到证据所能支持的最细分类阶元——包括已知种或未描述种与近缘种非常相似的情形。",
+   "idea_en": "A good identifier knows when to stop at genus or family, and goes looking for more evidence before it decides.",
+   "idea_zh": "好的鉴定者知道什么时候该停在属或科，并且会在下结论之前先去找更多证据。",
+   "method": "Progressive tri-modal evidence reasoning uses a 'taxonomic harness' of tools and skills to retrieve reference evidence step by step and to combine whichever modalities are available; a second component improves the harness itself from recorded experience.",
+   "method_zh": "“渐进式三模态证据推理”借助一套由工具和技能组成的“分类学工具架”（taxonomic harness），一步步检索参考证据，并把手头有的模态组合起来；另一个部分则根据记录下来的经验改进这套工具架本身。",
+   "keywords": [
+    "insect taxonomy",
+    "DNA barcoding",
+    "multimodal agent",
+    "species discovery",
+    "hierarchical identification",
+    "biodiversity surveys",
+    "Hunan University",
+    "National University of Singapore"
+   ],
+   "images": [
+    "https://arxiv.org/html/2612.29210v1/Figure1.png",
+    "https://arxiv.org/html/2612.29210v1/Figure3_case_study.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.29210",
+    "doi": "",
+    "arxiv": "2612.29210",
+    "venue": "arXiv 2026",
+    "title": "TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery"
+   },
+   "source_url": "https://arxiv.org/abs/2612.29210",
+   "video": {},
+   "also": [],
+   "added": "2026-12-19"
+  },
+  {
    "id": "peijing-mou--trout-telephone",
    "creator_ids": [
     "peijing-mou"
@@ -66166,6 +67945,49 @@
     "material"
    ],
    "added": "2026-10-18"
+  },
+  {
+   "id": "salik-tariq--non-human-avatars-locomotion",
+   "creator_ids": [
+    "salik-tariq"
+   ],
+   "title": "Usability or Morphological Similarity? Locomotion Mechanics and Embodiment in Non-Human Avatars",
+   "year": 2026,
+   "field": "hni",
+   "sub": "umwelt",
+   "organisms": [
+    "animals",
+    "humans"
+   ],
+   "kind": "paper",
+   "description": "A VR study in which 15 people run the same obstacle course as a human climber, a flying squirrel that climbs and glides, and a bird in free flight. Presence did not differ between the bodies and the sense of agency was the strongest part of embodiment in all three; the bird, the body least like ours, got the highest usability rating, while the squirrel's two-mode locomotion scored lowest.",
+   "description_zh": "一项 VR 研究：15 个人分别以攀爬的人、会爬会滑翔的鼯鼠和自由飞行的鸟的身体，通过同一条障碍路线。三种身体的临场感没有差别，“能动感”在三者中都是具身感里最强的一项；与人体差别最大的鸟得到了最高的可用性评分，鼯鼠的双模式移动得分最低。",
+   "idea_en": "How well an animal body 'fits' in VR depends more on how clear its way of moving is than on how much it resembles a human.",
+   "idea_zh": "一个动物身体在 VR 里“合不合身”，更多取决于它的移动方式是否清楚，而不是它有多像人。",
+   "method": "A within-subjects experiment built in Unreal Engine 5 on a Meta Quest 3, measured with the System Usability Scale, the I-Group Presence Questionnaire and the Virtual Embodiment Questionnaire, six custom locomotion items and semi-structured interviews.",
+   "method_zh": "被试内实验，用 Unreal Engine 5 制作、在 Meta Quest 3 上运行，使用 System Usability Scale、I-Group Presence Questionnaire 和 Virtual Embodiment Questionnaire，再加六道自拟的移动方式题目和半结构访谈。",
+   "keywords": [
+    "non-human avatars",
+    "virtual reality",
+    "embodiment",
+    "flying squirrel",
+    "bird flight",
+    "locomotion",
+    "Tampere University",
+    "Laura Diana Cosio"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3843148.3859351",
+    "doi": "10.1145/3843148.3859351",
+    "arxiv": "",
+    "venue": "Mindtrek 2026",
+    "title": "Usability or Morphological Similarity? Locomotion Mechanics and Embodiment in Non-Human Avatars"
+   },
+   "source_url": "https://doi.org/10.1145/3843148.3859351",
+   "video": {},
+   "images": [],
+   "also": [],
+   "added": "2026-12-19"
   },
   {
    "id": "lomax-boyd--consciousness-views-biocomputers",
@@ -66996,6 +68818,47 @@
     "interaction"
    ],
    "added": "2026-12-05"
+  },
+  {
+   "id": "rafael-luna--wild-futures-pollinator-nodes",
+   "creator_ids": [
+    "rafael-luna"
+   ],
+   "title": "Wild Futures: AI-Enabled Pollinator Nodes for Sustainable and Multi-species Design",
+   "year": 2026,
+   "field": "mth",
+   "sub": "multispecies",
+   "also": [
+    "ai"
+   ],
+   "organisms": [
+    "insects",
+    "plants"
+   ],
+   "kind": "prototype",
+   "description": "Architect Rafael Luna Zelaya at the University of Technology Sydney designs facade modules in which planter boxes and bee hotels are the load-bearing structure, so that a wall is at the same time habitat for solitary bees and other pollinators. AI models are trained to recognise the pollination event itself, not only the species, and a 'pixelated' irrigation system waters each soil pocket according to its measured moisture.",
+   "description_zh": "悉尼科技大学的建筑师 Rafael Luna Zelaya 设计了一种立面模块：花槽和蜂旅馆本身就是承重结构，一面墙同时是独居蜂等传粉者的栖息地。团队训练 AI 模型识别“授粉”这一事件本身，而不仅是识别物种；一套“像素化”的灌溉系统则按每一格土壤测得的湿度分别浇水。",
+   "idea_en": "Make habitat structural: if removing the planter removes the architecture, other species stop being decoration.",
+   "idea_zh": "让栖息地成为结构：如果拿掉花槽就等于拿掉建筑，其他物种就不再只是装饰。",
+   "method": "Soil depths, plant species and the diameters, angles and number of bee-hotel holes were set with pollinator scientist Yvonne Davila; mechatronics engineers added soil-moisture sensing for zone-by-zone irrigation and vision models trained to detect flower–pollinator interactions, so that nodes spread across a city could report whether its pollinator network is growing.",
+   "method_zh": "土壤深度、植物种类，以及蜂旅馆孔洞的直径、角度和数量，都是与传粉生态学者 Yvonne Davila 一起确定的；机电工程师加入了土壤湿度传感来分区灌溉，并训练视觉模型检测花与传粉者之间的互动，让分布在城市各处的节点可以报告传粉网络是否在扩大。",
+   "keywords": [
+    "pollinators",
+    "solitary bees",
+    "bee hotel",
+    "facade",
+    "urban biodiversity",
+    "EU Pollinators Initiative",
+    "University of Technology Sydney",
+    "Yvonne Davila"
+   ],
+   "images": [
+    "https://faculti.net/og-images/c83a65f1-1aaa-422f-3734-c8a29ceea300"
+   ],
+   "source_url": "https://faculti.net/wild-futures-ai-enabled-pollinator-nodes-for-sustainable-and-multi-species-design",
+   "video": {},
+   "paper": {},
+   "added": "2026-12-19"
   },
   {
    "id": "benjamin-risse--wildbox",

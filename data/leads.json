@@ -1824,6 +1824,70 @@
   "batch": "latest-2026-12-15"
  },
  {
+  "name": "Elio Caccavale – 'Design beyond the human: Reorienting design research and practice for planetary conditions' (Design Studies, 2026)",
+  "why": "Journal article by the editor of the book Design Beyond the Human (already in the gallery); DOI verified (10.1016/j.destud.2026.101447) but no abstract reachable yet.",
+  "link": "https://doi.org/10.1016/j.destud.2026.101447",
+  "found_via": "elio-caccavale",
+  "status": "open",
+  "batch": "latest-2026-12-19"
+ },
+ {
+  "name": "Ana Laura Cantera – Sessile Poetics: More-than-Human Territories in Latin American Arts (De Gruyter, 2026)",
+  "why": "Book on plant- and fungus-centred art from Latin America; DOI verified (10.1515/9783112216682) but the publisher page and description were not reachable.",
+  "link": "https://doi.org/10.1515/9783112216682",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12-19"
+ },
+ {
+  "name": "Krešimir Vuković – The Living Streams: Rivers as More-than-Human Entities in the Ancient World (Cambridge Elements, 2026)",
+  "why": "Environmental-humanities Element on river agency in ancient religion and myth (published 18 Dec 2026); summary text not reachable, add under speculation / myth once it is.",
+  "link": "https://doi.org/10.1017/9781009317788",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12-19"
+ },
+ {
+  "name": "NGV 'Plant Life: The Nature of Design' commissions – Mycelium Wildfire Jacket (RMIT) and Kate Scardifield's algae biomasonry",
+  "why": "NGV Australia exhibition (28 Aug 2026 – 7 Feb 2027): a jacket of fungi-grown leather by Judith Glover, Tien Huynh, Mohamad Arekha Bentangan and Alexi Freeman, and blocks of algae biomass with oyster-shell waste; find project pages and images.",
+  "link": "https://www.ngv.vic.gov.au/exhibition/plant-life/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12-19"
+ },
+ {
+  "name": "'Engineered Living Materials at InnoRenew CoE 2026' (conference book)",
+  "why": "Conference volume on engineered living materials from InnoRenew CoE (DOI 10.26493/978-961-293-672-3); check the contributions for wood- and fungus-based living materials.",
+  "link": "https://doi.org/10.26493/978-961-293-672-3",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12-19"
+ },
+ {
+  "name": "van Gils, Venkataramanan, Ickler & Denzler – 'Which Images to Add? Evaluating Image Domains for Ecological Web-Based Models' (BMVC 2026 WILD VISION workshop)",
+  "why": "Tests which extra image sources (museum, camera trap, photographer, web) improve automated moth classification beyond GBIF data; arXiv 2612.19860.",
+  "link": "https://arxiv.org/abs/2612.19860",
+  "found_via": "sara-beery",
+  "status": "open",
+  "batch": "latest-2026-12-19"
+ },
+ {
+  "name": "Ghasemi et al. – 'Reflective Nature Experiences in Virtual Reality' (Future of HCI workshop, 2026)",
+  "why": "Accessible VR nature experience for mindfulness from Virginia Tech, pilot study with 10 participants (10.1145/3860405.3860626); add if a video or image of the environment is found.",
+  "link": "https://doi.org/10.1145/3860405.3860626",
+  "found_via": "renee-abbott",
+  "status": "open",
+  "batch": "latest-2026-12-19"
+ },
+ {
+  "name": "Nan Zhang, Sampa Halder & George Tan – bioprinting of self-strengthening living materials with cellulose-producing bacteria (IISE 2026)",
+  "why": "Komagataeibacter xylinus printed in alginate bioink grows cellulose inside the printed scaffold, which hardens itself over seven days (10.21872/annual2026_16014); no figure reachable.",
+  "link": "https://doi.org/10.21872/annual2026_16014",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12-19"
+ },
+ {
   "name": "ACI 2026 — papers not written up",
   "why": "Dog rehoming profiles (10.1145/3859975.3859976), under-mattress canine rest monitoring (…3859980), pig behaviour near feeders (…3859982), agentic video–IMU alignment (…3859983), ACI teaching in vocational schools (…3859986), dog wearable data challenges (…3859995) and two workshops (…3860002, …3860003, …3860004).",
   "link": "https://doi.org/10.1145/3859975",
