@@ -1888,6 +1888,54 @@
   "batch": "latest-2026-12-19"
  },
  {
+  "name": "Estelle Lespagnol – 'Designing for the living: Photography as a design tool in the renovation of Vincennes Zoo' (Journal of Landscape Architecture, 2026)",
+  "why": "Landscape-architecture article on designing a zoo for its animals; DOI registered December 2026 (10.1080/18626033.2026.2771044) but the publisher page blocks automated access, so no abstract yet.",
+  "link": "https://doi.org/10.1080/18626033.2026.2771044",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12-20"
+ },
+ {
+  "name": "Mark Graves – 'Questioning AI Moral Personhood' and Aristeidis Panagiotou – 'Exhausting the Capacity-Checklist: AI and a Failing Grammar of Personhood' (Theology and Science, 2026)",
+  "why": "Two December 2026 articles on AI moral personhood for ai / minds; DOIs verified (10.1080/14746700.2026.2776649 and .2776652) but no abstracts reachable.",
+  "link": "https://doi.org/10.1080/14746700.2026.2776649",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12-20"
+ },
+ {
+  "name": "Animart – Integrating Wildlife Re-Identification and Behavior Prediction for Citizen-Facing Damage Mitigation (IEEE GCCE 2026)",
+  "why": "System from the University of Yamanashi that warns residents about wildlife damage; DOI 10.1109/gcce70022.2026.11819813 exists but no abstract was reachable from IEEE Xplore.",
+  "link": "https://doi.org/10.1109/gcce70022.2026.11819813",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12-20"
+ },
+ {
+  "name": "Forum Acusticum 2026 – further animal bioacoustics papers",
+  "why": "The proceedings (DOIs registered 20 December 2026) hold more candidates not yet added: insect sound classification (10.61782/fa.2026.0667), separating animal vocalisations from human noise (Botteldooren et al.), a MiniROCKET bat-call pipeline, spadefoot toad call detectors, little owl beamforming and the Galway Bay soundscape study.",
+  "link": "https://dael.euracoustics.org/confs/fa2026/papers.html",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12-20"
+ },
+ {
+  "name": "Spencer Darr – 'The Right to Be; Dear Te Kāhui Tupua; Beyond Only Human Rights; Dear Juno; Cyborg Me, Human You' (interconnections: journal of posthumanism, 2026)",
+  "why": "Poems on rights of nature and posthuman personhood; DOI 10.26522/posthumanismjournal.v5i2.5725 verified but there is no abstract or image, so not enough to describe the work.",
+  "link": "https://doi.org/10.26522/posthumanismjournal.v5i2.5725",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12-20"
+ },
+ {
+  "name": "David Singer – Advancing passive acoustic monitoring of birds in European forests (PhD thesis, University of Göttingen, 2026)",
+  "why": "Dissertation on bird monitoring by sound for ai / eco-ai; DOI 10.53846/goediss-12401 verified, abstract not yet read.",
+  "link": "https://doi.org/10.53846/goediss-12401",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12-20"
+ },
+ {
   "name": "ACI 2026 — papers not written up",
   "why": "Dog rehoming profiles (10.1145/3859975.3859976), under-mattress canine rest monitoring (…3859980), pig behaviour near feeders (…3859982), agentic video–IMU alignment (…3859983), ACI teaching in vocational schools (…3859986), dog wearable data challenges (…3859995) and two workshops (…3860002, …3860003, …3860004).",
   "link": "https://doi.org/10.1145/3859975",

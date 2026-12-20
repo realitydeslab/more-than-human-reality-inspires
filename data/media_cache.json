@@ -51321,5 +51321,344 @@
   "title": "Staged vocal development under social co-adaptation in marmosets and humans",
   "year": 2026,
   "url": "https://arxiv.org/abs/2612.21430"
+ },
+ "doi:10.64898/2026.12.16.774544": {
+  "doi": "10.64898/2026.12.16.774544",
+  "ok": true,
+  "type": "doi",
+  "title": "Mesh MEA enables longitudinal electrophysiological recording of cerebral organoids",
+  "year": 2026,
+  "venue": "",
+  "url": "https://doi.org/10.64898/2026.12.16.774544"
+ },
+ "doi:10.64898/2026.12.17.774719": {
+  "doi": "10.64898/2026.12.17.774719",
+  "ok": true,
+  "type": "doi",
+  "title": "Spontaneous Organization of Hopfield-Like Networks in Constrained Neuronal Cultures",
+  "year": 2026,
+  "venue": "",
+  "url": "https://doi.org/10.64898/2026.12.17.774719"
+ },
+ "img:https://arxiv.org/html/2604.10798v1/Figures/Fig1.png": {
+  "url": "https://arxiv.org/html/2604.10798v1/Figures/Fig1.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "doi:10.1109/tmbmc.2026.3762769": {
+  "doi": "10.1109/tmbmc.2026.3762769",
+  "ok": true,
+  "type": "doi",
+  "title": "A Control-Referenced Tri-Channel OECT Receiver for Hybrid Molecular Communication Toward Brain Organoid Interfaces",
+  "year": 2026,
+  "venue": "IEEE Transactions on Molecular, Biological, and Multi-Scale Communications",
+  "url": "https://doi.org/10.1109/tmbmc.2026.3762769"
+ },
+ "arxiv:2604.10798": {
+  "arxiv": "2604.10798",
+  "ok": true,
+  "type": "arxiv",
+  "title": "A Control-Referenced Tri-Channel OECT Receiver for Hybrid Molecular Communication Toward Brain Organoid Interfaces",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2604.10798"
+ },
+ "doi:10.1109/tbme.2026.3764555": {
+  "doi": "10.1109/tbme.2026.3764555",
+  "ok": true,
+  "type": "doi",
+  "title": "High-Resolution Functional Mapping and Neural Encoding Mechanisms for Precise Steering Control of Cyborg Fish via BMI",
+  "year": 2026,
+  "venue": "IEEE Transactions on Biomedical Engineering",
+  "url": "https://doi.org/10.1109/tbme.2026.3764555"
+ },
+ "doi:10.1109/cvpr54509.2026.02550": {
+  "doi": "10.1109/cvpr54509.2026.02550",
+  "ok": true,
+  "type": "doi",
+  "title": "MooCap: A Multi-View Benchmark for Cow-Object-Human Interaction and Behavior Dynamics",
+  "year": 2026,
+  "venue": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+  "url": "https://doi.org/10.1109/cvpr54509.2026.02550"
+ },
+ "doi:10.1002/wsb.70080": {
+  "doi": "10.1002/wsb.70080",
+  "ok": true,
+  "type": "doi",
+  "title": "Testing the targeted acoustic startle technology (TAST) to reduce seal predation on salmon at human‐built bottlenecks",
+  "year": 2026,
+  "venue": "Wildlife Society Bulletin",
+  "url": "https://doi.org/10.1002/wsb.70080"
+ },
+ "doi:10.61782/fa.2026.0876": {
+  "doi": "10.61782/fa.2026.0876",
+  "ok": true,
+  "type": "doi",
+  "title": "CowTalk: Deep Learning-Based Acoustic Monitoring of Cattle for  Vocal Activity Detection",
+  "year": 2026,
+  "venue": "Proceedings of the 12th Convention of the European Acoustics Association Forum Acusticum 2026",
+  "url": "https://doi.org/10.61782/fa.2026.0876"
+ },
+ "doi:10.61782/fa.2026.0759": {
+  "doi": "10.61782/fa.2026.0759",
+  "ok": true,
+  "type": "doi",
+  "title": "A Comparison of the Soundscape of Three Animal Shelters",
+  "year": 2026,
+  "venue": "Proceedings of the 12th Convention of the European Acoustics Association Forum Acusticum 2026",
+  "url": "https://doi.org/10.61782/fa.2026.0759"
+ },
+ "doi:10.1108/sr-04-2026-0420": {
+  "doi": "10.1108/sr-04-2026-0420",
+  "ok": true,
+  "type": "doi",
+  "title": "Smart clothing and technologies for animal care: a review of wearable and non-wearable systems",
+  "year": 2026,
+  "venue": "Sensor Review",
+  "url": "https://doi.org/10.1108/sr-04-2026-0420"
+ },
+ "img:https://arxiv.org/html/2603.27033v1/qualitative_v2.png": {
+  "url": "https://arxiv.org/html/2603.27033v1/qualitative_v2.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "doi:10.1109/cvpr54509.2026.00233": {
+  "doi": "10.1109/cvpr54509.2026.00233",
+  "ok": true,
+  "type": "doi",
+  "title": "RealBirdID: Benchmarking Bird Species Identification in the Era of MLLMs",
+  "year": 2026,
+  "venue": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+  "url": "https://doi.org/10.1109/cvpr54509.2026.00233"
+ },
+ "arxiv:2603.27033": {
+  "arxiv": "2603.27033",
+  "ok": true,
+  "type": "arxiv",
+  "title": "RealBirdID: Benchmarking Bird Species Identification in the Era of MLLMs",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2603.27033"
+ },
+ "doi:10.1214/26-aoas2267": {
+  "doi": "10.1214/26-aoas2267",
+  "ok": true,
+  "type": "doi",
+  "title": "Improving ecological inference and uncertainty quantification from camera trap data through the fusion of AI confidences and manual annotations",
+  "year": 2026,
+  "venue": "The Annals of Applied Statistics",
+  "url": "https://doi.org/10.1214/26-aoas2267"
+ },
+ "img:https://arxiv.org/html/2612.19860v1/dom25_datasets_thumbs.png": {
+  "url": "https://arxiv.org/html/2612.19860v1/dom25_datasets_thumbs.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "img:https://arxiv.org/html/2612.19860v1/dom25_grid_part1.png": {
+  "url": "https://arxiv.org/html/2612.19860v1/dom25_grid_part1.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2612.19860": {
+  "arxiv": "2612.19860",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Which Images to Add? Evaluating Image Domains for Ecological Web-Based Models",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.19860"
+ },
+ "img:https://media.springernature.com/w316/springer-static/cover-hires/book/978-3-032-43539-2": {
+  "url": "https://media.springernature.com/w316/springer-static/cover-hires/book/978-3-032-43539-2",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "doi:10.1007/978-3-032-43539-2_15": {
+  "doi": "10.1007/978-3-032-43539-2_15",
+  "ok": true,
+  "type": "doi",
+  "title": "Whale Hello There! The Pattern Recognition Lab Journeys Into the Deep to Investigate the Charismatic Killer Whale",
+  "year": 2027,
+  "venue": "Lecture Notes in Computer Science",
+  "url": "https://doi.org/10.1007/978-3-032-43539-2_15"
+ },
+ "doi:10.61782/fa.2026.0241": {
+  "doi": "10.61782/fa.2026.0241",
+  "ok": true,
+  "type": "doi",
+  "title": "Mitigating Domain Shift in Bird Call Recognition",
+  "year": 2026,
+  "venue": "Proceedings of the 12th Convention of the European Acoustics Association Forum Acusticum 2026",
+  "url": "https://doi.org/10.61782/fa.2026.0241"
+ },
+ "doi:10.61782/fa.2026.0101": {
+  "doi": "10.61782/fa.2026.0101",
+  "ok": true,
+  "type": "doi",
+  "title": "Sound Synthesis and Physics-Based Data Augmentation for the Detection of Eurasian Lynx Calls",
+  "year": 2026,
+  "venue": "Proceedings of the 12th Convention of the European Acoustics Association Forum Acusticum 2026",
+  "url": "https://doi.org/10.61782/fa.2026.0101"
+ },
+ "doi:10.32942/x2xx3f": {
+  "doi": "10.32942/x2xx3f",
+  "ok": true,
+  "type": "doi",
+  "title": "Perverse incentives in citizen science: a wave of fabricated iNaturalist records in Ecuador",
+  "year": 2026,
+  "venue": "",
+  "url": "https://doi.org/10.32942/x2xx3f"
+ },
+ "doi:10.1145/3860405.3860626": {
+  "doi": "10.1145/3860405.3860626",
+  "ok": true,
+  "type": "doi",
+  "title": "Reflective Nature Experiences in Virtual Reality",
+  "year": 2026,
+  "venue": "Proceedings of the 1st International Workshop on the Future of Human-Computer Interaction",
+  "url": "https://doi.org/10.1145/3860405.3860626"
+ },
+ "doi:10.1002/pan3.70487": {
+  "doi": "10.1002/pan3.70487",
+  "ok": true,
+  "type": "doi",
+  "title": "Species of passionate interest: Practicing biocultural conservation and eco‐social transformation together",
+  "year": 2027,
+  "venue": "People and Nature",
+  "url": "https://doi.org/10.1002/pan3.70487"
+ },
+ "img:https://media.springernature.com/w316/springer-static/cover-hires/book/978-3-032-14200-9": {
+  "url": "https://media.springernature.com/w316/springer-static/cover-hires/book/978-3-032-14200-9",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "doi:10.1007/978-3-032-14200-9_7": {
+  "doi": "10.1007/978-3-032-14200-9_7",
+  "ok": true,
+  "type": "doi",
+  "title": "Film in More-Than-Human Design: Using Film to Envision Beyond the Human",
+  "year": 2026,
+  "venue": "Design Research Foundations",
+  "url": "https://doi.org/10.1007/978-3-032-14200-9_7"
+ },
+ "img:https://journals.us.edu.pl/public/journals/12/cover_issue_1452_pl_PL.png": {
+  "url": "https://journals.us.edu.pl/public/journals/12/cover_issue_1452_pl_PL.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "doi:10.31261/zoophilologica.2026.s.08": {
+  "doi": "10.31261/zoophilologica.2026.s.08",
+  "ok": true,
+  "type": "doi",
+  "title": "Amphibian Conversations: Exploring Multispecies Ethnographic Methods with Marine Biologists and Pacific Oysters on the West Coast of Sweden",
+  "year": 2026,
+  "venue": "Zoophilologica. Polish Journal of Animal Studies",
+  "url": "https://doi.org/10.31261/zoophilologica.2026.s.08"
+ },
+ "doi:10.61782/fa.2026.0321": {
+  "doi": "10.61782/fa.2026.0321",
+  "ok": true,
+  "type": "doi",
+  "title": "Towards biodiversity-aware road traffic noise mitigation  measures",
+  "year": 2026,
+  "venue": "Proceedings of the 12th Convention of the European Acoustics Association Forum Acusticum 2026",
+  "url": "https://doi.org/10.61782/fa.2026.0321"
+ },
+ "doi:10.61782/fa.2026.0182": {
+  "doi": "10.61782/fa.2026.0182",
+  "ok": true,
+  "type": "doi",
+  "title": "Assessing the impact of outdoor music festivals on  biodiversity",
+  "year": 2026,
+  "venue": "Proceedings of the 12th Convention of the European Acoustics Association Forum Acusticum 2026",
+  "url": "https://doi.org/10.61782/fa.2026.0182"
+ },
+ "img:https://books.open.tudelft.nl/public/presses/1/submission_216_231_coverImage_en.png": {
+  "url": "https://books.open.tudelft.nl/public/presses/1/submission_216_231_coverImage_en.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "doi:10.59490/mt.216.149": {
+  "doi": "10.59490/mt.216.149",
+  "ok": true,
+  "type": "doi",
+  "title": "Chance Encounters of (More-Than-Human) Spatial Resistance",
+  "year": 2026,
+  "venue": "(Hidden) Narratives of Spatial Resistance",
+  "url": "https://doi.org/10.59490/mt.216.149"
+ },
+ "doi:10.21872/annual2026_16014": {
+  "doi": "10.21872/annual2026_16014",
+  "ok": true,
+  "type": "doi",
+  "title": "Bioprinting of Self-Strengthening Living Materials Using Cellulose-Producing Bacteria",
+  "year": 2026,
+  "venue": "IISE Annual Conference &amp; Expo 2026",
+  "url": "https://doi.org/10.21872/annual2026_16014"
+ },
+ "doi:10.17159/2617-3255/2026/n40a20": {
+  "doi": "10.17159/2617-3255/2026/n40a20",
+  "ok": true,
+  "type": "doi",
+  "title": "Decolonial bioaesthetics: The role of bioart in more-than-human crisis times",
+  "year": 2026,
+  "venue": "Image &amp; Text",
+  "url": "https://doi.org/10.17159/2617-3255/2026/n40a20"
+ },
+ "img:https://www.rmit.edu.au/assets/rmit-images/news/2026/sept/fungi-jacket/PlantLife-MycelliumJacket-Banner.jpg": {
+  "url": "https://www.rmit.edu.au/assets/rmit-images/news/2026/sept/fungi-jacket/PlantLife-MycelliumJacket-Banner.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://www.rmit.edu.au/assets/rmit-images/news/2026/sept/fungi-jacket/PlantLife-MycelliumJacket-20.jpg": {
+  "url": "https://www.rmit.edu.au/assets/rmit-images/news/2026/sept/fungi-jacket/PlantLife-MycelliumJacket-20.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://static-2026.dezeen.com/uploads/2026/10/ngv-plant-life-the-nature-of-design-exhibition-biomaterial-melbourne-australia_dezeen_1704_col_3.jpg": {
+  "url": "https://static-2026.dezeen.com/uploads/2026/10/ngv-plant-life-the-nature-of-design-exhibition-biomaterial-melbourne-australia_dezeen_1704_col_3.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://static-2026.dezeen.com/uploads/2026/11/VA_dezeen_2364_col_6.jpg": {
+  "url": "https://static-2026.dezeen.com/uploads/2026/11/VA_dezeen_2364_col_6.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "doi:10.61782/fa.2026.0287": {
+  "doi": "10.61782/fa.2026.0287",
+  "ok": true,
+  "type": "doi",
+  "title": "Sonic Selva: Calibrated Ambisonic and Binaural Soundscape  Baselines of Venezuelan Biotopes",
+  "year": 2026,
+  "venue": "Proceedings of the 12th Convention of the European Acoustics Association Forum Acusticum 2026",
+  "url": "https://doi.org/10.61782/fa.2026.0287"
+ },
+ "doi:10.26686/krb8-m5v2": {
+  "doi": "10.26686/krb8-m5v2",
+  "ok": true,
+  "type": "doi",
+  "title": "Honouring the mana of an agriculturally constrained river.\nHow landscape design may transform engagement with the Waingawa River in the context of the legal personhood of non-human entities.",
+  "year": 2026,
+  "venue": "",
+  "url": "https://doi.org/10.26686/krb8-m5v2"
+ },
+ "doi:10.2478/aup-2026-0017": {
+  "doi": "10.2478/aup-2026-0017",
+  "ok": true,
+  "type": "doi",
+  "title": "From Dystopia to Eco-Utopia: Speculative Architecture in Holt Town According to the History of Bees",
+  "year": 2026,
+  "venue": "Architecture and Urban Planning",
+  "url": "https://doi.org/10.2478/aup-2026-0017"
  }
 }

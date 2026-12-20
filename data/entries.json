@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "taxonomy": {
   "fields": [
    {
@@ -1413,6 +1413,14 @@
   ]
  },
  "updates": [
+  {
+   "date": "2026-12-20",
+   "en": "Late-December 2026 update",
+   "zh": "2026 年 12 月下旬更新",
+   "note_en": "31 new works: a mycelium-leather wildfire jacket and algae-and-oyster-shell masonry blocks from the NGV's Plant Life, and Papyrus V, a poster printed with bacterial ink for the V&A's Biocolour; bioprinted materials that strengthen themselves as bacteria grow cellulose inside them; cerebral organoids recorded for weeks on a mesh electrode array, cultured neurons that organise into Hopfield-like memory networks, and a chemical receiver designed for organoid interfaces; a stimulation map of the carp brain for steering cyborg fish; animal acoustics from Forum Acusticum 2026, with CowTalk, the soundscapes of dog shelters, traffic-noise barriers and music festivals reassessed for wildlife hearing, a lynx-call detector trained on synthetic calls, and the Sonic Selva rainforest recordings; MooCap and a startle device that keeps seals off salmon; RealBirdID, where an AI must admit when a photo is not enough; a wave of fabricated iNaturalist records in Ecuador; 'species of passionate interest'; amphibian conversations with Pacific oysters; decolonial bioaesthetics in South African bioart; and a landscape-design thesis on honouring the mana of a river.",
+   "note_zh": "新增 31 件作品：NGV“Plant Life”展中的菌丝体皮革消防夹克和藻类加牡蛎壳砌块，以及为 V&A“Biocolour”创作、用细菌油墨印刷的海报 Papyrus V；细菌在内部长出纤维素、打印后自行变强的生物打印材料；在网状电极阵列上连续记录数周的脑类器官，自行组织成类 Hopfield 记忆网络的培养神经元，以及为类器官接口设计的化学接收器；用于引导“半机械鱼”的鲫鱼脑刺激图谱；来自 Forum Acusticum 2026 的动物声学研究——CowTalk、收容所犬舍的声景、按野生动物听觉重新评估的交通隔声措施与音乐节、用合成叫声训练的猞猁探测器，以及雨林录音 Sonic Selva；MooCap，以及让海豹远离鲑鱼的声学惊吓装置；要求 AI 承认“一张照片不够”的 RealBirdID；厄瓜多尔一波伪造的 iNaturalist 记录；“激情所系物种”；与太平洋牡蛎的“两栖对话”；南非生物艺术中的去殖民生物美学；以及一篇关于尊重河流 mana 的景观设计博士论文。",
+   "n": 31
+  },
   {
    "date": "2026-12-19",
    "en": "Mid-December 2026 follow-up",
@@ -23052,6 +23060,528 @@
    "work_count": 1
   },
   {
+   "id": "cathryn-haigh",
+   "links": {},
+   "connected_to": [],
+   "name": "Cathryn L. Haigh",
+   "kind": "person",
+   "role": "Investigator, Laboratory of Neurological Infections and Immunity, NIAID Rocky Mountain Laboratories, National Institutes of Health",
+   "role_zh": "美国国立卫生研究院 NIAID 落基山实验室神经感染与免疫实验室研究员",
+   "based": "Hamilton, Montana, US",
+   "based_zh": "汉密尔顿，蒙大拿州，美国",
+   "bio": "Cell biologist whose group uses human cerebral organoids to study prion and other neurodegenerative diseases.",
+   "bio_zh": "细胞生物学家，她的课题组用人脑类器官研究朊病毒病等神经退行性疾病。",
+   "why": "Her group shows that an organoid can live on a mesh electrode array and be recorded for weeks, which long-running organoid experiments depend on.",
+   "why_zh": "她的课题组证明类器官可以直接养在网状电极阵列上并连续记录数周，这是长期类器官实验的前提。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "hideaki-yamamoto",
+   "links": {},
+   "connected_to": [],
+   "name": "Hideaki Yamamoto",
+   "kind": "person",
+   "role": "Neuroengineering researcher, Research Institute of Electrical Communication (RIEC), Tohoku University",
+   "role_zh": "东北大学电气通信研究所（RIEC）神经工程学者",
+   "based": "Sendai, Japan",
+   "based_zh": "仙台，日本",
+   "bio": "Builds engineered neuronal networks on micropatterned surfaces and in microfluidic devices to study how a network's structure shapes its dynamics and its ability to compute.",
+   "bio_zh": "在微图案基底和微流控器件里搭建人工设计的神经元网络，研究网络结构如何决定它的动力学和计算能力。",
+   "why": "He treats the layout of a living neuronal culture as a design parameter, and shows what computation it buys.",
+   "why_zh": "他把活体神经元培养物的布局当作一个可以设计的参数，并展示这种设计换来了什么计算能力。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "ozgur-akan",
+   "links": {},
+   "connected_to": [],
+   "name": "Ozgur B. Akan",
+   "kind": "person",
+   "role": "Professor, Internet of Everything Group, Department of Engineering, University of Cambridge",
+   "role_zh": "剑桥大学工程系 Internet of Everything 课题组教授",
+   "based": "Cambridge, UK",
+   "based_zh": "剑桥，英国",
+   "bio": "Communication engineer who works on molecular communication and the 'Internet of Bio-Nano Things', where information is carried by molecules instead of radio waves.",
+   "bio_zh": "通信工程学者，研究分子通信和“生物纳米物联网”——用分子而不是无线电波来传递信息。",
+   "why": "He brings communication theory to the chemical side of organoid interfaces, which are usually only read electrically.",
+   "why_zh": "类器官接口通常只读电信号，他把通信理论带到了它的化学一侧。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "wenxue-wang",
+   "links": {},
+   "connected_to": [],
+   "name": "Wenxue Wang",
+   "kind": "person",
+   "role": "Professor, Shenyang Institute of Automation, Chinese Academy of Sciences",
+   "role_zh": "中国科学院沈阳自动化研究所研究员",
+   "based": "Shenyang, China",
+   "based_zh": "沈阳，中国",
+   "bio": "Robotics researcher working on biohybrid robots, from machines driven by living muscle cells to animals steered through neural stimulation.",
+   "bio_zh": "机器人学者，研究生物混合机器人：从由活体肌肉细胞驱动的机器，到通过神经刺激来引导的动物。",
+   "why": "His group's stimulation map of the carp brain shows what it takes, anatomically, to steer a living fish.",
+   "why_zh": "他的课题组绘制的鲫鱼脑刺激图谱，说明了要引导一条活鱼在解剖层面需要做到什么。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "rob-williams",
+   "links": {
+    "site": "https://oceansinitiative.org/"
+   },
+   "connected_to": [],
+   "name": "Rob Williams",
+   "kind": "person",
+   "role": "Co-founder and chief scientist, Oceans Initiative",
+   "role_zh": "Oceans Initiative 联合创始人、首席科学家",
+   "based": "Seattle, US",
+   "based_zh": "西雅图，美国",
+   "bio": "Marine conservation scientist who studies whales, dolphins and seals in the Pacific Northwest and the effects of ocean noise and fisheries on them.",
+   "bio_zh": "海洋保护科学家，研究太平洋西北地区的鲸、海豚和海豹，以及海洋噪声和渔业对它们的影响。",
+   "why": "He field-tests acoustic technology that settles a conflict between two protected species without harming either.",
+   "why_zh": "他在野外检验声学技术，用它化解两种受保护物种之间的冲突，而不伤害任何一方。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "rosa-alsina-pages",
+   "links": {},
+   "connected_to": [],
+   "name": "Rosa Ma Alsina-Pagès",
+   "kind": "person",
+   "role": "Professor, Human-Environment Research (HER) group, La Salle – Universitat Ramon Llull",
+   "role_zh": "拉蒙·尤以大学 La Salle 学院 Human-Environment Research（HER）课题组教授",
+   "based": "Barcelona, Spain",
+   "based_zh": "巴塞罗那，西班牙",
+   "bio": "Acoustic signal-processing researcher who applies sound event detection to cities, natural soundscapes and farm animals.",
+   "bio_zh": "声学信号处理学者，把声音事件检测用于城市、自然声景和农场动物。",
+   "why": "Her group's CowTalk work turns a barn microphone into a non-invasive welfare sensor.",
+   "why_zh": "她的课题组的 CowTalk 研究，把牛舍里的一支麦克风变成了不接触动物的福利传感器。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "keely-siebein",
+   "links": {
+    "site": "https://www.siebeinacoustic.com/"
+   },
+   "connected_to": [],
+   "name": "Keely Siebein",
+   "kind": "person",
+   "role": "Principal consultant, Siebein Acoustic",
+   "role_zh": "Siebein Acoustic 首席顾问",
+   "based": "Gainesville, Florida, US",
+   "based_zh": "盖恩斯维尔，佛罗里达州，美国",
+   "bio": "Architectural acoustician who applies soundscape methods to buildings, working with the shelter architects Animal Arts Design Studios on kennels.",
+   "bio_zh": "建筑声学顾问，把声景方法用于建筑设计，并与专做动物收容所的建筑事务所 Animal Arts Design Studios 合作研究犬舍。",
+   "why": "She measures animal shelters as soundscapes shared by dogs, staff and visitors, and turns the results into building advice.",
+   "why_zh": "她把动物收容所当作狗、工作人员和访客共享的声景来测量，并把结果转化为建筑设计建议。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "rafiu-king-raji",
+   "links": {},
+   "connected_to": [],
+   "name": "Rafiu King Raji",
+   "kind": "person",
+   "role": "Smart-textile researcher, Huizhou University",
+   "role_zh": "惠州学院智能纺织品研究者",
+   "based": "Huizhou, China",
+   "based_zh": "惠州，中国",
+   "bio": "Smart-textile researcher who works on wearable sensors and electronic clothing.",
+   "bio_zh": "智能纺织品研究者，研究可穿戴传感器和电子服装。",
+   "why": "His review maps the whole field of animal wearables, from products and markets to unsolved sensing problems.",
+   "why_zh": "他的综述梳理了动物可穿戴设备的全貌：从产品、市场到尚未解决的传感难题。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "subhransu-maji",
+   "links": {},
+   "connected_to": [],
+   "name": "Subhransu Maji",
+   "kind": "person",
+   "role": "Computer-vision researcher, Manning College of Information and Computer Sciences, University of Massachusetts Amherst",
+   "role_zh": "马萨诸塞大学阿默斯特分校 Manning 信息与计算机科学学院计算机视觉学者",
+   "based": "Amherst, Massachusetts, US",
+   "based_zh": "阿默斯特，马萨诸塞州，美国",
+   "bio": "Computer-vision researcher known for fine-grained visual recognition, who applies it to ecology: bird identification, weather-radar tracking of migration and biodiversity monitoring.",
+   "bio_zh": "计算机视觉学者，以细粒度视觉识别著称，并把它用于生态学：鸟类识别、用气象雷达追踪迁徙，以及生物多样性监测。",
+   "why": "His group asks identification models to admit when a photograph is not enough, a habit field naturalists already have.",
+   "why_zh": "他的课题组要求识别模型承认“这张照片不够用”，而这本来就是野外观察者的习惯。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "erin-schliep",
+   "links": {},
+   "connected_to": [],
+   "name": "Erin M. Schliep",
+   "kind": "person",
+   "role": "Associate Professor, Department of Statistics, North Carolina State University",
+   "role_zh": "北卡罗来纳州立大学统计系副教授",
+   "based": "Raleigh, North Carolina, US",
+   "based_zh": "罗利，北卡罗来纳州，美国",
+   "bio": "Statistician who develops Bayesian spatial and hierarchical models for ecological and environmental data.",
+   "bio_zh": "统计学者，为生态与环境数据开发贝叶斯空间模型和层级模型。",
+   "why": "With the wildlife ecologist Roland Kays she shows how to use AI-labelled camera-trap images without pretending the labels are certain.",
+   "why_zh": "她与野生动物生态学者 Roland Kays 合作，展示了如何使用 AI 标注的红外相机图像，而不假装这些标注是确定无疑的。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "joachim-denzler",
+   "links": {},
+   "connected_to": [],
+   "name": "Joachim Denzler",
+   "kind": "person",
+   "role": "Professor, Computer Vision Group, Friedrich Schiller University Jena",
+   "role_zh": "耶拿大学计算机视觉课题组教授",
+   "based": "Jena, Germany",
+   "based_zh": "耶拿，德国",
+   "bio": "Computer-vision researcher whose group builds fine-grained recognition systems for biodiversity research, including automated moth and insect monitoring.",
+   "bio_zh": "计算机视觉学者，他的课题组为生物多样性研究开发细粒度识别系统，包括蛾类和昆虫的自动监测。",
+   "why": "His group tests which extra images actually help an insect classifier, a practical question for anyone building a monitoring system.",
+   "why_zh": "他的课题组检验哪些额外的图像真正能帮到昆虫分类器——这是每个搭建监测系统的人都要面对的实际问题。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "elmar-noeth",
+   "links": {},
+   "connected_to": [],
+   "name": "Elmar Nöth",
+   "kind": "person",
+   "role": "Professor, Pattern Recognition Lab, Friedrich-Alexander-Universität Erlangen-Nürnberg",
+   "role_zh": "埃尔朗根-纽伦堡大学模式识别实验室教授",
+   "based": "Erlangen, Germany",
+   "based_zh": "埃尔朗根，德国",
+   "bio": "Speech-technology researcher whose lab, with Christian Bergler, moved from analysing disordered human speech to the calls of killer whales and other animals.",
+   "bio_zh": "语音技术学者，他的实验室与 Christian Bergler 一起，从分析病理性人类语音转向分析虎鲸等动物的叫声。",
+   "why": "A decade of open bioacoustic toolkits and the Finwave platform came out of his lab's work with OrcaLab.",
+   "why_zh": "他的实验室与 OrcaLab 合作十年，产出了一系列开源生物声学工具和 Finwave 平台。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "stephen-marsland",
+   "links": {},
+   "connected_to": [],
+   "name": "Stephen Marsland",
+   "kind": "person",
+   "role": "Professor, School of Mathematics and Statistics, Te Herenga Waka—Victoria University of Wellington",
+   "role_zh": "惠灵顿维多利亚大学数学与统计学院教授",
+   "based": "Wellington, Aotearoa New Zealand",
+   "based_zh": "惠灵顿，新西兰",
+   "bio": "Mathematician and machine-learning researcher who co-develops AviaNZ, open-source software for analysing field recordings of birds.",
+   "bio_zh": "数学与机器学习学者，参与开发 AviaNZ——一款用于分析野外鸟类录音的开源软件。",
+   "why": "He tests bird-call recognisers under the conditions conservation groups actually face: other recorders, other forests.",
+   "why_zh": "他在保护组织真正面对的条件下检验鸟鸣识别器：换一种录音机，换一片森林。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "guillaume-dutilleux",
+   "links": {},
+   "connected_to": [],
+   "name": "Guillaume Dutilleux",
+   "kind": "person",
+   "role": "Professor, Acoustics Group, Department of Electronic Systems, NTNU – Norwegian University of Science and Technology",
+   "role_zh": "挪威科技大学电子系统系声学课题组教授",
+   "based": "Trondheim, Norway",
+   "based_zh": "特隆赫姆，挪威",
+   "bio": "Environmental acoustician who works on outdoor sound propagation and on acoustic monitoring of wildlife.",
+   "bio_zh": "环境声学学者，研究室外声传播和野生动物的声学监测。",
+   "why": "He reuses engineering noise models to train detectors for animals too elusive to record.",
+   "why_zh": "他把工程用的噪声预测模型拿来训练探测器，对象是那些难以录到声音的动物。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "ileana-herrera",
+   "links": {},
+   "connected_to": [],
+   "name": "Ileana Herrera",
+   "kind": "person",
+   "role": "Ecologist, Universidad Espíritu Santo (UEES)",
+   "role_zh": "圣灵大学（UEES）生态学者",
+   "based": "Samborondón, Ecuador",
+   "based_zh": "桑博龙东，厄瓜多尔",
+   "bio": "Plant ecologist who studies invasive species and biodiversity in Ecuador.",
+   "bio_zh": "植物生态学者，研究厄瓜多尔的入侵物种与生物多样性。",
+   "why": "She documented, within weeks, how a payment rule flooded a citizen-science platform with fabricated records.",
+   "why_zh": "她在几周之内记录下一条发放补贴的规定如何让公民科学平台被伪造记录淹没。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "scott-mccrickard",
+   "links": {},
+   "connected_to": [],
+   "name": "Scott McCrickard",
+   "kind": "person",
+   "role": "Human–computer interaction researcher, Department of Computer Science, Virginia Tech",
+   "role_zh": "弗吉尼亚理工大学计算机系人机交互学者",
+   "based": "Blacksburg, Virginia, US",
+   "based_zh": "布莱克斯堡，弗吉尼亚州，美国",
+   "bio": "Human–computer interaction researcher who leads Virginia Tech's work on technology on the trail: how devices change hiking and time outdoors.",
+   "bio_zh": "人机交互学者，主持弗吉尼亚理工大学关于“步道上的技术”的研究：设备如何改变徒步和户外时间。",
+   "why": "His group designs nature experiences for people who cannot easily reach a trail.",
+   "why_zh": "他的课题组为不容易走上步道的人设计自然体验。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "chase-niesner",
+   "links": {},
+   "connected_to": [],
+   "name": "Chase A. Niesner",
+   "kind": "person",
+   "role": "Researcher, Department of Environmental Science, Policy, and Management, University of California, Berkeley",
+   "role_zh": "加州大学伯克利分校环境科学、政策与管理系研究者",
+   "based": "Berkeley, California, US",
+   "based_zh": "伯克利，加利福尼亚州，美国",
+   "bio": "Studies human–wildlife relations and the cultural side of conservation, working with the conservation scientist Alejandra Echeverri.",
+   "bio_zh": "研究人与野生动物的关系以及保护工作的文化面向，与保护科学学者 Alejandra Echeverri 合作。",
+   "why": "He proposes 'species of passionate interest', a concept that takes hatred and fear of a species as seriously as affection for it.",
+   "why_zh": "他提出“激情所系物种”这一概念，把人们对某个物种的憎恨和恐惧与喜爱同等认真地对待。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "ivana-macek",
+   "links": {
+    "site": "https://www.su.se/english/profiles/i/imace"
+   },
+   "connected_to": [],
+   "name": "Ivana Maček",
+   "kind": "person",
+   "role": "Associate Professor, Department of Social Anthropology, Stockholm University",
+   "role_zh": "斯德哥尔摩大学社会人类学系副教授",
+   "based": "Stockholm, Sweden",
+   "based_zh": "斯德哥尔摩，瑞典",
+   "bio": "Anthropologist who, after long work on war and its aftermath, has spent nearly a decade studying migrant Pacific oysters and the marine biologists who follow them on the Swedish west coast.",
+   "bio_zh": "人类学者，长期研究战争及其后果，近十年来转而研究瑞典西海岸的外来太平洋牡蛎，以及追踪它们的海洋生物学者。",
+   "why": "Her 'amphibian conversations' are a working method for doing ethnography with a species that cannot be interviewed.",
+   "why_zh": "她的“两栖对话”是一种可操作的方法：与一个无法接受访谈的物种一起做民族志。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "timothy-van-renterghem",
+   "links": {},
+   "connected_to": [],
+   "name": "Timothy Van Renterghem",
+   "kind": "person",
+   "role": "Environmental acoustics researcher, Department of Information Technology, Ghent University",
+   "role_zh": "根特大学信息技术系环境声学学者",
+   "based": "Ghent, Belgium",
+   "based_zh": "根特，比利时",
+   "bio": "Studies how sound travels outdoors and how vegetation, berms and barriers reduce traffic noise.",
+   "bio_zh": "研究声音在室外如何传播，以及植被、土堤和声屏障如何降低交通噪声。",
+   "why": "In the EU project PLAN-B he recalculates noise barriers for the ears of wild animals, not only of people.",
+   "why_zh": "在欧盟项目 PLAN-B 中，他按野生动物的听觉而不只是人的听觉来重新计算隔声措施。",
+   "discovered_via": "seed",
+   "work_count": 2
+  },
+  {
+   "id": "marcel-kok",
+   "links": {},
+   "connected_to": [
+    "timothy-van-renterghem"
+   ],
+   "name": "Marcel Kok",
+   "kind": "person",
+   "role": "Researcher, Ghent University and dBcontrol",
+   "role_zh": "根特大学与 dBcontrol 研究者",
+   "based": "Ghent, Belgium / Zwaag, Netherlands",
+   "based_zh": "根特，比利时／兹瓦赫，荷兰",
+   "bio": "Researches how the sound of large outdoor events reaches the surrounding landscape and the animals living in it.",
+   "bio_zh": "研究大型户外活动的声音如何传到周围的自然环境，以及生活在那里的动物。",
+   "why": "He asks what a music festival sounds like to the animals next door, and measures it.",
+   "why_zh": "他追问音乐节在隔壁的动物听来是什么样子，并把它测量出来。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "minna-chudoba",
+   "links": {},
+   "connected_to": [],
+   "name": "Minna Chudoba",
+   "kind": "person",
+   "role": "University lecturer in urban planning and design, School of Architecture, Tampere University",
+   "role_zh": "坦佩雷大学建筑学院城市规划与设计讲师",
+   "based": "Tampere, Finland",
+   "based_zh": "坦佩雷，芬兰",
+   "bio": "Architect and researcher who writes on urban planning history and on how literature describes cities.",
+   "bio_zh": "建筑师与研究者，研究城市规划史以及文学如何描写城市。",
+   "why": "She reads urban poetry as field notes on the plants and animals that planning did not plan for.",
+   "why_zh": "她把城市诗歌当作田野笔记来读，记录的是规划没有规划到的那些动植物。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "george-tan",
+   "links": {},
+   "connected_to": [],
+   "name": "George Tan",
+   "kind": "person",
+   "role": "Engineering researcher working on bioprinting and additive manufacturing",
+   "role_zh": "从事生物打印与增材制造研究的工程学者",
+   "bio": "Senior author of an IISE Annual Conference 2026 paper on printing living, cellulose-producing bacteria.",
+   "bio_zh": "IISE 2026 年会上一篇关于打印活体产纤维素细菌的论文的通讯作者。",
+   "why": "His team prints a material that keeps strengthening itself after printing because the bacteria inside it keep working.",
+   "why_zh": "他的团队打印出一种在打印之后还会继续变强的材料，因为里面的细菌仍在工作。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "tao-boerstra",
+   "links": {},
+   "connected_to": [],
+   "name": "Tao Argue Boerstra",
+   "kind": "person",
+   "role": "Doctoral candidate, Michaelis School of Fine Art, University of Cape Town",
+   "role_zh": "开普敦大学 Michaelis 美术学院博士候选人",
+   "based": "Cape Town, South Africa",
+   "based_zh": "开普敦，南非",
+   "bio": "Art researcher who writes on South African bioart through posthumanism, new materialism and decolonial theory.",
+   "bio_zh": "艺术研究者，从后人类主义、新物质主义和去殖民理论出发书写南非的生物艺术。",
+   "why": "Boerstra names 'decolonial bioaesthetics' and brings South African bioart into a discussion led by Europe and North America.",
+   "why_zh": "Boerstra 提出“去殖民生物美学”，把南非的生物艺术带入一场由欧洲和北美主导的讨论。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "judith-glover",
+   "links": {},
+   "connected_to": [
+    "tien-huynh"
+   ],
+   "name": "Judith Glover",
+   "kind": "person",
+   "role": "Industrial designer and researcher, School of Design, RMIT University",
+   "role_zh": "工业设计师，皇家墨尔本理工大学（RMIT）设计学院研究者",
+   "based": "Melbourne, Australia",
+   "based_zh": "墨尔本，澳大利亚",
+   "bio": "Industrial designer who works with scientists to turn emerging materials into objects people can see and handle.",
+   "bio_zh": "工业设计师，与科学家合作，把新兴材料变成人们看得见、摸得着的物件。",
+   "why": "She led the design of a firefighter's jacket in mycelium leather, a hard test for a grown material.",
+   "why_zh": "她主持设计了一件菌丝体皮革的消防夹克——这对一种“长出来”的材料是很苛刻的考验。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "tien-huynh",
+   "links": {},
+   "connected_to": [
+    "judith-glover"
+   ],
+   "name": "Tien Huynh",
+   "kind": "person",
+   "role": "Associate Professor, School of Science, RMIT University",
+   "role_zh": "皇家墨尔本理工大学（RMIT）理学院副教授",
+   "based": "Melbourne, Australia",
+   "based_zh": "墨尔本，澳大利亚",
+   "bio": "Materials researcher who studies fungi as materials, including mycelium sheets for fireproof building cladding.",
+   "bio_zh": "材料研究者，研究作为材料的真菌，包括用于建筑防火外墙的菌丝体板材。",
+   "why": "Her research on mycelium's behaviour in fire is the science behind the Mycelium Wildfire Jacket.",
+   "why_zh": "她关于菌丝体遇火表现的研究，是 Mycelium Wildfire Jacket 背后的科学基础。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "kate-scardifield",
+   "links": {
+    "site": "https://www.katescardifield.com/"
+   },
+   "connected_to": [],
+   "name": "Kate Scardifield",
+   "kind": "person",
+   "role": "Artist and material researcher, University of Technology Sydney",
+   "role_zh": "艺术家与材料研究者，悉尼科技大学",
+   "based": "Sydney, Australia",
+   "based_zh": "悉尼，澳大利亚",
+   "bio": "Works between sculpture, textiles and material science, developing building and craft materials from algae and waste shell with marine scientists.",
+   "bio_zh": "在雕塑、纺织与材料科学之间工作，与海洋科学家一起用藻类和废弃贝壳开发建筑与工艺材料。",
+   "why": "She turns aquaculture by-products into masonry and shows it at architectural scale.",
+   "why_zh": "她把水产养殖的副产物变成砌块，并以建筑的尺度展示出来。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "ella-hetherington",
+   "links": {},
+   "connected_to": [],
+   "name": "Ella Hetherington",
+   "kind": "person",
+   "role": "Designer and researcher working with bacterial ink",
+   "role_zh": "从事细菌油墨研究的设计师与研究者",
+   "based": "UK",
+   "based_zh": "英国",
+   "bio": "British designer and researcher who develops printing inks grown from bacteria. Her poster Papyrus V was commissioned for the V&A's Biocolour display (2026–2027).",
+   "bio_zh": "英国设计师与研究者，开发用细菌“长”出来的印刷油墨。她的海报 Papyrus V 是受 V&A 的 Biocolour 陈列（2026–2027）委托创作的。",
+   "why": "She makes bacterial pigment behave like printing ink, in a screen-print and in an inkjet printer.",
+   "why_zh": "她让细菌色素像印刷油墨一样工作：既能丝网印刷，也能装进喷墨打印机。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "marc-laurin-schimke",
+   "links": {},
+   "connected_to": [],
+   "name": "Marc-Laurin Schimke",
+   "kind": "person",
+   "role": "Researcher, Department of Technical Acoustics, Technische Universität Berlin",
+   "role_zh": "柏林工业大学技术声学系研究者",
+   "based": "Berlin, Germany",
+   "based_zh": "柏林，德国",
+   "bio": "Acoustician who records natural soundscapes with calibrated spatial-audio equipment.",
+   "bio_zh": "声学研究者，用经过校准的空间音频设备录制自然声景。",
+   "why": "His Sonic Selva recordings give Venezuelan rainforests and savannas a measured, shareable acoustic baseline.",
+   "why_zh": "他的 Sonic Selva 录音为委内瑞拉的雨林和稀树草原留下了一份经过测量、可以共享的声学基线。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "leandro-lopez",
+   "links": {},
+   "connected_to": [],
+   "name": "Leandro Lopez",
+   "kind": "person",
+   "role": "Landscape architect; PhD, Wellington School of Architecture, Te Herenga Waka—Victoria University of Wellington",
+   "role_zh": "景观设计师；惠灵顿维多利亚大学惠灵顿建筑学院博士",
+   "based": "Wellington, Aotearoa New Zealand",
+   "based_zh": "惠灵顿，新西兰",
+   "bio": "Landscape architect whose doctoral research asks how landscape design can respond to a river understood as a living whole with its own mana.",
+   "bio_zh": "景观设计师，他的博士研究追问：当一条河被理解为一个有生命、有自身 mana 的整体时，景观设计该如何回应它。",
+   "why": "He works out a design method that approaches a river as a being with its own standing, not as a site to be engineered.",
+   "why_zh": "他摸索出一套设计方法：把河流当作一个自有其地位的存在来对待，而不是一块等待工程处理的场地。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "efe-duyan",
+   "links": {},
+   "connected_to": [],
+   "name": "Efe Duyan",
+   "kind": "person",
+   "role": "Architect and lecturer, Faculty of Architecture and Design, RISEBA University of Applied Sciences",
+   "role_zh": "建筑师，RISEBA 应用科学大学建筑与设计学院教师",
+   "based": "Riga, Latvia",
+   "based_zh": "里加，拉脱维亚",
+   "bio": "Architect and educator who uses fiction as a starting point for architectural design studios.",
+   "bio_zh": "建筑师与教育者，把虚构文学作为建筑设计课的出发点。",
+   "why": "He shows how a studio can turn a dystopian ecological story into concrete eco-utopian proposals.",
+   "why_zh": "他展示了一门设计课如何把一个反乌托邦的生态故事转化为具体的生态乌托邦方案。",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
    "id": "william-gaver",
    "links": {},
    "connected_to": [
@@ -26363,7 +26893,7 @@
    "bio_zh": "Upinder Kaur 研究面向农业和生命系统的机器人与传感技术，包括与真菌菌丝体长期连接的电学接口。",
    "why_zh": "她的实验室让菌丝体在连线状态下存活近一年，使其能作为多模态的生物传感器。",
    "discovered_via": "seed",
-   "work_count": 1,
+   "work_count": 2,
    "disciplines": [
     "science"
    ]
@@ -29017,7 +29547,7 @@
    "bio_zh": "参与创作 Morse Things 与 Tilting Bowl 的设计研究者，从编织等手工实践中发展后人类设计方法。",
    "why_zh": "她的研究展示了非人类的材料和工具如何参与设计研究，而不只是被使用。",
    "discovered_via": "ron-wakkary",
-   "work_count": 10,
+   "work_count": 11,
    "disciplines": [
     "speculative"
    ]
@@ -29283,7 +29813,7 @@
    "discovered_via": "seed",
    "based": "Atlanta, US",
    "based_zh": "亚特兰大，美国",
-   "work_count": 7,
+   "work_count": 8,
    "disciplines": [
     "interaction"
    ]
@@ -29347,7 +29877,7 @@
    "bio_zh": "设计研究者，制作关于气候变化的具身思辨作品，并把观鸟作为后人类方法进行反思。",
    "why_zh": "她的 High Water Pants 让人在今天就用身体感受到未来的海平面上升。",
    "discovered_via": "shaowen-bardzell",
-   "work_count": 10,
+   "work_count": 11,
    "disciplines": [
     "speculative"
    ]
@@ -41605,6 +42135,50 @@
    "added": "2026-10-18"
   },
   {
+   "id": "keely-siebein--animal-shelter-soundscapes",
+   "creator_ids": [
+    "keely-siebein"
+   ],
+   "title": "A Comparison of the Soundscape of Three Animal Shelters",
+   "year": 2026,
+   "field": "aci",
+   "sub": "companion",
+   "also": [
+    "mth"
+   ],
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "Animal shelters are loud, and barking in hard-surfaced kennel rooms is hard on dogs, staff and visitors. Acousticians and shelter architects measured three shelters in the United States, comparing reverberation, bark rate and bark level in each. They end with building advice: lower ceilings with sound-absorbing finishes, smaller kennel rooms holding fewer dogs, fully enclosed single-dog units, and durable, cleanable absorbent material on the upper walls.",
+   "description_zh": "动物收容所很吵，犬舍里到处是硬表面，吠叫声让狗、工作人员和访客都不好受。声学顾问和收容所建筑师测量了美国的三家收容所，比较各自的混响、吠叫频率和吠叫声级。他们最后给出了建筑上的建议：降低天花板并使用吸声饰面，把犬舍分成容纳更少狗的小房间，采用完全封闭的单犬隔间，并在墙面上部使用耐用、可清洁的吸声材料。",
+   "idea_en": "Treat a kennel as a soundscape the dog lives in all day, and change the room before trying to change the dog.",
+   "idea_zh": "把犬舍看作狗整天生活其中的声景；先改房间，再想着改狗。",
+   "method": "The team documented acoustic itineraries through each building and measured reverberation, bark rate and sound level room by room, then compared the three layouts and their finishes. A collaboration between Siebein Acoustic, Animal Arts Design Studios and Friends for Life Animal Shelter in Houston.",
+   "method_zh": "团队记录了穿过每座建筑的“声学路线”，逐个房间测量混响、吠叫频率和声级，再比较三座建筑的布局和饰面。这是 Siebein Acoustic、Animal Arts Design Studios 与休斯敦 Friends for Life Animal Shelter 的合作研究。",
+   "keywords": [
+    "animal shelter",
+    "dogs",
+    "soundscape",
+    "kennel acoustics",
+    "barking",
+    "architectural acoustics",
+    "animal welfare",
+    "Forum Acusticum 2026"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.61782/fa.2026.0759",
+    "doi": "10.61782/fa.2026.0759",
+    "arxiv": "",
+    "venue": "Forum Acusticum 2026 (12th Convention of the European Acoustics Association)",
+    "title": "A Comparison of the Soundscape of Three Animal Shelters"
+   },
+   "source_url": "https://dael.euracoustics.org/confs/landing_pages/fa2026/000759.html",
+   "video": {},
+   "images": [],
+   "added": "2026-12-20"
+  },
+  {
    "id": "yu-fukasawa--fungal-intelligence-framework",
    "creator_ids": [
     "yu-fukasawa"
@@ -41651,6 +42225,53 @@
     "science"
    ],
    "added": "2026-11-24"
+  },
+  {
+   "id": "ozgur-akan--tri-channel-oect-receiver",
+   "creator_ids": [
+    "ozgur-akan"
+   ],
+   "title": "A Control-Referenced Tri-Channel OECT Receiver for Hybrid Molecular Communication Toward Brain Organoid Interfaces",
+   "year": 2026,
+   "field": "organoid",
+   "sub": "wetware",
+   "also": [
+    "biohybrid"
+   ],
+   "organisms": [
+    "neurons",
+    "molecules"
+   ],
+   "kind": "paper",
+   "description": "Brain organoids signal with chemicals as well as with spikes, but most interfaces read only the electrical side. This theoretical study designs a receiver made of three organic electrochemical transistor (OECT) pixels: one selective for dopamine, one for serotonin, and a hydrogel-matched control pixel used as a reference. It treats neurotransmitter release as a molecular communication channel and estimates how reliably symbols could be decoded from it.",
+   "description_zh": "脑类器官除了放电，还用化学物质传递信号，但多数接口只读取电的一面。这项理论研究设计了一种由三个有机电化学晶体管（OECT）像素组成的接收器：一个对多巴胺有选择性，一个对血清素有选择性，还有一个与水凝胶匹配的对照像素用作参考。研究把神经递质的释放当作一条分子通信信道，估计从中解码符号能有多可靠。",
+   "idea_en": "Treat an organoid's neurotransmitters as a communication channel and design the receiver as a communication engineer would.",
+   "idea_zh": "把类器官的神经递质当作一条通信信道，像通信工程师那样去设计接收器。",
+   "method": "The model includes aptamer binding at each pixel, and Monte Carlo simulations compare three modulation schemes (MoSK, CSK-4 and a hybrid of the two). It predicts a detection limit of about 11,866 molecules per symbol at a distance of 45 µm. The authors call the results scenario-based receiver forecasts: no device was built.",
+   "method_zh": "模型包含每个像素上的适配体结合过程，并用蒙特卡洛模拟比较三种调制方式（MoSK、CSK-4 以及两者的混合）。模型预测在 45 微米的距离上，检测下限约为每个符号 11,866 个分子。作者把这些结果称为“基于情景的接收器预测”：并没有实际制作器件。",
+   "keywords": [
+    "molecular communication",
+    "OECT",
+    "dopamine",
+    "serotonin",
+    "aptamer",
+    "brain organoid interface",
+    "simulation",
+    "University of Cambridge"
+   ],
+   "images": [
+    "https://arxiv.org/html/2604.10798v1/Figures/Fig1.png"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1109/tmbmc.2026.3762769",
+    "doi": "10.1109/tmbmc.2026.3762769",
+    "arxiv": "2604.10798",
+    "venue": "IEEE Transactions on Molecular, Biological, and Multi-Scale Communications 2026",
+    "title": "A Control-Referenced Tri-Channel OECT Receiver for Hybrid Molecular Communication Toward Brain Organoid Interfaces"
+   },
+   "source_url": "https://arxiv.org/abs/2604.10798",
+   "video": {},
+   "added": "2026-12-20"
   },
   {
    "id": "laura-cuaya--dog-human-play-vocalizations",
@@ -43453,6 +44074,50 @@
    "added": "2026-11-13"
   },
   {
+   "id": "ivana-macek--amphibian-conversations",
+   "creator_ids": [
+    "ivana-macek"
+   ],
+   "title": "Amphibian Conversations: Exploring Multispecies Ethnographic Methods with Marine Biologists and Pacific Oysters on the West Coast of Sweden",
+   "year": 2026,
+   "field": "mth",
+   "sub": "noticing",
+   "organisms": [
+    "animals",
+    "ecosystems"
+   ],
+   "kind": "paper",
+   "description": "After nearly a decade of participant observation with Pacific oysters and the marine biologists who study them on Sweden's west coast, the anthropologist Ivana Maček reflects on what such fieldwork can and cannot do. The oyster is regarded as alien and invasive, yet it is now well integrated into the local marine ecosystem. She proposes 'amphibian conversations' as a set of conceptual tools for joining the reflexive approach of the humanities with the more exact natural sciences.",
+   "description_zh": "人类学者 Ivana Maček 在瑞典西海岸对太平洋牡蛎以及研究它们的海洋生物学者做了近十年的参与观察，她在文中反思这样的田野工作能做什么、不能做什么。这种牡蛎被视为“外来”和“入侵”物种，但如今已经很好地融入了当地的海洋生态系统。她提出“两栖对话”作为一套概念工具，把人文学科的反思式方法与更精确的自然科学结合起来。",
+   "idea_en": "To know a species that cannot be interviewed, move back and forth between the scientists who measure it and your own time beside it.",
+   "idea_zh": "要认识一个无法接受访谈的物种，就在测量它的科学家与你自己在它身边度过的时间之间来回走动。",
+   "method": "Long-term multispecies ethnography: participant observation with marine biologists and with oysters in the field, written up as a reflection on method. Published in a special issue of Zoophilologica. Polish Journal of Animal Studies.",
+   "method_zh": "这是一项长期的多物种民族志：在野外同时对海洋生物学者和牡蛎做参与观察，并写成一篇关于方法的反思。发表于 Zoophilologica. Polish Journal of Animal Studies 的一期专刊。",
+   "keywords": [
+    "multispecies ethnography",
+    "Pacific oyster",
+    "invasive species",
+    "marine biology",
+    "fieldwork methods",
+    "Sweden",
+    "Stockholm University"
+   ],
+   "images": [
+    "https://journals.us.edu.pl/public/journals/12/cover_issue_1452_pl_PL.png"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.31261/zoophilologica.2026.s.08",
+    "doi": "10.31261/zoophilologica.2026.s.08",
+    "arxiv": "",
+    "venue": "Zoophilologica. Polish Journal of Animal Studies 2026",
+    "title": "Amphibian Conversations: Exploring Multispecies Ethnographic Methods with Marine Biologists and Pacific Oysters on the West Coast of Sweden"
+   },
+   "source_url": "https://journals.us.edu.pl/index.php/ZOOPHILOLOGICA/article/view/21270",
+   "video": {},
+   "also": [],
+   "added": "2026-12-20"
+  },
+  {
    "id": "judith-dorrenbacher--archive-of-tensions",
    "creator_ids": [
     "judith-dorrenbacher",
@@ -44255,6 +44920,50 @@
     "theory"
    ],
    "added": "2026-12-05"
+  },
+  {
+   "id": "marcel-kok--music-festivals-biodiversity",
+   "creator_ids": [
+    "marcel-kok",
+    "timothy-van-renterghem"
+   ],
+   "title": "Assessing the Impact of Outdoor Music Festivals on Biodiversity",
+   "year": 2026,
+   "field": "mth",
+   "sub": "multispecies",
+   "organisms": [
+    "animals",
+    "ecosystems"
+   ],
+   "kind": "paper",
+   "description": "Outdoor music festivals are often held outside cities to spare residents, which puts them next to natural areas. Their impact is usually assessed with measures made for human hearing. The authors propose weighting festival sound by the hearing thresholds of the animal groups concerned and combining that with passive acoustic monitoring of wildlife around the site. They test the approach at a medium-sized festival in Flanders.",
+   "description_zh": "户外音乐节常常办在城市之外，以免打扰居民，结果却紧挨着自然区域。对它们影响的评估，通常用的是为人类听觉制定的指标。作者提出，应按相关动物类群的听阈给音乐节的声音加权，并结合对场地周边野生动物的被动声学监测。他们在佛兰德的一个中型音乐节上检验了这一做法。",
+   "idea_en": "Music is tuned for human ears; to know what it does to the neighbours, measure it with theirs.",
+   "idea_zh": "音乐是为人的耳朵调校的；想知道它对邻居做了什么，就得用邻居的耳朵来量。",
+   "method": "Over successive editions of the festival, the directivity of the loudspeaker arrangement was suggested as a mitigation measure, and it was checked with mobile acoustic measurements from a drone. A conference paper by Ghent University, dBcontrol and partners in Germany, the United Kingdom and Poland.",
+   "method_zh": "在这个音乐节的连续几届中，研究者建议把扬声器阵列的指向性作为缓解措施，并用无人机搭载的移动声学测量加以验证。这是一篇会议论文，由根特大学、dBcontrol 以及德国、英国和波兰的合作者完成。",
+   "keywords": [
+    "music festivals",
+    "biodiversity",
+    "hearing-level weighting",
+    "passive acoustic monitoring",
+    "loudspeaker directivity",
+    "drone measurements",
+    "Forum Acusticum 2026",
+    "Flanders"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.61782/fa.2026.0182",
+    "doi": "10.61782/fa.2026.0182",
+    "arxiv": "",
+    "venue": "Forum Acusticum 2026 (12th Convention of the European Acoustics Association)",
+    "title": "Assessing the impact of outdoor music festivals on biodiversity"
+   },
+   "source_url": "https://dael.euracoustics.org/confs/landing_pages/fa2026/000182.html",
+   "video": {},
+   "images": [],
+   "also": [],
+   "added": "2026-12-20"
   },
   {
    "id": "joanna-cheng--astrofeast",
@@ -46171,6 +46880,47 @@
    "added": "2026-10-18"
   },
   {
+   "id": "george-tan--self-strengthening-living-materials",
+   "creator_ids": [
+    "george-tan"
+   ],
+   "title": "Bioprinting of Self-Strengthening Living Materials Using Cellulose-Producing Bacteria",
+   "year": 2026,
+   "field": "bio",
+   "sub": "bioprinting",
+   "organisms": [
+    "bacteria"
+   ],
+   "kind": "paper",
+   "description": "A printed material that keeps getting stronger after it is printed. The team mixes the cellulose-producing bacterium Komagataeibacter xylinus into a sodium alginate bioink, prints it, and incubates the prints at 30 °C for up to seven days while the bacteria grow cellulose inside the structure. Inks with 2% alginate strengthened themselves the most, and about 4% gave the best overall balance.",
+   "description_zh": "这是一种打印完成之后还会继续变强的材料。团队把产纤维素的细菌 Komagataeibacter xylinus 混入海藻酸钠生物墨水，打印成形，然后在 30 °C 下培养最多七天，让细菌在结构内部长出纤维素。海藻酸钠浓度为 2% 的墨水自我增强的幅度最大，约 4% 的墨水整体表现最均衡。",
+   "idea_en": "Let the printer set the shape and the organism finish the material.",
+   "idea_zh": "让打印机决定形状，让生物把材料做完。",
+   "method": "Bioinks with different sodium alginate concentrations were printed with living bacteria, incubated, and compared over time for how much cellulose formed in place and how the prints' strength changed. A paper at the IISE Annual Conference & Expo 2026.",
+   "method_zh": "研究者用不同海藻酸钠浓度的生物墨水连同活细菌一起打印，培养后比较不同时间点原位生成的纤维素量和打印件强度的变化。论文发表于 IISE Annual Conference & Expo 2026。",
+   "keywords": [
+    "engineered living materials",
+    "bioprinting",
+    "bacterial cellulose",
+    "Komagataeibacter xylinus",
+    "sodium alginate",
+    "bioink",
+    "self-strengthening"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.21872/annual2026_16014",
+    "doi": "10.21872/annual2026_16014",
+    "arxiv": "",
+    "venue": "IISE Annual Conference & Expo 2026",
+    "title": "Bioprinting of Self-Strengthening Living Materials Using Cellulose-Producing Bacteria"
+   },
+   "source_url": "https://doi.org/10.21872/annual2026_16014",
+   "video": {},
+   "images": [],
+   "also": [],
+   "added": "2026-12-20"
+  },
+  {
    "id": "earth-species-project--birdcode",
    "creator_ids": [
     "earth-species-project"
@@ -47247,6 +47997,50 @@
    "added": "2026-10-18"
   },
   {
+   "id": "minna-chudoba--chance-encounters-spatial-resistance",
+   "creator_ids": [
+    "minna-chudoba"
+   ],
+   "title": "Chance Encounters of (More-Than-Human) Spatial Resistance",
+   "year": 2026,
+   "field": "mth",
+   "sub": "noticing",
+   "organisms": [
+    "plants",
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "Urban planning puts vegetation in its place: lawns here, street trees there. But living things are hard to control completely. Trees shed leaves and birds fly their own routes. Chudoba reads these as small acts of resistance to the planned city, and lets two poets guide an urban walker toward chance encounters with unplanned plants and animals in unlikely places.",
+   "description_zh": "城市规划把植被安排得各就各位：草坪在这里，行道树在那里。但活的东西很难被完全管住：树会落叶，鸟会按自己的路线飞。Chudoba 把这些看作对规划城市的小小抵抗，并让两位诗人引导一位城市步行者，去与那些不在规划之内、出现在意想不到之处的植物和动物不期而遇。",
+   "idea_en": "Poems can train attention: they record the plants and animals that a city plan leaves out.",
+   "idea_zh": "诗可以训练注意力：它们记下了城市规划遗漏掉的那些植物和动物。",
+   "method": "A literary and spatial reading of urban poetry by two poets, set against the order of the planned city. A chapter in the open-access book (Hidden) Narratives of Spatial Resistance (TU Delft OPEN Publishing, December 2026).",
+   "method_zh": "这是对两位诗人的城市诗歌所做的文学与空间解读，并与规划城市的秩序相对照。收录于开放获取的文集 (Hidden) Narratives of Spatial Resistance（TU Delft OPEN Publishing，2026 年 12 月）。",
+   "keywords": [
+    "urban nature",
+    "urban poetry",
+    "walking",
+    "spatial resistance",
+    "urban planning",
+    "spontaneous vegetation",
+    "book chapter"
+   ],
+   "images": [
+    "https://books.open.tudelft.nl/public/presses/1/submission_216_231_coverImage_en.png"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.59490/mt.216.149",
+    "doi": "10.59490/mt.216.149",
+    "arxiv": "",
+    "venue": "(Hidden) Narratives of Spatial Resistance (TU Delft OPEN Publishing) 2026",
+    "title": "Chance Encounters of (More-Than-Human) Spatial Resistance"
+   },
+   "source_url": "https://books.open.tudelft.nl/home/catalog/book/216/chapter/149",
+   "video": {},
+   "also": [],
+   "added": "2026-12-20"
+  },
+  {
    "id": "wye-catchment-partnership--river-wye-charter",
    "creator_ids": [
     "wye-catchment-partnership"
@@ -48080,6 +48874,50 @@
    "added": "2026-09-29"
   },
   {
+   "id": "rosa-alsina-pages--cowtalk",
+   "creator_ids": [
+    "rosa-alsina-pages"
+   ],
+   "title": "CowTalk: Deep Learning-Based Acoustic Monitoring of Cattle for Vocal Activity Detection",
+   "year": 2026,
+   "field": "aci",
+   "sub": "wildlife",
+   "also": [
+    "ai"
+   ],
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "CowTalk listens to a barn. A convolutional network detects in real time when cattle are vocalising, as a first step toward monitoring bovine respiratory disease early from sound instead of from handling the animals. Trained on recordings from several farms, the detector reaches 74.05% recall with an F1 score of 57.40%, and the gap in F1 when it is moved to a farm it was not trained on is only 8.67%.",
+   "description_zh": "CowTalk 在“听”一座牛舍。一个卷积网络实时检测牛在什么时候发声，这是第一步，目标是通过声音尽早监测牛呼吸道疾病，而不必去抓动物。用多个牧场的录音训练后，检测器的召回率达到 74.05%，F1 为 57.40%；换到一个没有参与训练的牧场，F1 的差距只有 8.67%。",
+   "idea_en": "A microphone can watch over a herd without touching it, provided the model still works on the next farm.",
+   "idea_zh": "一支麦克风就能照看一群牛而不必碰它们，前提是模型换到下一个牧场还管用。",
+   "method": "Barn audio was classified window by window with a CNN. The authors compared training on one farm with training on several, and tested how much the windows overlap: 0.1 s favours recall and 0.5 s favours precision. Part of the CowTalkPro project at La Salle – Universitat Ramon Llull, Barcelona.",
+   "method_zh": "研究者用 CNN 对牛舍音频逐窗分类，比较了只用一个牧场与用多个牧场训练的效果，并测试了窗口重叠的长短：0.1 秒的重叠有利于召回率，0.5 秒有利于精确率。这是巴塞罗那拉蒙·尤以大学 La Salle 学院 CowTalkPro 项目的一部分。",
+   "keywords": [
+    "cattle vocalisation",
+    "acoustic monitoring",
+    "precision livestock farming",
+    "bovine respiratory disease",
+    "CNN",
+    "cross-farm generalisation",
+    "Forum Acusticum 2026",
+    "La Salle – Universitat Ramon Llull"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.61782/fa.2026.0876",
+    "doi": "10.61782/fa.2026.0876",
+    "arxiv": "",
+    "venue": "Forum Acusticum 2026 (12th Convention of the European Acoustics Association)",
+    "title": "CowTalk: Deep Learning-Based Acoustic Monitoring of Cattle for Vocal Activity Detection"
+   },
+   "source_url": "https://dael.euracoustics.org/confs/landing_pages/fa2026/000876.html",
+   "video": {},
+   "images": [],
+   "added": "2026-12-20"
+  },
+  {
    "id": "natalia-piorecka--crafting-growth",
    "creator_ids": [
     "natalia-piorecka"
@@ -48535,6 +49373,52 @@
     "science"
    ],
    "added": "2026-11-24"
+  },
+  {
+   "id": "tao-boerstra--decolonial-bioaesthetics",
+   "creator_ids": [
+    "tao-boerstra"
+   ],
+   "title": "Decolonial Bioaesthetics: The Role of Bioart in More-Than-Human Crisis Times",
+   "year": 2026,
+   "field": "bio",
+   "sub": "bioart",
+   "also": [
+    "speculation"
+   ],
+   "organisms": [
+    "bacteria",
+    "fungi"
+   ],
+   "kind": "paper",
+   "description": "Boerstra asks what South African bioart does with the lasting violence of colonial modernity, and develops the concept of 'decolonial bioaesthetics' to describe it. Two works are the cases: Leora Farber's exhibition disquieting domesticities, vestiges of violence (or, the ghost in the house) (2021), which works with bacterial cellulose and casts of colonial china, and Miliswa Ndziba's Ocean in a box (2023), which works with mycelium and concrete-composite models and refers to the slave ship São José Paquete de Africa.",
+   "description_zh": "Boerstra 追问南非的生物艺术如何处理殖民现代性遗留至今的暴力，并提出“去殖民生物美学”这一概念来描述它。文章分析了两件作品：Leora Farber 的展览 disquieting domesticities, vestiges of violence (or, the ghost in the house)（2021），使用了细菌纤维素和殖民时期瓷器的翻模；以及 Miliswa Ndziba 的 Ocean in a box（2023），使用了菌丝体和混凝土复合材料模型，并指向奴隶船 São José Paquete de Africa。",
+   "idea_en": "Living materials can carry history: what grows, decays and stains can speak about colonial violence in ways an inert object cannot.",
+   "idea_zh": "活的材料可以承载历史：会生长、会腐坏、会留下痕迹的东西，能以惰性物件做不到的方式讲述殖民暴力。",
+   "method": "Close analysis of two case studies, drawing on posthumanism, new materialism and decolonial thought. Farber's exhibition was shown at the Iziko South African National Gallery in Cape Town and Ndziba's work in SYM | BIO | ART at the FADA Gallery in Johannesburg. Published in Image & Text no. 40, a special issue on biomaterial interventions towards social justice.",
+   "method_zh": "文章对两个案例做了细读，借助的是后人类主义、新物质主义和去殖民思想。Farber 的展览在开普敦的 Iziko South African National Gallery 展出，Ndziba 的作品在约翰内斯堡 FADA Gallery 的 SYM | BIO | ART 展览中展出。论文发表于 Image & Text 第 40 期，这是一期关于“以生物材料介入社会正义”的专刊。",
+   "keywords": [
+    "bioart",
+    "decolonial bioaesthetics",
+    "South African art",
+    "bacterial cellulose",
+    "mycelium",
+    "posthumanism",
+    "new materialism",
+    "Leora Farber",
+    "Miliswa Ndziba"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.17159/2617-3255/2026/n40a20",
+    "doi": "10.17159/2617-3255/2026/n40a20",
+    "arxiv": "",
+    "venue": "Image & Text no. 40, 2026",
+    "title": "Decolonial bioaesthetics: The role of bioart in more-than-human crisis times"
+   },
+   "source_url": "https://doi.org/10.17159/2617-3255/2026/n40a20",
+   "video": {},
+   "images": [],
+   "added": "2026-12-20"
   },
   {
    "id": "hannah-kerner--deer-ai",
@@ -51344,6 +52228,55 @@
    "added": "2026-12-05"
   },
   {
+   "id": "heidi-biggs--film-in-more-than-human-design",
+   "creator_ids": [
+    "heidi-biggs",
+    "doenja-oogjes",
+    "shaowen-bardzell"
+   ],
+   "title": "Film in More-Than-Human Design: Using Film to Envision Beyond the Human",
+   "year": 2026,
+   "field": "mth",
+   "sub": "methods",
+   "organisms": [
+    "ecosystems"
+   ],
+   "kind": "paper",
+   "description": "Three design researchers look back at the films they made in their own more-than-human design projects and ask what film can do that text and diagrams cannot. Treating their videos as an annotated portfolio and drawing on Deleuze, they describe a 'posthuman gaze': a way of filming that moves attention away from the human viewpoint.",
+   "description_zh": "三位设计研究者回看自己在“超越人类”设计项目中拍摄的影片，追问影片能做到哪些文字和图表做不到的事。她们把这些视频当作一份带注解的作品集，并借助德勒兹的思想，描述了一种“后人类凝视”：一种把注意力从人的视角移开的拍摄方式。",
+   "idea_en": "Film is a design research method in its own right: framing and duration can change whose viewpoint a project takes.",
+   "idea_zh": "影片本身就是一种设计研究方法：取景和时长可以改变一个项目站在谁的视角上。",
+   "method": "An annotated portfolio of the authors' own videos, analysed with concepts from Deleuze. A chapter in Springer's Design Research Foundations series.",
+   "method_zh": "这是一份由作者自己的视频构成的带注解作品集，用德勒兹的概念加以分析。收录于 Springer 的 Design Research Foundations 丛书。",
+   "keywords": [
+    "more-than-human design",
+    "film",
+    "annotated portfolio",
+    "posthuman gaze",
+    "Deleuze",
+    "design research methods",
+    "book chapter"
+   ],
+   "images": [
+    "https://media.springernature.com/w316/springer-static/cover-hires/book/978-3-032-14200-9"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1007/978-3-032-14200-9_7",
+    "doi": "10.1007/978-3-032-14200-9_7",
+    "arxiv": "",
+    "venue": "Design Research Foundations (Springer) 2026",
+    "title": "Film in More-Than-Human Design: Using Film to Envision Beyond the Human"
+   },
+   "source_url": "https://doi.org/10.1007/978-3-032-14200-9_7",
+   "video": {},
+   "also": [],
+   "disciplines": [
+    "interaction",
+    "speculative"
+   ],
+   "added": "2026-12-20"
+  },
+  {
    "id": "tim-landgraf--robofish-approach-avoidance",
    "creator_ids": [
     "tim-landgraf"
@@ -51592,6 +52525,48 @@
     "interaction"
    ],
    "added": "2026-10-18"
+  },
+  {
+   "id": "efe-duyan--history-of-bees-eco-utopia",
+   "creator_ids": [
+    "efe-duyan"
+   ],
+   "title": "From Dystopia to Eco-Utopia: Speculative Architecture in Holt Town According to the History of Bees",
+   "year": 2026,
+   "field": "speculation",
+   "sub": "design-fiction",
+   "organisms": [
+    "insects",
+    "ecosystems"
+   ],
+   "kind": "paper",
+   "description": "An architecture studio took a dystopian story as its brief. Speculative projects turned the socio-ecological narrative of The History of Bees (likely Maja Lunde's novel about the loss of pollinators) into eco-utopian proposals for Holt Town in Manchester. Comparing the projects, Duyan finds recurring strategies that link dwelling, adaptive reuse, civic symbolism, aesthetics and ecological infrastructure with alternative social values and everyday practices.",
+   "description_zh": "一门建筑设计课把一个反乌托邦故事当作任务书。课上的推想性项目把《蜜蜂的历史》（很可能是 Maja Lunde 那部关于传粉昆虫消失的小说）中的社会—生态叙事，转化为针对曼彻斯特 Holt Town 的生态乌托邦方案。Duyan 比较了这些项目，发现一些反复出现的策略：它们把居住、适应性再利用、公共象征、美学和生态基础设施，与另一种社会价值和日常实践联系起来。",
+   "idea_en": "A dystopia can serve as a design brief: read what fails in the story, then design the place where it does not.",
+   "idea_zh": "反乌托邦可以当作设计任务书：读出故事里什么失败了，再去设计一个它不会失败的地方。",
+   "method": "A studio-based Research through Design study with cross-case analysis of the resulting projects. Published in Architecture and Urban Planning (2026) by an author at RISEBA University of Applied Sciences, Riga.",
+   "method_zh": "这是一项以设计课为基础的“通过设计做研究”，并对课程产出的项目做了跨案例分析。发表于 Architecture and Urban Planning（2026），作者任职于里加的 RISEBA 应用科学大学。",
+   "keywords": [
+    "speculative architecture",
+    "eco-utopia",
+    "design fiction",
+    "pollinators",
+    "The History of Bees",
+    "research through design",
+    "Manchester"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.2478/aup-2026-0017",
+    "doi": "10.2478/aup-2026-0017",
+    "arxiv": "",
+    "venue": "Architecture and Urban Planning 2026",
+    "title": "From Dystopia to Eco-Utopia: Speculative Architecture in Holt Town According to the History of Bees"
+   },
+   "source_url": "https://doi.org/10.2478/aup-2026-0017",
+   "video": {},
+   "images": [],
+   "also": [],
+   "added": "2026-12-20"
   },
   {
    "id": "miriam-filippi--lab-to-landscape",
@@ -53321,6 +54296,48 @@
    "added": "2026-11-24"
   },
   {
+   "id": "wenxue-wang--cyborg-fish-steering-map",
+   "creator_ids": [
+    "wenxue-wang"
+   ],
+   "title": "High-Resolution Functional Mapping and Neural Encoding Mechanisms for Precise Steering Control of Cyborg Fish via BMI",
+   "year": 2026,
+   "field": "biohybrid",
+   "sub": "biohybrid-robots",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "To steer a fish by brain stimulation, one first needs to know which spot produces which movement. The team stimulated 1,912 stereotaxic sites across the midbrain and cerebellar motor regions of 15 crucian carp and tracked the resulting movements, finding separate zones for tail beating toward the opposite side and for extending the dorsal fin. With the best setting (20 Hz, 7 V), stimulated fish followed S-, I- and O-shaped paths with mean errors of 0.15 to 0.68 body lengths.",
+   "description_zh": "要用脑刺激来引导一条鱼，先得知道刺激哪个位置会引起哪种动作。团队在 15 条鲫鱼的中脑和小脑运动区内刺激了 1,912 个立体定位位点，并追踪由此产生的动作，找到了分别对应“向对侧摆尾”和“展开背鳍”的不同区域。在最佳参数（20 Hz、7 V）下，受刺激的鱼沿 S 形、I 形和 O 形路径游动，平均误差为 0.15 到 0.68 个体长。",
+   "idea_en": "Steering a living animal starts with a fine-grained map of what each brain site does, before any controller is built.",
+   "idea_zh": "引导一只活的动物，先要有一张细致的图谱，标明每个脑位点管什么，然后才谈得上控制器。",
+   "method": "Local field potentials were recorded next to each stimulation site and body movement was extracted with a YOLOv8n-pose tracker. A 5×5 matrix of frequency (10–50 Hz) and voltage (5–9 V) was tested in five further animals. Path following was open-loop, so the stimulation was not corrected from the fish's position.",
+   "method_zh": "研究者在每个刺激位点旁记录局部场电位，并用 YOLOv8n-pose 追踪器提取身体动作。他们另用五条鱼测试了一个 5×5 的频率（10–50 Hz）与电压（5–9 V）组合矩阵。路径跟随是开环的，也就是说刺激不会根据鱼的位置来修正。",
+   "keywords": [
+    "cyborg fish",
+    "brain-machine interface",
+    "crucian carp",
+    "brain stimulation",
+    "functional mapping",
+    "animal steering",
+    "open-loop",
+    "Chinese Academy of Sciences"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1109/tbme.2026.3764555",
+    "doi": "10.1109/tbme.2026.3764555",
+    "arxiv": "",
+    "venue": "IEEE Transactions on Biomedical Engineering 2026",
+    "title": "High-Resolution Functional Mapping and Neural Encoding Mechanisms for Precise Steering Control of Cyborg Fish via BMI"
+   },
+   "source_url": "https://doi.org/10.1109/tbme.2026.3764555",
+   "video": {},
+   "images": [],
+   "also": [],
+   "added": "2026-12-20"
+  },
+  {
    "id": "yuxi-wu--hike-your-own-hike",
    "creator_ids": [
     "yuxi-wu"
@@ -53514,6 +54531,50 @@
     "art"
    ],
    "added": "2026-11-24"
+  },
+  {
+   "id": "leandro-lopez--honouring-the-mana-of-a-river",
+   "creator_ids": [
+    "leandro-lopez"
+   ],
+   "title": "Honouring the Mana of an Agriculturally Constrained River: How Landscape Design May Transform Engagement with the Waingawa River in the Context of the Legal Personhood of Non-Human Entities",
+   "year": 2026,
+   "field": "speculation",
+   "sub": "rights-politics",
+   "also": [
+    "mth"
+   ],
+   "organisms": [
+    "ecosystems"
+   ],
+   "kind": "paper",
+   "description": "Aotearoa New Zealand's Te Awa Tupua Act 2017 recognised a river as a legal person. This doctoral thesis in landscape architecture asks what that shift means for design, taking the Waingawa River in the Wairarapa, a river hemmed in by farming, as its case. Lopez works through a cycle he calls encounters, translation and re-translation, and ends with design propositions about access to the river, rock piles, ecological pockets and a changed relationship with flood management.",
+   "description_zh": "新西兰 2017 年的 Te Awa Tupua 法案承认一条河流具有法律人格。这篇景观设计博士论文追问这一转变对设计意味着什么，并以 Wairarapa 地区被农业挤压的 Waingawa 河为案例。Lopez 通过一个他称为“相遇、转译、再转译”的循环展开工作，最后提出了若干设计主张，涉及人们如何接近河流、石堆、生态小区域，以及与防洪管理之间关系的改变。",
+   "idea_en": "If a river has standing in law, design has to begin by meeting the river, not by surveying a site.",
+   "idea_zh": "如果一条河在法律上有了地位，设计就得从与河相遇开始，而不是从勘测一块场地开始。",
+   "method": "Research through design: repeated encounters with the river, LiDAR terrain data and drawing, with wonder as a guiding attitude. A PhD thesis at the Wellington School of Architecture, Te Herenga Waka—Victoria University of Wellington, awarded in December 2026 and open access.",
+   "method_zh": "这是一项通过设计进行的研究：反复与河流相遇，使用 LiDAR 地形数据和绘图，并以“惊奇”作为指引的态度。这是惠灵顿维多利亚大学惠灵顿建筑学院的博士论文，2026 年 12 月获得学位，可开放获取。",
+   "keywords": [
+    "rights of nature",
+    "legal personhood",
+    "rivers",
+    "landscape architecture",
+    "Te Awa Tupua",
+    "Waingawa River",
+    "Aotearoa New Zealand",
+    "PhD thesis"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.26686/krb8-m5v2",
+    "doi": "10.26686/krb8-m5v2",
+    "arxiv": "",
+    "venue": "PhD thesis, Te Herenga Waka—Victoria University of Wellington, 2026",
+    "title": "Honouring the mana of an agriculturally constrained river. How landscape design may transform engagement with the Waingawa River in the context of the legal personhood of non-human entities."
+   },
+   "source_url": "https://doi.org/10.26686/krb8-m5v2",
+   "video": {},
+   "images": [],
+   "added": "2026-12-20"
   },
   {
    "id": "jamie-mclaughlin--horse-re-id",
@@ -54030,6 +55091,47 @@
     "product"
    ],
    "added": "2026-10-18"
+  },
+  {
+   "id": "erin-schliep--camera-trap-ai-human-fusion",
+   "creator_ids": [
+    "erin-schliep"
+   ],
+   "title": "Improving Ecological Inference and Uncertainty Quantification from Camera Trap Data Through the Fusion of AI Confidences and Manual Annotations",
+   "year": 2026,
+   "field": "ai",
+   "sub": "eco-ai",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "Camera traps produce more images than people can label, and AI labels are a different kind of data from human ones. This paper builds a Bayesian hierarchical model that combines the AI's confidence scores with human annotations, so that the uncertainty carries through to the ecological conclusion. Applied to the body condition of white-tailed deer in North Carolina, it finds that bucks in rut are in better condition than other deer and that green, open habitats go with high body condition.",
+   "description_zh": "红外相机拍下的图像多到人标不过来，而 AI 给出的标注与人的标注是性质不同的数据。这篇论文建立了一个贝叶斯层级模型，把 AI 的置信度与人工标注结合起来，让不确定性一直传递到最终的生态学结论。把它用于北卡罗来纳州白尾鹿的体况分析，结果显示发情期的雄鹿体况好于其他鹿，绿色开阔的生境与较好的体况相关。",
+   "idea_en": "Use the classifier's doubt as data instead of discarding it at a threshold.",
+   "idea_zh": "把分类器的“拿不准”当作数据来用，而不是用一个阈值把它丢掉。",
+   "method": "A data-fusion model treats AI confidences and human labels as two sources about the same images; simulations show better inference and prediction than traditional approaches, with uncertainty quantified. Statisticians and wildlife ecologists at North Carolina State University, including Roland Kays, worked on it together.",
+   "method_zh": "数据融合模型把 AI 置信度和人工标注当作关于同一批图像的两种信息来源；模拟显示，它的推断和预测都优于传统做法，并且给出了不确定性的量化。这是北卡罗来纳州立大学的统计学者与野生动物生态学者（包括 Roland Kays）的合作。",
+   "keywords": [
+    "camera traps",
+    "Bayesian hierarchical model",
+    "data fusion",
+    "uncertainty",
+    "white-tailed deer",
+    "body condition",
+    "North Carolina State University"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1214/26-aoas2267",
+    "doi": "10.1214/26-aoas2267",
+    "arxiv": "",
+    "venue": "The Annals of Applied Statistics 2026",
+    "title": "Improving ecological inference and uncertainty quantification from camera trap data through the fusion of AI confidences and manual annotations"
+   },
+   "source_url": "https://doi.org/10.1214/26-aoas2267",
+   "video": {},
+   "images": [],
+   "also": [],
+   "added": "2026-12-20"
   },
   {
    "id": "laura-cinti--ai-in-the-sky",
@@ -57192,6 +58294,48 @@
    "added": "2026-11-13"
   },
   {
+   "id": "cathryn-haigh--mesh-mea-cerebral-organoids",
+   "creator_ids": [
+    "cathryn-haigh"
+   ],
+   "title": "Mesh MEA Enables Longitudinal Electrophysiological Recording of Cerebral Organoids",
+   "year": 2026,
+   "field": "organoid",
+   "sub": "wetware",
+   "organisms": [
+    "neurons"
+   ],
+   "kind": "paper",
+   "description": "Recording a brain organoid's electrical activity over weeks is difficult because the tissue has to stay alive and keep its shape on the electrodes. This preprint grows human cerebral organoids directly on a mesh multi-electrode array (MEA), an open grid instead of a flat plate. The organoids could be recorded repeatedly over several weeks, and compared with planar arrays the mesh conserved their 3D architecture and synapses and reduced metabolic stress and cell death.",
+   "description_zh": "要连续几周记录脑类器官的电活动并不容易：组织必须在电极上活下去，还要保持原有的形状。这篇预印本把人脑类器官直接养在网状多电极阵列（MEA）上——它是一张镂空的网，而不是一块平板。类器官可以在数周内被反复记录；与平面阵列相比，网状阵列保住了它们的三维结构和突触，并减轻了代谢压力和细胞死亡。",
+   "idea_en": "Long experiments with living neural tissue need an interface the tissue can live on, not one it is only pressed against.",
+   "idea_zh": "要对活的神经组织做长期实验，需要一个它能在上面生活的接口，而不是一个只是被压上去的接口。",
+   "method": "Organoids were cultured on mesh MEAs and recorded longitudinally; tissue architecture, synapses, metabolic stress and cell death were compared with organoids on planar MEAs. The authors expect the approach to suit slow-acting drugs and organoid models of chronic disease. A bioRxiv preprint (December 2026), not yet peer reviewed, from NIAID's Rocky Mountain Laboratories with co-authors at Multi Channel Systems MCS.",
+   "method_zh": "研究者把类器官养在网状 MEA 上做纵向记录，并与放在平面 MEA 上的类器官比较组织结构、突触、代谢压力和细胞死亡。作者认为这种方法适合研究起效缓慢的药物和慢性疾病的类器官模型。这是一篇 bioRxiv 预印本（2026 年 12 月），尚未经过同行评审，来自 NIAID 落基山实验室，合作者来自 Multi Channel Systems MCS。",
+   "keywords": [
+    "cerebral organoids",
+    "mesh MEA",
+    "multi-electrode array",
+    "longitudinal recording",
+    "electrophysiology",
+    "NIH",
+    "Rocky Mountain Laboratories",
+    "preprint"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.64898/2026.12.16.774544",
+    "doi": "10.64898/2026.12.16.774544",
+    "arxiv": "",
+    "venue": "bioRxiv 2026",
+    "title": "Mesh MEA enables longitudinal electrophysiological recording of cerebral organoids"
+   },
+   "source_url": "https://doi.org/10.64898/2026.12.16.774544",
+   "video": {},
+   "images": [],
+   "also": [],
+   "added": "2026-12-20"
+  },
+  {
    "id": "anicka-yi--message-from-the-mud",
    "creator_ids": [
     "anicka-yi"
@@ -57876,6 +59020,48 @@
    "added": "2026-12-15"
   },
   {
+   "id": "stephen-marsland--bird-call-domain-shift",
+   "creator_ids": [
+    "stephen-marsland"
+   ],
+   "title": "Mitigating Domain Shift in Bird Call Recognition",
+   "year": 2026,
+   "field": "ai",
+   "sub": "eco-ai",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "A bird-call recogniser trained on one set of recordings often fails on recordings from another source. The authors measure the drop at 18–84% of performance, depending on which sources are paired, and show that adaptive background subtraction, a preprocessing step applied to each recording before classification, reduces the loss to 18–32%.",
+   "description_zh": "用一批录音训练出来的鸟鸣识别器，换到另一个来源的录音上常常失灵。作者测得性能损失在 18% 到 84% 之间，具体取决于哪两个来源配对；他们还表明，自适应背景减除——在分类之前对每段录音做的一步预处理——能把损失降到 18–32%。",
+   "idea_en": "Part of what a recogniser learns is the recorder and the place; remove those and it transfers better.",
+   "idea_zh": "识别器学到的东西里，有一部分其实是录音机和录音地点；把这些去掉，它迁移起来就更好。",
+   "method": "Recognisers were trained on one recording source and tested on others, with and without adaptive background subtraction. From the School of Mathematics and Statistics, Victoria University of Wellington.",
+   "method_zh": "研究者用一个来源的录音训练识别器，再在其他来源上测试，并比较使用与不使用自适应背景减除的结果。研究来自惠灵顿维多利亚大学数学与统计学院。",
+   "keywords": [
+    "bird calls",
+    "domain shift",
+    "bioacoustics",
+    "background subtraction",
+    "generalisation",
+    "passive acoustic monitoring",
+    "Forum Acusticum 2026",
+    "Aotearoa New Zealand"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.61782/fa.2026.0241",
+    "doi": "10.61782/fa.2026.0241",
+    "arxiv": "",
+    "venue": "Forum Acusticum 2026 (12th Convention of the European Acoustics Association)",
+    "title": "Mitigating Domain Shift in Bird Call Recognition"
+   },
+   "source_url": "https://dael.euracoustics.org/confs/landing_pages/fa2026/000241.html",
+   "video": {},
+   "images": [],
+   "also": [],
+   "added": "2026-12-20"
+  },
+  {
    "id": "maria-debinska--physarum-boundary-object",
    "creator_ids": [
     "maria-debinska"
@@ -58071,6 +59257,54 @@
     "speculative"
    ],
    "added": "2026-10-18"
+  },
+  {
+   "id": "upinder-kaur--moocap",
+   "creator_ids": [
+    "upinder-kaur"
+   ],
+   "title": "MooCap: A Multi-View Benchmark for Cow-Object-Human Interaction and Behavior Dynamics",
+   "year": 2026,
+   "field": "aci",
+   "sub": "wildlife",
+   "also": [
+    "ai"
+   ],
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "MooCap is a video dataset for studying how dairy cows respond to things that are new to them. It holds 42 hours of synchronised multi-camera video of 43 cows in seven test scenarios, among them a novel environment, a novel object, an approaching human, unfamiliar cows and a maternal reunion, annotated with 23 behaviours and 39 body keypoints across 157 sessions. Current temporal segmentation models reach only 66.4% frame accuracy on it.",
+   "description_zh": "MooCap 是一个视频数据集，用来研究奶牛如何应对对它们来说陌生的事物。它包含 43 头奶牛在七种测试情境下的 42 小时同步多机位视频，情境包括陌生环境、陌生物体、走近的人、不熟悉的同类以及母牛与小牛重聚；157 个录制场次标注了 23 种行为和 39 个身体关键点。现有的时序分割模型在它上面只能达到 66.4% 的逐帧准确率。",
+   "idea_en": "How a cow approaches, inspects or avoids something says more about her than isolated actions do, and current vision models still miss it.",
+   "idea_zh": "一头牛如何靠近、打量或躲开某样东西，比孤立的动作更能说明它的状态，而现有的视觉模型仍然看不出这些。",
+   "method": "Cows were filmed from several synchronised viewpoints during behavioural tests and annotated over time. State-of-the-art temporal segmentation models were benchmarked on the data; the best reached 66.4% frame accuracy and 30.6% F1@0.5. From Purdue University, presented at CVPR 2026, with a public code repository.",
+   "method_zh": "研究者在行为测试中用多个同步机位拍摄奶牛，并按时间做了标注。他们用这些数据评测了最先进的时序分割模型，最好的模型逐帧准确率为 66.4%，F1@0.5 为 30.6%。研究来自普渡大学，发表于 CVPR 2026，代码仓库已公开。",
+   "keywords": [
+    "dairy cows",
+    "multi-view video",
+    "behaviour benchmark",
+    "animal welfare",
+    "pose estimation",
+    "temporal action segmentation",
+    "CVPR 2026",
+    "Purdue University"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1109/cvpr54509.2026.02550",
+    "doi": "10.1109/cvpr54509.2026.02550",
+    "arxiv": "",
+    "venue": "CVPR 2026",
+    "title": "MooCap: A Multi-View Benchmark for Cow-Object-Human Interaction and Behavior Dynamics"
+   },
+   "source_url": "https://cvpr.thecvf.com/virtual/2026/poster/38713",
+   "code_url": "https://github.com/IannoIITR/MooCap",
+   "video": {},
+   "images": [],
+   "disciplines": [
+    "science"
+   ],
+   "added": "2026-12-20"
   },
   {
    "id": "andrew-whitcomb--more-than-weeds",
@@ -58794,6 +60028,45 @@
     "material"
    ],
    "added": "2026-09-28"
+  },
+  {
+   "id": "judith-glover--mycelium-wildfire-jacket",
+   "creator_ids": [
+    "judith-glover",
+    "tien-huynh"
+   ],
+   "title": "Mycelium Wildfire Jacket",
+   "year": 2026,
+   "field": "bio",
+   "sub": "mycelium",
+   "organisms": [
+    "fungi"
+   ],
+   "kind": "prototype",
+   "description": "A firefighter's jacket made from mycelium leather. RMIT researchers grow the material from fungal networks on agricultural waste. According to the team it can self-extinguish when exposed to flame, and it has OEKO-TEX STANDARD 100 Product Class II certification, which confirms it is safe for direct skin contact. The prototype is on show in 'Plant Life: The Nature of Design' at the National Gallery of Victoria's Ian Potter Centre in Melbourne (28 August 2026 – 7 February 2027).",
+   "description_zh": "这是一件用菌丝体皮革做的消防夹克。RMIT 的研究者用农业废料培养真菌菌丝网络，得到这种材料。据团队介绍，它遇到火焰后能自行熄灭，并已取得 OEKO-TEX STANDARD 100 的 Product Class II 认证，说明它可以直接接触皮肤。这件原型正在墨尔本维多利亚国立美术馆 Ian Potter Centre 的展览“Plant Life: The Nature of Design”中展出（2026 年 8 月 28 日至 2027 年 2 月 7 日）。",
+   "idea_en": "Fungal material is usually shown as soft and decorative; here it is tried in a garment where failure matters.",
+   "idea_zh": "真菌材料通常以柔软、装饰性的面貌出现；这一次，它被放到一件不容出错的服装上接受检验。",
+   "method": "Mycelium is grown on agricultural waste under controlled conditions into a leather-like material and made up into a jacket. The team is the industrial designer Judith Glover, the material scientist Tien Huynh, the microbiologist Mohamad Arekha Bentangan and the bio-designer Alexi Freeman. RMIT describes the protective properties found in early testing as promising; the jacket is a prototype.",
+   "method_zh": "菌丝体在受控条件下于农业废料上长成类似皮革的材料，再被做成夹克。团队成员是工业设计师 Judith Glover、材料科学学者 Tien Huynh、微生物学者 Mohamad Arekha Bentangan 和生物设计师 Alexi Freeman。RMIT 表示早期测试显示出的防护性能令人看好；这件夹克目前是一件原型。",
+   "keywords": [
+    "mycelium leather",
+    "fire resistance",
+    "firefighter jacket",
+    "agricultural waste",
+    "RMIT University",
+    "NGV",
+    "Plant Life: The Nature of Design"
+   ],
+   "images": [
+    "https://www.rmit.edu.au/assets/rmit-images/news/2026/sept/fungi-jacket/PlantLife-MycelliumJacket-Banner.jpg",
+    "https://www.rmit.edu.au/assets/rmit-images/news/2026/sept/fungi-jacket/PlantLife-MycelliumJacket-20.jpg"
+   ],
+   "source_url": "https://www.rmit.edu.au/news/all-news/2026/sep/fungi-fire-jacket",
+   "video": {},
+   "paper": {},
+   "also": [],
+   "added": "2026-12-20"
   },
   {
    "id": "orkan-telhan--mycelium-reservoir-chips",
@@ -60444,6 +61717,43 @@
    "added": "2026-12-15"
   },
   {
+   "id": "ella-hetherington--papyrus-v",
+   "creator_ids": [
+    "ella-hetherington"
+   ],
+   "title": "Papyrus V",
+   "year": 2026,
+   "field": "bio",
+   "sub": "microbial",
+   "organisms": [
+    "bacteria"
+   ],
+   "kind": "prototype",
+   "description": "Papyrus V is a poster screen-printed with ink grown from bacteria, commissioned for the V&A display 'Biocolour'. Beside it is an A4 sheet printed by an inkjet printer loaded with bacterial ink, meant to show that bacterial growth can be controlled closely enough to give sharply defined print on paper or bioplastic. The display presents natural alternatives to toxic industrial colourants and runs from 26 November 2026 to 31 October 2027 at V&A South Kensington.",
+   "description_zh": "Papyrus V 是一张用细菌“长”出来的油墨丝网印刷的海报，受 V&A 的陈列“Biocolour”委托创作。与它并排展出的，是一张 A4 打印件，出自一台装了细菌油墨的喷墨打印机；它想说明细菌的生长可以被控制得足够精确，能在纸或生物塑料上印出边缘清晰的图文。这个陈列介绍的是可以替代有毒工业着色剂的天然方案，于 2026 年 11 月 26 日至 2027 年 10 月 31 日在 V&A South Kensington 展出。",
+   "idea_en": "A new pigment matters once it runs through ordinary machines: the screen, the office printer.",
+   "idea_zh": "一种新色素要真正有用，得能走通寻常的机器：丝网，办公室里的打印机。",
+   "method": "Pigment produced by bacteria is made into ink, used for screen printing and loaded into an inkjet printer. The display is part of Make Good: Rethinking Material Futures, the V&A's ten-year programme on natural, renewable materials.",
+   "method_zh": "细菌产生的色素被制成油墨，用于丝网印刷，并装进一台喷墨打印机。这个陈列属于 V&A 为期十年、关注天然可再生材料的项目 Make Good: Rethinking Material Futures。",
+   "keywords": [
+    "bacterial pigment",
+    "microbial ink",
+    "screen printing",
+    "inkjet printer",
+    "biocolour",
+    "V&A",
+    "Make Good"
+   ],
+   "images": [
+    "https://static-2026.dezeen.com/uploads/2026/11/VA_dezeen_2364_col_6.jpg"
+   ],
+   "source_url": "https://www.dezeen.com/2026/12/11/va-biocolour-exhibition-natural-alternatives-toxic-industrial-colourants/",
+   "video": {},
+   "paper": {},
+   "also": [],
+   "added": "2026-12-20"
+  },
+  {
    "id": "thang-vo-doan--paraborg",
    "creator_ids": [
     "thang-vo-doan"
@@ -60795,6 +62105,50 @@
     "interaction"
    ],
    "added": "2026-10-18"
+  },
+  {
+   "id": "ileana-herrera--fabricated-inaturalist-records",
+   "creator_ids": [
+    "ileana-herrera"
+   ],
+   "title": "Perverse Incentives in Citizen Science: A Wave of Fabricated iNaturalist Records in Ecuador",
+   "year": 2026,
+   "field": "hni",
+   "sub": "citizen-science",
+   "organisms": [
+    "ecosystems",
+    "animals",
+    "plants"
+   ],
+   "kind": "paper",
+   "description": "Between 19 and 22 November 2026, nearly 115,000 observations from Ecuador were uploaded to iNaturalist, 96% of them from accounts created in those four days. The surge followed an instruction to participants in Jóvenes en Acción, a paid government youth programme, to record at least ten observations each, with their next payment at stake. Many records carried AI-generated or copyright-infringing images, photographs duplicated across accounts, irrelevant sound recordings, or pictures of handled, caged or killed animals.",
+   "description_zh": "2026 年 11 月 19 日至 22 日，来自厄瓜多尔的近 11.5 万条观察记录被上传到 iNaturalist，其中 96% 出自这四天内新注册的账号。起因是政府的有偿青年项目 Jóvenes en Acción 要求参与者每人至少记录十条观察，否则会影响下一笔补贴的发放。许多记录使用的是 AI 生成或侵犯版权的图片、在多个账号间重复的照片、无关的录音，或是被抓在手里、关在笼中甚至被杀死的动物的照片。",
+   "idea_en": "Pay per record and you get records, not observation; a platform's incentives are part of its design.",
+   "idea_zh": "按条付钱，得到的是记录而不是观察；平台的激励机制本身就是设计的一部分。",
+   "method": "The authors document the timing, the accounts and the kinds of fabrication. They argue that tying payment to a quota put quantity before truthfulness, overloaded volunteer identifiers and risks passing errors into GBIF and later conservation analyses. An EcoEvoRxiv preprint (17 December 2026), accepted in Oryx as a Conservation News item.",
+   "method_zh": "作者记录了这次事件的时间、账号以及造假的类型。他们认为，把补贴与记录数量挂钩使数量压过了真实性，让志愿鉴定者不堪重负，并可能把错误带入 GBIF 以及之后的保护分析。这是一篇 EcoEvoRxiv 预印本（2026 年 12 月 17 日），已被 Oryx 的 Conservation News 栏目接收。",
+   "keywords": [
+    "iNaturalist",
+    "citizen science",
+    "data quality",
+    "perverse incentives",
+    "AI-generated images",
+    "Ecuador",
+    "GBIF",
+    "preprint"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.32942/x2xx3f",
+    "doi": "10.32942/x2xx3f",
+    "arxiv": "",
+    "venue": "EcoEvoRxiv 2026 (accepted, Oryx)",
+    "title": "Perverse incentives in citizen science: a wave of fabricated iNaturalist records in Ecuador"
+   },
+   "source_url": "https://ecoevorxiv.org/repository/view/16759/",
+   "video": {},
+   "images": [],
+   "also": [],
+   "added": "2026-12-20"
   },
   {
    "id": "dimitri-giunchi--robotfalcon-pigeons",
@@ -62025,6 +63379,49 @@
    "added": "2026-11-13"
   },
   {
+   "id": "subhransu-maji--realbirdid",
+   "creator_ids": [
+    "subhransu-maji"
+   ],
+   "title": "RealBirdID: Benchmarking Bird Species Identification in the Era of MLLMs",
+   "year": 2026,
+   "field": "ai",
+   "sub": "eco-ai",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "Many bird photographs cannot be identified to species from the image alone: the bird is hidden, the picture is poor, or the species can only be told apart by voice. RealBirdID is a benchmark in which a model must either name the species or abstain and give the reason, such as 'requires vocalization', 'low quality image' or 'view obstructed'. Multimodal models including GPT-5 and Gemini-2.5 Pro score under 13% accuracy on the answerable images and give poor reasons when they abstain.",
+   "description_zh": "很多鸟类照片单凭图像无法鉴定到种：鸟被挡住了，照片质量太差，或者这些种只能靠叫声区分。RealBirdID 是一个基准测试，要求模型要么给出物种名，要么放弃作答并说明理由，例如“需要听叫声”“图像质量低”“视线被遮挡”。包括 GPT-5 和 Gemini-2.5 Pro 在内的多模态模型，在可以作答的图片上准确率不到 13%，放弃作答时给出的理由也不好。",
+   "idea_en": "A good identifier knows when a photograph is not enough, and can say what else it would need.",
+   "idea_zh": "好的鉴定者知道什么时候一张照片不够用，并且说得出还需要什么。",
+   "method": "The benchmark scores species accuracy on an answerable set and, for images that cannot be resolved, whether the model abstains and whether its stated reason is the right one. From the University of Massachusetts Amherst; presented at CVPR 2026.",
+   "method_zh": "这个基准在可作答的图片集上评测物种准确率；对无法确定的图片，则看模型是否放弃作答，以及它给出的理由是否正确。研究来自马萨诸塞大学阿默斯特分校，发表于 CVPR 2026。",
+   "keywords": [
+    "bird identification",
+    "benchmark",
+    "abstention",
+    "multimodal LLM",
+    "fine-grained recognition",
+    "CVPR 2026",
+    "UMass Amherst"
+   ],
+   "images": [
+    "https://arxiv.org/html/2603.27033v1/qualitative_v2.png"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1109/cvpr54509.2026.00233",
+    "doi": "10.1109/cvpr54509.2026.00233",
+    "arxiv": "2603.27033",
+    "venue": "CVPR 2026",
+    "title": "RealBirdID: Benchmarking Bird Species Identification in the Era of MLLMs"
+   },
+   "source_url": "https://arxiv.org/abs/2603.27033",
+   "video": {},
+   "also": [],
+   "added": "2026-12-20"
+  },
+  {
    "id": "mayalen-etcheverry--reasoning-nca",
    "creator_ids": [
     "mayalen-etcheverry"
@@ -62223,6 +63620,48 @@
     "product"
    ],
    "added": "2026-10-18"
+  },
+  {
+   "id": "scott-mccrickard--reflective-nature-vr",
+   "creator_ids": [
+    "scott-mccrickard"
+   ],
+   "title": "Reflective Nature Experiences in Virtual Reality",
+   "year": 2026,
+   "field": "hni",
+   "sub": "digital-nature",
+   "organisms": [
+    "ecosystems",
+    "humans"
+   ],
+   "kind": "paper",
+   "description": "A virtual-reality nature environment designed for mindfulness and reflection, built with accessibility in mind for people who cannot easily get outdoors. In a pilot study with ten participants, moving continuously through the scene felt more immersive than teleporting from point to point.",
+   "description_zh": "这是一个为正念和静思而设计的虚拟现实自然环境，设计时特别考虑了无障碍，面向那些不容易到户外去的人。在一项有十名参与者的先导研究中，在场景里连续移动比从一个点瞬移到另一个点更有沉浸感。",
+   "idea_en": "How you move through a virtual landscape shapes whether it feels like being in nature.",
+   "idea_zh": "你在虚拟景观中如何移动，决定了它像不像身处自然。",
+   "method": "The team built the environment and ran a pilot study (n=10) comparing continuous movement with teleportation. From the computer science department at Virginia Tech; presented at the 1st International Workshop on the Future of Human-Computer Interaction (2026).",
+   "method_zh": "团队搭建了这个环境，并做了一项先导研究（10 人），比较连续移动与瞬移两种方式。研究来自弗吉尼亚理工大学计算机系，发表于第一届 Future of Human-Computer Interaction 国际研讨会（2026）。",
+   "keywords": [
+    "virtual reality",
+    "virtual nature",
+    "mindfulness",
+    "accessibility",
+    "locomotion",
+    "pilot study",
+    "Virginia Tech"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3860405.3860626",
+    "doi": "10.1145/3860405.3860626",
+    "arxiv": "",
+    "venue": "1st International Workshop on the Future of Human-Computer Interaction (ACM) 2026",
+    "title": "Reflective Nature Experiences in Virtual Reality"
+   },
+   "source_url": "https://doi.org/10.1145/3860405.3860626",
+   "video": {},
+   "images": [],
+   "also": [],
+   "added": "2026-12-20"
   },
   {
    "id": "anna-carena-mosler--relational-darkness",
@@ -63935,6 +65374,48 @@
    "added": "2026-11-13"
   },
   {
+   "id": "rafiu-king-raji--smart-clothing-animal-care",
+   "creator_ids": [
+    "rafiu-king-raji"
+   ],
+   "title": "Smart Clothing and Technologies for Animal Care: A Review of Wearable and Non-Wearable Systems",
+   "year": 2026,
+   "field": "aci",
+   "sub": "companion",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "A review of the sensors people now put on, or point at, their animals. From 1,847 records the authors keep 287 sources covering research, products and the market. Location and activity tracking are mature, with behaviour classification reported at 94–96%. Physiological sensing lags behind: fur gets in the way, the animals do not sweat as humans do, and few devices have been validated by veterinarians.",
+   "description_zh": "这是一篇综述，梳理人们如今戴在动物身上、或对准动物的各种传感器。作者从 1,847 条记录中筛出 287 份文献，涵盖研究、产品和市场。定位和活动追踪已经成熟，文献报告的行为分类准确率为 94–96%。生理传感则明显落后：毛发造成阻碍，动物不像人那样出汗，而且很少有设备经过兽医验证。",
+   "idea_en": "A wearable for an animal cannot be a shrunken human wearable; the body it sits on works differently.",
+   "idea_zh": "给动物用的可穿戴设备不能只是缩小版的人用设备，因为它所贴着的身体运作方式不同。",
+   "method": "A structured literature review of wearable and non-wearable (ambient) systems, combined with market data: the authors report 14.3% annual market growth, with dogs accounting for 60–65% of revenue and cats the fastest-growing segment.",
+   "method_zh": "这是一篇结构化文献综述，涵盖可穿戴系统和非穿戴式（环境）系统，并结合了市场数据：作者报告市场年增长率为 14.3%，其中狗占收入的 60–65%，猫是增长最快的部分。",
+   "keywords": [
+    "pet wearables",
+    "smart clothing",
+    "animal care",
+    "physiological sensing",
+    "activity tracking",
+    "review",
+    "dogs and cats",
+    "Sensor Review"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1108/sr-04-2026-0420",
+    "doi": "10.1108/sr-04-2026-0420",
+    "arxiv": "",
+    "venue": "Sensor Review 2026",
+    "title": "Smart clothing and technologies for animal care: a review of wearable and non-wearable systems"
+   },
+   "source_url": "https://doi.org/10.1108/sr-04-2026-0420",
+   "video": {},
+   "images": [],
+   "also": [],
+   "added": "2026-12-20"
+  },
+  {
    "id": "julia-brekl--wildlife-monitoring-technologies-community-conservation",
    "creator_ids": [
     "julia-brekl"
@@ -64081,6 +65562,93 @@
    "added": "2026-11-13"
   },
   {
+   "id": "marc-laurin-schimke--sonic-selva",
+   "creator_ids": [
+    "marc-laurin-schimke"
+   ],
+   "title": "Sonic Selva: Calibrated Ambisonic and Binaural Soundscape Baselines of Venezuelan Biotopes",
+   "year": 2026,
+   "field": "hni",
+   "sub": "digital-nature",
+   "also": [
+    "ecoart"
+   ],
+   "organisms": [
+    "ecosystems",
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "Sonic Selva is an open-access collection of spatial audio recorded in Venezuelan rainforests and savannas in 2024. It covers 62 locations with 23 hours of third-order Ambisonics, 14 hours of calibrated binaural recordings, 3 hours of synchronised 360° video and more than 71 hours of continuous recordings that follow whole day-and-night cycles. Because the binaural recordings are calibrated, they keep the real sound levels and can serve as baselines for later comparison.",
+   "description_zh": "Sonic Selva 是一个开放获取的空间音频数据集，2024 年录制于委内瑞拉的雨林和稀树草原。它覆盖 62 个地点，包含 23 小时的三阶 Ambisonics 录音、14 小时经过校准的双耳录音、3 小时同步的 360° 视频，以及超过 71 小时、覆盖完整昼夜周期的连续录音。由于双耳录音经过校准，它们保留了真实的声级，可以作为日后比较的基线。",
+   "idea_en": "A soundscape can be archived like a specimen: measured, calibrated and open, so that a place can be heard again later.",
+   "idea_zh": "声景可以像标本一样存档：经过测量、校准并且开放，让一个地方日后还能被重新听到。",
+   "method": "Recordings were made with a HEAD acoustics SQobold binaural system with BHS II and a Zylia ZM-1 Ambisonics microphone. The paper describes working in tropical conditions and using noise profiles measured in an anechoic chamber to reduce the equipment's self-noise. The author names monitoring, machine learning, virtual soundscape reconstruction and research on how such soundscapes affect people as uses.",
+   "method_zh": "录音使用了 HEAD acoustics SQobold 双耳测量系统（配 BHS II）和 Zylia ZM-1 Ambisonics 麦克风。论文介绍了在热带条件下工作的经验，以及如何利用在消声室里测得的噪声特征来降低设备的本底噪声。作者列举的用途包括监测、机器学习、虚拟声景重建，以及研究这类声景对人的影响。",
+   "keywords": [
+    "soundscape",
+    "spatial audio",
+    "Ambisonics",
+    "binaural recording",
+    "ecoacoustics",
+    "Venezuela",
+    "open dataset",
+    "Forum Acusticum 2026"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.61782/fa.2026.0287",
+    "doi": "10.61782/fa.2026.0287",
+    "arxiv": "",
+    "venue": "Forum Acusticum 2026 (12th Convention of the European Acoustics Association)",
+    "title": "Sonic Selva: Calibrated Ambisonic and Binaural Soundscape Baselines of Venezuelan Biotopes"
+   },
+   "source_url": "https://dael.euracoustics.org/confs/landing_pages/fa2026/000287.html",
+   "video": {},
+   "images": [],
+   "added": "2026-12-20"
+  },
+  {
+   "id": "guillaume-dutilleux--lynx-call-synthesis",
+   "creator_ids": [
+    "guillaume-dutilleux"
+   ],
+   "title": "Sound Synthesis and Physics-Based Data Augmentation for the Detection of Eurasian Lynx Calls",
+   "year": 2026,
+   "field": "ai",
+   "sub": "eco-ai",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "There are too few recordings of the Eurasian lynx to train a call detector in the usual way. The authors synthesise lynx calls and then pass them through an engineering model for predicting outdoor noise, to imitate how a call changes as it travels through a landscape. A small neural network trained on this material reaches 95.4% accuracy; the authors present it as the first published detector for Eurasian lynx calls.",
+   "description_zh": "欧亚猞猁的录音太少，没法用通常的办法训练叫声探测器。作者先合成猞猁的叫声，再让它们通过一个用于预测室外噪声的工程模型，以模拟叫声在地形中传播时发生的变化。用这些材料训练的一个小型神经网络达到了 95.4% 的准确率；作者称它是第一个公开发表的欧亚猞猁叫声探测器。",
+   "idea_en": "When a species is too elusive to record, synthesise its call and let the physics of sound supply the variation.",
+   "idea_zh": "当一个物种难以录到声音时，可以合成它的叫声，再让声学的物理规律来提供变化。",
+   "method": "Spectrograms were produced by additive synthesis and augmented with an outdoor noise-prediction model; a convolutional network inspired by LeNet-5 was trained on them. From the Acoustics Group at NTNU in Trondheim.",
+   "method_zh": "研究者用加法合成生成声谱图，并用室外噪声预测模型做数据增强，再在这些数据上训练了一个受 LeNet-5 启发的卷积网络。研究来自特隆赫姆的挪威科技大学声学课题组。",
+   "keywords": [
+    "Eurasian lynx",
+    "call detection",
+    "sound synthesis",
+    "data augmentation",
+    "outdoor sound propagation",
+    "bioacoustics",
+    "Forum Acusticum 2026",
+    "NTNU"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.61782/fa.2026.0101",
+    "doi": "10.61782/fa.2026.0101",
+    "arxiv": "",
+    "venue": "Forum Acusticum 2026 (12th Convention of the European Acoustics Association)",
+    "title": "Sound Synthesis and Physics-Based Data Augmentation for the Detection of Eurasian Lynx Calls"
+   },
+   "source_url": "https://dael.euracoustics.org/confs/landing_pages/fa2026/000101.html",
+   "video": {},
+   "images": [],
+   "also": [],
+   "added": "2026-12-20"
+  },
+  {
    "id": "michal-rataj--sound-as-ecosystem-zoo-praha",
    "creator_ids": [
     "michal-rataj"
@@ -64212,6 +65780,51 @@
    "video": {},
    "images": [],
    "added": "2026-12-19"
+  },
+  {
+   "id": "chase-niesner--species-of-passionate-interest",
+   "creator_ids": [
+    "chase-niesner"
+   ],
+   "title": "Species of Passionate Interest: Practicing Biocultural Conservation and Eco-Social Transformation Together",
+   "year": 2026,
+   "field": "hni",
+   "sub": "hni-theory",
+   "also": [
+    "mth"
+   ],
+   "organisms": [
+    "animals",
+    "ecosystems"
+   ],
+   "kind": "paper",
+   "description": "Conservation is shaped by what people feel about species as well as by what the species do. Niesner and Echeverri propose the 'species of passionate interest': a species around which strong, collectively expressed emotions concentrate, so that those emotions shape its conservation. Unlike flagship or charismatic species, these include animals and plants that are feared, resented or fought over as well as loved. Their examples are the gray wolf, Chinook salmon, oil palm, the mosquito Aedes aegypti and the Devils Hole pupfish.",
+   "description_zh": "塑造保护工作的，不只是物种做了什么，还有人们对它们的感受。Niesner 和 Echeverri 提出“激情所系物种”这一概念：强烈的、集体表达的情感聚集在某个物种周围，以至于这些情感左右了它的保护走向。与旗舰物种或魅力物种不同，这类物种既包括被喜爱的，也包括被恐惧、被怨恨、被争夺的动植物。他们举的例子有灰狼、帝王鲑、油棕、埃及伊蚊和魔鬼洞鳉。",
+   "idea_en": "Strong feeling about a species, including fear and resentment, shows where relations are densest, so it is where conservation should start.",
+   "idea_zh": "人们对一个物种的强烈情感——包括恐惧和怨恨——标示出关系最密集的地方，保护工作应当从这里入手。",
+   "method": "A conceptual paper that reviews the history of the keystone and cultural keystone species concepts and draws on affect theory, the anthropology of equivocation and Guattari's ecosophy. The authors describe the concept as interpretive and diagnostic, and outline how it could inform species prioritisation, stakeholder engagement and restoration planning.",
+   "method_zh": "这是一篇概念性论文，回顾了“关键种”和“文化关键种”概念的历史，并借助情动理论、关于“歧义”的人类学以及加塔利的“生态智慧”。作者把这个概念定位为解释性和诊断性的，并说明它可以如何用于确定物种优先级、与利益相关方沟通以及制定恢复计划。",
+   "keywords": [
+    "biocultural conservation",
+    "human-wildlife conflict",
+    "affect",
+    "cultural keystone species",
+    "gray wolf",
+    "Chinook salmon",
+    "People and Nature",
+    "UC Berkeley"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1002/pan3.70487",
+    "doi": "10.1002/pan3.70487",
+    "arxiv": "",
+    "venue": "People and Nature (online December 2026)",
+    "title": "Species of passionate interest: Practicing biocultural conservation and eco-social transformation together"
+   },
+   "source_url": "https://doi.org/10.1002/pan3.70487",
+   "video": {},
+   "images": [],
+   "added": "2026-12-20"
   },
   {
    "id": "fiona-bell--spectrospira",
@@ -64397,6 +66010,48 @@
    "video": {},
    "also": [],
    "added": "2026-12-19"
+  },
+  {
+   "id": "hideaki-yamamoto--hopfield-like-neuronal-cultures",
+   "creator_ids": [
+    "hideaki-yamamoto"
+   ],
+   "title": "Spontaneous Organization of Hopfield-Like Networks in Constrained Neuronal Cultures",
+   "year": 2026,
+   "field": "organoid",
+   "sub": "organoid-intelligence",
+   "organisms": [
+    "neurons"
+   ],
+   "kind": "paper",
+   "description": "A Hopfield network recalls a whole stored pattern from a partial cue. This preprint asks whether living neurons do the same. Neurons grown in microfluidic devices, where narrow channels limit how their neurites can grow, developed varied spontaneous activity and organised themselves into assemblies. Stimulating the cultures produced consistent Hopfield-like pattern completion across trials and cultures.",
+   "description_zh": "Hopfield 网络能根据一部分线索回忆出完整的已存模式。这篇预印本追问活的神经元是否也这样做。研究者把神经元养在微流控器件里，狭窄的通道限制了神经突的生长方式；这些神经元的自发活动变得多样，并自行组织成细胞集群。对培养物施加刺激后，在多次试验和多个培养物中都出现了一致的、类似 Hopfield 网络的模式补全。",
+   "idea_en": "Constraining where living neurons can connect may be enough for associative memory to appear on its own.",
+   "idea_zh": "只要限制活体神经元能在哪里相互连接，联想记忆也许就会自己出现。",
+   "method": "Cultured neurons were confined in microfluidic devices and their spontaneous and evoked activity recorded. Simulated Hopfield networks storing the same patterns reproduced the evoked activity and its basins of attraction, and connectivity estimated from unconstrained recurrent network models tended strongly toward symmetric coupling. A bioRxiv preprint (December 2026), not yet peer reviewed, from Tohoku University with the Hotchkiss Brain Institute, Calgary.",
+   "method_zh": "研究者把培养的神经元限制在微流控器件中，记录它们的自发活动和受刺激后的活动。存入相同模式的模拟 Hopfield 网络重现了这些诱发活动及其吸引域；用不加约束的循环网络模型估计出的连接矩阵，明显趋向于对称耦合。这是一篇 bioRxiv 预印本（2026 年 12 月），尚未经过同行评审，来自东北大学，合作方为卡尔加里的 Hotchkiss Brain Institute。",
+   "keywords": [
+    "neuronal cultures",
+    "Hopfield network",
+    "pattern completion",
+    "microfluidics",
+    "associative memory",
+    "biological computing",
+    "Tohoku University",
+    "preprint"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.64898/2026.12.17.774719",
+    "doi": "10.64898/2026.12.17.774719",
+    "arxiv": "",
+    "venue": "bioRxiv 2026",
+    "title": "Spontaneous Organization of Hopfield-Like Networks in Constrained Neuronal Cultures"
+   },
+   "source_url": "https://doi.org/10.64898/2026.12.17.774719",
+   "video": {},
+   "images": [],
+   "also": [],
+   "added": "2026-12-20"
   },
   {
    "id": "yunnan-arts-biodesign--spores-and-spirits",
@@ -65572,6 +67227,48 @@
     "material"
    ],
    "added": "2026-09-28"
+  },
+  {
+   "id": "rob-williams--tast-seal-predation",
+   "creator_ids": [
+    "rob-williams"
+   ],
+   "title": "Testing the Targeted Acoustic Startle Technology (TAST) to Reduce Seal Predation on Salmon at Human-Built Bottlenecks",
+   "year": 2026,
+   "field": "aci",
+   "sub": "wildlife",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "Dams and fish ladders squeeze migrating salmon into narrow passages where seals can catch them easily. This study tested Targeted Acoustic Startle Technology (TAST), a non-lethal deterrent for harbor seals, at three sites in Washington State between 2020 and 2023. Using it caused significant, localised reductions in predation on salmon. TAST was designed to avoid the hearing damage and the displacement of other marine mammals that conventional acoustic deterrents can cause.",
+   "description_zh": "水坝和鱼道把洄游的鲑鱼挤进狭窄的通道，海豹在那里很容易捕到它们。这项研究于 2020 至 2023 年间在华盛顿州的三个地点测试了“定向声学惊吓技术”（TAST）——一种针对港海豹的非致死性驱赶手段。使用它之后，对鲑鱼的捕食在局部范围内显著减少。TAST 的设计目标，是避免传统声学驱赶装置可能造成的听力损伤，以及把其他海洋哺乳动物赶走。",
+   "idea_en": "A deterrent can be built around one species' own reflexes, sparing both that animal and the others that share the water.",
+   "idea_zh": "驱赶手段可以围绕某一个物种自身的反射来设计，这样既不伤害它，也不波及同一片水域里的其他动物。",
+   "method": "Field trials at three human-built bottlenecks in Washington State compared predation with and without the device over 2020–2023. Oceans Initiative ran the study with the Scottish Oceans Institute at the University of St Andrews. The authors present TAST as one tool that complements long-term, ecosystem-based salmon recovery.",
+   "method_zh": "研究者于 2020 至 2023 年在华盛顿州三处人造“瓶颈”做了野外试验，比较使用与不使用该装置时的捕食情况。研究由 Oceans Initiative 与圣安德鲁斯大学 Scottish Oceans Institute 合作完成。作者把 TAST 看作一种工具，用来配合长期的、以生态系统为基础的鲑鱼恢复工作。",
+   "keywords": [
+    "harbor seals",
+    "Pacific salmon",
+    "acoustic deterrent",
+    "startle reflex",
+    "non-lethal",
+    "human-wildlife conflict",
+    "Oceans Initiative",
+    "Washington State"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1002/wsb.70080",
+    "doi": "10.1002/wsb.70080",
+    "arxiv": "",
+    "venue": "Wildlife Society Bulletin 2026",
+    "title": "Testing the targeted acoustic startle technology (TAST) to reduce seal predation on salmon at human-built bottlenecks"
+   },
+   "source_url": "https://doi.org/10.1002/wsb.70080",
+   "video": {},
+   "images": [],
+   "also": [],
+   "added": "2026-12-20"
   },
   {
    "id": "international-rights-of-nature-tribunal--antarctica-case",
@@ -67122,6 +68819,48 @@
    "added": "2026-11-13"
   },
   {
+   "id": "timothy-van-renterghem--biodiversity-aware-traffic-noise",
+   "creator_ids": [
+    "timothy-van-renterghem"
+   ],
+   "title": "Towards Biodiversity-Aware Road Traffic Noise Mitigation Measures",
+   "year": 2026,
+   "field": "mth",
+   "sub": "multispecies",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "Guidelines for reducing traffic noise are written for human listeners. This simulation study recalculates road noise for land animals with different hearing, weighting the sound by each species' hearing threshold. Measures that work on how sound travels, such as noise screens, berms and undulating terrain, turn out to help some species much more than others, depending strongly on the animal's distance from the road and its height above the ground. Measures at the source, such as lower speeds, truck bans and low-noise road surfaces, vary far less across species.",
+   "description_zh": "降低交通噪声的规范是为人的耳朵写的。这项模拟研究为听觉各不相同的陆生动物重新计算了道路噪声，并按每个物种的听阈给声音加权。结果显示，作用于声音传播的措施——声屏障、土堤和起伏的地形——对某些物种的帮助远大于另一些物种，并且很大程度上取决于动物离道路的距离和离地的高度。作用于声源的措施，如限速、禁行卡车和低噪声路面，在不同物种之间的差别则小得多。",
+   "idea_en": "A noise barrier is tuned to one listener; change the listener and the best design changes with it.",
+   "idea_zh": "隔声措施是为某一种听者调校的；换一种听者，最好的设计也跟着变。",
+   "method": "The Harmonoise point-to-point propagation model predicted exposure for terrestrial animals with diverse hearing-threshold spectra; the energy-normalised reciprocal of each threshold served as a species-specific weighting curve. A conference paper from Ghent University with iDiv, linked to the EU project PLAN-B.",
+   "method_zh": "研究用 Harmonoise 点对点传播模型，为听阈频谱各不相同的陆生动物预测噪声暴露；每条听阈曲线经能量归一化后取倒数，作为该物种专用的加权曲线。这是一篇会议论文，来自根特大学，合作方为 iDiv，与欧盟项目 PLAN-B 相关。",
+   "keywords": [
+    "road traffic noise",
+    "wildlife",
+    "hearing thresholds",
+    "noise barriers",
+    "sound propagation",
+    "Harmonoise",
+    "Forum Acusticum 2026",
+    "Ghent University"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.61782/fa.2026.0321",
+    "doi": "10.61782/fa.2026.0321",
+    "arxiv": "",
+    "venue": "Forum Acusticum 2026 (12th Convention of the European Acoustics Association)",
+    "title": "Towards biodiversity-aware road traffic noise mitigation measures"
+   },
+   "source_url": "https://dael.euracoustics.org/confs/landing_pages/fa2026/000321.html",
+   "video": {},
+   "images": [],
+   "also": [],
+   "added": "2026-12-20"
+  },
+  {
    "id": "clara-mancini--parrot-speech-board-interfaces",
    "creator_ids": [
     "clara-mancini"
@@ -67947,6 +69686,46 @@
    "added": "2026-10-18"
   },
   {
+   "id": "kate-scardifield--urgent-is-the-rhythm",
+   "creator_ids": [
+    "kate-scardifield"
+   ],
+   "title": "Urgent Is the Rhythm",
+   "year": 2026,
+   "field": "bio",
+   "sub": "algae",
+   "also": [
+    "speculation"
+   ],
+   "organisms": [
+    "algae"
+   ],
+   "kind": "prototype",
+   "description": "An installation of masonry blocks made from algae. Kate Scardifield turned more than a tonne of algae biomass from aquaculture in New South Wales and Queensland, together with waste oyster shell, into biomasonry blocks. In 'Plant Life: The Nature of Design' at the National Gallery of Victoria (2026) they are shown with speculative architectural drawings by the practice Edition Office. An earlier version was shown at the 2022 Adelaide Biennial.",
+   "description_zh": "这是一件用藻类砌块构成的装置。Kate Scardifield 把来自新南威尔士州和昆士兰州水产养殖业的一吨多藻类生物质，连同废弃的牡蛎壳，做成了生物砌块。在维多利亚国立美术馆的展览“Plant Life: The Nature of Design”（2026）中，这些砌块与建筑事务所 Edition Office 绘制的推想性建筑图纸一同展出。它的早期版本曾在 2022 年阿德莱德双年展上展出。",
+   "idea_en": "A waste stream from aquaculture can be a building material, and showing it at wall scale makes the claim testable.",
+   "idea_zh": "水产养殖的废料可以成为建筑材料；以墙的尺度把它展示出来，这个说法才经得起检验。",
+   "method": "Algae biomass and waste oyster shell are made into blocks, which are stacked as an installation. Edition Office's drawings imagine the blocks used in buildings.",
+   "method_zh": "藻类生物质与废弃的牡蛎壳被做成砌块，再堆砌成装置。Edition Office 的图纸设想了这些砌块用在建筑里的样子。",
+   "keywords": [
+    "algae",
+    "biomasonry",
+    "oyster shell",
+    "aquaculture waste",
+    "biomaterials",
+    "Edition Office",
+    "NGV",
+    "Plant Life: The Nature of Design"
+   ],
+   "images": [
+    "https://static-2026.dezeen.com/uploads/2026/10/ngv-plant-life-the-nature-of-design-exhibition-biomaterial-melbourne-australia_dezeen_1704_col_3.jpg"
+   ],
+   "source_url": "https://www.dezeen.com/2026/10/05/plat-life-nature-of-design-ngv-melbourne/",
+   "video": {},
+   "paper": {},
+   "added": "2026-12-20"
+  },
+  {
    "id": "salik-tariq--non-human-avatars-locomotion",
    "creator_ids": [
     "salik-tariq"
@@ -68381,6 +70160,50 @@
    "added": "2026-10-18"
   },
   {
+   "id": "elmar-noeth--whale-hello-there",
+   "creator_ids": [
+    "elmar-noeth"
+   ],
+   "title": "Whale Hello There! The Pattern Recognition Lab Journeys Into the Deep to Investigate the Charismatic Killer Whale",
+   "year": 2026,
+   "field": "ai",
+   "sub": "animal-language",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "A retrospective on roughly ten years of killer-whale research at a lab that started out in clinical speech technology. Working with OrcaLab's recordings from British Columbia, the group built open toolkits for detecting, denoising, classifying and separating orca calls, and for identifying individual whales from photographs. The methods were later extended to bats, birds, primates and fish and brought together in the Finwave cloud platform.",
+   "description_zh": "这是一篇回顾，讲述一个从临床语音技术起步的实验室大约十年的虎鲸研究。课题组使用 OrcaLab 在不列颠哥伦比亚录下的声音，开发了一系列开源工具，用来检测、降噪、分类和分离虎鲸的叫声，并根据照片识别虎鲸个体。这些方法后来被推广到蝙蝠、鸟类、灵长类和鱼类，并整合进 Finwave 云平台。",
+   "idea_en": "Tools made for difficult human speech carry over to animal sound, and one well-recorded species can seed a general toolkit.",
+   "idea_zh": "为疑难的人类语音开发的工具可以迁移到动物的声音上；一个录音充足的物种，足以催生一套通用工具。",
+   "method": "The chapter goes through the lab's pipeline step by step (call detection, denoising, call-type classification, source separation and photo identification) and how each tool was adapted to other species. Published in Springer's Lecture Notes in Computer Science.",
+   "method_zh": "这一章逐步回顾了实验室的整条流程（叫声检测、降噪、叫声类型分类、声源分离和照片识别），以及每个工具如何被改造用于其他物种。发表于 Springer 的 Lecture Notes in Computer Science 丛书。",
+   "keywords": [
+    "killer whales",
+    "bioacoustics",
+    "OrcaLab",
+    "call detection",
+    "denoising",
+    "open-source toolkit",
+    "Finwave",
+    "FAU Erlangen-Nürnberg"
+   ],
+   "images": [
+    "https://media.springernature.com/w316/springer-static/cover-hires/book/978-3-032-43539-2"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1007/978-3-032-43539-2_15",
+    "doi": "10.1007/978-3-032-43539-2_15",
+    "arxiv": "",
+    "venue": "Lecture Notes in Computer Science (Springer), online December 2026",
+    "title": "Whale Hello There! The Pattern Recognition Lab Journeys Into the Deep to Investigate the Charismatic Killer Whale"
+   },
+   "source_url": "https://doi.org/10.1007/978-3-032-43539-2_15",
+   "video": {},
+   "also": [],
+   "added": "2026-12-20"
+  },
+  {
    "id": "pat-pataranutaporn--whale-you-go-green",
    "creator_ids": [
     "pat-pataranutaporn"
@@ -68670,6 +70493,51 @@
     "science"
    ],
    "added": "2026-12-15"
+  },
+  {
+   "id": "joachim-denzler--which-images-to-add",
+   "creator_ids": [
+    "joachim-denzler"
+   ],
+   "title": "Which Images to Add? Evaluating Image Domains for Ecological Web-Based Models",
+   "year": 2026,
+   "field": "ai",
+   "sub": "eco-ai",
+   "organisms": [
+    "insects"
+   ],
+   "kind": "paper",
+   "description": "Automated moth classifiers usually start from models pretrained on web images. The authors ask whether adding curated images from other sources helps. They collect 58.7K images from eleven datasets in four domains (museum, camera trap, photographer and web) and compare each with the same number of extra GBIF images. Curated images improve accuracy by up to 5 percentage points, most for species with fewer than three GBIF training images; museum and web images help most and camera-trap images add little.",
+   "description_zh": "蛾类自动分类器通常以在网络图像上预训练的模型为起点。作者追问：加入其他来源、经过整理的图像有没有帮助？他们从四个领域（博物馆、红外相机、摄影师、网络）的 11 个数据集中收集了 5.87 万张图像，并把每个领域与同等数量的额外 GBIF 图像作比较。整理过的图像最多能把准确率提高 5 个百分点，对 GBIF 训练图像不足三张的物种帮助最大；博物馆和网络图像最有用，红外相机图像几乎没有帮助。",
+   "idea_en": "Extra data helps where it fills a gap: images per species matter more than where the images come from.",
+   "idea_zh": "额外的数据只在补上缺口的地方有用：每个物种有多少张图，比图从哪里来更重要。",
+   "method": "The baseline is a BioCLIP2 model fine-tuned on moth-specific GBIF data. Each domain, alone and mixed, is tested against size-matched GBIF controls on held-out image sources and on the EU-Moths camera-trap benchmark, where gains stay within one percentage point. Accepted at the BMVC 2026 WILD VISION workshop.",
+   "method_zh": "基线是在蛾类 GBIF 数据上微调的 BioCLIP2 模型。每个领域单独以及混合使用时，都与数量相同的 GBIF 对照组比较，测试用的是未参与训练的图像来源，以及 EU-Moths 红外相机基准——在后者上，提升不超过一个百分点。论文被 BMVC 2026 的 WILD VISION 研讨会接收。",
+   "keywords": [
+    "moths",
+    "insect monitoring",
+    "BioCLIP2",
+    "GBIF",
+    "training data",
+    "fine-grained classification",
+    "museum specimens",
+    "University of Jena"
+   ],
+   "images": [
+    "https://arxiv.org/html/2612.19860v1/dom25_datasets_thumbs.png",
+    "https://arxiv.org/html/2612.19860v1/dom25_grid_part1.png"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.19860",
+    "doi": "",
+    "arxiv": "2612.19860",
+    "venue": "BMVC 2026 WILD VISION workshop (arXiv)",
+    "title": "Which Images to Add? Evaluating Image Domains for Ecological Web-Based Models"
+   },
+   "source_url": "https://arxiv.org/abs/2612.19860",
+   "video": {},
+   "also": [],
+   "added": "2026-12-20"
   },
   {
    "id": "richard-hahnloser--v33da",
