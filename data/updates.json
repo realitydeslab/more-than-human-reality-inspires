@@ -1,86 +1,93 @@
 [
-  {
-    "date": "2026-09-27",
-    "en": "Launch collection",
-    "zh": "首批收录",
-    "note_en": "The gallery opens: biocomputing, bio design, Animal–Computer Interaction, Human–Nature Interaction and more-than-human design, with the corpora of four survey papers, Prix Ars Electronica, and exhibitions from Elastic Mind to Broken Nature.",
-    "note_zh": "网站上线：生物计算、生物设计、动物-计算机交互、人与自然交互与超越人类的设计，包括四篇综述论文的作品库、Prix Ars Electronica，以及从 Elastic Mind 到 Broken Nature 的展览。"
-  },
-  {
-    "date": "2026-09-28",
-    "en": "Awards",
-    "zh": "奖项",
-    "note_en": "Winners and finalists of 16 awards: Biodesign Challenge, S+T+ARTS Prize, James Dyson Award, H&M Global Change Award, Earthshot Prize, Index, Beazley, Dezeen, Lexus Design Award, Dutch Design Awards, Terra Carta and others.",
-    "note_zh": "16 个奖项的获奖与入围作品：Biodesign Challenge、S+T+ARTS Prize、James Dyson Award、H&M Global Change Award、Earthshot Prize、Index、Beazley、Dezeen、Lexus Design Award、Dutch Design Awards、Terra Carta 等。"
-  },
-  {
-    "date": "2026-09-29",
-    "en": "Nonhuman Nonsense & the chicken Anthropocene",
-    "zh": "Nonhuman Nonsense 与鸡的人类世",
-    "note_en": "Works by Nonhuman Nonsense and related projects around the Pink Chicken Project.",
-    "note_zh": "Nonhuman Nonsense 的作品，以及围绕 Pink Chicken Project 的相关项目。"
-  },
-  {
-    "date": "2026-10-18",
-    "en": "2025–26 research sweep",
-    "zh": "2025–26 调研",
-    "note_en": "Recent works from 2025 and 2026 in all nine fields.",
-    "note_zh": "九个领域在 2025 与 2026 年的新作品。"
-  },
-  {
-    "date": "2026-11-13",
-    "en": "November 2026 research sweep",
-    "zh": "2026 年 11 月调研",
-    "note_en": "New papers, prototypes and artworks of 2026 in all nine fields.",
-    "note_zh": "九个领域在 2026 年的新论文、原型与艺术作品。"
-  },
-  {
-    "date": "2026-11-24",
-    "en": "Late-November 2026 sweep",
-    "zh": "2026 年 11 月下旬调研",
-    "note_en": "New 2026 papers and projects in all nine fields, plus works followed up from open leads: rights-of-nature rulings, OzCHI and DRS 2026 papers, living circuit boards and DNA storage, robotic guide dogs, and AI-voiced trees.",
-    "note_zh": "九个领域在 2026 年的新论文与项目，以及从待查线索补上的作品：自然权利判例、OzCHI 与 DRS 2026 论文、活体电路板与 DNA 存储、机器人导盲犬，以及用 AI 发声的树。"
-  },
-  {
-    "date": "2026-12-05",
-    "en": "Early-December 2026 update",
-    "zh": "2026 年 12 月上旬更新",
-    "note_en": "37 new works: the ACI 2026 proceedings (a speech board for a steer, an ostrich-activated mist sprinkler, hands-free fish sorting, a magnetoreception vest, art for dogs), SIGGRAPH Asia 2026 and Expanded 2026 artworks (Botanical Intelligence, Trout Telephone, Listening with a Mealworm Beetle, Sympoietic), brain-organoid robots and organoid governance, gram-scale biohybrid muscle, and new preprints on dolphin whistles, animal re-identification, AI welfare and artificial life.",
-    "note_zh": "新增 37 件作品：ACI 2026 会议论文（给牛用的语音板、鸵鸟自己启动的喷雾、不用手碰的活鱼分拣、磁感背心、给狗的艺术），SIGGRAPH Asia 2026 与 Expanded 2026 的艺术作品（Botanical Intelligence、Trout Telephone、Listening with a Mealworm Beetle、Sympoietic），脑类器官机器人与类器官治理，克级生物混合肌肉，以及关于海豚哨声、动物个体识别、AI 福利和人工生命的新预印本。"
-  },
-  {
-    "date": "2026-12-06",
-    "en": "Early-December 2026 follow-up",
-    "zh": "2026 年 12 月上旬补充",
-    "note_en": "5 new works: Antarctica's day in court at the 7th International Rights of Nature Tribunal in Cape Town (2 December), which classified the harm as ecocide and called for a krill-fishing moratorium, and the Antarctica Declaration signed the day before; plus Allies of Atargatis, a breath-driven VR game for healing the Eastern Mediterranean Sea; a DRS 2026 paper on teaching design with ecological intelligence; and a new argument against AI personhood.",
-    "note_zh": "新增 5 件作品：南极洲在开普敦第七届国际自然权利法庭上“出庭”（12 月 2 日），法庭将其所受伤害定性为生态灭绝，并呼吁暂停磷虾捕捞；前一天签署的《南极洲宣言》；用呼吸驱动、修复东地中海的 VR 游戏 Allies of Atargatis；一篇关于教授与生态智能一起设计的 DRS 2026 论文；以及一篇反对赋予 AI 人格的新论文。"
-  },
-  {
-    "date": "2026-12-09",
-    "en": "Early-December 2026 follow-up (2)",
-    "zh": "2026 年 12 月上旬补充（二）",
-    "note_en": "4 new works: soft robots powered by fermenting baker's yeast (npj Robotics), Mougkogiannis and Adamatzky on why grown computers must be propagated rather than manufactured, a more-than-human approach to lighting planning with schoolchildren from the DARKER SKY light-pollution project, and Hljóðeyja, a speculative digital soundwalk built on non-extractive listening.",
-    "note_zh": "新增 4 件作品：由发酵中的面包酵母驱动的软体机器人（npj Robotics）；Mougkogiannis 与 Adamatzky 论证生长出来的计算机只能繁殖而无法制造；光污染项目 DARKER SKY 与学童一起进行的超越人类照明规划；以及基于“非攫取式聆听”的虚构数字声音漫步 Hljóðeyja。"
-  },
-  {
-    "date": "2026-12-15",
-    "en": "Mid-December 2026 update",
-    "zh": "2026 年 12 月中旬更新",
-    "note_en": "31 new works: bacterial cellulose that folds itself into origami, mycelium sheets that dry into shells and fungus-grown metamaterials; Bento's naturally red mycelium tiles in the V&A's Biocolour display; networks of up to 18 wired brain organoids and the donor information organoid computing exposes; PONDERboard, where three AIs speak as more-than-human kin; open datasets of dog play sounds and mosquito wingbeats; whale researchers answering the sperm-whale 'language' claims in PNAS; The Reefline's sunken cars and blue-whale heart off Miami Beach; With Other Species in Oulu; and new books on multispecies seascapes, postdigital nature connection and multispecies climate justice.",
-    "note_zh": "新增 31 件作品：会自己折成折纸的细菌纤维素、干燥后自行成壳的菌丝体薄板，以及由真菌生长而成的超材料；Bento 在 V&A“Biocolour”展中的天然红色菌丝体瓦片；最多 18 个脑类器官连成的网络，以及类器官计算会暴露的捐献者信息；三个 AI 以“超越人类的亲属”身份开会的 PONDERboard；狗玩耍声音和蚊子振翅声的开放数据集；鲸类学者在 PNAS 上回应抹香鲸“语言”之说；迈阿密海滩外海 The Reefline 的沉车与蓝鲸心脏；奥卢的“With Other Species”展；以及关于多物种海岸、后数字自然联结和多物种气候正义的新书。"
-  },
-  {
-    "date": "2026-12-19",
-    "en": "Mid-December 2026 follow-up",
-    "zh": "2026 年 12 月中旬补充",
-    "note_en": "32 new works: Wild Futures, a facade whose planters and bee hotels are the structure and whose cameras watch for pollination; living materials that make their own colour (MOSAIC) and light (dinoflagellate beads that flash Morse code), microfluidic channels grown inside kombucha cellulose, and the handbook Fungal Matters for Bio-Based Design; a slime mould whose pulse follows a squeezed substrate; reading a brain organoid's wiring from its spikes, and the ethics raised at the first Organoid Intelligence conference; Another Nature, No Path and an immersive rainforest sound installation in Prague Zoo's gorilla pavilion; citizen science seen through StadtWildTiere, identification apps and adaptive sampling; Steppy, TriLoupe and five million marmoset calls; and three takes on AI minds: 'digital hells' in Nature, sentience engineering, and statutes that deny AI legal personhood.",
-    "note_zh": "新增 32 件作品：Wild Futures——花槽和蜂旅馆本身就是结构、并用相机守候“授粉”的立面；自己产生颜色（MOSAIC）和光（会闪出摩尔斯电码的甲藻微珠）的活体材料，在康普茶纤维素里长出来的微流控通道，以及手册 Fungal Matters for Bio-Based Design；搏动节律会跟随基底挤压的黏菌；从放电序列读出脑类器官的连线，以及首届类器官智能会议上提出的伦理问题；Another Nature、No Path 和布拉格动物园大猩猩馆里的沉浸式雨林声音装置；从 StadtWildTiere、识别 app 和自适应采样看公民科学；Steppy、TriLoupe 与五百万次狨猴叫声；还有关于 AI 心智的三种看法：Nature 上的“数字地狱”、感受性工程，以及否定 AI 法律人格的立法。"
-  },
-  {
-    "date": "2026-12-20",
-    "en": "Late-December 2026 update",
-    "zh": "2026 年 12 月下旬更新",
-    "note_en": "31 new works: a mycelium-leather wildfire jacket and algae-and-oyster-shell masonry blocks from the NGV's Plant Life, and Papyrus V, a poster printed with bacterial ink for the V&A's Biocolour; bioprinted materials that strengthen themselves as bacteria grow cellulose inside them; cerebral organoids recorded for weeks on a mesh electrode array, cultured neurons that organise into Hopfield-like memory networks, and a chemical receiver designed for organoid interfaces; a stimulation map of the carp brain for steering cyborg fish; animal acoustics from Forum Acusticum 2026, with CowTalk, the soundscapes of dog shelters, traffic-noise barriers and music festivals reassessed for wildlife hearing, a lynx-call detector trained on synthetic calls, and the Sonic Selva rainforest recordings; MooCap and a startle device that keeps seals off salmon; RealBirdID, where an AI must admit when a photo is not enough; a wave of fabricated iNaturalist records in Ecuador; 'species of passionate interest'; amphibian conversations with Pacific oysters; decolonial bioaesthetics in South African bioart; and a landscape-design thesis on honouring the mana of a river.",
-    "note_zh": "新增 31 件作品：NGV“Plant Life”展中的菌丝体皮革消防夹克和藻类加牡蛎壳砌块，以及为 V&A“Biocolour”创作、用细菌油墨印刷的海报 Papyrus V；细菌在内部长出纤维素、打印后自行变强的生物打印材料；在网状电极阵列上连续记录数周的脑类器官，自行组织成类 Hopfield 记忆网络的培养神经元，以及为类器官接口设计的化学接收器；用于引导“半机械鱼”的鲫鱼脑刺激图谱；来自 Forum Acusticum 2026 的动物声学研究——CowTalk、收容所犬舍的声景、按野生动物听觉重新评估的交通隔声措施与音乐节、用合成叫声训练的猞猁探测器，以及雨林录音 Sonic Selva；MooCap，以及让海豹远离鲑鱼的声学惊吓装置；要求 AI 承认“一张照片不够”的 RealBirdID；厄瓜多尔一波伪造的 iNaturalist 记录；“激情所系物种”；与太平洋牡蛎的“两栖对话”；南非生物艺术中的去殖民生物美学；以及一篇关于尊重河流 mana 的景观设计博士论文。"
-  }
+ {
+  "date": "2026-09-27",
+  "en": "Launch collection",
+  "zh": "首批收录",
+  "note_en": "The gallery opens: biocomputing, bio design, Animal–Computer Interaction, Human–Nature Interaction and more-than-human design, with the corpora of four survey papers, Prix Ars Electronica, and exhibitions from Elastic Mind to Broken Nature.",
+  "note_zh": "网站上线：生物计算、生物设计、动物-计算机交互、人与自然交互与超越人类的设计，包括四篇综述论文的作品库、Prix Ars Electronica，以及从 Elastic Mind 到 Broken Nature 的展览。"
+ },
+ {
+  "date": "2026-09-28",
+  "en": "Awards",
+  "zh": "奖项",
+  "note_en": "Winners and finalists of 16 awards: Biodesign Challenge, S+T+ARTS Prize, James Dyson Award, H&M Global Change Award, Earthshot Prize, Index, Beazley, Dezeen, Lexus Design Award, Dutch Design Awards, Terra Carta and others.",
+  "note_zh": "16 个奖项的获奖与入围作品：Biodesign Challenge、S+T+ARTS Prize、James Dyson Award、H&M Global Change Award、Earthshot Prize、Index、Beazley、Dezeen、Lexus Design Award、Dutch Design Awards、Terra Carta 等。"
+ },
+ {
+  "date": "2026-09-29",
+  "en": "Nonhuman Nonsense & the chicken Anthropocene",
+  "zh": "Nonhuman Nonsense 与鸡的人类世",
+  "note_en": "Works by Nonhuman Nonsense and related projects around the Pink Chicken Project.",
+  "note_zh": "Nonhuman Nonsense 的作品，以及围绕 Pink Chicken Project 的相关项目。"
+ },
+ {
+  "date": "2026-10-18",
+  "en": "2025–26 research sweep",
+  "zh": "2025–26 调研",
+  "note_en": "Recent works from 2025 and 2026 in all nine fields.",
+  "note_zh": "九个领域在 2025 与 2026 年的新作品。"
+ },
+ {
+  "date": "2026-11-13",
+  "en": "November 2026 research sweep",
+  "zh": "2026 年 11 月调研",
+  "note_en": "New papers, prototypes and artworks of 2026 in all nine fields.",
+  "note_zh": "九个领域在 2026 年的新论文、原型与艺术作品。"
+ },
+ {
+  "date": "2026-11-24",
+  "en": "Late-November 2026 sweep",
+  "zh": "2026 年 11 月下旬调研",
+  "note_en": "New 2026 papers and projects in all nine fields, plus works followed up from open leads: rights-of-nature rulings, OzCHI and DRS 2026 papers, living circuit boards and DNA storage, robotic guide dogs, and AI-voiced trees.",
+  "note_zh": "九个领域在 2026 年的新论文与项目，以及从待查线索补上的作品：自然权利判例、OzCHI 与 DRS 2026 论文、活体电路板与 DNA 存储、机器人导盲犬，以及用 AI 发声的树。"
+ },
+ {
+  "date": "2026-12-05",
+  "en": "Early-December 2026 update",
+  "zh": "2026 年 12 月上旬更新",
+  "note_en": "37 new works: the ACI 2026 proceedings (a speech board for a steer, an ostrich-activated mist sprinkler, hands-free fish sorting, a magnetoreception vest, art for dogs), SIGGRAPH Asia 2026 and Expanded 2026 artworks (Botanical Intelligence, Trout Telephone, Listening with a Mealworm Beetle, Sympoietic), brain-organoid robots and organoid governance, gram-scale biohybrid muscle, and new preprints on dolphin whistles, animal re-identification, AI welfare and artificial life.",
+  "note_zh": "新增 37 件作品：ACI 2026 会议论文（给牛用的语音板、鸵鸟自己启动的喷雾、不用手碰的活鱼分拣、磁感背心、给狗的艺术），SIGGRAPH Asia 2026 与 Expanded 2026 的艺术作品（Botanical Intelligence、Trout Telephone、Listening with a Mealworm Beetle、Sympoietic），脑类器官机器人与类器官治理，克级生物混合肌肉，以及关于海豚哨声、动物个体识别、AI 福利和人工生命的新预印本。"
+ },
+ {
+  "date": "2026-12-06",
+  "en": "Early-December 2026 follow-up",
+  "zh": "2026 年 12 月上旬补充",
+  "note_en": "5 new works: Antarctica's day in court at the 7th International Rights of Nature Tribunal in Cape Town (2 December), which classified the harm as ecocide and called for a krill-fishing moratorium, and the Antarctica Declaration signed the day before; plus Allies of Atargatis, a breath-driven VR game for healing the Eastern Mediterranean Sea; a DRS 2026 paper on teaching design with ecological intelligence; and a new argument against AI personhood.",
+  "note_zh": "新增 5 件作品：南极洲在开普敦第七届国际自然权利法庭上“出庭”（12 月 2 日），法庭将其所受伤害定性为生态灭绝，并呼吁暂停磷虾捕捞；前一天签署的《南极洲宣言》；用呼吸驱动、修复东地中海的 VR 游戏 Allies of Atargatis；一篇关于教授与生态智能一起设计的 DRS 2026 论文；以及一篇反对赋予 AI 人格的新论文。"
+ },
+ {
+  "date": "2026-12-09",
+  "en": "Early-December 2026 follow-up (2)",
+  "zh": "2026 年 12 月上旬补充（二）",
+  "note_en": "4 new works: soft robots powered by fermenting baker's yeast (npj Robotics), Mougkogiannis and Adamatzky on why grown computers must be propagated rather than manufactured, a more-than-human approach to lighting planning with schoolchildren from the DARKER SKY light-pollution project, and Hljóðeyja, a speculative digital soundwalk built on non-extractive listening.",
+  "note_zh": "新增 4 件作品：由发酵中的面包酵母驱动的软体机器人（npj Robotics）；Mougkogiannis 与 Adamatzky 论证生长出来的计算机只能繁殖而无法制造；光污染项目 DARKER SKY 与学童一起进行的超越人类照明规划；以及基于“非攫取式聆听”的虚构数字声音漫步 Hljóðeyja。"
+ },
+ {
+  "date": "2026-12-15",
+  "en": "Mid-December 2026 update",
+  "zh": "2026 年 12 月中旬更新",
+  "note_en": "31 new works: bacterial cellulose that folds itself into origami, mycelium sheets that dry into shells and fungus-grown metamaterials; Bento's naturally red mycelium tiles in the V&A's Biocolour display; networks of up to 18 wired brain organoids and the donor information organoid computing exposes; PONDERboard, where three AIs speak as more-than-human kin; open datasets of dog play sounds and mosquito wingbeats; whale researchers answering the sperm-whale 'language' claims in PNAS; The Reefline's sunken cars and blue-whale heart off Miami Beach; With Other Species in Oulu; and new books on multispecies seascapes, postdigital nature connection and multispecies climate justice.",
+  "note_zh": "新增 31 件作品：会自己折成折纸的细菌纤维素、干燥后自行成壳的菌丝体薄板，以及由真菌生长而成的超材料；Bento 在 V&A“Biocolour”展中的天然红色菌丝体瓦片；最多 18 个脑类器官连成的网络，以及类器官计算会暴露的捐献者信息；三个 AI 以“超越人类的亲属”身份开会的 PONDERboard；狗玩耍声音和蚊子振翅声的开放数据集；鲸类学者在 PNAS 上回应抹香鲸“语言”之说；迈阿密海滩外海 The Reefline 的沉车与蓝鲸心脏；奥卢的“With Other Species”展；以及关于多物种海岸、后数字自然联结和多物种气候正义的新书。"
+ },
+ {
+  "date": "2026-12-19",
+  "en": "Mid-December 2026 follow-up",
+  "zh": "2026 年 12 月中旬补充",
+  "note_en": "32 new works: Wild Futures, a facade whose planters and bee hotels are the structure and whose cameras watch for pollination; living materials that make their own colour (MOSAIC) and light (dinoflagellate beads that flash Morse code), microfluidic channels grown inside kombucha cellulose, and the handbook Fungal Matters for Bio-Based Design; a slime mould whose pulse follows a squeezed substrate; reading a brain organoid's wiring from its spikes, and the ethics raised at the first Organoid Intelligence conference; Another Nature, No Path and an immersive rainforest sound installation in Prague Zoo's gorilla pavilion; citizen science seen through StadtWildTiere, identification apps and adaptive sampling; Steppy, TriLoupe and five million marmoset calls; and three takes on AI minds: 'digital hells' in Nature, sentience engineering, and statutes that deny AI legal personhood.",
+  "note_zh": "新增 32 件作品：Wild Futures——花槽和蜂旅馆本身就是结构、并用相机守候“授粉”的立面；自己产生颜色（MOSAIC）和光（会闪出摩尔斯电码的甲藻微珠）的活体材料，在康普茶纤维素里长出来的微流控通道，以及手册 Fungal Matters for Bio-Based Design；搏动节律会跟随基底挤压的黏菌；从放电序列读出脑类器官的连线，以及首届类器官智能会议上提出的伦理问题；Another Nature、No Path 和布拉格动物园大猩猩馆里的沉浸式雨林声音装置；从 StadtWildTiere、识别 app 和自适应采样看公民科学；Steppy、TriLoupe 与五百万次狨猴叫声；还有关于 AI 心智的三种看法：Nature 上的“数字地狱”、感受性工程，以及否定 AI 法律人格的立法。"
+ },
+ {
+  "date": "2026-12-20",
+  "en": "Late-December 2026 update",
+  "zh": "2026 年 12 月下旬更新",
+  "note_en": "31 new works: a mycelium-leather wildfire jacket and algae-and-oyster-shell masonry blocks from the NGV's Plant Life, and Papyrus V, a poster printed with bacterial ink for the V&A's Biocolour; bioprinted materials that strengthen themselves as bacteria grow cellulose inside them; cerebral organoids recorded for weeks on a mesh electrode array, cultured neurons that organise into Hopfield-like memory networks, and a chemical receiver designed for organoid interfaces; a stimulation map of the carp brain for steering cyborg fish; animal acoustics from Forum Acusticum 2026, with CowTalk, the soundscapes of dog shelters, traffic-noise barriers and music festivals reassessed for wildlife hearing, a lynx-call detector trained on synthetic calls, and the Sonic Selva rainforest recordings; MooCap and a startle device that keeps seals off salmon; RealBirdID, where an AI must admit when a photo is not enough; a wave of fabricated iNaturalist records in Ecuador; 'species of passionate interest'; amphibian conversations with Pacific oysters; decolonial bioaesthetics in South African bioart; and a landscape-design thesis on honouring the mana of a river.",
+  "note_zh": "新增 31 件作品：NGV“Plant Life”展中的菌丝体皮革消防夹克和藻类加牡蛎壳砌块，以及为 V&A“Biocolour”创作、用细菌油墨印刷的海报 Papyrus V；细菌在内部长出纤维素、打印后自行变强的生物打印材料；在网状电极阵列上连续记录数周的脑类器官，自行组织成类 Hopfield 记忆网络的培养神经元，以及为类器官接口设计的化学接收器；用于引导“半机械鱼”的鲫鱼脑刺激图谱；来自 Forum Acusticum 2026 的动物声学研究——CowTalk、收容所犬舍的声景、按野生动物听觉重新评估的交通隔声措施与音乐节、用合成叫声训练的猞猁探测器，以及雨林录音 Sonic Selva；MooCap，以及让海豹远离鲑鱼的声学惊吓装置；要求 AI 承认“一张照片不够”的 RealBirdID；厄瓜多尔一波伪造的 iNaturalist 记录；“激情所系物种”；与太平洋牡蛎的“两栖对话”；南非生物艺术中的去殖民生物美学；以及一篇关于尊重河流 mana 的景观设计博士论文。"
+ },
+ {
+  "date": "2026-12-21",
+  "en": "Design Theory tab",
+  "zh": "设计理论专栏",
+  "note_en": "A new Design Theory tab gathers 341 theory papers and books on designing beyond the human, filterable by theory area. This update adds 34 of them: 21 on brain–computer interfaces and neurotechnology (passive BCI and neuroadaptive technology, physiological computing, a conceptual space for EEG interfaces, neurodesign, brain art, neurorights and the ethics of brain data) and 13 on biocomputing and living interfaces (material computation, design rules for biotic games, living artefacts, cellular computers beyond Turing, the ethics of organoid intelligence).",
+  "note_zh": "新的“设计理论”专栏汇集了 341 篇关于超越人类的设计的理论论文与著作，可按理论方向筛选。本次新增其中 34 篇：21 篇关于脑机接口与神经技术（被动式脑机接口与神经自适应技术、生理计算、脑电接口的概念空间、神经设计、脑艺术、神经权利与脑数据伦理），13 篇关于生物计算与活体界面（材料计算、生物游戏的设计规则、活体制品、超越图灵的细胞计算机、类器官智能的伦理）。"
+ }
 ]

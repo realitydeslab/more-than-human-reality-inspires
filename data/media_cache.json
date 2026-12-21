@@ -51660,5 +51660,335 @@
   "year": 2026,
   "venue": "Architecture and Urban Planning",
   "url": "https://doi.org/10.2478/aup-2026-0017"
+ },
+ "doi:10.1080/1463922021000020918": {
+  "doi": "10.1080/1463922021000020918",
+  "ok": true,
+  "type": "doi",
+  "title": "Neuroadaptive technologies: Applying neuroergonomics to the design of advanced interfaces",
+  "year": 2003,
+  "venue": "Theoretical Issues in Ergonomics Science",
+  "url": "https://doi.org/10.1080/1463922021000020918"
+ },
+ "doi:10.1016/j.intcom.2008.10.011": {
+  "doi": "10.1016/j.intcom.2008.10.011",
+  "ok": true,
+  "type": "doi",
+  "title": "Fundamentals of physiological computing",
+  "year": 2009,
+  "venue": "Interacting with Computers",
+  "url": "https://doi.org/10.1016/j.intcom.2008.10.011"
+ },
+ "doi:10.1016/j.entcom.2009.09.007": {
+  "doi": "10.1016/j.entcom.2009.09.007",
+  "ok": true,
+  "type": "doi",
+  "title": "Turning shortcomings into challenges: Brain–computer interfaces for games",
+  "year": 2009,
+  "venue": "Entertainment Computing",
+  "url": "https://doi.org/10.1016/j.entcom.2009.09.007"
+ },
+ "doi:10.1007/978-1-84996-272-8_1": {
+  "doi": "10.1007/978-1-84996-272-8_1",
+  "ok": true,
+  "type": "doi",
+  "title": "Brain-Computer Interfaces and Human-Computer Interaction",
+  "year": 2010,
+  "venue": "Human-Computer Interaction Series",
+  "url": "https://doi.org/10.1007/978-1-84996-272-8_1"
+ },
+ "doi:10.1088/1741-2560/8/2/025005": {
+  "doi": "10.1088/1741-2560/8/2/025005",
+  "ok": true,
+  "type": "doi",
+  "title": "Towards passive brain–computer interfaces: applying brain–computer interface technology to human–machine systems in general",
+  "year": 2011,
+  "venue": "Journal of Neural Engineering",
+  "url": "https://doi.org/10.1088/1741-2560/8/2/025005"
+ },
+ "doi:10.1080/10447318.2011.582022": {
+  "doi": "10.1080/10447318.2011.582022",
+  "ok": true,
+  "type": "doi",
+  "title": "Brain–Computer Interfaces for Multimodal Interaction: A Survey and Principles",
+  "year": 2012,
+  "venue": "International Journal of Human-Computer Interaction",
+  "url": "https://doi.org/10.1080/10447318.2011.582022"
+ },
+ "img:https://www.frontiersin.org/files/Articles/50380/fnhum-07-00568-HTML/image_m/fnhum-07-00568-g001.jpg": {
+  "url": "https://www.frontiersin.org/files/Articles/50380/fnhum-07-00568-HTML/image_m/fnhum-07-00568-g001.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "doi:10.3389/fnhum.2013.00568": {
+  "doi": "10.3389/fnhum.2013.00568",
+  "ok": true,
+  "type": "doi",
+  "title": "Flaws in current human training protocols for spontaneous Brain-Computer Interfaces: lessons learned from instructional design",
+  "year": 2013,
+  "venue": "Frontiers in Human Neuroscience",
+  "url": "https://doi.org/10.3389/fnhum.2013.00568"
+ },
+ "doi:10.1080/2326263x.2014.912881": {
+  "doi": "10.1080/2326263x.2014.912881",
+  "ok": true,
+  "type": "doi",
+  "title": "A survey of affective brain computer interfaces: principles, state-of-the-art, and challenges",
+  "year": 2014,
+  "venue": "Brain-Computer Interfaces",
+  "url": "https://doi.org/10.1080/2326263x.2014.912881"
+ },
+ "doi:10.1080/2326263x.2015.1104613": {
+  "doi": "10.1080/2326263x.2015.1104613",
+  "ok": true,
+  "type": "doi",
+  "title": "Artistic brain-computer interfaces: the expression and stimulation of the user’s affective state",
+  "year": 2015,
+  "venue": "Brain-Computer Interfaces",
+  "url": "https://doi.org/10.1080/2326263x.2015.1104613"
+ },
+ "img:https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2F551159a/MediaObjects/41586_2017_Article_BF551159a_Figa_HTML.jpg": {
+  "url": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2F551159a/MediaObjects/41586_2017_Article_BF551159a_Figa_HTML.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "doi:10.1038/551159a": {
+  "doi": "10.1038/551159a",
+  "ok": true,
+  "type": "doi",
+  "title": "Four ethical priorities for neurotechnologies and AI",
+  "year": 2017,
+  "venue": "Nature",
+  "url": "https://doi.org/10.1038/551159a"
+ },
+ "doi:10.1186/s40504-017-0050-1": {
+  "doi": "10.1186/s40504-017-0050-1",
+  "ok": true,
+  "type": "doi",
+  "title": "Towards new human rights in the age of neuroscience and neurotechnology",
+  "year": 2017,
+  "venue": "Life Sciences, Society and Policy",
+  "url": "https://doi.org/10.1186/s40504-017-0050-1"
+ },
+ "doi:10.1145/3173574.3173897": {
+  "doi": "10.1145/3173574.3173897",
+  "ok": true,
+  "type": "doi",
+  "title": "From Scanning Brains to Reading Minds",
+  "year": 2018,
+  "venue": "Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems",
+  "url": "https://doi.org/10.1145/3173574.3173897"
+ },
+ "doi:10.1038/nbt.4240": {
+  "doi": "10.1038/nbt.4240",
+  "ok": true,
+  "type": "doi",
+  "title": "Brain leaks and consumer neurotechnology",
+  "year": 2018,
+  "venue": "Nature Biotechnology",
+  "url": "https://doi.org/10.1038/nbt.4240"
+ },
+ "doi:10.1007/s13347-018-0308-4": {
+  "doi": "10.1007/s13347-018-0308-4",
+  "ok": true,
+  "type": "doi",
+  "title": "Doing Things with Thoughts: Brain-Computer Interfaces and Disembodied Agency",
+  "year": 2019,
+  "venue": "Philosophy &amp; Technology",
+  "url": "https://doi.org/10.1007/s13347-018-0308-4"
+ },
+ "doi:10.1007/s12152-018-9371-x": {
+  "doi": "10.1007/s12152-018-9371-x",
+  "ok": true,
+  "type": "doi",
+  "title": "Big Brain Data: On the Responsible Use of Brain Data from Clinical and Consumer-Directed Neurotechnological Devices",
+  "year": 2021,
+  "venue": "Neuroethics",
+  "url": "https://doi.org/10.1007/s12152-018-9371-x"
+ },
+ "img:https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0210145.g001": {
+  "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0210145.g001",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "doi:10.1371/journal.pone.0210145": {
+  "doi": "10.1371/journal.pone.0210145",
+  "ok": true,
+  "type": "doi",
+  "title": "A conceptual space for EEG-based brain-computer interfaces",
+  "year": 2019,
+  "venue": "PLOS ONE",
+  "url": "https://doi.org/10.1371/journal.pone.0210145"
+ },
+ "doi:10.3389/fnins.2019.01177": {
+  "doi": "10.3389/fnins.2019.01177",
+  "ok": true,
+  "type": "doi",
+  "title": "Multi-Person Brain-To-Brain Interfaces: Ethical Issues",
+  "year": 2019,
+  "venue": "Frontiers in Neuroscience",
+  "url": "https://doi.org/10.3389/fnins.2019.01177"
+ },
+ "doi:10.1007/978-3-030-14323-7": {
+  "doi": "10.1007/978-3-030-14323-7",
+  "ok": true,
+  "type": "doi",
+  "title": "Brain Art",
+  "year": 2019,
+  "venue": "",
+  "url": "https://doi.org/10.1007/978-3-030-14323-7"
+ },
+ "doi:10.1145/3322276.3322286": {
+  "doi": "10.1145/3322276.3322286",
+  "ok": true,
+  "type": "doi",
+  "title": "Sensing is Believing",
+  "year": 2019,
+  "venue": "Proceedings of the 2019 on Designing Interactive Systems Conference",
+  "url": "https://doi.org/10.1145/3322276.3322286"
+ },
+ "doi:10.1007/978-3-030-62037-0_16": {
+  "doi": "10.1007/978-3-030-62037-0_16",
+  "ok": true,
+  "type": "doi",
+  "title": "NeuroDesign: From Neuroscience Research to Design Thinking Practice",
+  "year": 2021,
+  "venue": "Understanding Innovation",
+  "url": "https://doi.org/10.1007/978-3-030-62037-0_16"
+ },
+ "doi:10.1016/b978-0-12-821413-8.00007-5": {
+  "doi": "10.1016/b978-0-12-821413-8.00007-5",
+  "ok": true,
+  "type": "doi",
+  "title": "Defining neuroadaptive technology: the trouble with implicit human-computer interaction",
+  "year": 2022,
+  "venue": "Current Research in Neuroadaptive Technology",
+  "url": "https://doi.org/10.1016/b978-0-12-821413-8.00007-5"
+ },
+ "doi:10.1016/j.physd.2008.01.028": {
+  "doi": "10.1016/j.physd.2008.01.028",
+  "ok": true,
+  "type": "doi",
+  "title": "The neglected pillar of material computation",
+  "year": 2008,
+  "venue": "Physica D: Nonlinear Phenomena",
+  "url": "https://doi.org/10.1016/j.physd.2008.01.028"
+ },
+ "doi:10.1098/rspa.2014.0182": {
+  "doi": "10.1098/rspa.2014.0182",
+  "ok": true,
+  "type": "doi",
+  "title": "When does a physical system compute?",
+  "year": 2014,
+  "venue": "Proceedings of the Royal Society A: Mathematical, Physical and Engineering Sciences",
+  "url": "https://doi.org/10.1098/rspa.2014.0182"
+ },
+ "doi:10.26503/dl.v2016i1.756": {
+  "doi": "10.26503/dl.v2016i1.756",
+  "ok": true,
+  "type": "doi",
+  "title": "Interactive Biotechnology: Design Rules for Integrating Biological Matter into Digital Games",
+  "year": 2016,
+  "venue": "DiGRA Digital Library",
+  "url": "https://doi.org/10.26503/dl.v2016i1.756"
+ },
+ "doi:10.1007/978-3-319-33921-4_31": {
+  "doi": "10.1007/978-3-319-33921-4_31",
+  "ok": true,
+  "type": "doi",
+  "title": "Experimental Architecture and Unconventional Computing",
+  "year": 2017,
+  "venue": "Emergence, Complexity and Computation",
+  "url": "https://doi.org/10.1007/978-3-319-33921-4_31"
+ },
+ "doi:10.1016/j.jclepro.2018.03.081": {
+  "doi": "10.1016/j.jclepro.2018.03.081",
+  "ok": true,
+  "type": "doi",
+  "title": "Fabricating materials from living organisms: An emerging design practice",
+  "year": 2018,
+  "venue": "Journal of Cleaner Production",
+  "url": "https://doi.org/10.1016/j.jclepro.2018.03.081"
+ },
+ "img:https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-019-13232-z/MediaObjects/41467_2019_13232_Fig1_HTML.png": {
+  "url": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-019-13232-z/MediaObjects/41467_2019_13232_Fig1_HTML.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "doi:10.1038/s41467-019-13232-z": {
+  "doi": "10.1038/s41467-019-13232-z",
+  "ok": true,
+  "type": "doi",
+  "title": "Pathways to cellular supremacy in biocomputing",
+  "year": 2019,
+  "venue": "Nature Communications",
+  "url": "https://doi.org/10.1038/s41467-019-13232-z"
+ },
+ "doi:10.1016/j.stemcr.2019.08.003": {
+  "doi": "10.1016/j.stemcr.2019.08.003",
+  "ok": true,
+  "type": "doi",
+  "title": "The Ethics of Cerebral Organoid Research: Being Conscious of Consciousness",
+  "year": 2019,
+  "venue": "Stem Cell Reports",
+  "url": "https://doi.org/10.1016/j.stemcr.2019.08.003"
+ },
+ "doi:10.1145/3411763.3451770": {
+  "doi": "10.1145/3411763.3451770",
+  "ok": true,
+  "type": "doi",
+  "title": "Virus as Quasi-Living Bio-Material for Interaction Design: Practical, Ethical, and Philosophical Implications",
+  "year": 2021,
+  "venue": "Extended Abstracts of the 2021 CHI Conference on Human Factors in Computing Systems",
+  "url": "https://doi.org/10.1145/3411763.3451770"
+ },
+ "doi:10.1142/9789811235726_0001": {
+  "doi": "10.1142/9789811235726_0001",
+  "ok": true,
+  "type": "doi",
+  "title": "Mapping the Territory of Computation Including Embodied Computation",
+  "year": 2021,
+  "venue": "Handbook of Unconventional Computing",
+  "url": "https://doi.org/10.1142/9789811235726_0001"
+ },
+ "doi:10.21606/drs.2022.942": {
+  "doi": "10.21606/drs.2022.942",
+  "ok": true,
+  "type": "doi",
+  "title": "Designing living artefacts: Opportunities and challenges for biodesign",
+  "year": 2022,
+  "venue": "Proceedings of DRS",
+  "url": "https://doi.org/10.21606/drs.2022.942"
+ },
+ "doi:10.1017/btd.2023.10": {
+  "doi": "10.1017/btd.2023.10",
+  "ok": true,
+  "type": "doi",
+  "title": "Living artefacts for regenerative ecologies",
+  "year": 2023,
+  "venue": "Research Directions: Biotechnology Design",
+  "url": "https://doi.org/10.1017/btd.2023.10"
+ },
+ "doi:10.1145/3635470": {
+  "doi": "10.1145/3635470",
+  "ok": true,
+  "type": "doi",
+  "title": "Biocomputation: Moving Beyond Turing with Living Cellular Computers",
+  "year": 2024,
+  "venue": "Communications of the ACM",
+  "url": "https://doi.org/10.1145/3635470"
+ },
+ "doi:10.1080/21507740.2026.2649180": {
+  "doi": "10.1080/21507740.2026.2649180",
+  "ok": true,
+  "type": "doi",
+  "title": "Looking Under the Lamppost – Organoid Intelligence and the Ethics of Neural Organoids",
+  "year": 2026,
+  "venue": "AJOB Neuroscience",
+  "url": "https://doi.org/10.1080/21507740.2026.2649180"
  }
 }

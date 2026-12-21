@@ -1,0 +1,189 @@
+{
+ "lawrence-hettinger--neuroadaptive-technologies": [
+  "bci"
+ ],
+ "stephen-fairclough--fundamentals-of-physiological-computing": [
+  "bci"
+ ],
+ "anton-nijholt--bci-games-shortcomings": [
+  "bci"
+ ],
+ "desney-tan--bci-and-hci": [
+  "bci"
+ ],
+ "thorsten-zander--passive-bci": [
+  "bci"
+ ],
+ "hayrettin-gurkok--bci-multimodal-principles": [
+  "bci"
+ ],
+ "fabien-lotte--bci-instructional-design": [
+  "bci"
+ ],
+ "christian-muhl--affective-bci-survey": [
+  "bci"
+ ],
+ "marvin-andujar--artistic-bci": [
+  "bci"
+ ],
+ "rafael-yuste--four-ethical-priorities": [
+  "bci",
+  "ai"
+ ],
+ "marcello-ienca--neurorights": [
+  "bci"
+ ],
+ "nick-merrill--scanning-brains-reading-minds": [
+  "bci"
+ ],
+ "marcello-ienca--brain-leaks": [
+  "bci"
+ ],
+ "steffen-steinert--disembodied-agency": [
+  "bci"
+ ],
+ "philipp-kellmeyer--big-brain-data": [
+  "bci",
+  "ai"
+ ],
+ "nataliya-kosmyna--eeg-bci-conceptual-space": [
+  "bci"
+ ],
+ "elisabeth-hildt--brain-to-brain-ethics": [
+  "bci"
+ ],
+ "anton-nijholt--brain-art": [
+  "bci"
+ ],
+ "nick-merrill--sensing-is-believing": [
+  "bci"
+ ],
+ "jan-auernhammer--neurodesign": [
+  "bci"
+ ],
+ "laurens-krol--defining-neuroadaptive-technology": [
+  "bci",
+  "ai"
+ ],
+ "susan-stepney--neglected-pillar": [
+  "biocomputing"
+ ],
+ "dominic-horsman--when-does-a-physical-system-compute": [
+  "biocomputing"
+ ],
+ "ingmar-riedel-kruse--interactive-biotechnology-design-rules": [
+  "biocomputing"
+ ],
+ "rachel-armstrong--experimental-architecture-unconventional-computing": [
+  "biocomputing",
+  "biodesign"
+ ],
+ "serena-camere--fabricating-materials-from-living-organisms": [
+  "biodesign",
+  "biocomputing"
+ ],
+ "lewis-grozinger--cellular-supremacy": [
+  "biocomputing"
+ ],
+ "tsutomu-sawai--being-conscious-of-consciousness": [
+  "organoid"
+ ],
+ "raphael-kim--virus-quasi-living-material": [
+  "biocomputing"
+ ],
+ "bruce-maclennan--territory-of-computation": [
+  "biocomputing"
+ ],
+ "raphael-kim--designing-living-artefacts": [
+  "biocomputing",
+  "biodesign"
+ ],
+ "elvin-karana--living-artefacts-regenerative-ecologies": [
+  "biodesign",
+  "mth",
+  "biocomputing"
+ ],
+ "angel-goni-moreno--biocomputation-beyond-turing": [
+  "biocomputing"
+ ],
+ "soren-holm--looking-under-the-lamppost": [
+  "organoid",
+  "biocomputing"
+ ],
+ "pat-pataranutaporn--biological-hci": [
+  "biocomputing"
+ ],
+ "pat-pataranutaporn--living-bits": [
+  "biocomputing"
+ ],
+ "timothy-merritt--living-media-interfaces": [
+  "biocomputing"
+ ],
+ "raphael-kim--surfacing-livingness": [
+  "biocomputing"
+ ],
+ "raphael-kim--microbe-hci": [
+  "biocomputing"
+ ],
+ "raphael-kim--slow-biotic-games": [
+  "biocomputing"
+ ],
+ "ingmar-riedel-kruse--biotic-games": [
+  "biocomputing"
+ ],
+ "zoe-breed--entangled-life-and-code": [
+  "biocomputing"
+ ],
+ "jenn-leung--organoid-array-computing": [
+  "organoid",
+  "biocomputing"
+ ],
+ "andrew-adamatzky--fungal-computer": [
+  "biocomputing"
+ ],
+ "andrew-adamatzky--neurons-to-mycelium": [
+  "biocomputing"
+ ],
+ "yu-fukasawa--fungal-intelligence-framework": [
+  "biocomputing"
+ ],
+ "michael-barros--biological-hybrid-intelligence": [
+  "biocomputing",
+  "organoid"
+ ],
+ "nicolas-rouleau--sbi-cybernetics": [
+  "organoid",
+  "biocomputing"
+ ],
+ "giray-gunes--governing-organoid-interfaces": [
+  "organoid",
+  "biocomputing"
+ ],
+ "mohammed-mostajo-radji--neuroai-sbi-perspective": [
+  "organoid",
+  "biocomputing",
+  "ai"
+ ],
+ "lena-smirnova--organoid-intelligence": [
+  "organoid",
+  "biocomputing"
+ ],
+ "thomas-hartung--baltimore-declaration": [
+  "organoid",
+  "biocomputing"
+ ],
+ "thomas-hartung--oi-elsi": [
+  "organoid"
+ ],
+ "cortical-labs--sbi-review": [
+  "organoid",
+  "biocomputing"
+ ],
+ "simon-spichak--ethics-of-organoid-intelligence": [
+  "organoid",
+  "biocomputing"
+ ],
+ "fabian-meder--electroecology": [
+  "biocomputing"
+ ]
+}

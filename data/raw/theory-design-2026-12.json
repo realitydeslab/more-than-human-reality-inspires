@@ -1,0 +1,2150 @@
+{
+ "batch": "theory-design-2026-12",
+ "creators": [
+  {
+   "id": "lawrence-hettinger",
+   "name": "Lawrence J. Hettinger",
+   "kind": "person",
+   "role": "Human factors researcher; lead author on neuroadaptive interface design",
+   "based": "US",
+   "bio": "Human factors and ergonomics researcher who worked on adaptive interfaces and virtual environments.",
+   "why": "Coined an early design agenda for neuroadaptive interfaces that read the user's brain and body state.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "人因工程研究者，神经自适应界面设计论文的第一作者",
+   "bio_zh": "人因与工效学研究者，研究自适应界面和虚拟环境。",
+   "why_zh": "较早提出了“神经自适应界面”的设计议程：界面读取用户的脑与身体状态并随之调整。",
+   "based_zh": "美国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "stephen-fairclough",
+   "name": "Stephen H. Fairclough",
+   "kind": "person",
+   "role": "Professor of Psychophysiology, Liverpool John Moores University",
+   "based": "Liverpool, UK",
+   "bio": "Psychophysiologist who defined physiological computing as a field and works on neuroergonomics and biocybernetic adaptation.",
+   "why": "His framework is the standard starting point for designing systems that respond to heart, skin and brain signals.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "利物浦约翰摩尔斯大学心理生理学教授",
+   "bio_zh": "心理生理学家，界定了“生理计算”这一领域，研究神经工效学与生物控制论式的自适应系统。",
+   "why_zh": "他的框架是设计响应心跳、皮肤电和脑信号的系统时最常引用的起点。",
+   "based_zh": "利物浦，英国",
+   "connected_to": [
+    "thorsten-zander"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "anton-nijholt",
+   "name": "Anton Nijholt",
+   "kind": "person",
+   "role": "Emeritus Professor of Human Media Interaction, University of Twente",
+   "based": "Enschede, NL",
+   "bio": "HCI researcher who led much of the early work on brain–computer interfaces for games, art and playful interaction.",
+   "why": "Reframed BCI from a medical assistive device into a medium for play, art and everyday interaction.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "特温特大学人类媒体交互荣休教授",
+   "bio_zh": "人机交互研究者，主导了大量把脑机接口用于游戏、艺术和玩乐交互的早期研究。",
+   "why_zh": "把脑机接口从医疗辅助设备重新定位为玩乐、艺术和日常交互的媒介。",
+   "based_zh": "恩斯赫德，荷兰",
+   "connected_to": [
+    "desney-tan",
+    "hayrettin-gurkok",
+    "christian-muhl",
+    "marvin-andujar"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "desney-tan",
+   "name": "Desney Tan",
+   "kind": "person",
+   "role": "Researcher in human–computer interaction and health; formerly Microsoft Research",
+   "based": "Redmond, US",
+   "bio": "HCI researcher known for work on physiological and brain sensing for interaction.",
+   "why": "Co-edited the first HCI book on brain–computer interfaces, bringing BCI into interaction design.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "人机交互与健康领域研究者，曾任职于微软研究院",
+   "bio_zh": "人机交互研究者，以把生理与脑信号感知用于交互的研究著称。",
+   "why_zh": "合编了第一本从人机交互视角讨论脑机接口的书，把脑机接口带进交互设计的讨论。",
+   "based_zh": "雷德蒙德，美国",
+   "connected_to": [
+    "anton-nijholt"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "thorsten-zander",
+   "name": "Thorsten O. Zander",
+   "kind": "person",
+   "role": "Professor of Neuroadaptive Human–Computer Interaction, BTU Cottbus-Senftenberg; founder of Zander Labs",
+   "based": "Cottbus, DE",
+   "bio": "Neuroscientist and engineer who introduced the term passive brain–computer interface and leads work on neuroadaptive technology.",
+   "why": "His passive-BCI taxonomy shifted BCI design from deliberate commands to implicit, context-aware adaptation.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "勃兰登堡工业大学神经自适应人机交互教授，Zander Labs 创始人",
+   "bio_zh": "神经科学家和工程师，提出了“被动式脑机接口”一词，并带领神经自适应技术的研究。",
+   "why_zh": "他对被动式脑机接口的分类，把脑机接口设计从有意的指令转向隐式、能感知情境的自适应。",
+   "based_zh": "科特布斯，德国",
+   "connected_to": [
+    "laurens-krol",
+    "stephen-fairclough"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "laurens-krol",
+   "name": "Laurens R. Krol",
+   "kind": "person",
+   "role": "Researcher in neuroadaptive technology, BTU Cottbus-Senftenberg",
+   "based": "Cottbus, DE",
+   "bio": "Researcher on passive BCIs and neuroadaptive systems that learn from the user's implicit brain responses.",
+   "why": "Asked what it means for a computer to act on brain signals the user never meant as input.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "勃兰登堡工业大学神经自适应技术研究者",
+   "bio_zh": "研究被动式脑机接口和神经自适应系统，这类系统从用户隐式的脑反应中学习。",
+   "why_zh": "追问了一个设计问题：当用户并没有打算输入，计算机却依据其脑信号行动，这意味着什么。",
+   "based_zh": "科特布斯，德国",
+   "connected_to": [
+    "thorsten-zander"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "hayrettin-gurkok",
+   "name": "Hayrettin Gürkök",
+   "kind": "person",
+   "role": "HCI researcher on brain–computer interfaces and games; formerly University of Twente",
+   "based": "Enschede, NL",
+   "bio": "HCI researcher who studied user experience and multimodal interaction with BCI games.",
+   "why": "Set out principles for treating brain signals as one input among many in multimodal interfaces.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "研究脑机接口与游戏的人机交互研究者，曾在特温特大学",
+   "bio_zh": "人机交互研究者，研究脑机接口游戏的用户体验与多模态交互。",
+   "why_zh": "提出了把脑信号作为多模态界面中众多输入之一来设计的原则。",
+   "based_zh": "恩斯赫德，荷兰",
+   "connected_to": [
+    "anton-nijholt"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "fabien-lotte",
+   "name": "Fabien Lotte",
+   "kind": "person",
+   "role": "Research Director, Inria Bordeaux Sud-Ouest",
+   "based": "Bordeaux, FR",
+   "bio": "BCI researcher who studies how people learn to control brain–computer interfaces and how training can be redesigned.",
+   "why": "Brought instructional design and human learning into BCI research, where the user, not only the classifier, must learn.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "法国国家信息与自动化研究院（Inria）波尔多研究中心研究主任",
+   "bio_zh": "脑机接口研究者，研究人如何学会操控脑机接口，以及训练方式该如何重新设计。",
+   "why_zh": "把教学设计和人的学习过程引入脑机接口研究：要学习的不只是分类器，还有用户本人。",
+   "based_zh": "波尔多，法国",
+   "connected_to": [
+    "christian-muhl"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "christian-muhl",
+   "name": "Christian Mühl",
+   "kind": "person",
+   "role": "Researcher in affective computing and brain–computer interfaces",
+   "based": "Germany",
+   "bio": "Researcher on affective brain–computer interfaces and physiological sensing of emotion.",
+   "why": "Mapped how BCIs can sense and respond to emotion, and the open problems in doing so.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "情感计算与脑机接口研究者",
+   "bio_zh": "研究情感脑机接口以及对情绪的生理感知。",
+   "why_zh": "梳理了脑机接口如何感知并回应情绪，以及其中尚未解决的问题。",
+   "based_zh": "德国",
+   "connected_to": [
+    "anton-nijholt",
+    "fabien-lotte"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "marvin-andujar",
+   "name": "Marvin Andujar",
+   "kind": "person",
+   "role": "Assistant Professor of Computer Science and Engineering, University of South Florida; Neuro-Machine Interaction Lab",
+   "based": "Tampa, US",
+   "bio": "HCI researcher working on brain–computer interfaces for art, education and drone control.",
+   "why": "Proposed a framework for artistic BCIs that both express and stimulate the user's affective state.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "南佛罗里达大学计算机科学与工程助理教授，神经-机器交互实验室负责人",
+   "bio_zh": "人机交互研究者，研究把脑机接口用于艺术、教育和无人机控制。",
+   "why_zh": "为“艺术脑机接口”提出了一个框架：既表达用户的情感状态，也反过来激发它。",
+   "based_zh": "坦帕，美国",
+   "connected_to": [
+    "anton-nijholt"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "rafael-yuste",
+   "name": "Rafael Yuste",
+   "kind": "person",
+   "role": "Professor of Biological Sciences, Columbia University; chair of the Neurorights Foundation",
+   "based": "New York, US",
+   "bio": "Neuroscientist behind the BRAIN Initiative and the neurorights movement.",
+   "why": "Led the Morningside Group statement that set the agenda for designing neurotechnology around privacy, identity, agency and fairness.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "哥伦比亚大学生物科学教授，神经权利基金会主席",
+   "bio_zh": "神经科学家，推动了美国 BRAIN Initiative 和神经权利运动。",
+   "why_zh": "牵头 Morningside Group 的声明，提出神经技术应围绕隐私、身份、能动性与公平来设计，影响了此后的政策讨论。",
+   "based_zh": "纽约，美国",
+   "connected_to": [
+    "marcello-ienca"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "marcello-ienca",
+   "name": "Marcello Ienca",
+   "kind": "person",
+   "role": "Professor of Ethics of AI and Neuroscience, Technical University of Munich",
+   "based": "Munich, DE",
+   "bio": "Philosopher and ethicist who proposed the first set of neurorights and works on brain data governance.",
+   "why": "Gave designers of neurotechnology a vocabulary of rights: cognitive liberty, mental privacy, mental integrity and psychological continuity.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "慕尼黑工业大学人工智能与神经科学伦理教授",
+   "bio_zh": "哲学家与伦理学者，最早提出一组“神经权利”，研究脑数据治理。",
+   "why_zh": "为神经技术设计者提供了一套权利词汇：认知自由、精神隐私、精神完整与心理连续性。",
+   "based_zh": "慕尼黑，德国",
+   "connected_to": [
+    "rafael-yuste"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "nick-merrill",
+   "name": "Nick Merrill",
+   "kind": "person",
+   "role": "Director of the Daylight Lab, UC Berkeley Center for Long-Term Cybersecurity",
+   "based": "Berkeley, US",
+   "bio": "HCI and security researcher who studies how people and engineers imagine brain sensing and biosensors.",
+   "why": "Showed that beliefs about what neurotech can read shape its risks as much as the technology itself.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "加州大学伯克利分校长期网络安全中心 Daylight Lab 负责人",
+   "bio_zh": "人机交互与安全研究者，研究普通人和工程师如何想象脑感知与生物传感器。",
+   "why_zh": "揭示了人们对神经技术“能读出什么”的信念，与技术本身一样塑造着它的风险。",
+   "based_zh": "伯克利，美国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "nataliya-kosmyna",
+   "name": "Nataliya Kosmyna",
+   "kind": "person",
+   "role": "Research Scientist, MIT Media Lab (Fluid Interfaces)",
+   "based": "Cambridge, US",
+   "bio": "BCI and HCI researcher building wearable EEG systems such as AttentivU.",
+   "why": "Proposed a conceptual space that lets designers place and compare EEG-based BCI applications.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "麻省理工学院媒体实验室 Fluid Interfaces 组研究科学家",
+   "bio_zh": "脑机接口与人机交互研究者，开发 AttentivU 等可穿戴脑电系统。",
+   "why_zh": "提出了一个概念空间，让设计者能定位和比较各种基于脑电的脑机接口应用。",
+   "based_zh": "剑桥，美国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "steffen-steinert",
+   "name": "Steffen Steinert",
+   "kind": "person",
+   "role": "Assistant Professor of Ethics and Philosophy of Technology, TU Delft",
+   "based": "Delft, NL",
+   "bio": "Philosopher of technology working on emotions, agency and brain–computer interfaces.",
+   "why": "Analysed what kind of action a thought-controlled device performs, a question every BCI designer faces.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "代尔夫特理工大学技术伦理与技术哲学助理教授",
+   "bio_zh": "技术哲学家，研究情绪、能动性与脑机接口。",
+   "why_zh": "分析了“用意念控制设备”究竟算哪一种行动——这是每个脑机接口设计者都绕不开的问题。",
+   "based_zh": "代尔夫特，荷兰",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "elisabeth-hildt",
+   "name": "Elisabeth Hildt",
+   "kind": "person",
+   "role": "Professor of Philosophy and Director of the Center for the Study of Ethics in the Professions, Illinois Institute of Technology",
+   "based": "Chicago, US",
+   "bio": "Philosopher working on neuroethics, AI ethics and brain-to-brain interfaces.",
+   "why": "Was among the first to set out the ethics of linking several brains into one network.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "伊利诺伊理工学院哲学教授、职业伦理研究中心主任",
+   "bio_zh": "哲学家，研究神经伦理、人工智能伦理与脑对脑接口。",
+   "why_zh": "较早系统讨论了把多个大脑连成网络所涉及的伦理问题。",
+   "based_zh": "芝加哥，美国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "jan-auernhammer",
+   "name": "Jan Auernhammer",
+   "kind": "person",
+   "role": "Executive Director, Center for Design Research, Stanford University",
+   "based": "Stanford, US",
+   "bio": "Design researcher who leads the NeuroDesign programme linking neuroscience and design thinking.",
+   "why": "Frames NeuroDesign as a two-way exchange: neuroscience informing design practice and design shaping neuroscience research.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "斯坦福大学设计研究中心执行主任",
+   "bio_zh": "设计研究者，主持把神经科学与设计思维相连的 NeuroDesign 项目。",
+   "why_zh": "把 NeuroDesign 定位为双向交流：神经科学启发设计实践，设计也反过来塑造神经科学研究。",
+   "based_zh": "斯坦福，美国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "philipp-kellmeyer",
+   "name": "Philipp Kellmeyer",
+   "kind": "person",
+   "role": "Neurologist and neuroethicist; Professor at the University of Mannheim and University of Freiburg",
+   "based": "Mannheim, DE",
+   "bio": "Neurologist working on the ethics and governance of neurotechnology, brain data and AI.",
+   "why": "Set out how brain data from clinical and consumer devices should be handled, a design brief for neural privacy.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "神经科医生与神经伦理学者，曼海姆大学与弗赖堡大学教授",
+   "bio_zh": "神经科医生，研究神经技术、脑数据与人工智能的伦理和治理。",
+   "why_zh": "阐明了临床与消费级设备采集的脑数据应如何处理，相当于一份神经隐私的设计纲要。",
+   "based_zh": "曼海姆，德国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "susan-stepney",
+   "name": "Susan Stepney",
+   "kind": "person",
+   "role": "Professor Emerita of Computer Science, University of York",
+   "based": "York, UK",
+   "bio": "Computer scientist working on unconventional and material computation, complex systems and artificial life.",
+   "why": "Argued that computing with matter, including living matter, needs its own design theory rather than borrowed digital models.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "约克大学计算机科学荣休教授",
+   "bio_zh": "计算机科学家，研究非常规计算、材料计算、复杂系统与人工生命。",
+   "why_zh": "主张用物质（包括活的物质）来计算，需要自己的设计理论，而不是照搬数字计算的模型。",
+   "based_zh": "约克，英国",
+   "connected_to": [
+    "dominic-horsman"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "dominic-horsman",
+   "name": "Dominic Horsman",
+   "kind": "person",
+   "role": "Researcher in quantum and unconventional computing; lead author of abstraction/representation theory",
+   "based": "UK",
+   "bio": "Physicist and computer scientist working on the foundations of physical computing.",
+   "why": "Co-developed a test for when any physical or biological system can be said to compute.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "量子与非常规计算研究者，“抽象/表征理论”论文第一作者",
+   "bio_zh": "物理学家与计算机科学家，研究物理计算的基础理论。",
+   "why_zh": "参与提出了一个判据：什么时候可以说一个物理或生物系统在“计算”。",
+   "based_zh": "英国",
+   "connected_to": [
+    "susan-stepney"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "serena-camere",
+   "name": "Serena Camere",
+   "kind": "person",
+   "role": "Assistant Professor, Faculty of Industrial Design Engineering, TU Delft",
+   "based": "Delft, NL",
+   "bio": "Design researcher on materials experience and growing materials for product design.",
+   "why": "Gave one of the first accounts of growing materials with organisms as a design practice of its own.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "代尔夫特理工大学工业设计工程学院助理教授",
+   "bio_zh": "设计研究者，研究材料体验以及为产品设计培育材料。",
+   "why_zh": "最早把“用生物培育材料”描述为一种独立设计实践的研究之一。",
+   "based_zh": "代尔夫特，荷兰",
+   "connected_to": [
+    "elvin-karana"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "lewis-grozinger",
+   "name": "Lewis Grozinger",
+   "kind": "person",
+   "role": "Researcher in synthetic biology and biocomputing; Spanish National Centre for Biotechnology (CNB-CSIC)",
+   "based": "Madrid, ES",
+   "bio": "Synthetic biologist working on distributed computation in bacterial populations.",
+   "why": "Proposed where living computers can beat silicon, steering biocomputing design away from imitating digital logic.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "合成生物学与生物计算研究者，西班牙国家生物技术中心（CNB-CSIC）",
+   "bio_zh": "合成生物学研究者，研究细菌群体中的分布式计算。",
+   "why_zh": "提出活体计算机在哪些地方能胜过硅基计算，引导生物计算设计不再模仿数字逻辑。",
+   "based_zh": "马德里，西班牙",
+   "connected_to": [
+    "angel-goni-moreno"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "angel-goni-moreno",
+   "name": "Ángel Goñi-Moreno",
+   "kind": "person",
+   "role": "Principal Investigator, Centre for Plant Biotechnology and Genomics (CBGP), Universidad Politécnica de Madrid",
+   "based": "Madrid, ES",
+   "bio": "Computer scientist turned synthetic biologist who designs computation inside living cells.",
+   "why": "Argues that living cellular computers need a model of computation beyond Turing.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "马德里理工大学植物生物技术与基因组学中心（CBGP）课题组负责人",
+   "bio_zh": "从计算机科学转向合成生物学，研究在活细胞内部设计计算。",
+   "why_zh": "主张活细胞计算机需要超越图灵模型的计算观。",
+   "based_zh": "马德里，西班牙",
+   "connected_to": [
+    "lewis-grozinger"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "bruce-maclennan",
+   "name": "Bruce J. MacLennan",
+   "kind": "person",
+   "role": "Associate Professor Emeritus of Electrical Engineering and Computer Science, University of Tennessee",
+   "based": "Knoxville, US",
+   "bio": "Computer scientist working on natural, analog and embodied computation and morphogenetic engineering.",
+   "why": "Mapped the space of non-digital computation, giving designers terms for computing with bodies and matter.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "田纳西大学电气工程与计算机科学荣休副教授",
+   "bio_zh": "计算机科学家，研究自然计算、模拟计算、具身计算与形态发生工程。",
+   "why_zh": "绘制了非数字计算的版图，为“用身体和物质计算”提供了设计用语。",
+   "based_zh": "诺克斯维尔，美国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "soren-holm",
+   "name": "Søren Holm",
+   "kind": "person",
+   "role": "Professor of Bioethics, University of Manchester",
+   "based": "Manchester, UK",
+   "bio": "Bioethicist working on research ethics, stem cells and emerging biotechnologies.",
+   "why": "Questions whether organoid-intelligence ethics is looking in the right place.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "曼彻斯特大学生命伦理学教授",
+   "bio_zh": "生命伦理学者，研究科研伦理、干细胞和新兴生物技术。",
+   "why_zh": "追问类器官智能伦理是否找对了关注点。",
+   "based_zh": "曼彻斯特，英国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "lawrence-hettinger--neuroadaptive-technologies",
+   "creator_ids": [
+    "lawrence-hettinger"
+   ],
+   "title": "Neuroadaptive technologies: Applying neuroergonomics to the design of advanced interfaces",
+   "year": 2003,
+   "field": "biohybrid",
+   "sub": "body-bio",
+   "organisms": [
+    "humans"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "interaction",
+    "theory"
+   ],
+   "description": "Proposes neuroadaptive interfaces: systems that monitor brain and body signals and change their own behaviour to fit the user's state, and sets out design issues for building them.",
+   "description_zh": "提出“神经自适应界面”的设想：系统持续监测脑和身体信号，并据此调整自身行为来适应用户状态；文章也列出了设计这类界面要面对的问题。",
+   "idea_en": "An interface can adapt to the user's brain state instead of waiting for commands.",
+   "idea_zh": "界面可以去适应用户的脑状态，而不只是等待指令。",
+   "method": "Conceptual paper drawing on neuroergonomics, EEG and physiological measures and adaptive automation to outline a design framework.",
+   "method_zh": "概念性论文，结合神经工效学、脑电等生理测量与自适应自动化，勾勒出一个设计框架。",
+   "keywords": [
+    "neuroadaptive interface",
+    "neuroergonomics",
+    "adaptive automation",
+    "EEG"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1080/1463922021000020918",
+    "doi": "10.1080/1463922021000020918",
+    "arxiv": "",
+    "venue": "Theoretical Issues in Ergonomics Science",
+    "title": "Neuroadaptive technologies: Applying neuroergonomics to the design of advanced interfaces"
+   },
+   "source_url": "https://doi.org/10.1080/1463922021000020918"
+  },
+  {
+   "id": "stephen-fairclough--fundamentals-of-physiological-computing",
+   "creator_ids": [
+    "stephen-fairclough"
+   ],
+   "title": "Fundamentals of physiological computing",
+   "year": 2009,
+   "field": "biohybrid",
+   "sub": "body-bio",
+   "organisms": [
+    "humans"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "interaction",
+    "theory"
+   ],
+   "description": "Defines physiological computing, where signals from the heart, skin, muscles and brain become inputs to software, and sets out its categories, the biocybernetic loop and its open problems.",
+   "description_zh": "界定了“生理计算”：把心跳、皮肤电、肌肉和大脑的信号作为软件的输入；文章梳理了它的类型、生物控制论闭环以及尚待解决的问题。",
+   "idea_en": "The body's involuntary signals can close a feedback loop with the computer.",
+   "idea_zh": "身体的不自主信号可以和计算机形成一个反馈闭环。",
+   "method": "Theoretical review that classifies physiological computing systems and analyses the biocybernetic control loop, privacy and validity issues.",
+   "method_zh": "理论综述：对生理计算系统分类，并分析生物控制论闭环、隐私与有效性问题。",
+   "keywords": [
+    "physiological computing",
+    "biocybernetic loop",
+    "affective computing",
+    "psychophysiology"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.intcom.2008.10.011",
+    "doi": "10.1016/j.intcom.2008.10.011",
+    "arxiv": "",
+    "venue": "Interacting with Computers",
+    "title": "Fundamentals of physiological computing"
+   },
+   "source_url": "https://doi.org/10.1016/j.intcom.2008.10.011"
+  },
+  {
+   "id": "anton-nijholt--bci-games-shortcomings",
+   "creator_ids": [
+    "anton-nijholt"
+   ],
+   "title": "Turning shortcomings into challenges: Brain–computer interfaces for games",
+   "year": 2009,
+   "field": "biohybrid",
+   "sub": "body-bio",
+   "organisms": [
+    "humans"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "interaction",
+    "theory"
+   ],
+   "description": "Argues that the weaknesses of BCIs, such as slowness, noise and the need for training, can become game mechanics, and surveys how brain signals can be used in play.",
+   "description_zh": "主张把脑机接口的缺点——慢、噪声大、需要训练——变成游戏机制，并梳理了脑信号在游戏中可以怎样使用。",
+   "idea_en": "Design for the medium's limits instead of hiding them: an unreliable brain signal can be a challenge in a game.",
+   "idea_zh": "顺着媒介的局限去设计，而不是掩盖它：不稳定的脑信号在游戏里可以成为挑战。",
+   "method": "Position paper with a survey of EEG game prototypes and a classification of BCI paradigms for game design.",
+   "method_zh": "立场论文，综述脑电游戏原型，并按游戏设计的需要对脑机接口范式分类。",
+   "keywords": [
+    "BCI games",
+    "EEG",
+    "game design",
+    "alpha activity"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.entcom.2009.09.007",
+    "doi": "10.1016/j.entcom.2009.09.007",
+    "arxiv": "",
+    "venue": "Entertainment Computing",
+    "title": "Turning shortcomings into challenges: Brain–computer interfaces for games"
+   },
+   "source_url": "https://doi.org/10.1016/j.entcom.2009.09.007"
+  },
+  {
+   "id": "desney-tan--bci-and-hci",
+   "creator_ids": [
+    "desney-tan",
+    "anton-nijholt"
+   ],
+   "title": "Brain-Computer Interfaces and Human-Computer Interaction",
+   "year": 2010,
+   "field": "biohybrid",
+   "sub": "body-bio",
+   "organisms": [
+    "humans"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "interaction",
+    "theory"
+   ],
+   "description": "Opening chapter of the first HCI book on BCIs; it sets out how brain sensing fits into interaction design, beyond assistive control for paralysed users.",
+   "description_zh": "第一本从人机交互角度讨论脑机接口的书的开篇章节，说明脑感知如何进入交互设计，而不止是为瘫痪用户提供辅助控制。",
+   "idea_en": "Brain–computer interfaces are an HCI problem, not only a signal-processing one.",
+   "idea_zh": "脑机接口是一个人机交互问题，不只是信号处理问题。",
+   "method": "Editorial chapter framing BCI research areas (direct control, passive sensing, evaluation) for the HCI community.",
+   "method_zh": "编者章节，为人机交互学界划分脑机接口的研究方向：直接控制、被动感知与评估。",
+   "keywords": [
+    "brain-computer interface",
+    "HCI",
+    "Springer HCI Series",
+    "passive sensing"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1007/978-1-84996-272-8_1",
+    "doi": "10.1007/978-1-84996-272-8_1",
+    "arxiv": "",
+    "venue": "Brain-Computer Interfaces: Applying our Minds to Human-Computer Interaction (Springer, 2010)",
+    "title": "Brain-Computer Interfaces and Human-Computer Interaction"
+   },
+   "source_url": "https://doi.org/10.1007/978-1-84996-272-8_1"
+  },
+  {
+   "id": "thorsten-zander--passive-bci",
+   "creator_ids": [
+    "thorsten-zander"
+   ],
+   "title": "Towards passive brain–computer interfaces: applying brain–computer interface technology to human–machine systems in general",
+   "year": 2011,
+   "field": "biohybrid",
+   "sub": "body-bio",
+   "organisms": [
+    "humans"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "interaction",
+    "theory"
+   ],
+   "description": "Introduces a taxonomy of active, reactive and passive BCIs; passive BCIs read cognitive or emotional state without the user trying to send a command, so any human–machine system can adapt to it.",
+   "description_zh": "提出主动式、反应式和被动式脑机接口的分类。被动式脑机接口不需要用户有意发出指令，而是读取认知或情绪状态，让任何人机系统都能据此调整。",
+   "idea_en": "The most useful brain input may be the one the user never meant to send.",
+   "idea_zh": "最有用的脑输入，也许恰恰是用户并没有打算发出的那一种。",
+   "method": "Conceptual framework illustrated with EEG experiments on error detection and workload in human–machine systems.",
+   "method_zh": "概念框架，并用脑电实验（检测错误感知与工作负荷）加以说明。",
+   "keywords": [
+    "passive BCI",
+    "implicit interaction",
+    "neuroadaptive technology",
+    "EEG"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1088/1741-2560/8/2/025005",
+    "doi": "10.1088/1741-2560/8/2/025005",
+    "arxiv": "",
+    "venue": "Journal of Neural Engineering",
+    "title": "Towards passive brain–computer interfaces: applying brain–computer interface technology to human–machine systems in general"
+   },
+   "source_url": "https://doi.org/10.1088/1741-2560/8/2/025005"
+  },
+  {
+   "id": "hayrettin-gurkok--bci-multimodal-principles",
+   "creator_ids": [
+    "hayrettin-gurkok",
+    "anton-nijholt"
+   ],
+   "title": "Brain–Computer Interfaces for Multimodal Interaction: A Survey and Principles",
+   "year": 2012,
+   "field": "biohybrid",
+   "sub": "body-bio",
+   "organisms": [
+    "humans"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "interaction",
+    "theory"
+   ],
+   "description": "Surveys how BCIs have been combined with other inputs such as gaze, touch and speech, and proposes principles for designing multimodal interfaces that include brain signals.",
+   "description_zh": "综述了脑机接口如何与视线、触摸、语音等其他输入结合，并提出把脑信号纳入多模态界面的设计原则。",
+   "idea_en": "Treat the brain as one channel among many, not a replacement for the body.",
+   "idea_zh": "把大脑当作众多通道之一，而不是身体的替代品。",
+   "method": "Literature survey organised by multimodal interaction theory (complementarity, redundancy, sequential and simultaneous use).",
+   "method_zh": "按照多模态交互理论（互补、冗余、先后与同时使用）组织的文献综述。",
+   "keywords": [
+    "multimodal interaction",
+    "BCI",
+    "hybrid BCI",
+    "design principles"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1080/10447318.2011.582022",
+    "doi": "10.1080/10447318.2011.582022",
+    "arxiv": "",
+    "venue": "International Journal of Human-Computer Interaction",
+    "title": "Brain–Computer Interfaces for Multimodal Interaction: A Survey and Principles"
+   },
+   "source_url": "https://doi.org/10.1080/10447318.2011.582022"
+  },
+  {
+   "id": "fabien-lotte--bci-instructional-design",
+   "creator_ids": [
+    "fabien-lotte",
+    "christian-muhl"
+   ],
+   "title": "Flaws in current human training protocols for spontaneous Brain-Computer Interfaces: lessons learned from instructional design",
+   "year": 2013,
+   "field": "biohybrid",
+   "sub": "body-bio",
+   "organisms": [
+    "humans"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "interaction",
+    "theory"
+   ],
+   "description": "Shows that standard BCI training protocols break basic rules of instructional design, and proposes how feedback, tasks and training environments should be redesigned.",
+   "description_zh": "指出常规的脑机接口训练流程违背了教学设计的基本原则，并提出反馈、任务和训练环境应如何重新设计。",
+   "idea_en": "Using a BCI is a skill people learn, so the training itself is a design object.",
+   "idea_zh": "使用脑机接口是一项需要学习的技能，所以训练过程本身就是设计对象。",
+   "method": "Analytical review comparing motor-imagery BCI training protocols with instructional design and psychology literature.",
+   "method_zh": "分析性综述，把运动想象类脑机接口的训练流程与教学设计和心理学文献对照。",
+   "keywords": [
+    "BCI training",
+    "instructional design",
+    "motor imagery",
+    "feedback"
+   ],
+   "images": [
+    "https://www.frontiersin.org/files/Articles/50380/fnhum-07-00568-HTML/image_m/fnhum-07-00568-g001.jpg"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.3389/fnhum.2013.00568",
+    "doi": "10.3389/fnhum.2013.00568",
+    "arxiv": "",
+    "venue": "Frontiers in Human Neuroscience",
+    "title": "Flaws in current human training protocols for spontaneous Brain-Computer Interfaces: lessons learned from instructional design"
+   },
+   "source_url": "https://doi.org/10.3389/fnhum.2013.00568"
+  },
+  {
+   "id": "christian-muhl--affective-bci-survey",
+   "creator_ids": [
+    "christian-muhl",
+    "anton-nijholt"
+   ],
+   "title": "A survey of affective brain computer interfaces: principles, state-of-the-art, and challenges",
+   "year": 2014,
+   "field": "biohybrid",
+   "sub": "body-bio",
+   "organisms": [
+    "humans"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "interaction",
+    "theory"
+   ],
+   "description": "Defines affective BCIs, which detect or influence emotional states from brain activity, and lays out their components, applications and challenges.",
+   "description_zh": "界定了“情感脑机接口”——从脑活动中识别或影响情绪状态——并梳理其组成、应用与挑战。",
+   "idea_en": "Brain-sensing interfaces can respond to how people feel, not only to what they intend.",
+   "idea_zh": "脑感知界面可以回应人的感受，而不只是人的意图。",
+   "method": "Survey structured around an affective BCI loop: emotion induction, signal acquisition, feature extraction, classification and application.",
+   "method_zh": "围绕情感脑机接口闭环组织的综述：情绪诱发、信号采集、特征提取、分类与应用。",
+   "keywords": [
+    "affective BCI",
+    "emotion recognition",
+    "EEG",
+    "affective computing"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1080/2326263X.2014.912881",
+    "doi": "10.1080/2326263X.2014.912881",
+    "arxiv": "",
+    "venue": "Brain-Computer Interfaces",
+    "title": "A survey of affective brain computer interfaces: principles, state-of-the-art, and challenges"
+   },
+   "source_url": "https://doi.org/10.1080/2326263X.2014.912881"
+  },
+  {
+   "id": "marvin-andujar--artistic-bci",
+   "creator_ids": [
+    "marvin-andujar",
+    "anton-nijholt"
+   ],
+   "title": "Artistic brain-computer interfaces: the expression and stimulation of the user's affective state",
+   "year": 2015,
+   "field": "biohybrid",
+   "sub": "body-bio",
+   "also": [
+    "ecoart"
+   ],
+   "organisms": [
+    "humans"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "interaction",
+    "art"
+   ],
+   "description": "Proposes a framework for artistic BCIs, where brain activity is used to make or change artworks, and distinguishes systems that express the user's state from those that stimulate it.",
+   "description_zh": "为“艺术脑机接口”提出一个框架：用脑活动创作或改变艺术作品；并区分了表达用户状态和反过来激发用户状态的两类系统。",
+   "idea_en": "A brain–computer interface can be an instrument for expression rather than a control device.",
+   "idea_zh": "脑机接口可以是表达的乐器，而不只是控制设备。",
+   "method": "Conceptual framework built from a review of artistic BCI systems and the affective-computing loop.",
+   "method_zh": "在回顾艺术类脑机接口系统和情感计算闭环的基础上构建的概念框架。",
+   "keywords": [
+    "artistic BCI",
+    "brain art",
+    "affective state",
+    "EEG"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1080/2326263X.2015.1104613",
+    "doi": "10.1080/2326263X.2015.1104613",
+    "arxiv": "",
+    "venue": "Brain-Computer Interfaces",
+    "title": "Artistic brain-computer interfaces: the expression and stimulation of the user’s affective state"
+   },
+   "source_url": "https://doi.org/10.1080/2326263X.2015.1104613"
+  },
+  {
+   "id": "rafael-yuste--four-ethical-priorities",
+   "creator_ids": [
+    "rafael-yuste",
+    "marcello-ienca"
+   ],
+   "title": "Four ethical priorities for neurotechnologies and AI",
+   "year": 2017,
+   "field": "biohybrid",
+   "sub": "body-bio",
+   "also": [
+    "speculation"
+   ],
+   "organisms": [
+    "humans"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize",
+    "advocate"
+   ],
+   "disciplines": [
+    "theory"
+   ],
+   "description": "Comment by the 25-member Morningside Group arguing that brain–computer interfaces combined with AI threaten privacy, identity, agency and equality, and proposing safeguards for each.",
+   "description_zh": "由 25 人组成的 Morningside Group 发表的评论：脑机接口与人工智能结合，会威胁隐私、身份、能动性和公平，文章为每一项提出了防护措施。",
+   "idea_en": "Neurotechnology should be designed around privacy and consent, agency and identity, augmentation limits and bias.",
+   "idea_zh": "神经技术应围绕隐私与同意、能动性与身份、增强的边界以及偏见来设计。",
+   "method": "Expert consensus statement; recommends opt-in brain data sharing, neurorights in law, limits on augmentation and diverse design teams.",
+   "method_zh": "专家共识声明，建议脑数据默认不共享、需主动同意，把神经权利写进法律，限制增强，并让设计团队多元化。",
+   "keywords": [
+    "neurorights",
+    "Morningside Group",
+    "brain data",
+    "neuroethics",
+    "AI"
+   ],
+   "images": [
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2F551159a/MediaObjects/41586_2017_Article_BF551159a_Figa_HTML.jpg"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/551159a",
+    "doi": "10.1038/551159a",
+    "arxiv": "",
+    "venue": "Nature",
+    "title": "Four ethical priorities for neurotechnologies and AI"
+   },
+   "source_url": "https://doi.org/10.1038/551159a"
+  },
+  {
+   "id": "marcello-ienca--neurorights",
+   "creator_ids": [
+    "marcello-ienca"
+   ],
+   "title": "Towards new human rights in the age of neuroscience and neurotechnology",
+   "year": 2017,
+   "field": "biohybrid",
+   "sub": "body-bio",
+   "also": [
+    "speculation"
+   ],
+   "organisms": [
+    "humans"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize",
+    "advocate"
+   ],
+   "disciplines": [
+    "theory"
+   ],
+   "description": "Proposes four new human rights for the neurotechnology era: cognitive liberty, mental privacy, mental integrity and psychological continuity.",
+   "description_zh": "为神经技术时代提出四项新的人权：认知自由、精神隐私、精神完整和心理连续性。",
+   "idea_en": "The mind needs its own rights once devices can read and write the brain.",
+   "idea_zh": "当设备能读写大脑时，心智需要属于它自己的权利。",
+   "method": "Legal and philosophical analysis of existing human rights law against the capabilities of consumer and clinical neurotechnology.",
+   "method_zh": "法哲学分析：把现有人权法与消费级和临床神经技术的能力相对照。",
+   "keywords": [
+    "neurorights",
+    "cognitive liberty",
+    "mental privacy",
+    "mental integrity"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1186/s40504-017-0050-1",
+    "doi": "10.1186/s40504-017-0050-1",
+    "arxiv": "",
+    "venue": "Life Sciences, Society and Policy",
+    "title": "Towards new human rights in the age of neuroscience and neurotechnology"
+   },
+   "source_url": "https://doi.org/10.1186/s40504-017-0050-1"
+  },
+  {
+   "id": "nick-merrill--scanning-brains-reading-minds",
+   "creator_ids": [
+    "nick-merrill"
+   ],
+   "title": "From Scanning Brains to Reading Minds: Talking to Engineers about Brain-Computer Interface",
+   "year": 2018,
+   "field": "biohybrid",
+   "sub": "body-bio",
+   "organisms": [
+    "humans"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "interaction",
+    "theory"
+   ],
+   "description": "Interviews software engineers about consumer brain–computer interfaces and finds that many believe BCIs can read minds, which shapes how they would build and secure them.",
+   "description_zh": "访谈软件工程师对消费级脑机接口的看法，发现很多人相信脑机接口能“读心”，而这种信念会影响他们如何开发和保护这类产品。",
+   "idea_en": "What builders believe a technology can do is part of its design.",
+   "idea_zh": "开发者相信技术能做到什么，本身就是设计的一部分。",
+   "method": "Qualitative interview study with engineers, analysed through security threat modelling and science and technology studies.",
+   "method_zh": "对工程师的质性访谈研究，以安全威胁建模和科学技术研究的视角分析。",
+   "keywords": [
+    "consumer BCI",
+    "mind reading",
+    "security",
+    "CHI"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3173574.3173897",
+    "doi": "10.1145/3173574.3173897",
+    "arxiv": "",
+    "venue": "CHI 2018",
+    "title": "From Scanning Brains to Reading Minds: Talking to Engineers about Brain-Computer Interface"
+   },
+   "source_url": "https://doi.org/10.1145/3173574.3173897"
+  },
+  {
+   "id": "marcello-ienca--brain-leaks",
+   "creator_ids": [
+    "marcello-ienca"
+   ],
+   "title": "Brain leaks and consumer neurotechnology",
+   "year": 2018,
+   "field": "biohybrid",
+   "sub": "body-bio",
+   "organisms": [
+    "humans"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize",
+    "advocate"
+   ],
+   "disciplines": [
+    "theory"
+   ],
+   "description": "Warns that consumer EEG headsets and apps collect brain data with little oversight, and proposes privacy-by-design, open standards and regulation to stop 'brain leaks'.",
+   "description_zh": "提醒消费级脑电头环和应用在几乎无人监管的情况下收集脑数据，并提出隐私设计、开放标准和监管来防止“脑数据泄漏”。",
+   "idea_en": "Brain data needs privacy by design before consumer neurotech becomes ordinary.",
+   "idea_zh": "在消费级神经技术普及之前，脑数据就需要“隐私先行”的设计。",
+   "method": "Policy analysis of consumer neurotechnology products, their data practices and possible governance measures.",
+   "method_zh": "政策分析：考察消费级神经技术产品及其数据做法，提出治理措施。",
+   "keywords": [
+    "brain data",
+    "privacy by design",
+    "consumer EEG",
+    "neurosecurity"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/nbt.4240",
+    "doi": "10.1038/nbt.4240",
+    "arxiv": "",
+    "venue": "Nature Biotechnology",
+    "title": "Brain leaks and consumer neurotechnology"
+   },
+   "source_url": "https://doi.org/10.1038/nbt.4240"
+  },
+  {
+   "id": "steffen-steinert--disembodied-agency",
+   "creator_ids": [
+    "steffen-steinert"
+   ],
+   "title": "Doing Things with Thoughts: Brain-Computer Interfaces and Disembodied Agency",
+   "year": 2018,
+   "field": "biohybrid",
+   "sub": "body-bio",
+   "organisms": [
+    "humans"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "theory"
+   ],
+   "description": "Asks whether acting through a BCI is a new kind of action, and argues it is disembodied agency, with consequences for responsibility when a thought-controlled device does harm.",
+   "description_zh": "追问通过脑机接口行动是否算一种新的行动，主张这是一种“去身体化的能动性”，并讨论当意念控制的设备造成伤害时，责任该如何认定。",
+   "idea_en": "When the body drops out of an action, designers must rethink control, intention and blame.",
+   "idea_zh": "当身体从行动中退场，设计者需要重新思考控制、意图和责任。",
+   "method": "Philosophical analysis drawing on action theory and the philosophy of embodiment.",
+   "method_zh": "哲学分析，借助行动理论和具身哲学。",
+   "keywords": [
+    "disembodied agency",
+    "action theory",
+    "responsibility",
+    "BCI ethics"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1007/s13347-018-0308-4",
+    "doi": "10.1007/s13347-018-0308-4",
+    "arxiv": "",
+    "venue": "Philosophy & Technology",
+    "title": "Doing Things with Thoughts: Brain-Computer Interfaces and Disembodied Agency"
+   },
+   "source_url": "https://doi.org/10.1007/s13347-018-0308-4"
+  },
+  {
+   "id": "philipp-kellmeyer--big-brain-data",
+   "creator_ids": [
+    "philipp-kellmeyer"
+   ],
+   "title": "Big Brain Data: On the Responsible Use of Brain Data from Clinical and Consumer-Directed Neurotechnological Devices",
+   "year": 2018,
+   "field": "biohybrid",
+   "sub": "body-bio",
+   "organisms": [
+    "humans"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize",
+    "advocate"
+   ],
+   "disciplines": [
+    "theory"
+   ],
+   "description": "Examines how brain data from clinical and consumer neurotech is collected, pooled and analysed with machine learning, and proposes a layered governance model for using it responsibly.",
+   "description_zh": "考察临床和消费级神经技术采集的脑数据如何被汇集并用机器学习分析，提出一个分层的治理模型，让这些数据得到负责任的使用。",
+   "idea_en": "Brain data is a special category: its value and risk grow when pooled and mined.",
+   "idea_zh": "脑数据是一类特殊数据：被汇集和挖掘时，它的价值和风险都会放大。",
+   "method": "Neuroethical analysis combining data protection law, machine learning practice and neurotechnology case studies.",
+   "method_zh": "神经伦理分析，结合数据保护法、机器学习实践与神经技术案例。",
+   "keywords": [
+    "brain data",
+    "data governance",
+    "machine learning",
+    "neuroethics"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1007/s12152-018-9371-x",
+    "doi": "10.1007/s12152-018-9371-x",
+    "arxiv": "",
+    "venue": "Neuroethics",
+    "title": "Big Brain Data: On the Responsible Use of Brain Data from Clinical and Consumer-Directed Neurotechnological Devices"
+   },
+   "source_url": "https://doi.org/10.1007/s12152-018-9371-x"
+  },
+  {
+   "id": "nataliya-kosmyna--eeg-bci-conceptual-space",
+   "creator_ids": [
+    "nataliya-kosmyna"
+   ],
+   "title": "A conceptual space for EEG-based brain-computer interfaces",
+   "year": 2019,
+   "field": "biohybrid",
+   "sub": "body-bio",
+   "organisms": [
+    "humans"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "interaction",
+    "theory"
+   ],
+   "description": "Builds a conceptual space with dimensions such as user role, signal type, interaction style and application domain, and places EEG-based BCI applications in it to show gaps for design.",
+   "description_zh": "构建了一个概念空间，包含用户角色、信号类型、交互方式和应用领域等维度，把各种基于脑电的脑机接口应用放进去，从而看出设计上的空白。",
+   "idea_en": "A design space shows which brain–computer interactions have not yet been tried.",
+   "idea_zh": "设计空间能让人看到哪些脑机交互还没有被尝试过。",
+   "method": "Systematic review of EEG-BCI literature coded into a multidimensional classification.",
+   "method_zh": "系统综述脑电脑机接口文献，并编码进一个多维分类。",
+   "keywords": [
+    "design space",
+    "EEG",
+    "BCI taxonomy",
+    "conceptual space"
+   ],
+   "images": [
+    "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0210145.g001"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1371/journal.pone.0210145",
+    "doi": "10.1371/journal.pone.0210145",
+    "arxiv": "",
+    "venue": "PLOS ONE",
+    "title": "A conceptual space for EEG-based brain-computer interfaces"
+   },
+   "source_url": "https://doi.org/10.1371/journal.pone.0210145"
+  },
+  {
+   "id": "elisabeth-hildt--brain-to-brain-ethics",
+   "creator_ids": [
+    "elisabeth-hildt"
+   ],
+   "title": "Multi-Person Brain-To-Brain Interfaces: Ethical Issues",
+   "year": 2019,
+   "field": "biohybrid",
+   "sub": "body-bio",
+   "organisms": [
+    "humans"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "theory"
+   ],
+   "description": "Discusses the ethics of brain-to-brain interfaces that connect several people's brains, such as BrainNet, covering consent, privacy, agency, responsibility and the blurred boundaries of the self.",
+   "description_zh": "讨论把多人大脑连接起来的脑对脑接口（如 BrainNet）所涉及的伦理问题：同意、隐私、能动性、责任，以及自我边界的模糊。",
+   "idea_en": "Linking brains makes the boundary of the individual a design question.",
+   "idea_zh": "把大脑连起来以后，个体的边界就成了一个设计问题。",
+   "method": "Perspective article analysing recent brain-to-brain experiments through neuroethics.",
+   "method_zh": "观点文章，从神经伦理视角分析近期的脑对脑实验。",
+   "keywords": [
+    "brain-to-brain interface",
+    "BrainNet",
+    "neuroethics",
+    "collective cognition"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.3389/fnins.2019.01177",
+    "doi": "10.3389/fnins.2019.01177",
+    "arxiv": "",
+    "venue": "Frontiers in Neuroscience",
+    "title": "Multi-Person Brain-To-Brain Interfaces: Ethical Issues"
+   },
+   "source_url": "https://doi.org/10.3389/fnins.2019.01177"
+  },
+  {
+   "id": "anton-nijholt--brain-art",
+   "creator_ids": [
+    "anton-nijholt"
+   ],
+   "title": "Brain Art: Brain-Computer Interfaces for Artistic Expression",
+   "year": 2019,
+   "field": "biohybrid",
+   "sub": "body-bio",
+   "also": [
+    "ecoart"
+   ],
+   "organisms": [
+    "humans"
+   ],
+   "kind": "publication",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "art",
+    "interaction"
+   ],
+   "description": "Edited book on brain–computer interfaces in art, music, performance and installations, covering history, design frameworks and artists' own accounts.",
+   "description_zh": "一本编著，讨论脑机接口在艺术、音乐、表演和装置中的应用，涵盖历史、设计框架以及艺术家的自述。",
+   "idea_en": "Artists have explored brain interfaces as a medium for decades; their practice is a source of design theory.",
+   "idea_zh": "艺术家用脑接口作为媒介已有几十年，他们的实践本身就是设计理论的来源。",
+   "method": "Collection of chapters by artists, designers and BCI researchers, with taxonomies of brain art.",
+   "method_zh": "收录艺术家、设计师和脑机接口研究者的文章，并给出“脑艺术”的分类。",
+   "keywords": [
+    "brain art",
+    "BCI",
+    "neurofeedback art",
+    "Springer HCI Series"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1007/978-3-030-14323-7",
+    "doi": "10.1007/978-3-030-14323-7",
+    "arxiv": "",
+    "venue": "Springer, Human–Computer Interaction Series",
+    "title": "Brain Art: Brain-Computer Interfaces for Artistic Expression"
+   },
+   "source_url": "https://doi.org/10.1007/978-3-030-14323-7"
+  },
+  {
+   "id": "nick-merrill--sensing-is-believing",
+   "creator_ids": [
+    "nick-merrill"
+   ],
+   "title": "Sensing is Believing: What People Think Biosensors Can Reveal About Thoughts and Feelings",
+   "year": 2019,
+   "field": "biohybrid",
+   "sub": "body-bio",
+   "organisms": [
+    "humans"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "interaction",
+    "theory"
+   ],
+   "description": "Studies what people believe heart-rate and brain sensors reveal about their thoughts and feelings, and shows that these beliefs drive privacy concerns more than actual capability.",
+   "description_zh": "研究人们认为心率和脑传感器能揭示自己哪些想法和感受，发现左右隐私担忧的往往是这些信念，而不是传感器的实际能力。",
+   "idea_en": "Design for the meanings people read into biosignals, not only for the signals.",
+   "idea_zh": "要为人们赋予生物信号的意义而设计，而不只是为信号本身。",
+   "method": "Online experiments and surveys with participants shown different biosensor data and scenarios.",
+   "method_zh": "在线实验与问卷，让参与者看不同的生物传感数据和情境。",
+   "keywords": [
+    "biosensing",
+    "EEG",
+    "privacy",
+    "folk theories",
+    "DIS"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3322276.3322286",
+    "doi": "10.1145/3322276.3322286",
+    "arxiv": "",
+    "venue": "DIS 2019",
+    "title": "Sensing is Believing: What People Think Biosensors Can Reveal About Thoughts and Feelings"
+   },
+   "source_url": "https://doi.org/10.1145/3322276.3322286"
+  },
+  {
+   "id": "jan-auernhammer--neurodesign",
+   "creator_ids": [
+    "jan-auernhammer"
+   ],
+   "title": "NeuroDesign: From Neuroscience Research to Design Thinking Practice",
+   "year": 2021,
+   "field": "biohybrid",
+   "sub": "body-bio",
+   "organisms": [
+    "humans"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "theory"
+   ],
+   "description": "Describes NeuroDesign, a programme that brings neuroscience into design thinking and design questions into neuroscience, with a framework for how the two fields can exchange methods.",
+   "description_zh": "介绍 NeuroDesign：把神经科学带进设计思维、也把设计问题带进神经科学的研究项目，并提出两个领域交换方法的框架。",
+   "idea_en": "Neuroscience and design can inform each other in both directions.",
+   "idea_zh": "神经科学与设计可以双向互相启发。",
+   "method": "Programme description and conceptual framework from the Stanford–Hasso Plattner Design Thinking Research Program.",
+   "method_zh": "斯坦福与哈索·普拉特纳设计思维研究项目的项目介绍与概念框架。",
+   "keywords": [
+    "NeuroDesign",
+    "design thinking",
+    "neuroscience",
+    "creativity"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1007/978-3-030-62037-0_16",
+    "doi": "10.1007/978-3-030-62037-0_16",
+    "arxiv": "",
+    "venue": "Design Thinking Research (Springer, Understanding Innovation)",
+    "title": "NeuroDesign: From Neuroscience Research to Design Thinking Practice"
+   },
+   "source_url": "https://doi.org/10.1007/978-3-030-62037-0_16"
+  },
+  {
+   "id": "laurens-krol--defining-neuroadaptive-technology",
+   "creator_ids": [
+    "laurens-krol",
+    "thorsten-zander"
+   ],
+   "title": "Defining neuroadaptive technology: the trouble with implicit human-computer interaction",
+   "year": 2022,
+   "field": "biohybrid",
+   "sub": "body-bio",
+   "organisms": [
+    "humans"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "interaction",
+    "theory"
+   ],
+   "description": "Defines neuroadaptive technology as systems that use implicit brain input to build a model of the user, and examines the problems of consent and control when people do not know what they are telling the machine.",
+   "description_zh": "把神经自适应技术定义为利用隐式脑输入建立用户模型的系统，并讨论当人不知道自己在“告诉”机器什么时，同意和控制会出现哪些问题。",
+   "idea_en": "Implicit interaction needs new rules for awareness and consent.",
+   "idea_zh": "隐式交互需要新的知情与同意规则。",
+   "method": "Conceptual chapter defining terms (implicit input, neuroadaptivity, user model) with examples from passive-BCI research.",
+   "method_zh": "概念性章节，界定隐式输入、神经自适应、用户模型等术语，并以被动式脑机接口研究为例。",
+   "keywords": [
+    "neuroadaptive technology",
+    "implicit interaction",
+    "passive BCI",
+    "consent"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/b978-0-12-821413-8.00007-5",
+    "doi": "10.1016/b978-0-12-821413-8.00007-5",
+    "arxiv": "",
+    "venue": "Current Research in Neuroadaptive Technology (Academic Press)",
+    "title": "Defining neuroadaptive technology: the trouble with implicit human-computer interaction"
+   },
+   "source_url": "https://doi.org/10.1016/b978-0-12-821413-8.00007-5"
+  },
+  {
+   "id": "susan-stepney--neglected-pillar",
+   "creator_ids": [
+    "susan-stepney"
+   ],
+   "title": "The neglected pillar of material computation",
+   "year": 2008,
+   "field": "biohybrid",
+   "sub": "molecular",
+   "organisms": [
+    "molecules",
+    "cells"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "science",
+    "theory"
+   ],
+   "description": "Argues that computing with physical and biological materials has been studied mainly by copying digital models, and calls for theory that starts from what the material itself does.",
+   "description_zh": "指出用物理和生物材料来计算的研究，大多照搬数字计算的模型；作者呼吁建立从材料本身行为出发的理论。",
+   "idea_en": "Let the material's own dynamics define the computation, not the other way round.",
+   "idea_zh": "让材料自身的动力学来定义计算，而不是反过来。",
+   "method": "Position paper drawing on unconventional computing, dynamical systems and the history of analog computation.",
+   "method_zh": "立场论文，借鉴非常规计算、动力系统和模拟计算的历史。",
+   "keywords": [
+    "material computation",
+    "unconventional computing",
+    "in materio",
+    "dynamical systems"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.physd.2008.01.028",
+    "doi": "10.1016/j.physd.2008.01.028",
+    "arxiv": "",
+    "venue": "Physica D: Nonlinear Phenomena",
+    "title": "The neglected pillar of material computation"
+   },
+   "source_url": "https://doi.org/10.1016/j.physd.2008.01.028"
+  },
+  {
+   "id": "dominic-horsman--when-does-a-physical-system-compute",
+   "creator_ids": [
+    "dominic-horsman",
+    "susan-stepney"
+   ],
+   "title": "When does a physical system compute?",
+   "year": 2014,
+   "field": "biohybrid",
+   "sub": "molecular",
+   "organisms": [
+    "molecules",
+    "cells"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "science",
+    "theory"
+   ],
+   "description": "Proposes abstraction/representation theory: a physical or biological system computes only when someone uses a model to encode a problem in it and decode the answer, and applies this to cells and DNA.",
+   "description_zh": "提出“抽象/表征理论”：只有当有人用模型把问题编码进一个物理或生物系统、再把结果解读出来时，这个系统才算在计算；文章把它用于细胞和 DNA 等情形。",
+   "idea_en": "Computation is a relation between a material and the people who use it, which makes it a design question.",
+   "idea_zh": "计算是材料与使用者之间的一种关系，因此它也是一个设计问题。",
+   "method": "Formal theoretical framework with diagrams of representation relations, applied to unconventional computing examples.",
+   "method_zh": "形式化的理论框架，用表征关系图表达，并应用到非常规计算的例子上。",
+   "keywords": [
+    "abstraction/representation theory",
+    "physical computing",
+    "unconventional computing",
+    "biocomputing"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1098/rspa.2014.0182",
+    "doi": "10.1098/rspa.2014.0182",
+    "arxiv": "",
+    "venue": "Proceedings of the Royal Society A",
+    "title": "When does a physical system compute?"
+   },
+   "source_url": "https://doi.org/10.1098/rspa.2014.0182"
+  },
+  {
+   "id": "ingmar-riedel-kruse--interactive-biotechnology-design-rules",
+   "creator_ids": [
+    "ingmar-riedel-kruse"
+   ],
+   "title": "Interactive Biotechnology: Design Rules for Integrating Biological Matter into Digital Games",
+   "year": 2016,
+   "field": "biohybrid",
+   "sub": "microbial-interfaces",
+   "organisms": [
+    "bacteria"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize",
+    "interface"
+   ],
+   "disciplines": [
+    "interaction",
+    "theory"
+   ],
+   "description": "Lukas C. Gerber, Honesty Kim and Ingmar Riedel-Kruse distil design rules for games that let players interact with living microorganisms in real time, from their biotic game prototypes.",
+   "description_zh": "Lukas C. Gerber、Honesty Kim 和 Ingmar Riedel-Kruse 根据他们做过的“生物游戏”原型，总结出让玩家与活微生物实时互动的游戏设计规则。",
+   "idea_en": "Living matter in a game needs rules for its variability, timescale, ethics and visibility.",
+   "idea_zh": "游戏里放进活物，就要为它的不确定性、时间尺度、伦理和可见性设定规则。",
+   "method": "Design-rule synthesis from biotic games built with Euglena and microscopy, with examples and guidelines.",
+   "method_zh": "基于用眼虫和显微成像做的生物游戏，归纳出设计规则，并配有例子和指南。",
+   "keywords": [
+    "biotic games",
+    "Euglena",
+    "interactive biotechnology",
+    "design rules"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.26503/dl.v2016i1.756",
+    "doi": "10.26503/dl.v2016i1.756",
+    "arxiv": "",
+    "venue": "DiGRA/FDG 2016",
+    "title": "Interactive Biotechnology: Design Rules for Integrating Biological Matter into Digital Games"
+   },
+   "source_url": "https://doi.org/10.26503/dl.v2016i1.756"
+  },
+  {
+   "id": "rachel-armstrong--experimental-architecture-unconventional-computing",
+   "creator_ids": [
+    "rachel-armstrong"
+   ],
+   "title": "Experimental Architecture and Unconventional Computing",
+   "year": 2016,
+   "field": "bio",
+   "sub": "architecture",
+   "also": [
+    "biohybrid"
+   ],
+   "organisms": [
+    "cells",
+    "molecules"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "architecture",
+    "theory"
+   ],
+   "description": "Chapter arguing that unconventional computing with protocells, slime mould and chemistry offers architecture a way to design buildings that compute through living and lifelike processes.",
+   "description_zh": "这一章主张，用原生细胞、黏菌和化学反应进行的非常规计算，能让建筑设计出通过活的或类生命过程来“计算”的房屋。",
+   "idea_en": "Buildings could compute with chemistry and life instead of only with chips.",
+   "idea_zh": "建筑可以用化学和生命来计算，而不只靠芯片。",
+   "method": "Theoretical chapter drawing on Armstrong's protocell and living-architecture projects.",
+   "method_zh": "理论性章节，以作者的原生细胞和活体建筑项目为依据。",
+   "keywords": [
+    "unconventional computing",
+    "living architecture",
+    "protocells",
+    "experimental architecture"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1007/978-3-319-33921-4_31",
+    "doi": "10.1007/978-3-319-33921-4_31",
+    "arxiv": "",
+    "venue": "Advances in Unconventional Computing (Springer)",
+    "title": "Experimental Architecture and Unconventional Computing"
+   },
+   "source_url": "https://doi.org/10.1007/978-3-319-33921-4_31"
+  },
+  {
+   "id": "serena-camere--fabricating-materials-from-living-organisms",
+   "creator_ids": [
+    "serena-camere",
+    "elvin-karana"
+   ],
+   "title": "Fabricating materials from living organisms: An emerging design practice",
+   "year": 2018,
+   "field": "bio",
+   "sub": "grown",
+   "also": [
+    "mth"
+   ],
+   "organisms": [
+    "fungi",
+    "bacteria",
+    "algae"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize",
+    "grow"
+   ],
+   "disciplines": [
+    "material",
+    "theory"
+   ],
+   "description": "Analyses designers who grow materials with fungi, bacteria and algae, and describes the practice as a collaboration with organisms with its own steps, timescales and uncertainties.",
+   "description_zh": "分析了用真菌、细菌和藻类培育材料的设计师，把这种实践描述为与生物合作的过程，有自己的步骤、时间尺度和不确定性。",
+   "idea_en": "Growing a material is a design practice of collaboration, not a production step.",
+   "idea_zh": "培育材料是一种合作式的设计实践，而不只是一个生产环节。",
+   "method": "Analysis of 48 projects and interviews with designers, leading to a framework of the growing process.",
+   "method_zh": "分析 48 个项目并访谈设计师，提炼出一个关于“培育过程”的框架。",
+   "keywords": [
+    "growing materials",
+    "biofabrication",
+    "material driven design",
+    "living organisms"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.jclepro.2018.03.081",
+    "doi": "10.1016/j.jclepro.2018.03.081",
+    "arxiv": "",
+    "venue": "Journal of Cleaner Production",
+    "title": "Fabricating materials from living organisms: An emerging design practice"
+   },
+   "source_url": "https://doi.org/10.1016/j.jclepro.2018.03.081"
+  },
+  {
+   "id": "lewis-grozinger--cellular-supremacy",
+   "creator_ids": [
+    "lewis-grozinger",
+    "angel-goni-moreno"
+   ],
+   "title": "Pathways to cellular supremacy in biocomputing",
+   "year": 2019,
+   "field": "biohybrid",
+   "sub": "molecular",
+   "organisms": [
+    "bacteria",
+    "molecules"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "science",
+    "theory"
+   ],
+   "description": "Perspective that asks where living cells could outperform silicon computers and proposes directions for biocomputing that use what cells do well: sensing, self-repair and distributed processing.",
+   "description_zh": "观点文章，追问活细胞在什么情况下能胜过硅基计算机，并提出利用细胞所长——感知、自修复、分布式处理——的生物计算方向。",
+   "idea_en": "Biocomputers should do what silicon cannot, rather than imitate it.",
+   "idea_zh": "生物计算机应该去做硅做不到的事，而不是去模仿它。",
+   "method": "Perspective drawing on synthetic biology, theory of computation and distributed computing.",
+   "method_zh": "观点文章，结合合成生物学、计算理论与分布式计算。",
+   "keywords": [
+    "cellular supremacy",
+    "synthetic biology",
+    "biocomputing",
+    "distributed computing"
+   ],
+   "images": [
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-019-13232-z/MediaObjects/41467_2019_13232_Fig1_HTML.png"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41467-019-13232-z",
+    "doi": "10.1038/s41467-019-13232-z",
+    "arxiv": "",
+    "venue": "Nature Communications",
+    "title": "Pathways to cellular supremacy in biocomputing"
+   },
+   "source_url": "https://doi.org/10.1038/s41467-019-13232-z"
+  },
+  {
+   "id": "tsutomu-sawai--being-conscious-of-consciousness",
+   "creator_ids": [
+    "tsutomu-sawai"
+   ],
+   "title": "The Ethics of Cerebral Organoid Research: Being Conscious of Consciousness",
+   "year": 2019,
+   "field": "organoid",
+   "sub": "ethics",
+   "organisms": [
+    "neurons"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize",
+    "advocate"
+   ],
+   "disciplines": [
+    "theory"
+   ],
+   "description": "Reviews the ethical issues of cerebral organoid research and proposes a precautionary approach for organoids that might develop consciousness.",
+   "description_zh": "回顾脑类器官研究的伦理问题，并针对可能产生意识的类器官提出预防性做法。",
+   "idea_en": "Plan for the possibility of consciousness in organoids before it is proven.",
+   "idea_zh": "在类器官意识被证实之前，就要为这种可能性做好准备。",
+   "method": "Ethical analysis of organoid research including transplantation into animals and the measurement of consciousness.",
+   "method_zh": "伦理分析，涉及类器官移植入动物以及意识的测量。",
+   "keywords": [
+    "brain organoids",
+    "consciousness",
+    "precautionary principle",
+    "neuroethics"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.stemcr.2019.08.003",
+    "doi": "10.1016/j.stemcr.2019.08.003",
+    "arxiv": "",
+    "venue": "Stem Cell Reports",
+    "title": "The Ethics of Cerebral Organoid Research: Being Conscious of Consciousness"
+   },
+   "source_url": "https://doi.org/10.1016/j.stemcr.2019.08.003"
+  },
+  {
+   "id": "raphael-kim--virus-quasi-living-material",
+   "creator_ids": [
+    "raphael-kim"
+   ],
+   "title": "Virus as Quasi-Living Bio-Material for Interaction Design: Practical, Ethical, and Philosophical Implications",
+   "year": 2021,
+   "field": "biohybrid",
+   "sub": "microbial-interfaces",
+   "organisms": [
+    "bacteria",
+    "molecules"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "interaction",
+    "theory"
+   ],
+   "description": "Proposes viruses, especially bacteriophages, as a quasi-living material for interaction design, and sets out what it would take practically, ethically and philosophically.",
+   "description_zh": "提出把病毒（尤其是噬菌体）作为交互设计的“准生命”材料，并讨论这样做在实践、伦理和哲学层面需要考虑什么。",
+   "idea_en": "Things on the edge of life widen what counts as living material in HCI.",
+   "idea_zh": "处在生命边缘的东西，可以拓宽人机交互里“活材料”的范围。",
+   "method": "Conceptual paper drawing on microbiology, biosafety and philosophy of biology.",
+   "method_zh": "概念性论文，借助微生物学、生物安全与生物哲学。",
+   "keywords": [
+    "virus",
+    "bacteriophage",
+    "bio-material",
+    "Microbe-HCI"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3411763.3451770",
+    "doi": "10.1145/3411763.3451770",
+    "arxiv": "",
+    "venue": "CHI 2021 Extended Abstracts",
+    "title": "Virus as Quasi-Living Bio-Material for Interaction Design: Practical, Ethical, and Philosophical Implications"
+   },
+   "source_url": "https://doi.org/10.1145/3411763.3451770"
+  },
+  {
+   "id": "bruce-maclennan--territory-of-computation",
+   "creator_ids": [
+    "bruce-maclennan"
+   ],
+   "title": "Mapping the Territory of Computation Including Embodied Computation",
+   "year": 2021,
+   "field": "biohybrid",
+   "sub": "molecular",
+   "organisms": [
+    "molecules",
+    "cells"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "science",
+    "theory"
+   ],
+   "description": "Opening chapter of the Handbook of Unconventional Computing that maps kinds of computation, from digital to analog and embodied computation in bodies and materials.",
+   "description_zh": "《非常规计算手册》的开篇章节，绘制出不同类型的计算：从数字计算到模拟计算，再到发生在身体与材料中的具身计算。",
+   "idea_en": "Computing can be continuous, physical and embodied, which opens it to living systems.",
+   "idea_zh": "计算可以是连续的、物理的、具身的，这让活的系统也能参与计算。",
+   "method": "Theoretical survey defining computation by its function and classifying unconventional paradigms.",
+   "method_zh": "理论综述，按功能定义计算，并对各种非常规计算范式分类。",
+   "keywords": [
+    "embodied computation",
+    "unconventional computing",
+    "analog computing",
+    "natural computation"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1142/9789811235726_0001",
+    "doi": "10.1142/9789811235726_0001",
+    "arxiv": "",
+    "venue": "Handbook of Unconventional Computing (World Scientific)",
+    "title": "Mapping the Territory of Computation Including Embodied Computation"
+   },
+   "source_url": "https://doi.org/10.1142/9789811235726_0001"
+  },
+  {
+   "id": "raphael-kim--designing-living-artefacts",
+   "creator_ids": [
+    "raphael-kim",
+    "elvin-karana"
+   ],
+   "title": "Designing living artefacts: Opportunities and challenges for biodesign",
+   "year": 2022,
+   "field": "biohybrid",
+   "sub": "living-interfaces",
+   "also": [
+    "bio",
+    "mth"
+   ],
+   "organisms": [
+    "bacteria",
+    "fungi"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "material",
+    "theory"
+   ],
+   "description": "Raphael Kim, Jiwei Zhou, Eduard Groutars and Elvin Karana review designs that keep organisms alive inside everyday objects and set out the opportunities and challenges of designing such living artefacts.",
+   "description_zh": "Raphael Kim、Jiwei Zhou、Eduard Groutars 与 Elvin Karana 回顾了让生物在日常物品中保持存活的设计，梳理设计这类“活体人造物”的机会与难题。",
+   "idea_en": "A product that stays alive needs care, mutual dependence and time built into its design.",
+   "idea_zh": "一件保持存活的产品，设计里必须包含照料、相互依存和时间。",
+   "method": "Review of living-artefact projects, structured by Karana's livingness framework.",
+   "method_zh": "对活体人造物项目的回顾，以 Karana 提出的“活性”框架组织。",
+   "keywords": [
+    "living artefacts",
+    "livingness",
+    "biodesign",
+    "care"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.21606/drs.2022.942",
+    "doi": "10.21606/drs.2022.942",
+    "arxiv": "",
+    "venue": "DRS 2022",
+    "title": "Designing living artefacts: Opportunities and challenges for biodesign"
+   },
+   "source_url": "https://doi.org/10.21606/drs.2022.942"
+  },
+  {
+   "id": "elvin-karana--living-artefacts-regenerative-ecologies",
+   "creator_ids": [
+    "elvin-karana"
+   ],
+   "title": "Living artefacts for regenerative ecologies",
+   "year": 2023,
+   "field": "mth",
+   "sub": "theory",
+   "also": [
+    "bio",
+    "biohybrid"
+   ],
+   "organisms": [
+    "bacteria",
+    "fungi",
+    "ecosystems"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "material",
+    "theory"
+   ],
+   "description": "Elvin Karana, Holly McQuillan, Valentina Rognoli and Elisa Giaccardi argue that living artefacts, designed with organisms, can support regenerative ecologies, and outline the questions designers must address.",
+   "description_zh": "Elvin Karana、Holly McQuillan、Valentina Rognoli 与 Elisa Giaccardi 主张：与生物共同设计的活体人造物可以支持再生型生态，并列出设计者需要回答的问题。",
+   "idea_en": "Design with organisms can regenerate ecologies, not only reduce harm.",
+   "idea_zh": "与生物一起设计，可以让生态再生，而不只是减少伤害。",
+   "method": "Question-led position paper in a new journal on biotechnology design, building on the living-artefacts framework.",
+   "method_zh": "在一本新的生物技术设计期刊上发表的问题导向立场论文，建立在“活体人造物”框架之上。",
+   "keywords": [
+    "living artefacts",
+    "regenerative design",
+    "biodesign",
+    "livingness"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1017/btd.2023.10",
+    "doi": "10.1017/btd.2023.10",
+    "arxiv": "",
+    "venue": "Research Directions: Biotechnology Design",
+    "title": "Living artefacts for regenerative ecologies"
+   },
+   "source_url": "https://doi.org/10.1017/btd.2023.10"
+  },
+  {
+   "id": "angel-goni-moreno--biocomputation-beyond-turing",
+   "creator_ids": [
+    "angel-goni-moreno"
+   ],
+   "title": "Biocomputation: Moving Beyond Turing with Living Cellular Computers",
+   "year": 2024,
+   "field": "biohybrid",
+   "sub": "molecular",
+   "organisms": [
+    "bacteria",
+    "molecules"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "science",
+    "theory"
+   ],
+   "description": "Argues that living cells compute in ways the Turing model does not capture, through context, adaptation and collective behaviour, and calls for new models and design methods for cellular computers.",
+   "description_zh": "主张活细胞的计算方式——依赖环境、会适应、以群体方式进行——无法被图灵模型涵盖，呼吁为细胞计算机建立新的模型和设计方法。",
+   "idea_en": "Design cellular computers for what cells are, not as small silicon chips.",
+   "idea_zh": "按照细胞本来的样子设计细胞计算机，而不是把它们当作小号硅芯片。",
+   "method": "Review article on genetic circuits and synthetic biology, written for a computing audience.",
+   "method_zh": "面向计算机领域读者的综述，介绍基因线路与合成生物学。",
+   "keywords": [
+    "cellular computing",
+    "genetic circuits",
+    "synthetic biology",
+    "beyond Turing"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3635470",
+    "doi": "10.1145/3635470",
+    "arxiv": "",
+    "venue": "Communications of the ACM",
+    "title": "Biocomputation: Moving Beyond Turing with Living Cellular Computers"
+   },
+   "source_url": "https://doi.org/10.1145/3635470"
+  },
+  {
+   "id": "soren-holm--looking-under-the-lamppost",
+   "creator_ids": [
+    "soren-holm"
+   ],
+   "title": "Looking Under the Lamppost – Organoid Intelligence and the Ethics of Neural Organoids",
+   "year": 2026,
+   "field": "organoid",
+   "sub": "ethics",
+   "organisms": [
+    "neurons"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "theory"
+   ],
+   "description": "Søren Holm and Jonathan Lewis argue that ethics debates about organoid intelligence focus on consciousness because it is easy to discuss, and point to neglected questions of use, ownership and research practice.",
+   "description_zh": "Søren Holm 与 Jonathan Lewis 认为，关于类器官智能的伦理讨论集中在意识上，只是因为它容易讨论；他们指出用途、所有权和科研实践等被忽视的问题。",
+   "idea_en": "Organoid ethics should look beyond consciousness to how biocomputers are actually built and used.",
+   "idea_zh": "类器官伦理不应只盯着意识，还要看生物计算机实际上怎样被制造和使用。",
+   "method": "Target article in bioethics, analysing current organoid-intelligence literature.",
+   "method_zh": "生命伦理学的主旨文章，分析当前的类器官智能文献。",
+   "keywords": [
+    "organoid intelligence",
+    "neural organoids",
+    "bioethics",
+    "biocomputing"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1080/21507740.2026.2649180",
+    "doi": "10.1080/21507740.2026.2649180",
+    "arxiv": "",
+    "venue": "AJOB Neuroscience",
+    "title": "Looking Under the Lamppost – Organoid Intelligence and the Ethics of Neural Organoids"
+   },
+   "source_url": "https://doi.org/10.1080/21507740.2026.2649180"
+  }
+ ],
+ "leads": [
+  {
+   "name": "Stacey Kuznetsov — At the seams: DIYbio and opportunities for HCI (DIS 2012)",
+   "why": "Early HCI agenda on DIY biology; creator already in gallery, paper not yet added (DOI 10.1145/2317956.2317997).",
+   "link": "https://doi.org/10.1145/2317956.2317997",
+   "found_via": "stacey-kuznetsov",
+   "status": "open"
+  },
+  {
+   "name": "Marcello Ienca — On Neurorights (2021)",
+   "why": "Follow-up conceptual analysis of neurorights (DOI 10.3389/fnhum.2021.701258).",
+   "link": "https://doi.org/10.3389/fnhum.2021.701258",
+   "found_via": "marcello-ienca",
+   "status": "open"
+  },
+  {
+   "name": "Steinert & Friedrich — Wired Emotions: Ethical Issues of Affective BCIs (2020)",
+   "why": "Ethics of affective BCIs (DOI 10.1007/s11948-019-00087-2).",
+   "link": "https://doi.org/10.1007/s11948-019-00087-2",
+   "found_via": "steffen-steinert",
+   "status": "open"
+  },
+  {
+   "name": "Ienca & Haselager — Hacking the brain: ethics of neurosecurity (2016)",
+   "why": "Neurosecurity framework for BCIs (DOI 10.1007/s10676-016-9398-9).",
+   "link": "https://doi.org/10.1007/s10676-016-9398-9",
+   "found_via": "marcello-ienca",
+   "status": "open"
+  },
+  {
+   "name": "Fairclough & Lotte — Grand Challenges in Neurotechnology and System Neuroergonomics (2020)",
+   "why": "Agenda paper for neuroergonomics (DOI 10.3389/fnrgo.2020.602504).",
+   "link": "https://doi.org/10.3389/fnrgo.2020.602504",
+   "found_via": "stephen-fairclough",
+   "status": "open"
+  },
+  {
+   "name": "Vasiljevic & de Miranda — BCI games on consumer EEG: systematic review (2020)",
+   "why": "Review of consumer-EEG BCI games (DOI 10.1080/10447318.2019.1612213).",
+   "link": "https://doi.org/10.1080/10447318.2019.1612213",
+   "found_via": "anton-nijholt",
+   "status": "open"
+  },
+  {
+   "name": "Elvin Karana et al. — Living Artefacts: Conceptualizing Livingness as a Material Quality (IJDesign 2020)",
+   "why": "Core living-artefacts framework; International Journal of Design has no DOI, so not added under the DOI rule.",
+   "link": "http://www.ijdesign.org/index.php/IJDesign/article/view/3957",
+   "found_via": "elvin-karana",
+   "status": "open"
+  }
+ ]
+}

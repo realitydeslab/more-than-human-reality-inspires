@@ -4424,6 +4424,62 @@
   "batch": "sweep-2026-11-mth-hni"
  },
  {
+  "name": "Stacey Kuznetsov — At the seams: DIYbio and opportunities for HCI (DIS 2012)",
+  "why": "Early HCI agenda on DIY biology; creator already in gallery, paper not yet added (DOI 10.1145/2317956.2317997).",
+  "link": "https://doi.org/10.1145/2317956.2317997",
+  "found_via": "stacey-kuznetsov",
+  "status": "open",
+  "batch": "theory-design-2026-12"
+ },
+ {
+  "name": "Marcello Ienca — On Neurorights (2021)",
+  "why": "Follow-up conceptual analysis of neurorights (DOI 10.3389/fnhum.2021.701258).",
+  "link": "https://doi.org/10.3389/fnhum.2021.701258",
+  "found_via": "marcello-ienca",
+  "status": "open",
+  "batch": "theory-design-2026-12"
+ },
+ {
+  "name": "Steinert & Friedrich — Wired Emotions: Ethical Issues of Affective BCIs (2020)",
+  "why": "Ethics of affective BCIs (DOI 10.1007/s11948-019-00087-2).",
+  "link": "https://doi.org/10.1007/s11948-019-00087-2",
+  "found_via": "steffen-steinert",
+  "status": "open",
+  "batch": "theory-design-2026-12"
+ },
+ {
+  "name": "Ienca & Haselager — Hacking the brain: ethics of neurosecurity (2016)",
+  "why": "Neurosecurity framework for BCIs (DOI 10.1007/s10676-016-9398-9).",
+  "link": "https://doi.org/10.1007/s10676-016-9398-9",
+  "found_via": "marcello-ienca",
+  "status": "open",
+  "batch": "theory-design-2026-12"
+ },
+ {
+  "name": "Fairclough & Lotte — Grand Challenges in Neurotechnology and System Neuroergonomics (2020)",
+  "why": "Agenda paper for neuroergonomics (DOI 10.3389/fnrgo.2020.602504).",
+  "link": "https://doi.org/10.3389/fnrgo.2020.602504",
+  "found_via": "stephen-fairclough",
+  "status": "open",
+  "batch": "theory-design-2026-12"
+ },
+ {
+  "name": "Vasiljevic & de Miranda — BCI games on consumer EEG: systematic review (2020)",
+  "why": "Review of consumer-EEG BCI games (DOI 10.1080/10447318.2019.1612213).",
+  "link": "https://doi.org/10.1080/10447318.2019.1612213",
+  "found_via": "anton-nijholt",
+  "status": "open",
+  "batch": "theory-design-2026-12"
+ },
+ {
+  "name": "Elvin Karana et al. — Living Artefacts: Conceptualizing Livingness as a Material Quality (IJDesign 2020)",
+  "why": "Core living-artefacts framework; International Journal of Design has no DOI, so not added under the DOI rule.",
+  "link": "http://www.ijdesign.org/index.php/IJDesign/article/view/3957",
+  "found_via": "elvin-karana",
+  "status": "open",
+  "batch": "theory-design-2026-12"
+ },
+ {
   "name": "WhiteFeather Hunter",
   "why": "Bio artist; co-creator of Sentient Clit / Synthetic Sentience (bioprinted tissue from menstrual stem cells).",
   "link": "",
