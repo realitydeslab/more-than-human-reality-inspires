@@ -138,6 +138,9 @@ def item_ld(w: dict, url: str, names: dict, kinds: dict) -> dict:
 PAGE = """<!doctype html>
 <html lang="{html_lang}">
 <head>
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-F7EJRNCND6"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-F7EJRNCND6');</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
