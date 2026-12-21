@@ -31,6 +31,16 @@ Design with more than humans. A bilingual (English / 中文) gallery of works in
 - [`llms.txt`](llms.txt): index
 - [`catalog.md`](catalog.md) / [`catalog.zh.md`](catalog.zh.md): full catalog in English / Chinese
 - [`data/entries.json`](data/entries.json): raw data
+- [`llms-full.txt`](llms-full.txt): the English catalog as one file; [`field/<id>.html`](field/) (and `.zh.html`): every work of a field as static HTML
+- How to cite: Reality Design Lab. More than Human Inspire. https://more-than-human.reality.design (updated <date>).
+
+## Search engines and AI crawlers (SEO / GEO)
+
+The gallery renders with JavaScript, which most AI crawlers do not run, so `tools/build_data.py` ends by running `tools/seo_build.py`. It writes from `data/entries.json`:
+the head metadata (canonical, Open Graph, Twitter card, JSON-LD) and a static summary of the site between the `<!-- seo -->` and `<!-- static -->` markers in `index.html` (app.js removes the summary when it starts);
+one static page per field and language in `field/` (every work with creators, year, idea and links, `#<work-id>` anchors, CollectionPage/ItemList JSON-LD, hreflang);
+`sitemap.xml`, `robots.txt` (search and AI crawlers allowed; `/pages/` disallowed), `llms.txt` and `llms-full.txt`.
+Run it alone with `python3 tools/seo_build.py`. Share image and icons: `python3 tools/make_icons.py` (one-off).
 
 ## Maintain it with AI
 
@@ -49,6 +59,7 @@ Open this folder in [Claude Code](https://claude.com/claude-code) and run:
 | `python3 tools/check_media.py <url>…` / `--doi` / `--arxiv` / `--og <page>` | Check videos, images, DOIs and arXiv ids; list image candidates on a page |
 | `python3 tools/validate.py data/raw/<file>.json` (or `--all`) | Check a batch: required bilingual fields, taxonomy ids, duplicates |
 | `python3 tools/build_data.py [--recheck]` | Merge batches, verify every link, write `data/entries.*`, catalogs and `llms.txt`; warns about works removed since the last build |
+| `python3 tools/seo_build.py` | Regenerate static HTML for crawlers, sitemap, robots.txt and llms files (also run by `build_data.py`) |
 | `python3 tools/audit_titles.py` | List same-title works across batches (possible duplicates) |
 | `tools/publish.sh "<message>"` | Validate all, rebuild, refuse on errors or unexpected removals, commit and push |
 

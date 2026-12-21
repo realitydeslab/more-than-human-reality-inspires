@@ -1,0 +1,14 @@
+/* Static field pages (field/*.html) written by tools/seo_build.py: same palette as the gallery */
+:root { --bg: #0a0a0a; --ink: #f4f4f4; --muted: #9b9b9b; --line: #272727; --accent-text: #c3ee6e; color-scheme: dark; }
+@media (prefers-color-scheme: light) { :root { --bg: #fff; --ink: #000; --muted: #6b6b6b; --line: #e4e4e4; --accent-text: #3d6a00; color-scheme: light; } }
+body { margin: 0 auto; max-width: 52rem; padding: 2rem 1.25rem 4rem; background: var(--bg); color: var(--ink);
+  font: 16px/1.55 "Helvetica Neue", Arial, "PingFang SC", "Noto Sans SC", sans-serif; }
+a { color: var(--accent-text); }
+h1 { font-size: 2.4rem; font-weight: 500; margin: .5rem 0 1rem; }
+h2 { font-weight: 500; margin: 2.5rem 0 .25rem; border-top: 1px solid var(--line); padding-top: 1.5rem; }
+.work h3 { margin: 0 0 .15rem; font-size: 1.05rem; }
+.nav, .meta, .links, footer, .toc { color: var(--muted); font-size: .9rem; }
+.toc { columns: 2; padding-left: 1.1rem; }
+.work { margin: 1.25rem 0; }
+.work p { margin: .15rem 0; }
+footer { border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1rem; }

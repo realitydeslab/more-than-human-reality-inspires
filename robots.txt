@@ -1,0 +1,67 @@
+# Search engines and AI crawlers are welcome: the gallery is meant to be read, quoted and cited.
+
+User-agent: Googlebot
+Allow: /
+Disallow: /pages/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /pages/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /pages/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /pages/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /pages/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /pages/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /pages/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /pages/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /pages/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /pages/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /pages/
+
+User-agent: Applebot
+Allow: /
+Disallow: /pages/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /pages/
+
+User-agent: CCBot
+Allow: /
+Disallow: /pages/
+
+User-agent: DuckDuckBot
+Allow: /
+Disallow: /pages/
+
+User-agent: *
+Allow: /
+Disallow: /pages/
+
+Sitemap: https://more-than-human.reality.design/sitemap.xml

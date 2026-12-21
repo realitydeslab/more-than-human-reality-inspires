@@ -445,3 +445,11 @@ tr.lazy-sentinel td { padding: 0; border: 0; }
 .title { font-size: clamp(28px, 7.6vw, 140px); max-width: 100%; }
 html, body { overflow-x: clip; }
 @media (max-width: 700px) { .title { white-space: normal; font-size: clamp(40px, 12.5vw, 72px); } }
+
+/* static, crawlable summary written by tools/seo_build.py; shown only without JavaScript */
+.js .static { display: none; }
+.static { max-width: 60rem; padding: 0 var(--pad, 1.25rem) 3rem; line-height: 1.55; }
+.static h2 { margin: 2rem 0 .5rem; }
+.static h3, .static h4 { margin: 1.25rem 0 .25rem; }
+.static p { color: var(--muted); }
+.static a { color: var(--accent-text); }

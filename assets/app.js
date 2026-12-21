@@ -663,6 +663,7 @@
   }).catch(() => { detailsReady = true; });
 
   /* ---------- init ---------- */
+  document.getElementById("about")?.remove();  // static, crawlable summary for no-JS readers (tools/seo_build.py)
   applyStatic();
   const start = readHash();
   render();

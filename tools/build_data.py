@@ -495,6 +495,8 @@ def main() -> None:
     if index.exists():
         stamp = str(int(time.time()))
         index.write_text(re.sub(r'(assets/(?:app|i18n|export)\.(?:js|css)|data/entries\.js)(\?v=\d+)?"', rf'\1?v={stamp}"', index.read_text()))
+    import seo_build  # noqa: PLC0415  static HTML, sitemap, robots, llms for search engines and AI crawlers
+    seo_build.main()
     by_field = {f: sum(w["field"] == f for w in kept) for f in subs}
     logger.info("organizations: %d (%d with image)", len(orgs), sum(bool(o.get("image")) for o in orgs))
     logger.info("classified: approach %d/%d works, discipline %d/%d creators",
