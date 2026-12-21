@@ -40,7 +40,8 @@ The gallery renders with JavaScript, which most AI crawlers do not run, so `tool
 the head metadata (canonical, Open Graph, Twitter card, JSON-LD) and a static summary of the site between the `<!-- seo -->` and `<!-- static -->` markers in `index.html` (app.js removes the summary when it starts);
 one static page per field and language in `field/` (every work with creators, year, idea and links, `#<work-id>` anchors, CollectionPage/ItemList JSON-LD, hreflang);
 `sitemap.xml`, `robots.txt` (search and AI crawlers allowed; `/pages/` disallowed), `llms.txt` and `llms-full.txt`.
-Run it alone with `python3 tools/seo_build.py`. Share image and icons: `python3 tools/make_icons.py` (one-off).
+Run it alone with `python3 tools/seo_build.py`.
+Optional, after a publish has gone live: `python3 tools/indexnow.py` sends every sitemap URL to IndexNow (Bing, Yandex, Seznam, Naver); the key file `3270cca7e9ed6df965bbdca2cbdec689.txt` at the root proves ownership. Share image and icons: `python3 tools/make_icons.py` (one-off).
 
 ## Maintain it with AI
 
