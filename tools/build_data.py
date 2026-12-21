@@ -39,6 +39,7 @@ DISCIPLINE = ROOT / "data" / "discipline"  # { creator_id: [discipline ids] }  #
 ADDED = ROOT / "data" / "added.json"      # { work_id: "YYYY-MM-DD" } — date each work entered the gallery (kept by the build)
 UPDATES = ROOT / "data" / "updates.json"  # optional notes for the Updates tab: [ {date, en, zh, note_en, note_zh} ]
 RECLASS = ROOT / "data" / "reclass"        # { work_id: {field, sub, also} } — per-work moves after a taxonomy change
+THEORY = ROOT / "data" / "theory"          # { work_id: [theory area ids] } — works shown in the Design Theory tab
 
 
 def legacy_map(tax: dict) -> dict:
@@ -350,7 +351,7 @@ def stamp_added(works: list, today: str) -> list:
     return [{**notes.get(d, {}), "date": d, "n": sum(w["added"] == d for w in works)} for d in dates]
 
 
-CORE_WORK = ("id", "title", "year", "added", "field", "sub", "also", "kind", "organisms", "approaches", "disciplines", "collections",
+CORE_WORK = ("id", "title", "year", "added", "field", "sub", "also", "kind", "organisms", "approaches", "disciplines", "collections", "theory",
              "creator_ids", "idea_en", "idea_zh", "keywords")
 
 
@@ -380,7 +381,7 @@ def write_split(data: dict, d: Path) -> None:
     (d / "details.json").write_text(json.dumps(details, ensure_ascii=False, separators=(",", ":")))
 
 
-def load_labels(folder: Path, allowed: set, what: str) -> dict:
+def load_labels(folder: Path, allowed: set, what: str, cap: int = 2) -> dict:
     """Merge label files ({id: [label, ...]}); later files win; unknown labels are dropped with a warning."""
     out: dict = {}
     for f in sorted(folder.glob("*.json")) if folder.exists() else []:
@@ -388,7 +389,7 @@ def load_labels(folder: Path, allowed: set, what: str) -> dict:
             good = [x for x in (v if isinstance(v, list) else [v]) if x in allowed]
             if len(good) != len(v if isinstance(v, list) else [v]):
                 logger.warning("%s %s: unknown label in %s (%s)", what, k, f.name, v)
-            out[k] = good[:2]
+            out[k] = good[:cap]
     return out
 
 
@@ -455,12 +456,18 @@ def main() -> None:
     apply_collections(kept, {c["id"] for c in tax.get("collections", [])})
     approaches = load_labels(APPROACH, {a[0] for a in tax.get("approaches", [])}, "approach")
     disciplines = load_labels(DISCIPLINE, {d[0] for d in tax.get("disciplines", [])}, "discipline")
+    theory = load_labels(THEORY, {a[0] for a in tax.get("theory_areas", [])}, "theory", cap=3)
+    unknown = sorted(set(theory) - {w["id"] for w in kept})
+    if unknown:
+        logger.warning("theory: %d ids not in the gallery: %s", len(unknown), unknown[:10])
     for c in out_creators:
         if disciplines.get(c["id"]):
             c["disciplines"] = disciplines[c["id"]]
     for w in kept:
         if approaches.get(w["id"]):
             w["approaches"] = approaches[w["id"]]
+        if theory.get(w["id"]):
+            w["theory"] = theory[w["id"]]
         ds = sorted({d for cid in w["creator_ids"] for d in disciplines.get(cid, [])})
         if ds:
             w["disciplines"] = ds
@@ -499,6 +506,7 @@ def main() -> None:
     seo_build.main()
     by_field = {f: sum(w["field"] == f for w in kept) for f in subs}
     logger.info("organizations: %d (%d with image)", len(orgs), sum(bool(o.get("image")) for o in orgs))
+    logger.info("design theory: %d works", sum(bool(w.get("theory")) for w in kept))
     logger.info("classified: approach %d/%d works, discipline %d/%d creators",
                 sum(bool(w.get("approaches")) for w in kept), len(kept), sum(bool(c.get("disciplines")) for c in out_creators), len(out_creators))
     logger.info("creators=%d works=%d dropped=%d media_problems=%d open_leads=%d | %s | video=%d images=%d paper=%d",

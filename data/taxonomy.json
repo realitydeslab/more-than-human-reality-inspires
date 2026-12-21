@@ -958,5 +958,63 @@
       "Futures & long-term thinking",
       "未来与长期思考"
     ]
+  ],
+  "theory_areas": [
+    [
+      "mth",
+      "More-than-human design",
+      "超越人类的设计",
+      "Decentring the human in design: multispecies co-design, care, noticing, representation of nonhumans, and the methods that follow from it.",
+      "把人从设计的中心移开：多物种共同设计、照护、留意、非人类的代表，以及由此而来的方法。"
+    ],
+    [
+      "aci",
+      "Animal–computer interaction",
+      "动物-计算机交互",
+      "How to design technology with and for animals: animal-centred methods, ethics, consent and play.",
+      "如何与动物一起、为动物设计技术：以动物为中心的方法、伦理、同意与游戏。"
+    ],
+    [
+      "hni",
+      "Human–nature interaction",
+      "人-自然交互",
+      "Frameworks for technology that mediates people's relations with nature: nature connection, outdoor HCI, citizen science, technological nature.",
+      "技术如何中介人与自然的关系：自然联结、户外人机交互、公民科学、技术化的自然。"
+    ],
+    [
+      "biodesign",
+      "Biodesign & living materials",
+      "生物设计与活体材料",
+      "Theory for designing with living matter: living artefacts, aesthetics and ethics of growing, synthetic biology as design.",
+      "与活的物质一起设计的理论：活体制品、培育的美学与伦理、作为设计的合成生物学。"
+    ],
+    [
+      "biocomputing",
+      "Biocomputing & living interfaces",
+      "生物计算与活体界面",
+      "Design spaces and frameworks for computing and interacting with living organisms: microbes, slime moulds, fungi, plants, biohybrid systems.",
+      "与活体生物一起计算和交互的设计空间与框架：微生物、黏菌、真菌、植物和生物混合系统。"
+    ],
+    [
+      "bci",
+      "Brain–computer interfaces & neurotech",
+      "脑机接口与神经技术",
+      "Design theory for interfaces with the brain and body: BCI interaction, neuroadaptive and physiological computing, neuroethics and neurorights.",
+      "与大脑和身体相连的界面的设计理论：脑机接口交互、神经自适应与生理计算、神经伦理与神经权利。"
+    ],
+    [
+      "organoid",
+      "Organoid intelligence & wetware",
+      "类器官智能与湿件",
+      "Frameworks, design spaces and ethics for computing with neural cultures and brain organoids.",
+      "用神经培养物和脑类器官做计算的框架、设计空间与伦理。"
+    ],
+    [
+      "ai",
+      "AI & nonhuman minds",
+      "AI 与非人类心智",
+      "Theory and ethics where AI meets other minds: decoding animal communication, animal-friendly AI, AI as a nonhuman.",
+      "AI 与其他心智相遇处的理论与伦理：解码动物交流、对动物友好的 AI、作为非人类的 AI。"
+    ]
   ]
 }

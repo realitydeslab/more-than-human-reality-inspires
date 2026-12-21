@@ -1,0 +1,12 @@
+# Research log — More than Human Inspire
+
+Amber's words about this project, verbatim, newest at the bottom. Agent notes sit below each quote and are marked as such.
+
+## 2026-12-21 09:41 SAST · Claude Code chat (more-than-human-reality-inspires)
+
+> 这里面还要，我觉得有一个专栏专门讲 paper 吧。讲的是 more than human 的各种理论 paper，主要就是讲 more than human design 的一些理论，然后还有这种脑机接口 design 的一些理论，等等，还有这个生物计算 design 的理论。都是 design 的一些理论，专门有一栏可以去 filter 到它们。
+
+- Answering: unprompted (new feature request for the site)
+- Logged by: Claude Code (Opus 5.5), route: direct
+- RA reading (not her words): she wants a dedicated tab for design-theory papers (more-than-human design theory, BCI / neurotech design theory, biocomputing design theory), with its own filter by theory area. The existing Papers tab lists every work with a paper, not theory specifically.
+- Action taken: see the commit that adds the Theory tab.

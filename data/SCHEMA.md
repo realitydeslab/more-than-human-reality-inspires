@@ -90,6 +90,10 @@ automatically — never edit by hand) and the Updates tab groups works by that d
 Moves existing works to another field/sub without editing their batch: `{ "<work-id>": {"field": "ecoart", "sub": "eco-media", "also": ["mth"]} }`.
 Applied at build after `taxonomy.aliases` (old field/sub ids → default new ones, so older batches stay valid) and before `overrides.patch_works`.
 
+## Design theory (`data/theory/<name>.json`)
+Works shown in the Design Theory tab, with 1–3 theory areas each (ids from `taxonomy.theory_areas`: `mth`, `aci`, `hni`, `biodesign`, `biocomputing`, `bci`, `organoid`, `ai`):
+`{ "<work-id>": ["biocomputing", "mth"] }`. Only theory papers and books about designing belong here: frameworks, design spaces, conceptual models, method papers that argue a stance, critiques, manifestos, ethics and governance frameworks. Empirical studies, benchmarks and single prototypes do not. Later files win per work id.
+
 ## Extra media (`data/media/<name>.json`)
 Images or a video found later for existing works, kept out of the research batches so passes never edit each other's files:
 `{ "<work-id>": { "images": ["https://…"], "video": { "url": "https://…" } } }` — images are appended (max 4), a video is used only when the work has none.

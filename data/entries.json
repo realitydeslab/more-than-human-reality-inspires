@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "taxonomy": {
   "fields": [
    {
@@ -1409,6 +1409,64 @@
     "futures",
     "Futures & long-term thinking",
     "未来与长期思考"
+   ]
+  ],
+  "theory_areas": [
+   [
+    "mth",
+    "More-than-human design",
+    "超越人类的设计",
+    "Decentring the human in design: multispecies co-design, care, noticing, representation of nonhumans, and the methods that follow from it.",
+    "把人从设计的中心移开：多物种共同设计、照护、留意、非人类的代表，以及由此而来的方法。"
+   ],
+   [
+    "aci",
+    "Animal–computer interaction",
+    "动物-计算机交互",
+    "How to design technology with and for animals: animal-centred methods, ethics, consent and play.",
+    "如何与动物一起、为动物设计技术：以动物为中心的方法、伦理、同意与游戏。"
+   ],
+   [
+    "hni",
+    "Human–nature interaction",
+    "人-自然交互",
+    "Frameworks for technology that mediates people's relations with nature: nature connection, outdoor HCI, citizen science, technological nature.",
+    "技术如何中介人与自然的关系：自然联结、户外人机交互、公民科学、技术化的自然。"
+   ],
+   [
+    "biodesign",
+    "Biodesign & living materials",
+    "生物设计与活体材料",
+    "Theory for designing with living matter: living artefacts, aesthetics and ethics of growing, synthetic biology as design.",
+    "与活的物质一起设计的理论：活体制品、培育的美学与伦理、作为设计的合成生物学。"
+   ],
+   [
+    "biocomputing",
+    "Biocomputing & living interfaces",
+    "生物计算与活体界面",
+    "Design spaces and frameworks for computing and interacting with living organisms: microbes, slime moulds, fungi, plants, biohybrid systems.",
+    "与活体生物一起计算和交互的设计空间与框架：微生物、黏菌、真菌、植物和生物混合系统。"
+   ],
+   [
+    "bci",
+    "Brain–computer interfaces & neurotech",
+    "脑机接口与神经技术",
+    "Design theory for interfaces with the brain and body: BCI interaction, neuroadaptive and physiological computing, neuroethics and neurorights.",
+    "与大脑和身体相连的界面的设计理论：脑机接口交互、神经自适应与生理计算、神经伦理与神经权利。"
+   ],
+   [
+    "organoid",
+    "Organoid intelligence & wetware",
+    "类器官智能与湿件",
+    "Frameworks, design spaces and ethics for computing with neural cultures and brain organoids.",
+    "用神经培养物和脑类器官做计算的框架、设计空间与伦理。"
+   ],
+   [
+    "ai",
+    "AI & nonhuman minds",
+    "AI 与非人类心智",
+    "Theory and ethics where AI meets other minds: decoding animal communication, animal-friendly AI, AI as a nonhuman.",
+    "AI 与其他心智相遇处的理论与伦理：解码动物交流、对动物友好的 AI、作为非人类的 AI。"
    ]
   ]
  },
@@ -41886,6 +41944,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "hni"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -42129,6 +42190,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -42220,6 +42284,10 @@
    "images": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "biocomputing",
+    "mth"
    ],
    "disciplines": [
     "science"
@@ -42459,6 +42527,10 @@
     "theorize",
     "translate"
    ],
+   "theory": [
+    "ai",
+    "aci"
+   ],
    "disciplines": [
     "science"
    ],
@@ -42560,6 +42632,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "aci"
+   ],
    "disciplines": [
     "theory"
    ],
@@ -42655,6 +42730,10 @@
    ],
    "video": {},
    "images": [],
+   "theory": [
+    "aci",
+    "mth"
+   ],
    "added": "2026-12-05"
   },
   {
@@ -42700,6 +42779,10 @@
    "approaches": [
     "theorize",
     "interface"
+   ],
+   "theory": [
+    "organoid",
+    "biocomputing"
    ],
    "disciplines": [
     "science"
@@ -42751,6 +42834,10 @@
    "approaches": [
     "theorize",
     "advocate"
+   ],
+   "theory": [
+    "organoid",
+    "mth"
    ],
    "disciplines": [
     "science"
@@ -43626,6 +43713,9 @@
     "speculate",
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction",
     "speculative"
@@ -44163,6 +44253,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -44413,6 +44506,10 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "ai",
+    "aci"
+   ],
    "disciplines": [
     "science"
    ],
@@ -44497,6 +44594,9 @@
    "approaches": [
     "theorize",
     "translate"
+   ],
+   "theory": [
+    "ai"
    ],
    "disciplines": [
     "theory"
@@ -44720,6 +44820,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "architecture"
@@ -45909,6 +46012,10 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth",
+    "biodesign"
+   ],
    "disciplines": [
     "material"
    ],
@@ -46259,6 +46366,10 @@
    "video": {},
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "aci",
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -46784,6 +46895,11 @@
     "theorize",
     "interface"
    ],
+   "theory": [
+    "organoid",
+    "biocomputing",
+    "ai"
+   ],
    "disciplines": [
     "science"
    ],
@@ -46873,6 +46989,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "hni"
    ],
    "disciplines": [
     "interaction"
@@ -47649,6 +47768,10 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "ai",
+    "aci"
+   ],
    "disciplines": [
     "theory"
    ],
@@ -47737,6 +47860,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "hni"
    ],
    "disciplines": [
     "interaction"
@@ -48580,6 +48706,9 @@
    "images": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "speculative"
@@ -49551,6 +49680,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "speculative"
    ],
@@ -49597,6 +49729,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -49641,6 +49776,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "speculative"
@@ -49836,6 +49974,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -49880,6 +50021,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "speculative"
@@ -49927,6 +50071,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "hni"
    ],
    "disciplines": [
     "interaction"
@@ -50539,6 +50686,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction",
     "speculative"
@@ -50636,6 +50786,9 @@
    "video": {},
    "images": [],
    "also": [],
+   "theory": [
+    "organoid"
+   ],
    "added": "2026-12-15"
   },
   {
@@ -50780,6 +50933,10 @@
    "video": {},
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "biocomputing",
+    "mth"
    ],
    "disciplines": [
     "material",
@@ -51138,6 +51295,10 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "biocomputing",
+    "biodesign"
+   ],
    "disciplines": [
     "interaction",
     "material"
@@ -51319,6 +51480,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "organoid"
+   ],
    "disciplines": [
     "science",
     "theory"
@@ -51367,6 +51531,9 @@
    "approaches": [
     "advocate",
     "theorize"
+   ],
+   "theory": [
+    "organoid"
    ],
    "disciplines": [
     "science",
@@ -52179,6 +52346,10 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth",
+    "ai"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -52471,6 +52642,10 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth",
+    "ai"
+   ],
    "disciplines": [
     "interaction",
     "speculative"
@@ -52611,6 +52786,10 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "biocomputing",
+    "mth"
+   ],
    "disciplines": [
     "science"
    ],
@@ -52707,6 +52886,10 @@
    "images": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "aci",
+    "ai"
    ],
    "disciplines": [
     "interaction"
@@ -52913,6 +53096,10 @@
    "source_url": "https://doi.org/10.1080/14606925.2026.2763736",
    "video": {},
    "images": [],
+   "theory": [
+    "mth",
+    "biocomputing"
+   ],
    "disciplines": [
     "speculative"
    ],
@@ -53526,6 +53713,9 @@
    "source_url": "https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2026.1979172/full",
    "video": {},
    "also": [],
+   "theory": [
+    "organoid"
+   ],
    "added": "2026-12-05"
   },
   {
@@ -53566,6 +53756,9 @@
    "video": {},
    "images": [],
    "also": [],
+   "theory": [
+    "organoid"
+   ],
    "added": "2026-12-19"
   },
   {
@@ -53998,6 +54191,10 @@
    "approaches": [
     "advocate",
     "theorize"
+   ],
+   "theory": [
+    "hni",
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -55363,6 +55560,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "speculative"
    ],
@@ -55405,6 +55605,9 @@
    "images": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "speculative",
@@ -56200,6 +56403,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "ai"
+   ],
    "disciplines": [
     "science"
    ],
@@ -56642,6 +56848,9 @@
    "approaches": [
     "theorize",
     "advocate"
+   ],
+   "theory": [
+    "ai"
    ],
    "disciplines": [
     "theory"
@@ -57666,6 +57875,9 @@
     "theorize",
     "advocate"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "theory"
    ],
@@ -57853,6 +58065,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "hni"
    ],
    "disciplines": [
     "interaction"
@@ -58086,6 +58301,9 @@
    "approaches": [
     "care",
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -58820,6 +59038,9 @@
     "advocate",
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "architecture",
     "interaction"
@@ -59017,6 +59238,9 @@
    "source_url": "https://arxiv.org/abs/2612.19509",
    "video": {},
    "also": [],
+   "theory": [
+    "ai"
+   ],
    "added": "2026-12-15"
   },
   {
@@ -59107,6 +59331,9 @@
    "video": {},
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "biocomputing"
    ],
    "disciplines": [
     "theory"
@@ -59390,6 +59617,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "interaction",
@@ -59731,6 +59961,9 @@
    "approaches": [
     "speculate",
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "interaction",
@@ -60306,6 +60539,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "hni"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -60730,6 +60966,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -60824,6 +61063,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -61164,6 +61406,9 @@
    "video": {},
    "images": [],
    "also": [],
+   "theory": [
+    "aci"
+   ],
    "disciplines": [
     "interaction",
     "science"
@@ -61211,6 +61456,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "speculative"
@@ -62715,6 +62963,9 @@
    "source_url": "https://link.springer.com/book/10.1007/978-3-032-35231-6",
    "video": {},
    "also": [],
+   "theory": [
+    "hni"
+   ],
    "added": "2026-12-15"
   },
   {
@@ -62759,6 +63010,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -62850,6 +63104,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "organoid"
    ],
    "disciplines": [
     "theory"
@@ -63748,6 +64005,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "speculative",
     "theory"
@@ -64261,6 +64521,10 @@
    ],
    "video": {},
    "images": [],
+   "theory": [
+    "aci",
+    "ai"
+   ],
    "disciplines": [
     "science",
     "theory"
@@ -65367,6 +65631,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "aci"
+   ],
    "disciplines": [
     "science",
     "theory"
@@ -65732,6 +65999,10 @@
    "approaches": [
     "advocate"
    ],
+   "theory": [
+    "aci",
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -65824,6 +66095,10 @@
    "source_url": "https://doi.org/10.1002/pan3.70487",
    "video": {},
    "images": [],
+   "theory": [
+    "hni",
+    "mth"
+   ],
    "added": "2026-12-20"
   },
   {
@@ -67125,6 +67400,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -67466,6 +67744,9 @@
     "advocate",
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "architecture"
    ],
@@ -67561,6 +67842,10 @@
    ],
    "video": {},
    "images": [],
+   "theory": [
+    "aci",
+    "ai"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -67658,6 +67943,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "interaction",
@@ -67803,6 +68091,9 @@
    ],
    "video": {},
    "images": [],
+   "theory": [
+    "aci"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -67983,6 +68274,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "hni"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -68137,6 +68431,9 @@
    "approaches": [
     "theorize",
     "engineer"
+   ],
+   "theory": [
+    "biodesign"
    ],
    "disciplines": [
     "architecture",
@@ -68565,6 +68862,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "speculative"
    ],
@@ -68947,6 +69247,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "speculative"
    ],
@@ -68995,6 +69298,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "interaction",
@@ -69093,6 +69399,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "biodesign"
    ],
    "disciplines": [
     "interaction",
@@ -70293,6 +70602,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -70636,6 +70948,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "aci"
+   ],
    "disciplines": [
     "science"
    ],
@@ -70682,6 +70997,9 @@
    "video": {},
    "images": [],
    "also": [],
+   "theory": [
+    "aci"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -71305,6 +71623,9 @@
    "approaches": [
     "advocate"
    ],
+   "theory": [
+    "ai"
+   ],
    "disciplines": [
     "science",
     "theory"
@@ -71496,6 +71817,10 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "aci",
+    "mth"
+   ],
    "disciplines": [
     "theory"
    ],
@@ -71685,6 +72010,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -71734,6 +72062,10 @@
    "images": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth",
+    "biodesign"
    ],
    "disciplines": [
     "interaction",
@@ -71785,6 +72117,11 @@
    "video": {},
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "organoid",
+    "biocomputing",
+    "ai"
    ],
    "disciplines": [
     "science"
@@ -71876,6 +72213,9 @@
    "approaches": [
     "theorize",
     "advocate"
+   ],
+   "theory": [
+    "ai"
    ],
    "disciplines": [
     "theory"
@@ -72135,6 +72475,10 @@
    "video": {},
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth",
+    "biodesign"
    ],
    "disciplines": [
     "interaction",
@@ -72482,6 +72826,10 @@
    "images": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "aci",
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -74127,6 +74475,10 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "aci",
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -74228,6 +74580,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "aci"
    ],
    "disciplines": [
     "theory"
@@ -74665,6 +75020,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "architecture"
    ],
@@ -74713,6 +75071,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "interaction",
@@ -75503,6 +75864,9 @@
    "also": [],
    "approaches": [
     "co-create"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -76295,6 +76659,10 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "biocomputing",
+    "mth"
+   ],
    "disciplines": [
     "science"
    ],
@@ -76586,6 +76954,9 @@
    "images": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -77523,6 +77894,9 @@
     "theorize",
     "grow"
    ],
+   "theory": [
+    "biodesign"
+   ],
    "disciplines": [
     "architecture",
     "material"
@@ -77777,6 +78151,10 @@
    "images": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth",
+    "biodesign"
    ],
    "disciplines": [
     "material"
@@ -78920,6 +79298,10 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth",
+    "biodesign"
+   ],
    "disciplines": [
     "interaction",
     "speculative"
@@ -79026,6 +79408,10 @@
    "approaches": [
     "theorize",
     "advocate"
+   ],
+   "theory": [
+    "ai",
+    "aci"
    ],
    "disciplines": [
     "science",
@@ -79753,6 +80139,10 @@
    "video": {},
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "hni",
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -80735,6 +81125,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "organoid"
+   ],
    "disciplines": [
     "speculative"
    ],
@@ -80923,6 +81316,9 @@
    "approaches": [
     "theorize",
     "advocate"
+   ],
+   "theory": [
+    "aci"
    ],
    "disciplines": [
     "science",
@@ -81381,6 +81777,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "ai"
+   ],
    "disciplines": [
     "science"
    ],
@@ -81822,6 +82221,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -82219,6 +82621,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "interaction",
@@ -82853,6 +83258,9 @@
    "images": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -84529,6 +84937,11 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "ai",
+    "aci",
+    "mth"
+   ],
    "disciplines": [
     "theory"
    ],
@@ -84722,6 +85135,9 @@
    "images": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "theory"
@@ -85294,6 +85710,10 @@
     "theorize",
     "speculate"
    ],
+   "theory": [
+    "biocomputing",
+    "aci"
+   ],
    "disciplines": [
     "interaction",
     "science"
@@ -85485,6 +85905,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "hni"
    ],
    "disciplines": [
     "interaction"
@@ -86097,6 +86520,10 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "aci",
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -86140,6 +86567,10 @@
    "paper": {},
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "ai",
+    "aci"
    ],
    "disciplines": [
     "science"
@@ -86242,6 +86673,9 @@
    "approaches": [
     "speculate",
     "care"
+   ],
+   "theory": [
+    "aci"
    ],
    "disciplines": [
     "science",
@@ -87292,6 +87726,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -87336,6 +87773,9 @@
    "images": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "theory"
@@ -87541,6 +87981,10 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth",
+    "biodesign"
+   ],
    "disciplines": [
     "interaction",
     "material"
@@ -87588,6 +88032,10 @@
    "images": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth",
+    "ai"
    ],
    "disciplines": [
     "interaction"
@@ -87757,6 +88205,10 @@
    ],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth",
+    "biodesign"
    ],
    "disciplines": [
     "interaction"
@@ -88044,6 +88496,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "organoid"
    ],
    "disciplines": [
     "science"
@@ -88391,6 +88846,10 @@
    ],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "aci",
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -88741,6 +89200,9 @@
     "co-create",
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "art"
    ],
@@ -88839,6 +89301,9 @@
    "approaches": [
     "care",
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "art",
@@ -89033,6 +89498,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -89186,6 +89654,9 @@
    "images": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -90077,6 +90548,9 @@
    "paper": {},
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "theory"
@@ -92147,6 +92621,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -92192,6 +92669,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -92236,6 +92716,10 @@
    "images": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth",
+    "ai"
    ],
    "disciplines": [
     "interaction",
@@ -92586,6 +93070,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "hni"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -92739,6 +93226,9 @@
    "images": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -93496,6 +93986,10 @@
    "approaches": [
     "care",
     "theorize"
+   ],
+   "theory": [
+    "hni",
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -94538,6 +95032,10 @@
    ],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "hni",
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -95609,6 +96107,9 @@
    "approaches": [
     "advocate"
    ],
+   "theory": [
+    "ai"
+   ],
    "disciplines": [
     "theory"
    ],
@@ -95657,6 +96158,10 @@
    ],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "aci",
+    "mth"
    ],
    "disciplines": [
     "interaction",
@@ -95860,6 +96365,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction",
     "theory"
@@ -95907,6 +96415,9 @@
    ],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -96415,6 +96926,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "speculative"
    ],
@@ -96804,6 +97318,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "architecture",
@@ -98526,6 +99043,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "organoid"
+   ],
    "disciplines": [
     "theory"
    ],
@@ -98791,6 +99311,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction",
     "speculative"
@@ -98838,6 +99361,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "speculative",
     "theory"
@@ -98882,6 +99408,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "speculative"
@@ -98929,6 +99458,9 @@
     "theorize",
     "speculate"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -98972,6 +99504,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -99481,6 +100016,10 @@
    "images": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "biodesign",
+    "mth"
    ],
    "disciplines": [
     "fashion",
@@ -100012,6 +100551,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -101441,6 +101983,10 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "organoid",
+    "biocomputing"
+   ],
    "disciplines": [
     "science"
    ],
@@ -101996,6 +102542,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "speculative"
@@ -102572,6 +103121,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "biocomputing"
+   ],
    "disciplines": [
     "interaction",
     "material"
@@ -102970,6 +103522,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "organoid"
+   ],
    "disciplines": [
     "science"
    ],
@@ -103219,6 +103774,9 @@
     "theorize",
     "translate"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -103312,6 +103870,9 @@
     "theorize",
     "speculate"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "speculative",
     "theory"
@@ -103359,6 +103920,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -103403,6 +103967,10 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "organoid",
+    "biocomputing"
    ],
    "disciplines": [
     "science"
@@ -103709,6 +104277,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction",
     "theory"
@@ -103851,6 +104422,10 @@
    "approaches": [
     "translate",
     "theorize"
+   ],
+   "theory": [
+    "ai",
+    "aci"
    ],
    "disciplines": [
     "science"
@@ -104704,6 +105279,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -104794,6 +105372,9 @@
    "images": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -105186,6 +105767,10 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "aci",
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -105333,6 +105918,10 @@
    ],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "aci",
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -106037,6 +106626,10 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth",
+    "biodesign"
+   ],
    "disciplines": [
     "architecture",
     "science"
@@ -106289,6 +106882,9 @@
    "approaches": [
     "theorize",
     "co-create"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "science"
@@ -106985,6 +107581,10 @@
     "theorize",
     "care"
    ],
+   "theory": [
+    "aci",
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -107512,6 +108112,9 @@
     "speculate",
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -107561,6 +108164,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -107777,6 +108383,9 @@
    "approaches": [
     "theorize",
     "care"
+   ],
+   "theory": [
+    "hni"
    ],
    "disciplines": [
     "interaction"
@@ -108538,6 +109147,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction",
     "speculative"
@@ -109123,6 +109735,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -109166,6 +109781,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "science",
@@ -109312,6 +109930,9 @@
    "images": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "art",
@@ -109671,6 +110292,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "speculative"
    ],
@@ -109729,6 +110353,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction",
     "speculative"
@@ -109775,6 +110402,9 @@
    "images": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "speculative"
@@ -110075,6 +110705,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -110372,6 +111005,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "organoid"
    ],
    "disciplines": [
     "science"
@@ -110771,6 +111407,10 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "biocomputing",
+    "mth"
+   ],
    "disciplines": [
     "interaction",
     "material"
@@ -111028,6 +111668,10 @@
    ],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "aci",
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -112182,6 +112826,10 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth",
+    "ai"
+   ],
    "disciplines": [
     "science"
    ],
@@ -112825,6 +113473,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "speculative"
    ],
@@ -113242,6 +113893,11 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "aci",
+    "mth",
+    "hni"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -113282,6 +113938,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "art",
@@ -113336,6 +113995,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "speculative"
@@ -113475,6 +114137,10 @@
    "approaches": [
     "theorize",
     "care"
+   ],
+   "theory": [
+    "aci",
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -114031,6 +114697,9 @@
    "images": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "interaction",
@@ -114702,6 +115371,10 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "aci",
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -115254,6 +115927,10 @@
     "speculate",
     "theorize"
    ],
+   "theory": [
+    "aci",
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -115352,6 +116029,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "science",
@@ -116110,6 +116790,10 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "aci",
+    "mth"
+   ],
    "disciplines": [
     "theory"
    ],
@@ -116598,6 +117282,9 @@
    ],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "biocomputing"
    ],
    "disciplines": [
     "interaction",
@@ -117853,6 +118540,10 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "aci",
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -118661,6 +119352,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "organoid"
+   ],
    "disciplines": [
     "science"
    ],
@@ -118807,6 +119501,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "speculative"
@@ -119039,6 +119736,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -119386,6 +120086,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction",
     "theory"
@@ -119440,6 +120143,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "interaction",
@@ -121368,6 +122074,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "science",
     "theory"
@@ -121526,6 +122235,9 @@
    "approaches": [
     "translate",
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "architecture",
@@ -121830,6 +122542,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "hni"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -122031,6 +122746,9 @@
    "approaches": [
     "theorize",
     "speculate"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -122289,6 +123007,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "biocomputing"
+   ],
    "disciplines": [
     "interaction",
     "science"
@@ -122336,6 +123057,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "biocomputing"
    ],
    "disciplines": [
     "interaction"
@@ -122821,6 +123545,10 @@
     "care",
     "theorize"
    ],
+   "theory": [
+    "aci",
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -122876,6 +123604,10 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth",
+    "ai"
+   ],
    "disciplines": [
     "interaction",
     "theory"
@@ -122922,6 +123654,9 @@
    "approaches": [
     "advocate",
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "architecture"
@@ -123937,6 +124672,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction",
     "theory"
@@ -124397,6 +125135,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction",
     "theory"
@@ -124540,6 +125281,9 @@
    "approaches": [
     "advocate",
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "architecture"
@@ -125034,6 +125778,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "biocomputing"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -125393,6 +126140,10 @@
    "approaches": [
     "theorize",
     "care"
+   ],
+   "theory": [
+    "aci",
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -126738,6 +127489,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -127200,6 +127954,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -127724,6 +128481,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "hni"
    ],
    "disciplines": [
     "interaction"
@@ -128572,6 +129332,9 @@
     "interface",
     "theorize"
    ],
+   "theory": [
+    "biocomputing"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -128673,6 +129436,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "speculative"
    ],
@@ -128728,6 +129494,9 @@
    "images": [],
    "approaches": [
     "advocate"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "interaction",
@@ -129334,6 +130103,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "speculative"
    ],
@@ -129485,6 +130257,10 @@
    "approaches": [
     "theorize",
     "care"
+   ],
+   "theory": [
+    "aci",
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -130684,6 +131460,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -131027,6 +131806,9 @@
    "also": [],
    "approaches": [
     "advocate"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -131430,6 +132212,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "theory"
    ],
@@ -131770,6 +132555,9 @@
     "advocate",
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "theory"
    ],
@@ -131820,6 +132608,10 @@
    "video": {},
    "approaches": [
     "care"
+   ],
+   "theory": [
+    "aci",
+    "mth"
    ],
    "disciplines": [
     "art",
@@ -133152,6 +133944,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "organoid"
+   ],
    "disciplines": [
     "theory"
    ],
@@ -133603,6 +134398,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "theory"
@@ -134708,6 +135506,10 @@
     "theorize",
     "care"
    ],
+   "theory": [
+    "mth",
+    "biodesign"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -135016,6 +135818,9 @@
    "images": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -135350,6 +136155,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "biodesign"
    ],
    "disciplines": [
     "art"
@@ -136402,6 +137210,10 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "aci",
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -136653,6 +137465,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -136845,6 +137660,10 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "aci",
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -136883,6 +137702,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "theory"
@@ -136974,6 +137796,9 @@
    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6304135/",
    "video": {},
    "also": [],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "science"
    ],
@@ -137020,6 +137845,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "organoid"
+   ],
    "disciplines": [
     "theory"
    ],
@@ -137063,6 +137891,9 @@
    "images": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "architecture"
@@ -137156,6 +137987,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "science"
@@ -137259,6 +138093,9 @@
    "approaches": [
     "theorize",
     "speculate"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "speculative"
@@ -138392,6 +139229,10 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "aci",
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -138585,6 +139426,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "hni"
    ],
    "disciplines": [
     "science"
@@ -139055,6 +139899,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -139109,6 +139956,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -139590,6 +140440,10 @@
    ],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "aci",
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -140082,6 +140936,11 @@
    "video": {},
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "aci",
+    "mth",
+    "hni"
    ],
    "disciplines": [
     "interaction"
@@ -141529,6 +142388,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction",
     "theory"
@@ -141618,6 +142480,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -142118,6 +142983,9 @@
    "images": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "speculative"
@@ -142714,6 +143582,10 @@
    "images": [],
    "approaches": [
     "advocate"
+   ],
+   "theory": [
+    "aci",
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -143407,6 +144279,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "material"
    ],
@@ -143509,6 +144384,9 @@
    "images": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "theory"
@@ -143805,6 +144683,10 @@
    ],
    "approaches": [
     "co-create"
+   ],
+   "theory": [
+    "aci",
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -144447,6 +145329,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "hni"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -144829,6 +145714,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction",
     "theory"
@@ -145132,6 +146020,10 @@
    ],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "aci",
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -145529,6 +146421,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "hni"
    ],
    "disciplines": [
     "science"
@@ -147301,6 +148196,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "theory"
    ],
@@ -147914,6 +148812,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -148060,6 +148961,10 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "aci",
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -148160,6 +149065,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "interaction",
@@ -148923,6 +149831,9 @@
    ],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "theory"
@@ -149722,6 +150633,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -150071,6 +150985,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "theory"
@@ -150652,6 +151569,9 @@
    "images": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "theory"
@@ -151517,6 +152437,10 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "aci",
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -151662,6 +152586,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "hni"
    ],
    "disciplines": [
     "art",
@@ -152370,6 +153297,10 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth",
+    "biodesign"
+   ],
    "disciplines": [
     "material"
    ],
@@ -152564,6 +153495,10 @@
    "video": {},
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "aci",
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -153868,6 +154803,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "theory"
    ],
@@ -154929,6 +155867,10 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "aci",
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -154976,6 +155918,10 @@
    "video": {},
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "aci",
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -155465,6 +156411,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "biodesign"
    ],
    "disciplines": [
     "art",
@@ -157395,6 +158344,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "biodesign"
+   ],
    "disciplines": [
     "art"
    ],
@@ -158167,6 +159119,10 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "aci",
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -158936,6 +159892,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "theory"
    ],
@@ -159273,6 +160232,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "speculative"
    ],
@@ -159323,6 +160285,10 @@
    "images": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "aci",
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -159661,6 +160627,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "theory"
    ],
@@ -159752,6 +160721,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "theory"
@@ -162083,6 +163055,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "biodesign"
+   ],
    "disciplines": [
     "theory"
    ],
@@ -162749,6 +163724,10 @@
    "video": {},
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "aci",
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -164465,6 +165444,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "theory"
    ],
@@ -164854,6 +165836,10 @@
    "images": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "aci",
+    "mth"
    ],
    "disciplines": [
     "interaction"
@@ -165631,6 +166617,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "hni"
+   ],
    "disciplines": [
     "science"
    ],
@@ -166252,6 +167241,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -166775,6 +167767,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "hni"
+   ],
    "disciplines": [
     "science"
    ],
@@ -166931,6 +167926,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "hni"
    ],
    "disciplines": [
     "interaction",
@@ -168538,6 +169536,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "biocomputing"
+   ],
    "disciplines": [
     "science"
    ],
@@ -168993,6 +169994,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "biodesign"
+   ],
    "disciplines": [
     "architecture",
     "science"
@@ -169187,6 +170191,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "hni"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -169239,6 +170246,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "theory"
@@ -169715,6 +170725,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "hni"
    ],
    "disciplines": [
     "science"
@@ -170855,6 +171868,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "hni"
+   ],
    "disciplines": [
     "interaction",
     "theory"
@@ -171276,6 +172292,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "hni"
    ],
    "disciplines": [
     "science",
@@ -172105,6 +173124,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "theory"
    ],
@@ -172782,6 +173804,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "theory"
    ],
@@ -173082,6 +174107,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "theory"
@@ -174878,6 +175906,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "hni"
+   ],
    "disciplines": [
     "theory"
    ],
@@ -175528,6 +176559,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "theory"
    ],
@@ -175663,6 +176697,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "hni"
    ],
    "disciplines": [
     "science"
@@ -176139,6 +177176,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "theory"
@@ -176809,6 +177849,10 @@
    "images": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "aci",
+    "mth"
    ],
    "disciplines": [
     "science"
@@ -177497,6 +178541,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "mth"
    ],
    "disciplines": [
     "theory"
@@ -178305,6 +179352,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "mth"
+   ],
    "disciplines": [
     "theory"
    ],
@@ -178760,6 +179810,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "hni"
+   ],
    "disciplines": [
     "science"
    ],
@@ -178997,6 +180050,9 @@
    "approaches": [
     "theorize"
    ],
+   "theory": [
+    "hni"
+   ],
    "disciplines": [
     "science",
     "theory"
@@ -179041,6 +180097,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "theory": [
+    "hni"
    ],
    "disciplines": [
     "theory"

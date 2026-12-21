@@ -18,6 +18,7 @@ Read `data/SCHEMA.md`, `data/taxonomy.json` and `data/RESEARCH_BRIEF.md` first.
 3. **Research all relevant works** (site, Google Scholar, ACM DL, YouTube / Vimeo, press). For each: paper (DOI, venue, the paper's own title), video, 1–3 images.
    Verify with `python3 tools/check_media.py <url>…`, `--doi <doi>`, `--arxiv <id>`, `--og <page>` (image candidates). Keep only `"ok": true`; check that a DOI's title is the right paper.
 4. **Write** `data/raw/add-<creator-id>.json` with creators, works (field / sub / organisms / kind from the taxonomy, English + Chinese text), leads.
+4b. **Design theory.** If a new work is a theory paper or book about designing (framework, design space, method stance, critique, ethics), list it in a `data/theory/add-<creator-id>.json` file with its theory areas (see `data/SCHEMA.md`).
 5. **Validate.** `python3 tools/validate.py data/raw/add-<creator-id>.json` until ✓.
 6. **Build.** `python3 tools/build_data.py`. New works appear in the Updates tab under today's date; add or extend today's entry in `data/updates.json` (`date, en, zh, note_en, note_zh`) to say what this update is.
    Check `data/dropped.json` (dead media, DOI title mismatches) and fix what is yours.

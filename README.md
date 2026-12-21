@@ -20,6 +20,7 @@ Design with more than humans. A bilingual (English / 中文) gallery of works in
   - Speculation & Politics: speculative design & design fiction, rights, politics & governance, myth, ritual & cosmology.
   - AI × Nonhuman: decoding animal communication, nonhuman voices & AI agents, AI for ecology & conservation, artificial life & digital ecologies, sentience, digital minds & AI ethics.
 - **All works**: filter by field, organism (fungi, slime mould, bacteria, algae, plants, animals, insects, cells, neurons, DNA, ecosystems, human body), type (paper, prototype, artwork, product, speculative, book), collection and era; full-text search.
+- **Design Theory**: theory papers and books on designing beyond the human (frameworks, design spaces, methods, critiques, ethics), filterable by theory area: more-than-human design, animal–computer interaction, human–nature interaction, biodesign & living materials, biocomputing & living interfaces, brain–computer interfaces & neurotech, organoid intelligence & wetware, AI & nonhuman minds. Membership in `data/theory/*.json`.
 - **Papers**: every work with a paper, with venue and DOI (checked against Crossref / arXiv).
 - **Collections**: sets of works that belong together — the systems analysed in a survey paper (e.g. Breed et al. 2026, Ikeya et al. CHI 2025) or the winners of an award (BAD Award).
 - **Organizations & resources**: research centres, labs, nonprofits, networks, funders, programmes, event series, journals and directories of the field — filter by type and theme (nonhuman minds, AI × animals, interspecies communication, bio design, rights of nature, …). Data in `data/orgs/*.json`, validated by `tools/validate_orgs.py`.
@@ -78,6 +79,7 @@ Open this folder in [Claude Code](https://claude.com/claude-code) and run:
 | `data/raw/*.json` | Research batches: creators, works, leads |
 | `data/collections/*.json` | Extra members of a collection (lists of work ids) |
 | `data/overrides.json` | Manual curation: merge creators, drop or patch works, `blocked_domains` (hijacked / spam domains stripped from every link and image at build) |
+| `data/theory/*.json` | Design Theory tab: `{ "<work-id>": ["mth", "bci", …] }` (1–3 ids from `taxonomy.theory_areas`) |
 | `data/added.json` | Date each work entered the gallery; the build adds new works with today's date (do not edit by hand) |
 | `data/updates.json` | Optional title and note for an update, by date (`date, en, zh, note_en, note_zh`), shown in the Updates tab |
 | `data/entries.json`, `data/entries.js` | Built dataset used by the site |

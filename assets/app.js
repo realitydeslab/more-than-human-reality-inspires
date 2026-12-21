@@ -12,13 +12,14 @@
   const COLS = TAX.collections || [];
   const APPS = TAX.approaches || [];
   const DISCS = TAX.disciplines || [];
+  const THEORY = (TAX.theory_areas || []).filter(([k]) => DATA.works.some((w) => (w.theory || []).includes(k)));
   const ERAS = [["1999", 0, 1999, "≤1999"], ["2000", 2000, 2009, "2000–09"], ["2010", 2010, 2014, "2010–14"], ["2015", 2015, 2019, "2015–19"], ["2020", 2020, 2030, "2020–26"]];
   let ORGS = DATA.orgs || [];
   const OTYPES = TAX.org_types || [];
   const OTHEMES = TAX.org_themes || [];
   const UPDATES = DATA.updates || [];
-  const VIEWS = ["atlas", ...(UPDATES.length ? ["new", "updates"] : []), ...FIELDS.map((f) => f.id), "collections", "orgs", "works", "papers", "creators", "starred"];
-  const FILTERED = ["works", "papers", "creators"];
+  const VIEWS = ["atlas", ...(UPDATES.length ? ["new", "updates"] : []), ...FIELDS.map((f) => f.id), "collections", "orgs", "works", ...(THEORY.length ? ["theory"] : []), "papers", "creators", "starred"];
+  const FILTERED = ["works", "theory", "papers", "creators"];
 
   const creatorsById = Object.fromEntries(DATA.creators.map((c) => [c.id, c]));
   const worksById = Object.fromEntries(DATA.works.map((w) => [w.id, w]));
@@ -43,10 +44,11 @@
   const kindName = (k) => pair(TAX.kinds, k);
   const appName = (k) => pair(APPS, k);
   const discName = (k) => pair(DISCS, k);
+  const theoryName = (k) => pair(THEORY, k);
   const subOf = (w) => (fieldById[w.field]?.subs || []).find((s) => s.id === w.sub);
   const src = (p) => S().sources[p] || p;
 
-  const state = { view: "atlas", oq: "", otype: "", otheme: "", q: "", apps: new Set(), discs: new Set(), cols: new Set(), fields: new Set(), orgs: new Set(), kinds: new Set(), era: "", sort: "new", creator: "", video: false, paper: false, sub: "" };
+  const state = { view: "atlas", oq: "", otype: "", otheme: "", q: "", apps: new Set(), discs: new Set(), theory: new Set(), cols: new Set(), fields: new Set(), orgs: new Set(), kinds: new Set(), era: "", sort: "new", creator: "", video: false, paper: false, sub: "" };
   let currentList = [];
   let openIndex = -1;
   let mediaIndex = 0;
@@ -58,7 +60,7 @@
     const moved = ALIAS[`${p.get("view")}/${p.get("sub")}`];  // old category links → where they moved
     if (moved) { p.set("view", moved[0]); p.set("sub", moved[1]); }
     state.view = VIEWS.includes(p.get("view")) ? p.get("view") : "atlas";
-    Object.assign(state, { q: p.get("q") || "", apps: set(p, "a"), discs: set(p, "d"), cols: set(p, "col"), fields: set(p, "f"), orgs: set(p, "o"), kinds: set(p, "k"), era: p.get("era") || "",
+    Object.assign(state, { q: p.get("q") || "", apps: set(p, "a"), discs: set(p, "d"), theory: set(p, "t"), cols: set(p, "col"), fields: set(p, "f"), orgs: set(p, "o"), kinds: set(p, "k"), era: p.get("era") || "",
       sort: p.get("sort") || "new", creator: p.get("c") || "", video: p.get("v") === "1", paper: p.get("p") === "1", sub: p.get("sub") || "" });
     Object.assign(state, { otype: p.get("ot") || "", otheme: p.get("oth") || "", oq: p.get("oq") || "" });
     return { work: p.get("w") };
@@ -72,6 +74,7 @@
       if (state.cols.size) p.set("col", [...state.cols].join(","));
       if (state.apps.size) p.set("a", [...state.apps].join(","));
       if (state.discs.size) p.set("d", [...state.discs].join(","));
+      if (state.view === "theory" && state.theory.size) p.set("t", [...state.theory].join(","));
       if (state.fields.size) p.set("f", [...state.fields].join(","));
       if (state.orgs.size) p.set("o", [...state.orgs].join(","));
       if (state.kinds.size) p.set("k", [...state.kinds].join(","));
@@ -104,6 +107,7 @@
     if (state.video && !w.video?.url) return false;
     if (state.paper && !w.paper?.url) return false;
     if (skip !== "a" && state.apps.size && !(w.approaches || []).some((x) => state.apps.has(x))) return false;
+    if (state.view === "theory" && skip !== "t" && state.theory.size && !(w.theory || []).some((x) => state.theory.has(x))) return false;
     if (skip !== "d" && state.discs.size && !(w.disciplines || []).some((x) => state.discs.has(x))) return false;
     if (skip !== "c" && state.cols.size && !(w.collections || []).some((c) => state.cols.has(c))) return false;
     if (skip !== "f" && state.fields.size && ![...state.fields].some((f) => inField(w, f))) return false;
@@ -231,14 +235,16 @@
     $("#empty").textContent = S().empty;
   }
   function chipRow(label, items, cur, attr, skip) {
-    const base = DATA.works.filter((w) => matches(w, skip));
+    const base = pool().filter((w) => matches(w, skip));
     return `<div class="chiprow"><span class="chiprow__label mono">${esc(label)}</span><div class="chips">${items.map(([k, text, test]) => {
       const n = base.filter(test).length;
       return n || cur.has(k) ? `<button class="chip" data-${attr}="${esc(k)}" aria-pressed="${cur.has(k)}">${esc(text)}<small>${n}</small></button>` : "";
     }).join("")}</div></div>`;
   }
+  const pool = () => (state.view === "theory" ? DATA.works.filter((w) => w.theory) : DATA.works);
   function renderChips() {
     $("#facetChips").innerHTML =
+      (state.view === "theory" ? chipRow(S().f_theory, THEORY.map(([k]) => [k, theoryName(k), (w) => (w.theory || []).includes(k)]), state.theory, "theory", "t") : "") +
       chipRow(S().f_field, FIELDS.map((f) => [f.id, nm(f), (w) => inField(w, f.id)]), state.fields, "field", "f") +
       (APPS.length ? chipRow(S().f_approach, APPS.map(([k]) => [k, appName(k), (w) => (w.approaches || []).includes(k)]), state.apps, "app", "a") : "") +
       (DISCS.length ? chipRow(S().f_discipline, DISCS.map(([k]) => [k, discName(k), (w) => (w.disciplines || []).includes(k)]), state.discs, "disc", "d") : "") +
@@ -317,11 +323,17 @@
           <button class="tour__start mono" data-go="${f.id}">${esc(S().atlas_open(ws.length))}</button></div></section>`;
     };
     $("#atlas").innerHTML = `<p class="keys__lede">${esc(S().atlas_lede)}</p>${GROUPS.map((g) => `${g.en ? `<h2 class="atlas__group mono">${esc(nm(g))}</h2>` : ""}
-      <div class="atlas">${g.fields.map((id) => fieldById[id]).filter(Boolean).map(card).join("")}</div>`).join("")}${APPS.some(([k]) => DATA.works.some((w) => (w.approaches || []).includes(k))) ? `<section class="cols"><h2 class="scat__title">${esc(S().by_approach)}</h2><p class="scat__desc">${esc(S().by_approach_lede)}</p>
+      <div class="atlas">${g.fields.map((id) => fieldById[id]).filter(Boolean).map(card).join("")}</div>`).join("")}${APPS.some(([k]) => DATA.works.some((w) => (w.approaches || []).includes(k))) ? `${theorySection()}<section class="cols"><h2 class="scat__title">${esc(S().by_approach)}</h2><p class="scat__desc">${esc(S().by_approach_lede)}</p>
       <div class="cols__grid">${APPS.map(([k, en, zh_, dEn, dZh]) => { const n = DATA.works.filter((w) => (w.approaches || []).includes(k)).length; return n ? `<button class="colcard" data-app-go="${esc(k)}">
         <span class="colcard__n mono">${n}</span><span class="colcard__title">${esc(zh() ? zh_ : en)}</span><span class="colcard__desc">${esc(zh() ? dZh : dEn)}</span></button>` : ""; }).join("")}</div></section>` : ""}${COLS.length ? `<section class="cols"><h2 class="scat__title">${esc(S().collections)}</h2><p class="scat__desc">${esc(S().collections_lede)}</p>
       <div class="cols__grid">${COLS.map(colCard).join("")}</div></section>` : ""}`;
     return FIELDS.length;
+  }
+  function theorySection() {
+    if (!THEORY.length) return "";
+    return `<section class="cols"><h2 class="scat__title">${esc(S().theory_title)}</h2><p class="scat__desc">${esc(S().theory_lede)}</p>
+      <div class="cols__grid">${THEORY.map(([k, en, zh_, dEn, dZh]) => { const n = DATA.works.filter((w) => (w.theory || []).includes(k)).length; return `<button class="colcard" data-theory-go="${esc(k)}">
+        <span class="colcard__n mono">${esc(S().papers_n(n))}</span><span class="colcard__title">${esc(zh() ? zh_ : en)}</span><span class="colcard__desc">${esc(zh() ? dZh : dEn)}</span></button>`; }).join("")}</div></section>`;
   }
   function renderField(f) {
     const primary = sorted(DATA.works.filter((w) => w.field === f.id));
@@ -406,6 +418,22 @@
     fill($("#paperRows"), currentList, row, 60, 80);
     return currentList.length;
   }
+  function renderTheory() {
+    currentList = sorted(DATA.works.filter((w) => w.theory && matches(w)));
+    const picked = THEORY.filter(([k]) => state.theory.has(k));
+    $("#theoryHead").innerHTML = `<div class="theory__head"><h2 class="theory__title">${esc(S().theory_title)}</h2><p class="theory__lede">${esc(S().theory_lede)}</p>
+      ${picked.map(([k, en, zh_, dEn, dZh]) => `<p class="theory__area"><b>${esc(zh() ? zh_ : en)}</b> ${esc(zh() ? dZh : dEn)}</p>`).join("")}
+      <p class="count mono">${esc(S().papers_n(currentList.length))}</p></div>`;
+    $("#theoryTable").innerHTML = currentList.length ? `<table class="papers"><thead><tr><th>${esc(S().col_year)}</th><th>${esc(S().col_title)}</th><th>${esc(S().col_venue)}</th><th>${esc(S().col_theory)}</th></tr></thead><tbody id="theoryRows"></tbody></table>` : "";
+    const venue = (w) => (w.paper?.url ? `<a href="${esc(w.paper.url)}" target="_blank" rel="noopener">${esc(w.paper.venue || "Link")} ↗</a>` : `<span class="mono">${esc(kindName(w.kind))}</span>`);
+    const row = (w) => `
+      <tr><td class="mono">${w.year || ""}</td>
+        <td><button class="papers__title" data-open="${esc(w.id)}">${esc(w.title)}</button><div class="papers__who">${esc(creatorNames(w).join(", "))}</div>${w.idea_en ? `<div class="theory__idea">${esc(zh() ? w.idea_zh || w.idea_en : w.idea_en)}</div>` : ""}</td>
+        <td class="papers__venue">${venue(w)}</td>
+        <td>${(w.theory || []).map((k) => `<button class="tag tag--col" data-theory="${esc(k)}" aria-pressed="${state.theory.has(k)}">${esc(theoryName(k))}</button>`).join(" ")}</td></tr>`;
+    fill($("#theoryRows"), currentList, row, 60, 80);
+    return currentList.length;
+  }
   function renderCreators() {
     if (!detailsReady) { $("#creatorList").innerHTML = `<p class="count mono">${esc(S().loading)}</p>`; return 1; }
     const q = state.q.toLowerCase();
@@ -460,7 +488,7 @@
     $("#hasPaper").setAttribute("aria-pressed", state.paper);
     $("#starCount").textContent = stars.size ? stars.size : "";
     renderChips();
-    const n = f ? renderField(f) : { atlas: renderAtlas, new: renderNew, updates: renderUpdates, collections: renderCollections, orgs: renderOrgs, works: renderWorks, papers: renderPapers, creators: renderCreators, starred: renderStarred }[state.view]();
+    const n = f ? renderField(f) : { atlas: renderAtlas, new: renderNew, updates: renderUpdates, collections: renderCollections, orgs: renderOrgs, works: renderWorks, theory: renderTheory, papers: renderPapers, creators: renderCreators, starred: renderStarred }[state.view]();
     $("#empty").hidden = n > 0;
     lazyVideos();
     writeHash();
@@ -524,6 +552,7 @@
     const kws = (w.keywords || []).map((k) => `<span class="tag">${esc(k)}</span>`).join("");
     const cols = (w.collections || []).map((id) => COLS.find((c) => c.id === id)).filter(Boolean);
     const appTags = (w.approaches || []).map((k) => `<button class="tag tag--col" data-app-go="${esc(k)}">↳ ${esc(appName(k))}</button>`).join("");
+    const theoryTags = (w.theory || []).map((k) => `<button class="tag tag--col" data-theory-go="${esc(k)}">§ ${esc(S().theory_tag(theoryName(k)))}</button>`).join("");
     const colTags = cols.map((c) => `<button class="tag tag--col" data-col-go="${esc(c.id)}">◎ ${esc(nm(c))}</button>`).join("");
     const survey = COLS.find((c) => c.work === w.id);
     const surveyN = survey ? DATA.works.filter((x) => (x.collections || []).includes(survey.id) && x.id !== w.id).length : 0;
@@ -536,7 +565,7 @@
       ${t.description ? `<p>${esc(t.description)}</p>` : ""}
       ${note(S().idea, t.idea)}${note(S().method, t.method)}
       ${survey && surveyN ? `<button class="tour__start mono survey-btn" data-col-go="${esc(survey.id)}">${esc(S().survey_works(surveyN))}</button>` : ""}
-      <div class="tags">${fieldTags}</div>${appTags ? `<div class="tags">${appTags}</div>` : ""}${colTags ? `<div class="tags">${colTags}</div>` : ""}<div class="tags">${orgs}</div><div class="tags">${kws}</div>
+      <div class="tags">${fieldTags}</div>${appTags ? `<div class="tags">${appTags}</div>` : ""}${theoryTags ? `<div class="tags">${theoryTags}</div>` : ""}${colTags ? `<div class="tags">${colTags}</div>` : ""}<div class="tags">${orgs}</div><div class="tags">${kws}</div>
       <div class="actions">
         ${p.url ? `<a class="watch watch--paper" href="${esc(p.url)}" target="_blank" rel="noopener">¶ ${esc(S().read_paper)}${p.title && p.title !== w.title ? `<span class="watch__sub watch__ptitle">${esc(p.title)}</span>` : ""}${p.venue || p.doi ? `<span class="watch__sub">${esc(p.venue || "")}${p.venue && p.doi ? " · " : ""}${p.doi ? "doi:" + esc(p.doi) : ""}</span>` : ""}</a>` : ""}
         ${w.video?.url ? `<a class="watch" href="${esc(w.video.url)}" target="_blank" rel="noopener">${esc(S().watch_on(src(w.video.platform)))}</a>` : ""}
@@ -609,6 +638,8 @@
     if (d.otheme !== undefined) { state.otheme = state.otheme === d.otheme ? "" : d.otheme; return render(); }
     if (d.app) { toggle(state.apps, d.app); return render(); }
     if (d.disc) { toggle(state.discs, d.disc); return render(); }
+    if (d.theory) { toggle(state.theory, d.theory); return render(); }
+    if (d.theoryGo) { Object.assign(state, { q: "", apps: new Set(), discs: new Set(), theory: new Set([d.theoryGo]), cols: new Set(), fields: new Set(), orgs: new Set(), kinds: new Set(), era: "", creator: "", video: false, paper: false }); return go("theory"); }
     if (d.appGo) { Object.assign(state, { q: "", apps: new Set([d.appGo]), discs: new Set(), cols: new Set(), fields: new Set(), orgs: new Set(), kinds: new Set(), era: "", creator: "", video: false, paper: false }); return go("works"); }
     if (d.colGo) { Object.assign(state, { q: "", apps: new Set(), discs: new Set(), cols: new Set([d.colGo]), fields: new Set(), orgs: new Set(), kinds: new Set(), era: "", creator: "", video: false, paper: false }); return go("works"); }
     if (d.kind) { toggle(state.kinds, d.kind); return render(); }
@@ -619,7 +650,7 @@
     if ("clearCreator" in d) { state.creator = ""; return render(); }
     if (t.classList.contains("card")) return openWork(d.id);
   });
-  $("#clear").addEventListener("click", () => { Object.assign(state, { q: "", apps: new Set(), discs: new Set(), cols: new Set(), fields: new Set(), orgs: new Set(), kinds: new Set(), era: "", creator: "", video: false, paper: false }); render(); });
+  $("#clear").addEventListener("click", () => { Object.assign(state, { q: "", apps: new Set(), discs: new Set(), theory: new Set(), cols: new Set(), fields: new Set(), orgs: new Set(), kinds: new Set(), era: "", creator: "", video: false, paper: false }); render(); });
   $("#hasVideo").addEventListener("click", () => { state.video = !state.video; render(); });
   $("#hasPaper").addEventListener("click", () => { state.paper = !state.paper; render(); });
   let qTimer;

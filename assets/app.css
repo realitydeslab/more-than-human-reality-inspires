@@ -359,6 +359,13 @@ main { padding: 22px clamp(16px, 4vw, 56px) 60px; min-height: 60vh; }
 .papers__title { background: none; border: 0; padding: 0; text-align: left; font: 400 17px/1.25 var(--serif); letter-spacing: -.01em; }
 .papers__title:hover { color: var(--accent-text); }
 .papers__who { font: 12px var(--mono); color: var(--muted); margin-top: 3px; }
+.theory__head { max-width: 760px; margin: 4px 0 18px; }
+.theory__title { font: 400 30px/1.1 var(--serif); letter-spacing: -.01em; margin: 0 0 8px; }
+.theory__lede { color: var(--muted); margin: 0 0 10px; }
+.theory__area { font-size: 14px; margin: 0 0 6px; }
+.theory__area b { font-weight: 500; color: var(--accent-text); margin-right: 4px; }
+.theory__idea { font-size: 13px; color: var(--muted); margin-top: 4px; max-width: 62ch; }
+.papers .tag[aria-pressed="true"] { border-color: var(--accent); color: var(--accent-text); }
 .papers__venue a { font: 12px var(--mono); color: var(--accent-text); text-decoration: none; }
 .papers__venue a:hover { text-decoration: underline; }
 @media (max-width: 760px) {
