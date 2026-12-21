@@ -367,8 +367,8 @@ def main() -> None:
 
     robots = ["# Search engines and AI crawlers are welcome: the gallery is meant to be read, quoted and cited.", ""]
     for b in BOTS:
-        robots += [f"User-agent: {b}", "Allow: /", "Disallow: /pages/", ""]
-    robots += ["User-agent: *", "Allow: /", "Disallow: /pages/", "", f"Sitemap: {SITE}/sitemap.xml", ""]
+        robots += [f"User-agent: {b}", "Allow: /", ""]
+    robots += ["User-agent: *", "Allow: /", "", f"Sitemap: {SITE}/sitemap.xml", ""]
     (ROOT / "robots.txt").write_text("\n".join(robots))
 
     (ROOT / "llms.txt").write_text(llms(data))
