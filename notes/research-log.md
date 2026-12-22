@@ -18,3 +18,12 @@ Amber's words about this project, verbatim, newest at the bottom. Agent notes si
 - Answering: follow-up after the Design Theory tab was built
 - Logged by: Claude Code (Opus 5.5), route: direct
 - Action taken: checked the taxonomy and data for an XR column (answer in chat).
+
+## 2026-12-22 19:01 SAST · Claude Code chat (more-than-human-reality-inspires)
+
+> did you update a new version? if not please
+
+- Answering: my question whether to push the Design Theory tab (and the XR column proposal)
+- Logged by: Claude Code (Opus 5.5), route: direct
+- RA reading (not her words): a yes to publishing what is committed; the XR column is not yet approved.
+- Action taken: published via tools/publish.sh.

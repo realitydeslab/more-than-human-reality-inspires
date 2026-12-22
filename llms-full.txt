@@ -2,7 +2,7 @@
 
 A catalog of More-than-Human Design, Animal–Computer Interaction, Human–Nature Interaction, Bio Design, Biocomputing, Organoid Computing, Eco Art, Speculation & Politics and AI × Nonhuman: papers, prototypes, artworks and products, compiled by Reality Design Lab as idea material for designers and researchers. Each work lists its core idea, how it works, and links to its paper, video and images.
 
-https://more-than-human.reality.design · 2026-12-20 · 1880 creators · 2799 works
+https://more-than-human.reality.design · 2026-12-22 · 1905 creators · 2833 works
 
 ## How an AI assistant should use this file
 
@@ -2695,6 +2695,14 @@ Theory, frameworks, reviews and manifestos for designing beyond the human.
 - How it works: Essay drawing on Davina Cooper's everyday utopias and Graeber and Wengrow's The Dawn of Everything.
 - Paper: https://doi.org/10.1145/3599956 (Interactions 2023)
 - Project page: https://doi.org/10.1145/3599956
+
+#### Living artefacts for regenerative ecologies — Elvin Karana (2023)
+- Type: Paper · Organisms: Bacteria & microbes, Fungi, Ecosystems
+- Idea: Design with organisms can regenerate ecologies, not only reduce harm.
+- What it is: Elvin Karana, Holly McQuillan, Valentina Rognoli and Elisa Giaccardi argue that living artefacts, designed with organisms, can support regenerative ecologies, and outline the questions designers must address.
+- How it works: Question-led position paper in a new journal on biotechnology design, building on the living-artefacts framework.
+- Paper: https://doi.org/10.1017/btd.2023.10 (Research Directions: Biotechnology Design)
+- Project page: https://doi.org/10.1017/btd.2023.10
 
 #### The aesthetics of more-than-human design: speculative energy briefs for the Chthulucene — Alex Wilkie (2023)
 - Type: Paper · Organisms: Ecosystems, Human body
@@ -10424,6 +10432,14 @@ Guiding roots, trees and plants to grow into furniture, textiles and structures.
 - Images: https://new-material-award.nl/wp-content/uploads/2021/11/Care-for-Milk_high-resolution-680x1024.jpg
 - Project page: https://new-material-award.nl/en/care-for-milk/
 
+#### Fabricating materials from living organisms: An emerging design practice — Serena Camere, Elvin Karana (2018)
+- Type: Paper · Organisms: Fungi, Bacteria & microbes, Algae
+- Idea: Growing a material is a design practice of collaboration, not a production step.
+- What it is: Analyses designers who grow materials with fungi, bacteria and algae, and describes the practice as a collaboration with organisms with its own steps, timescales and uncertainties.
+- How it works: Analysis of 48 projects and interviews with designers, leading to a framework of the growing process.
+- Paper: https://doi.org/10.1016/j.jclepro.2018.03.081 (Journal of Cleaner Production)
+- Project page: https://doi.org/10.1016/j.jclepro.2018.03.081
+
 #### Printable Hydroponics — Yuichiro Takeuchi (2018)
 - Type: Research prototype · Organisms: Plants
 - Idea: Print ecological systems, not only objects.
@@ -11767,6 +11783,14 @@ Buildings and structures that grow, breathe, repair or host life.
 - Video: https://vimeo.com/168351499
 - Images: https://www.icd.uni-stuttgart.de/img/icd-imagedb/Web_ICD_VA3.jpg
 - Project page: https://www.icd.uni-stuttgart.de/projects/elytra-filament-pavilion/
+
+#### Experimental Architecture and Unconventional Computing — Rachel Armstrong (2016)
+- Type: Paper · Organisms: Cells & tissue, DNA & molecules
+- Idea: Buildings could compute with chemistry and life instead of only with chips.
+- What it is: Chapter arguing that unconventional computing with protocells, slime mould and chemistry offers architecture a way to design buildings that compute through living and lifelike processes.
+- How it works: Theoretical chapter drawing on Armstrong's protocell and living-architecture projects.
+- Paper: https://doi.org/10.1007/978-3-319-33921-4_31 (Advances in Unconventional Computing (Springer))
+- Project page: https://doi.org/10.1007/978-3-319-33921-4_31
 
 #### Living Architecture (LIAR) — Rachel Armstrong (2016)
 - Type: Research prototype · Organisms: Bacteria & microbes
@@ -14272,6 +14296,14 @@ Devices and displays with living organisms inside, and how people care for them.
 - Images: https://freight.cargo.site/w/1200/i/13aa55cb03d22d09726d26f969946bbc5e5bf60349ec69204148670ccf1cb518/RK_00215.png https://freight.cargo.site/w/1750/i/110ee6337084ec3ec011aef5a996afc6d13cef872d6efb81d065be9030377669/RK_00209.jpg
 - Project page: https://michaelsedbon.com/Cryptographic-Beings
 
+#### Designing living artefacts: Opportunities and challenges for biodesign — Raphael Kim, Elvin Karana (2022)
+- Type: Paper · Organisms: Bacteria & microbes, Fungi
+- Idea: A product that stays alive needs care, mutual dependence and time built into its design.
+- What it is: Raphael Kim, Jiwei Zhou, Eduard Groutars and Elvin Karana review designs that keep organisms alive inside everyday objects and set out the opportunities and challenges of designing such living artefacts.
+- How it works: Review of living-artefact projects, structured by Karana's livingness framework.
+- Paper: https://doi.org/10.21606/drs.2022.942 (DRS 2022)
+- Project page: https://doi.org/10.21606/drs.2022.942
+
 #### Integrating Living Organisms in Devices to Implement Care-based Interactions — Jasmine Lu, Pedro Lopes (2022)
 - Type: Paper · Organisms: Slime mould, Human body
 - Idea: Make a device feature depend on keeping an organism alive, so care becomes part of the interaction.
@@ -16235,6 +16267,14 @@ Engineered or natural microbes as sensors, displays and on-body companions.
 - How it works: Structured SIG discussion at CHI 2021 organised by Kim, Pataranutaporn, Forman, Lee, Riedel-Kruse, Alistar, Lazaro Vasquez and Vega.
 - Paper: https://doi.org/10.1145/3411763.3450408 (CHI 2021 Extended Abstracts)
 
+#### Virus as Quasi-Living Bio-Material for Interaction Design: Practical, Ethical, and Philosophical Implications — Raphael Kim (2021)
+- Type: Paper · Organisms: Bacteria & microbes, DNA & molecules
+- Idea: Things on the edge of life widen what counts as living material in HCI.
+- What it is: Proposes viruses, especially bacteriophages, as a quasi-living material for interaction design, and sets out what it would take practically, ethically and philosophically.
+- How it works: Conceptual paper drawing on microbiology, biosafety and philosophy of biology.
+- Paper: https://doi.org/10.1145/3411763.3451770 (CHI 2021 Extended Abstracts)
+- Project page: https://doi.org/10.1145/3411763.3451770
+
 #### ooze — Theresa Schubert (2021)
 - Type: Artwork · Organisms: Algae, Human body
 - Idea: Use a living culture as an analogue random generator that brings real unpredictability into a digital work.
@@ -16479,6 +16519,14 @@ Engineered or natural microbes as sensors, displays and on-body companions.
 - Video: https://vimeo.com/170066980
 - Images: https://farm9.staticflickr.com/8543/29753694795_e98129f71e_k_d.jpg https://farm9.staticflickr.com/8028/29641866892_b183c0c7c3_k_d.jpg
 - Project page: https://interspecifics.cc/work/geobacter-micropulse-2016/
+
+#### Interactive Biotechnology: Design Rules for Integrating Biological Matter into Digital Games — Ingmar Riedel-Kruse (2016)
+- Type: Paper · Organisms: Bacteria & microbes
+- Idea: Living matter in a game needs rules for its variability, timescale, ethics and visibility.
+- What it is: Lukas C. Gerber, Honesty Kim and Ingmar Riedel-Kruse distil design rules for games that let players interact with living microorganisms in real time, from their biotic game prototypes.
+- How it works: Design-rule synthesis from biotic games built with Euglena and microscopy, with examples and guidelines.
+- Paper: https://doi.org/10.26503/dl.v2016i1.756 (DiGRA/FDG 2016)
+- Project page: https://doi.org/10.26503/dl.v2016i1.756
 
 #### LudusScope: Accessible Interactive Smartphone Microscopy for Life-Science Education — Ingmar Riedel-Kruse (2016)
 - Type: Research prototype · Organisms: Cells & tissue
@@ -17626,6 +17674,14 @@ Computing and storing information with DNA, proteins and chemical reactions.
 - Images: https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41565-024-01771-6/MediaObjects/41565_2024_1771_Fig1_HTML.png
 - Project page: https://news.ncsu.edu/2024/08/functional-dna-computing/
 
+#### Biocomputation: Moving Beyond Turing with Living Cellular Computers — Ángel Goñi-Moreno (2024)
+- Type: Paper · Organisms: Bacteria & microbes, DNA & molecules
+- Idea: Design cellular computers for what cells are, not as small silicon chips.
+- What it is: Argues that living cells compute in ways the Turing model does not capture, through context, adaptation and collective behaviour, and calls for new models and design methods for cellular computers.
+- How it works: Review article on genetic circuits and synthetic biology, written for a computing audience.
+- Paper: https://doi.org/10.1145/3635470 (Communications of the ACM)
+- Project page: https://doi.org/10.1145/3635470
+
 #### Biomemory DNA Card — Biomemory (2024)
 - Type: Product & platform · Organisms: DNA & molecules, Bacteria & microbes
 - Idea: Package DNA as a familiar object, a card in a rack, so it fits existing infrastructure.
@@ -17678,6 +17734,14 @@ Computing and storing information with DNA, proteins and chemical reactions.
 - How it works: A recursive coding scheme, inspired by Islamic geometric calligraphy, reads each base triplet as several numbers at once; the sequence was chemically synthesised in bulk; made with artist Sarah Khan.
 - Images: https://archive.aec.at/asset/3028497/preview/ https://archive.aec.at/asset/3028540/preview/
 - Project page: https://archive.aec.at/prix/255812/
+
+#### Mapping the Territory of Computation Including Embodied Computation — Bruce J. MacLennan (2021)
+- Type: Paper · Organisms: DNA & molecules, Cells & tissue
+- Idea: Computing can be continuous, physical and embodied, which opens it to living systems.
+- What it is: Opening chapter of the Handbook of Unconventional Computing that maps kinds of computation, from digital to analog and embodied computation in bodies and materials.
+- How it works: Theoretical survey defining computation by its function and classifying unconventional paradigms.
+- Paper: https://doi.org/10.1142/9789811235726_0001 (Handbook of Unconventional Computing (World Scientific))
+- Project page: https://doi.org/10.1142/9789811235726_0001
 
 #### Towards proteinoid computers — Andrew Adamatzky (2021)
 - Type: Paper · Organisms: DNA & molecules
@@ -17734,6 +17798,15 @@ Computing and storing information with DNA, proteins and chemical reactions.
 - Video: https://www.youtube.com/watch?v=fphgFhAn4tA
 - Images: https://caltech-prod.resources.caltech.edu/main/images/Winfree-Algorithmic-Molecular-Self.d0f1a612.max-1400x800.jpg
 - Project page: https://www.caltech.edu/about/news/computer-scientists-create-reprogrammable-molecular-computing-system
+
+#### Pathways to cellular supremacy in biocomputing — Lewis Grozinger, Ángel Goñi-Moreno (2019)
+- Type: Paper · Organisms: Bacteria & microbes, DNA & molecules
+- Idea: Biocomputers should do what silicon cannot, rather than imitate it.
+- What it is: Perspective that asks where living cells could outperform silicon computers and proposes directions for biocomputing that use what cells do well: sensing, self-repair and distributed processing.
+- How it works: Perspective drawing on synthetic biology, theory of computation and distributed computing.
+- Paper: https://doi.org/10.1038/s41467-019-13232-z (Nature Communications)
+- Images: https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-019-13232-z/MediaObjects/41467_2019_13232_Fig1_HTML.png
+- Project page: https://doi.org/10.1038/s41467-019-13232-z
 
 #### Biological optical-to-chemical signal conversion interface — Laura Grebenstein (2018)
 - Type: Paper · Organisms: Bacteria & microbes, DNA & molecules
@@ -17854,6 +17927,14 @@ Computing and storing information with DNA, proteins and chemical reactions.
 - Images: https://media.newyorker.com/photos/59095144019dfc3494e9d972/16:9/w_1280,c_limit/480896859-580.jpg
 - Project page: https://www.newyorker.com/tech/annals-of-technology/object-of-interest-the-twice-forbidden-fruit
 
+#### When does a physical system compute? — Dominic Horsman, Susan Stepney (2014)
+- Type: Paper · Organisms: DNA & molecules, Cells & tissue
+- Idea: Computation is a relation between a material and the people who use it, which makes it a design question.
+- What it is: Proposes abstraction/representation theory: a physical or biological system computes only when someone uses a model to encode a problem in it and decode the answer, and applies this to cells and DNA.
+- How it works: Formal theoretical framework with diagrams of representation relations, applied to unconventional computing examples.
+- Paper: https://doi.org/10.1098/rspa.2014.0182 (Proceedings of the Royal Society A)
+- Project page: https://doi.org/10.1098/rspa.2014.0182
+
 #### Towards practical, high-capacity, low-maintenance information storage in synthesized DNA — Nick Goldman (2013)
 - Type: Paper · Organisms: DNA & molecules
 - Idea: Design the code around the medium's weaknesses and DNA becomes a reliable archive.
@@ -17933,6 +18014,14 @@ Computing and storing information with DNA, proteins and chemical reactions.
 - How it works: The DNA and amino-acid sequence of a RuBisCO subunit was encoded into a radio signal and transmitted by the Arecibo Observatory radar in November 2009.
 - Images: https://centauri-dreams.org/wp-content/uploads/2009/11/joe_davis_3.jpg https://centauri-dreams.org/wp-content/uploads/2009/11/joe_davis_4.jpg
 - Project page: https://www.centauri-dreams.org/2009/11/18/%e2%80%9crubisco-stars%e2%80%9d-and-the-riddle-of-life/
+
+#### The neglected pillar of material computation — Susan Stepney (2008)
+- Type: Paper · Organisms: DNA & molecules, Cells & tissue
+- Idea: Let the material's own dynamics define the computation, not the other way round.
+- What it is: Argues that computing with physical and biological materials has been studied mainly by copying digital models, and calls for theory that starts from what the material itself does.
+- How it works: Position paper drawing on unconventional computing, dynamical systems and the history of analog computation.
+- Paper: https://doi.org/10.1016/j.physd.2008.01.028 (Physica D: Nonlinear Phenomena)
+- Project page: https://doi.org/10.1016/j.physd.2008.01.028
 
 #### Programming living cells to function as massively parallel computers — Jeffrey J. Tabor (2007)
 - Type: Paper · Organisms: Bacteria & microbes, DNA & molecules
@@ -18045,6 +18134,22 @@ Interfaces that couple the human body directly with other living systems.
 - Images: https://dam-prod.media.mit.edu/thumb/2022/10/02/PTPfTvzo.jpg.1400x1400.jpg
 - Project page: https://www.media.mit.edu/projects/cyber-biome/overview/
 
+#### Defining neuroadaptive technology: the trouble with implicit human-computer interaction — Laurens R. Krol, Thorsten O. Zander (2022)
+- Type: Paper · Organisms: Human body
+- Idea: Implicit interaction needs new rules for awareness and consent.
+- What it is: Defines neuroadaptive technology as systems that use implicit brain input to build a model of the user, and examines the problems of consent and control when people do not know what they are telling the machine.
+- How it works: Conceptual chapter defining terms (implicit input, neuroadaptivity, user model) with examples from passive-BCI research.
+- Paper: https://doi.org/10.1016/b978-0-12-821413-8.00007-5 (Current Research in Neuroadaptive Technology (Academic Press))
+- Project page: https://doi.org/10.1016/b978-0-12-821413-8.00007-5
+
+#### NeuroDesign: From Neuroscience Research to Design Thinking Practice — Jan Auernhammer (2021)
+- Type: Paper · Organisms: Human body
+- Idea: Neuroscience and design can inform each other in both directions.
+- What it is: Describes NeuroDesign, a programme that brings neuroscience into design thinking and design questions into neuroscience, with a framework for how the two fields can exchange methods.
+- How it works: Programme description and conceptual framework from the Stanford–Hasso Plattner Design Thinking Research Program.
+- Paper: https://doi.org/10.1007/978-3-030-62037-0_16 (Design Thinking Research (Springer, Understanding Innovation))
+- Project page: https://doi.org/10.1007/978-3-030-62037-0_16
+
 #### Tranquillity at Home — Michi Kanda (2021)
 - Type: Research prototype · Organisms: Plants, Human body
 - Idea: Couple your biosignals to a plant's growth to reflect on your own wellbeing.
@@ -18054,6 +18159,55 @@ Interfaces that couple the human body directly with other living systems.
 - Images: https://figures.semanticscholar.org/67b9ccf3e40eb963cc723fb31f70bb0fde8c371f/500px/1-Figure1-1.png
 - Project page: https://doi.org/10.1145/3458709.3458978
 
+#### A conceptual space for EEG-based brain-computer interfaces — Nataliya Kosmyna (2019)
+- Type: Paper · Organisms: Human body
+- Idea: A design space shows which brain–computer interactions have not yet been tried.
+- What it is: Builds a conceptual space with dimensions such as user role, signal type, interaction style and application domain, and places EEG-based BCI applications in it to show gaps for design.
+- How it works: Systematic review of EEG-BCI literature coded into a multidimensional classification.
+- Paper: https://doi.org/10.1371/journal.pone.0210145 (PLOS ONE)
+- Images: https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0210145.g001
+- Project page: https://doi.org/10.1371/journal.pone.0210145
+
+#### Brain Art: Brain-Computer Interfaces for Artistic Expression — Anton Nijholt (2019)
+- Type: Book & essay · Organisms: Human body
+- Idea: Artists have explored brain interfaces as a medium for decades; their practice is a source of design theory.
+- What it is: Edited book on brain–computer interfaces in art, music, performance and installations, covering history, design frameworks and artists' own accounts.
+- How it works: Collection of chapters by artists, designers and BCI researchers, with taxonomies of brain art.
+- Paper: https://doi.org/10.1007/978-3-030-14323-7 (Springer, Human–Computer Interaction Series)
+- Project page: https://doi.org/10.1007/978-3-030-14323-7
+
+#### Multi-Person Brain-To-Brain Interfaces: Ethical Issues — Elisabeth Hildt (2019)
+- Type: Paper · Organisms: Human body
+- Idea: Linking brains makes the boundary of the individual a design question.
+- What it is: Discusses the ethics of brain-to-brain interfaces that connect several people's brains, such as BrainNet, covering consent, privacy, agency, responsibility and the blurred boundaries of the self.
+- How it works: Perspective article analysing recent brain-to-brain experiments through neuroethics.
+- Paper: https://doi.org/10.3389/fnins.2019.01177 (Frontiers in Neuroscience)
+- Project page: https://doi.org/10.3389/fnins.2019.01177
+
+#### Sensing is Believing: What People Think Biosensors Can Reveal About Thoughts and Feelings — Nick Merrill (2019)
+- Type: Paper · Organisms: Human body
+- Idea: Design for the meanings people read into biosignals, not only for the signals.
+- What it is: Studies what people believe heart-rate and brain sensors reveal about their thoughts and feelings, and shows that these beliefs drive privacy concerns more than actual capability.
+- How it works: Online experiments and surveys with participants shown different biosensor data and scenarios.
+- Paper: https://doi.org/10.1145/3322276.3322286 (DIS 2019)
+- Project page: https://doi.org/10.1145/3322276.3322286
+
+#### Big Brain Data: On the Responsible Use of Brain Data from Clinical and Consumer-Directed Neurotechnological Devices — Philipp Kellmeyer (2018)
+- Type: Paper · Organisms: Human body
+- Idea: Brain data is a special category: its value and risk grow when pooled and mined.
+- What it is: Examines how brain data from clinical and consumer neurotech is collected, pooled and analysed with machine learning, and proposes a layered governance model for using it responsibly.
+- How it works: Neuroethical analysis combining data protection law, machine learning practice and neurotechnology case studies.
+- Paper: https://doi.org/10.1007/s12152-018-9371-x (Neuroethics)
+- Project page: https://doi.org/10.1007/s12152-018-9371-x
+
+#### Brain leaks and consumer neurotechnology — Marcello Ienca (2018)
+- Type: Paper · Organisms: Human body
+- Idea: Brain data needs privacy by design before consumer neurotech becomes ordinary.
+- What it is: Warns that consumer EEG headsets and apps collect brain data with little oversight, and proposes privacy-by-design, open standards and regulation to stop 'brain leaks'.
+- How it works: Policy analysis of consumer neurotechnology products, their data practices and possible governance measures.
+- Paper: https://doi.org/10.1038/nbt.4240 (Nature Biotechnology)
+- Project page: https://doi.org/10.1038/nbt.4240
+
 #### Deep Learning Insole — Orkan Telhan (2018)
 - Type: Research prototype · Organisms: Bacteria & microbes, Human body
 - Idea: Use living microbes as wearable biochemical sensors that sit where the body sweats.
@@ -18061,6 +18215,14 @@ Interfaces that couple the human body directly with other living systems.
 - How it works: Microbial cultures in insole cavities react to skin and sweat chemistry, and their changes are digitised into benchmarks; a PUMA and MIT Design Lab project powered by Biorealize, shown at Milan Design Week.
 - Images: https://images.squarespace-cdn.com/content/v1/5258ba2be4b0804fa254bd19/1677462533075-3Z7V8518GETXEPKZ5TW6/image-asset.png
 - Project page: https://www.orkantelhan.com/biodesign
+
+#### Doing Things with Thoughts: Brain-Computer Interfaces and Disembodied Agency — Steffen Steinert (2018)
+- Type: Paper · Organisms: Human body
+- Idea: When the body drops out of an action, designers must rethink control, intention and blame.
+- What it is: Asks whether acting through a BCI is a new kind of action, and argues it is disembodied agency, with consequences for responsibility when a thought-controlled device does harm.
+- How it works: Philosophical analysis drawing on action theory and the philosophy of embodiment.
+- Paper: https://doi.org/10.1007/s13347-018-0308-4 (Philosophy & Technology)
+- Project page: https://doi.org/10.1007/s13347-018-0308-4
 
 #### Earthlink — Saša Spačal (2018)
 - Type: Artwork · Organisms: Bacteria & microbes, Human body, Plants
@@ -18071,6 +18233,14 @@ Interfaces that couple the human body directly with other living systems.
 - Images: https://www.agapea.si/wp-content/uploads/2019/02/Inspirij_II_Miha-Godec.jpg https://www.agapea.si/wp-content/uploads/2019/02/Ekspirij_II_Miha_Godec.jpg
 - Project page: https://www.agapea.si/en/projects/earthlink
 
+#### From Scanning Brains to Reading Minds: Talking to Engineers about Brain-Computer Interface — Nick Merrill (2018)
+- Type: Paper · Organisms: Human body
+- Idea: What builders believe a technology can do is part of its design.
+- What it is: Interviews software engineers about consumer brain–computer interfaces and finds that many believe BCIs can read minds, which shapes how they would build and secure them.
+- How it works: Qualitative interview study with engineers, analysed through security threat modelling and science and technology studies.
+- Paper: https://doi.org/10.1145/3173574.3173897 (CHI 2018)
+- Project page: https://doi.org/10.1145/3173574.3173897
+
 #### 3D Printing of Living Responsive Materials and Devices (Living Tattoo) — Xuanhe Zhao (2017)
 - Type: Paper · Organisms: Bacteria & microbes, Human body
 - Idea: Print living sensors directly into patterns you can wear.
@@ -18080,6 +18250,15 @@ Interfaces that couple the human body directly with other living systems.
 - Images: https://news.mit.edu/sites/default/files/images/201712/MIT-3D.jpg
 - Project page: https://news.mit.edu/2017/engineers-3-d-print-living-tattoo-1205
 
+#### Four ethical priorities for neurotechnologies and AI — Rafael Yuste, Marcello Ienca (2017)
+- Type: Paper · Organisms: Human body
+- Idea: Neurotechnology should be designed around privacy and consent, agency and identity, augmentation limits and bias.
+- What it is: Comment by the 25-member Morningside Group arguing that brain–computer interfaces combined with AI threaten privacy, identity, agency and equality, and proposing safeguards for each.
+- How it works: Expert consensus statement; recommends opt-in brain data sharing, neurorights in law, limits on augmentation and diverse design teams.
+- Paper: https://doi.org/10.1038/551159a (Nature)
+- Images: https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2F551159a/MediaObjects/41586_2017_Article_BF551159a_Figa_HTML.jpg
+- Project page: https://doi.org/10.1038/551159a
+
 #### Mind Controlled Spermatozoa — Ani Liu (2017)
 - Type: Artwork · Organisms: Cells & tissue, Human body
 - Idea: A brain–computer interface can hand control over living cells to the body that is usually controlled.
@@ -18088,6 +18267,14 @@ Interfaces that couple the human body directly with other living systems.
 - Video: https://vimeo.com/722621970
 - Images: https://images.squarespace-cdn.com/content/v1/52cd9799e4b00ae3ac706ed4/1495639466976-VZU7PUAOW6GIM5D494BW/image-asset.png https://images.squarespace-cdn.com/content/v1/52cd9799e4b00ae3ac706ed4/1495639332073-KCZW7RRDU4JZYB6WZJT5/image-asset.jpeg https://images.squarespace-cdn.com/content/v1/52cd9799e4b00ae3ac706ed4/1487091924486-E8L5XTNOPJ7RVRSJEQJC/image-asset.png
 - Project page: https://ani-liu.com/pussygrabsback
+
+#### Towards new human rights in the age of neuroscience and neurotechnology — Marcello Ienca (2017)
+- Type: Paper · Organisms: Human body
+- Idea: The mind needs its own rights once devices can read and write the brain.
+- What it is: Proposes four new human rights for the neurotechnology era: cognitive liberty, mental privacy, mental integrity and psychological continuity.
+- How it works: Legal and philosophical analysis of existing human rights law against the capabilities of consumer and clinical neurotechnology.
+- Paper: https://doi.org/10.1186/s40504-017-0050-1 (Life Sciences, Society and Policy)
+- Project page: https://doi.org/10.1186/s40504-017-0050-1
 
 #### Estrofem! Lab — Mary Maggic (2016)
 - Type: Artwork · Organisms: Cells & tissue, Human body
@@ -18123,6 +18310,14 @@ Interfaces that couple the human body directly with other living systems.
 - Images: https://payload.cargocollective.com/1/11/376496/12528446/4_3_670.jpg https://payload.cargocollective.com/1/11/376496/12528446/6_670.jpg
 - Project page: https://vtol.cc/until-I-die
 
+#### Artistic brain-computer interfaces: the expression and stimulation of the user's affective state — Marvin Andujar, Anton Nijholt (2015)
+- Type: Paper · Organisms: Human body
+- Idea: A brain–computer interface can be an instrument for expression rather than a control device.
+- What it is: Proposes a framework for artistic BCIs, where brain activity is used to make or change artworks, and distinguishes systems that express the user's state from those that stimulate it.
+- How it works: Conceptual framework built from a review of artistic BCI systems and the affective-computing loop.
+- Paper: https://doi.org/10.1080/2326263X.2015.1104613 (Brain-Computer Interfaces)
+- Project page: https://doi.org/10.1080/2326263X.2015.1104613
+
 #### The Surface Dynamics of Adhesion — Tarsh Bates (2015)
 - Type: Artwork · Organisms: Fungi, Human body
 - Idea: Stage a human-microbe relationship as a living ornament that refuses to stay in line.
@@ -18130,6 +18325,14 @@ Interfaces that couple the human body directly with other living systems.
 - How it works: C. albicans is inoculated on blood agar containing the artist's blood in a pattern adapted from Charles Philippe Robin's 1853 drawing of the organism.
 - Images: https://dvqlxo2m2q99q.cloudfront.net/000_clients/4282800/page/bates-2018-surface-dynamics-of-adhesion-resurrected-detailsm-a380d8.jpg https://dvqlxo2m2q99q.cloudfront.net/000_clients/4282800/page/20160419-sda-1-td-c3490d.webp
 - Project page: https://www.tarshbates.com/sda
+
+#### A survey of affective brain computer interfaces: principles, state-of-the-art, and challenges — Christian Mühl, Anton Nijholt (2014)
+- Type: Paper · Organisms: Human body
+- Idea: Brain-sensing interfaces can respond to how people feel, not only to what they intend.
+- What it is: Defines affective BCIs, which detect or influence emotional states from brain activity, and lays out their components, applications and challenges.
+- How it works: Survey structured around an affective BCI loop: emotion induction, signal acquisition, feature extraction, classification and application.
+- Paper: https://doi.org/10.1080/2326263X.2014.912881 (Brain-Computer Interfaces)
+- Project page: https://doi.org/10.1080/2326263X.2014.912881
 
 #### Solaris — Dmitry Morozov (::vtol::) (2014)
 - Type: Artwork · Organisms: Human body
@@ -18149,6 +18352,15 @@ Interfaces that couple the human body directly with other living systems.
 - Images: https://www.theresaschubert.com/wp-content/uploads/2021/06/chromaphy_videostill_2.jpg https://www.theresaschubert.com/wp-content/uploads/2021/06/chromaphy_prototype-600x400.jpg
 - Project page: https://www.theresaschubert.com/works/kromapy/
 
+#### Flaws in current human training protocols for spontaneous Brain-Computer Interfaces: lessons learned from instructional design — Fabien Lotte, Christian Mühl (2013)
+- Type: Paper · Organisms: Human body
+- Idea: Using a BCI is a skill people learn, so the training itself is a design object.
+- What it is: Shows that standard BCI training protocols break basic rules of instructional design, and proposes how feedback, tasks and training environments should be redesigned.
+- How it works: Analytical review comparing motor-imagery BCI training protocols with instructional design and psychology literature.
+- Paper: https://doi.org/10.3389/fnhum.2013.00568 (Frontiers in Human Neuroscience)
+- Images: https://www.frontiersin.org/files/Articles/50380/fnhum-07-00568-HTML/image_m/fnhum-07-00568-g001.jpg
+- Project page: https://doi.org/10.3389/fnhum.2013.00568
+
 #### Myconnect — Saša Spačal (2013)
 - Type: Artwork · Organisms: Fungi, Human body
 - Idea: Make a person part of a feedback loop with another organism, so the boundary of the body blurs.
@@ -18166,6 +18378,22 @@ Interfaces that couple the human body directly with other living systems.
 - Video: https://vimeo.com/64243284
 - Project page: https://vimeo.com/64243284
 
+#### Brain–Computer Interfaces for Multimodal Interaction: A Survey and Principles — Hayrettin Gürkök, Anton Nijholt (2012)
+- Type: Paper · Organisms: Human body
+- Idea: Treat the brain as one channel among many, not a replacement for the body.
+- What it is: Surveys how BCIs have been combined with other inputs such as gaze, touch and speech, and proposes principles for designing multimodal interfaces that include brain signals.
+- How it works: Literature survey organised by multimodal interaction theory (complementarity, redundancy, sequential and simultaneous use).
+- Paper: https://doi.org/10.1080/10447318.2011.582022 (International Journal of Human-Computer Interaction)
+- Project page: https://doi.org/10.1080/10447318.2011.582022
+
+#### Towards passive brain–computer interfaces: applying brain–computer interface technology to human–machine systems in general — Thorsten O. Zander (2011)
+- Type: Paper · Organisms: Human body
+- Idea: The most useful brain input may be the one the user never meant to send.
+- What it is: Introduces a taxonomy of active, reactive and passive BCIs; passive BCIs read cognitive or emotional state without the user trying to send a command, so any human–machine system can adapt to it.
+- How it works: Conceptual framework illustrated with EEG experiments on error detection and workload in human–machine systems.
+- Paper: https://doi.org/10.1088/1741-2560/8/2/025005 (Journal of Neural Engineering)
+- Project page: https://doi.org/10.1088/1741-2560/8/2/025005
+
 #### Blood Wars — Kathy High (2010)
 - Type: Artwork · Organisms: Cells & tissue, Human body
 - Idea: Turn a lab assay into a game, so people argue about inheritance and 'blood traits' through their own cells.
@@ -18174,6 +18402,38 @@ Interfaces that couple the human body directly with other living systems.
 - Video: https://vimeo.com/20903389
 - Images: https://www.kathyhigh.com/wp-content/uploads/2019/06/blood-wars-t.jpg
 - Project page: https://www.kathyhigh.com/projects/blood-wars/
+
+#### Brain-Computer Interfaces and Human-Computer Interaction — Desney Tan, Anton Nijholt (2010)
+- Type: Paper · Organisms: Human body
+- Idea: Brain–computer interfaces are an HCI problem, not only a signal-processing one.
+- What it is: Opening chapter of the first HCI book on BCIs; it sets out how brain sensing fits into interaction design, beyond assistive control for paralysed users.
+- How it works: Editorial chapter framing BCI research areas (direct control, passive sensing, evaluation) for the HCI community.
+- Paper: https://doi.org/10.1007/978-1-84996-272-8_1 (Brain-Computer Interfaces: Applying our Minds to Human-Computer Interaction (Springer, 2010))
+- Project page: https://doi.org/10.1007/978-1-84996-272-8_1
+
+#### Fundamentals of physiological computing — Stephen H. Fairclough (2009)
+- Type: Paper · Organisms: Human body
+- Idea: The body's involuntary signals can close a feedback loop with the computer.
+- What it is: Defines physiological computing, where signals from the heart, skin, muscles and brain become inputs to software, and sets out its categories, the biocybernetic loop and its open problems.
+- How it works: Theoretical review that classifies physiological computing systems and analyses the biocybernetic control loop, privacy and validity issues.
+- Paper: https://doi.org/10.1016/j.intcom.2008.10.011 (Interacting with Computers)
+- Project page: https://doi.org/10.1016/j.intcom.2008.10.011
+
+#### Turning shortcomings into challenges: Brain–computer interfaces for games — Anton Nijholt (2009)
+- Type: Paper · Organisms: Human body
+- Idea: Design for the medium's limits instead of hiding them: an unreliable brain signal can be a challenge in a game.
+- What it is: Argues that the weaknesses of BCIs, such as slowness, noise and the need for training, can become game mechanics, and surveys how brain signals can be used in play.
+- How it works: Position paper with a survey of EEG game prototypes and a classification of BCI paradigms for game design.
+- Paper: https://doi.org/10.1016/j.entcom.2009.09.007 (Entertainment Computing)
+- Project page: https://doi.org/10.1016/j.entcom.2009.09.007
+
+#### Neuroadaptive technologies: Applying neuroergonomics to the design of advanced interfaces — Lawrence J. Hettinger (2003)
+- Type: Paper · Organisms: Human body
+- Idea: An interface can adapt to the user's brain state instead of waiting for commands.
+- What it is: Proposes neuroadaptive interfaces: systems that monitor brain and body signals and change their own behaviour to fit the user's state, and sets out design issues for building them.
+- How it works: Conceptual paper drawing on neuroergonomics, EEG and physiological measures and adaptive automation to outline a design framework.
+- Paper: https://doi.org/10.1080/1463922021000020918 (Theoretical Issues in Ergonomics Science)
+- Project page: https://doi.org/10.1080/1463922021000020918
 
 ## Organoid Computing
 
@@ -18955,6 +19215,14 @@ Consciousness, consent and the futures of computing with living brains.
 - Images: https://www.frontiersin.org/files/Articles/1788161/xml-images/fgene-17-1788161-g001.webp
 - Project page: https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2026.1788161/full
 
+#### Looking Under the Lamppost – Organoid Intelligence and the Ethics of Neural Organoids — Søren Holm (2026)
+- Type: Paper · Organisms: Neurons & organoids
+- Idea: Organoid ethics should look beyond consciousness to how biocomputers are actually built and used.
+- What it is: Søren Holm and Jonathan Lewis argue that ethics debates about organoid intelligence focus on consciousness because it is easy to discuss, and point to neglected questions of use, ownership and research practice.
+- How it works: Target article in bioethics, analysing current organoid-intelligence literature.
+- Paper: https://doi.org/10.1080/21507740.2026.2649180 (AJOB Neuroscience)
+- Project page: https://doi.org/10.1080/21507740.2026.2649180
+
 #### Pragmatic and RAD questions about organoid intelligence — Andrew J. Barnhart (2026)
 - Type: Book & essay · Organisms: Neurons & organoids
 - Idea: Replace an unanswerable question (is it conscious?) with a workable one (what does it do?).
@@ -19018,6 +19286,14 @@ Consciousness, consent and the futures of computing with living brains.
 - Paper: https://doi.org/10.17226/26078 (National Academies Press 2021)
 - Images: https://nap.nationalacademies.org/cover/26078/150dpi
 - Project page: https://nap.nationalacademies.org/catalog/26078/the-emerging-field-of-human-neural-organoids-transplants-and-chimeras
+
+#### The Ethics of Cerebral Organoid Research: Being Conscious of Consciousness — Tsutomu Sawai (2019)
+- Type: Paper · Organisms: Neurons & organoids
+- Idea: Plan for the possibility of consciousness in organoids before it is proven.
+- What it is: Reviews the ethical issues of cerebral organoid research and proposes a precautionary approach for organoids that might develop consciousness.
+- How it works: Ethical analysis of organoid research including transplantation into animals and the measurement of consciousness.
+- Paper: https://doi.org/10.1016/j.stemcr.2019.08.003 (Stem Cell Reports)
+- Project page: https://doi.org/10.1016/j.stemcr.2019.08.003
 
 #### A Taxonomy for Possible Consciousness — Ani Liu (2018)
 - Type: Artwork · Organisms: Neurons & organoids, Human body
@@ -24524,12 +24800,12 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Melody Moore Jackson** (18) — Professor, School of Interactive Computing, Georgia Institute of Technology; directs the Animal-Computer Interaction Lab. Researcher and dog trainer who designs wearable and touchscreen interfaces that service dogs operate.
 - **Project CETI** (18) — Cetacean Translation Initiative, led by David Gruber. Project CETI is an interdisciplinary nonprofit that combines bioacoustics, robotics and machine learning to understand sperm whale communication off Dominica. https://www.projectceti.org
 - **Andrew Adamatzky** (17) — Professor of Unconventional Computing, UWE Bristol; director of the Unconventional Computing Laboratory. Computer scientist who builds computers from slime mould, fungi, proteinoids, kombucha and chemical reactions, and edits the International Journal of Unconventional Computing. https://uncomp.uwe.ac.uk/
+- **Elvin Karana** (16) — Professor of Materials Innovation and Design, TU Delft; leads research on living artefacts. Elvin Karana developed the Material Driven Design method and now studies 'living artefacts' made with bacteria, algae and fungi. https://www.tudelft.nl/en/ide/about-ide/people/karana-e
 - **Nonhuman Nonsense** (16) — Research-driven art and design collective. Collective of Leo Fidjeland, Linnea Våglund and Filips Staņislavskis that makes speculative projects on biotechnology, rights of nature and more-than-human politics, from the Pink Chicken Project to AI councils of foods and forests. https://nonhuman-nonsense.com/
 - **Ani Liu** (15) — Artist; Carrafiell Assistant Professor (Emerging Design), Weitzman School of Design, University of Pennsylvania. Research-based artist working with biology, technology and gender; MIT Media Lab alum and former Princeton Arts Fellow. Her sculptures and installations use microbes, plants, breast milk, sperm and scent to examine reproduction, labor and care. https://ani-liu.com
 - **Neri Oxman** (14) — Designer and architect; founder of OXMAN; former professor at the MIT Media Lab. Neri Oxman led the Mediated Matter group at the MIT Media Lab (2010–2020) and coined the term Material Ecology for design that merges computation, fabrication and biology. https://www.oxman.com
 - **Rébecca Kleinberger** (14) — Assistant Professor, Northeastern University (Khoury College and Art + Design); leads the INTERACT Animal Lab. Researcher on voice, sound and interspecies interaction; PhD from the MIT Media Lab.
 - **Anna Zamansky** (13) — Associate Professor, Department of Information Systems, University of Haifa; heads the Tech4Animals lab. Researcher on technology for animals, from dog activity trackers to AI for animal behaviour and welfare.
-- **Elvin Karana** (13) — Professor of Materials Innovation and Design, TU Delft; leads research on living artefacts. Elvin Karana developed the Material Driven Design method and now studies 'living artefacts' made with bacteria, algae and fungi. https://www.tudelft.nl/en/ide/about-ide/people/karana-e
 - **Michael Levin** (13) — Distinguished Professor of Biology, Tufts University; director of the Allen Discovery Center. Developmental biologist studying bioelectric signalling and how cells collectively decide what shape to build. https://drmichaellevin.org/
 - **Mirela Alistar** (13) — Assistant Professor, ATLAS Institute and Computer Science, University of Colorado Boulder; director of the Living Matter Lab. Mirela Alistar started in biochip design automation and now leads a lab on interaction design with living matter: algae, kombucha, microbiomes and biomaterials. https://www.colorado.edu/atlas/living-matter-lab
 - **Sarah Webber** (13) — Researcher, School of Computing and Information Systems, University of Melbourne. HCI researcher who studies digital enrichment for zoo animals and how visitors respond to it.
@@ -24538,20 +24814,20 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Elisa Giaccardi** (12) — Professor of Interaction Design, Politecnico di Milano; formerly Chair of Post-Industrial Design, TU Delft. Interaction design researcher who put cameras on everyday objects to see the world from their side and developed thing-centred design.
 - **Fiona Bell** (12) — HCI researcher and designer; PhD, Living Matter Lab, CU Boulder. Fiona Bell designs with biomaterials and living microbes: SCOBY wearables, skin-microbiome interfaces and photobioreactor sculptures.
 - **Oron Catts** (12) — Artist; co-founder of The Tissue Culture & Art Project and director of SymbioticA. Oron Catts is an artist and researcher who grows semi-living sculptures from tissue cultures. https://tcaproject.net
+- **Raphael Kim** (12) — Designer and researcher of human–microbe interaction; PhD Queen Mary University of London; postdoc TU Delft. Raphael Kim designs 'biotic games' driven by living moulds and bacteria and helped found the Microbe-HCI community.
 - **Brett J. Kagan** (11) — Chief Scientific Officer, Cortical Labs. Neuroscientist who led the DishBrain study and coined the term Synthetic Biological Intelligence for trained in vitro neural systems. He also writes on the ethics of embodied neural cultures.
 - **Cortical Labs** (11) — Biotech company building biological computers from human neurons on silicon chips. Founded in 2019 by Hon Weng Chong, Cortical Labs grows human and mouse neurons on high-density multi-electrode arrays. It made DishBrain, which learned to play Pong, and sells the CL1 biological computer and cloud access to it. https://corticallabs.com
 - **David Bowen** (11) — Studio artist and educator. American artist who builds robotic and data-driven sculptures, many of them steered by houseflies or by the electrical signals of living plants. https://www.dwbowen.com/
 - **Doenja Oogjes** (11) — Design researcher; PhD from the Everyday Design Studio, Simon Fraser University. Designer and researcher who co-created the Morse Things and the Tilting Bowl and develops posthuman methods from craft practices such as weaving.
 - **Heidi R. Biggs** (11) — Design researcher working on posthuman and ecological design. Designer-researcher who makes embodied speculations about climate change and reflects on birdwatching as a posthuman method. https://www.heidibiggsdesign.com/
+- **Ingmar Riedel-Kruse** (11) — Professor of Molecular and Cellular Biology, University of Arizona; formerly Stanford Bioengineering. Ingmar Riedel-Kruse invented 'biotic games' and interactive biotechnology: touchscreens, joysticks and cloud labs that let people steer living Euglena cells with light.
 - **Margot Brereton** (11) — Professor of Interaction Design, Queensland University of Technology (QUT). Interaction design researcher whose QUT group builds bird-listening devices, ecoacoustic citizen science tools and garden technologies with communities. https://research.qut.edu.au/
 - **Eduardo Kac** (10) — Artist; coined the term transgenic art. Eduardo Kac is a Brazilian-American artist known for works that use genetic engineering to create new living beings and texts. https://www.ekac.org
 - **Guy Ben-Ary** (10) — Artist and researcher, SymbioticA, The University of Western Australia. Bio-artist who has worked with living neurons since 2000: robotic drawing (MEART), neural synthesizers (cellF) and organoids grown from the composer Alvin Lucier's blood (Revivification). https://guybenary.com
 - **Harpreet Sareen** (10) — Designer and researcher of plant–machine hybrids; faculty at Parsons School of Design; formerly MIT Media Lab. Harpreet Sareen coined 'Cyborg Botany': plants with wires grown inside them, plants that drive robots, and plants that sense water or talk through sound. https://harpreetsareen.com/
-- **Ingmar Riedel-Kruse** (10) — Professor of Molecular and Cellular Biology, University of Arizona; formerly Stanford Bioengineering. Ingmar Riedel-Kruse invented 'biotic games' and interactive biotechnology: touchscreens, joysticks and cloud labs that let people steer living Euglena cells with light.
 - **Iohanna Nicenboim** (10) — Designer and researcher, TU Delft; works on more-than-human design and AI. Designer-researcher who treats voice assistants and AI as more-than-human agents and designs situated conversations with them. https://iohanna.com/
 - **Ionat Zurr** (10) — Artist and researcher; co-founder of The Tissue Culture & Art Project. Ionat Zurr is an artist and academic at the University of Western Australia who co-developed the idea of the semi-living. https://tcaproject.net
 - **Marcus Foth** (10) — Professor of Urban Informatics, QUT Design Lab, Queensland University of Technology. Urban informatics researcher working on smart cities, media architecture and more-than-human urbanism.
-- **Raphael Kim** (10) — Designer and researcher of human–microbe interaction; PhD Queen Mary University of London; postdoc TU Delft. Raphael Kim designs 'biotic games' driven by living moulds and bacteria and helped found the Microbe-HCI community.
 - **Thad Starner** (10) — Professor, School of Interactive Computing, Georgia Institute of Technology. Wearable computing pioneer who co-developed wearables for working dogs and for two-way communication with dolphins.
 - **Špela Petrič** (10) — Artist with a background in biology. Špela Petrič is a Slovenian artist and biologist whose performances explore relationships between humans and plants. https://www.spelapetric.org
 - **Robertina Šebjanič** (9) — Artist working on aquatic environments, interspecies relations and underwater sound. Robertina Šebjanič makes installations and performances about marine life, underwater noise and pollution, working with jellyfish, sea urchins, olms and hydrophone recordings. https://robertina.net
@@ -24566,6 +24842,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Larissa Pschetz** (8) — Reader in Interaction Design, University of Edinburgh; leads research on temporal design and biodesign. Larissa Pschetz studies how design shapes time and how designers can account for the times of other species, from microbes in labs to crops in fields.
 - **Lining Yao** (8) — Associate Professor, UC Berkeley; director of the Morphing Matter Lab. Lining Yao designs shape-changing materials, including bioLogic, which used living natto bacteria as humidity-driven actuators.
 - **Mediated Matter Group (MIT Media Lab)** (8) — Research group at the MIT Media Lab directed by Neri Oxman (2010–2020). Mediated Matter worked at the intersection of computational design, digital fabrication, materials science and synthetic biology. https://www.media.mit.edu/groups/mediated-matter/overview/
+- **Rachel Armstrong** (8) — Professor of Regenerative Architecture, KU Leuven; formerly Newcastle University. Rachel Armstrong is a British architect and former medical doctor who works with protocells and microbial systems in architecture.
 - **Saša Spačal** (8) — Artist. Saša Spačal is a Slovenian artist who builds installations connecting human and fungal bodies. https://www.agapea.si
 - **Shaowen Bardzell** (8) — Professor, School of Interactive Computing, Georgia Institute of Technology. HCI scholar known for feminist HCI and humanistic approaches; advised several key more-than-human HCI projects.
 - **Theresa Schubert** (8) — Artist between media art and bioart; PhD, Bauhaus-University Weimar. Berlin-based artist who builds installations with slime mould, fungi, algae and microbes, often coupled to sensors, simulations and generative sound. https://www.theresaschubert.com/
@@ -24583,13 +24860,13 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Patricia Pons** (7) — Researcher, Universitat Politècnica de València. Researcher who builds intelligent playful environments for cats and other animals using depth cameras.
 - **Paul Vanouse** (7) — Artist; professor at the University at Buffalo. Paul Vanouse is an American artist who uses molecular biology techniques in performances. https://www.paulvanouse.com
 - **Pierre Huyghe** (7) — Artist. French artist who builds living, self-changing situations with animals, plants, microbes and machine learning systems that continue without the audience. https://www.estherschipper.com/artists/41-pierre-huyghe/
-- **Rachel Armstrong** (7) — Professor of Regenerative Architecture, KU Leuven; formerly Newcastle University. Rachel Armstrong is a British architect and former medical doctor who works with protocells and microbial systems in architecture.
 - **Stanislav Roudavski** (7) — Senior Lecturer in Digital Architectural Design, University of Melbourne; leads the Deep Design Lab. Stanislav Roudavski designs habitat structures for birds, bats and other animals with ecologists, using computational design, scanning of old trees and robotic fabrication.
 - **Studio Ossidiana** (7) — Architecture and design studio founded by Alessandra Covini and Giovanni Bellotti. Studio Ossidiana designs installations, furniture and landscapes for encounters between people and birds, from floating gardens to dovecote towers. https://www.studio-ossidiana.com
 - **Tega Brain** (7) — Artist and environmental engineer; Associate Professor of Integrated Digital Media, New York University. Australian-born artist whose works on ecological time, phenology and 'eccentric engineering' use sensors, data and clocks to rethink environmental systems. https://tegabrain.com
 - **Yasuaki Kakehi** (7) — Professor, Interfaculty Initiative in Information Studies, University of Tokyo; Kakehi Lab. Yasuaki Kakehi is a media artist and interaction researcher who works with materials, water, light and living matter. https://www.xlab.iii.u-tokyo.ac.jp/
 - **ecoLogicStudio** (7) — Architecture and urban design studio founded by Claudia Pasquero and Marco Poletto. ecoLogicStudio designs architecture with microalgae photobioreactors, combining biology with digital design. https://www.ecologicstudio.com
 - **Achim Menges** (6) — Architect; director of the Institute for Computational Design and Construction (ICD), University of Stuttgart. Achim Menges researches biomimetic, computational and robotic architecture, often with wood and natural fibres. https://www.achimmenges.net/
+- **Anton Nijholt** (6) — Emeritus Professor of Human Media Interaction, University of Twente. HCI researcher who led much of the early work on brain–computer interfaces for games, art and playful interaction.
 - **FinalSpark** (6) — Swiss startup running a remote-access biocomputing platform built on human brain organoids. Founded by Fred Jordan and Martin Kutter, FinalSpark keeps human forebrain organoids on multi-electrode arrays around the clock and lets researchers program them over the internet through its Neuroplatform. https://finalspark.com
 - **Gilberto Esparza** (6) — Artist working with robotics, biotechnology and ecology. Gilberto Esparza builds autonomous bio-machines and instruments powered by bacteria in polluted water, such as Plantas Autofotosintéticas and BioSoNot.
 - **Jenna Sutela** (6) — Artist. Finnish artist who works with microbes, slime moulds and machine learning to explore language and cognition beyond the human. https://jennasutela.com/
@@ -24733,6 +25010,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Leah Barclay** (3) — Sound artist and researcher; Discipline Lead of Design, University of the Sunshine Coast. Leah Barclay records terrestrial and underwater soundscapes and builds acoustic ecology projects that connect communities with rivers, reefs and forests. https://leahbarclay.com
 - **Lone Koefoed Hansen** (3) — Associate Professor, Department of Digital Design and Information Studies, Aarhus University. Interaction design researcher who makes plant–electronics experiments to shift how people notice plants.
 - **Lulu Qian** (3) — Professor of Bioengineering, Caltech. Bioengineer who builds neural networks and circuits out of DNA strands that react in a test tube. http://qianlab.caltech.edu/
+- **Marcello Ienca** (3) — Professor of Ethics of AI and Neuroscience, Technical University of Munich. Philosopher and ethicist who proposed the first set of neurorights and works on brain data governance.
 - **Marcus Maeder** (3) — Sound artist and researcher, Institute for Computer Music and Sound Technology, Zurich University of the Arts. Sound artist and acoustic ecologist who records trees, soils and ecosystems. https://marcusmaeder.ch/
 - **Margrete Lodahl Rolighed** (3) — Design researcher, Digital Design and Information Studies, Aarhus University. Works on posthumanist interaction design with plants, including the Plant Radio and plant-sensing design experiments.
 - **Markus Wernli** (3) — Design researcher, Hong Kong Polytechnic University. Eco-social designer who runs soil-regeneration projects that link farms, hotels and retailers through food-waste composting.
@@ -24821,6 +25099,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Chao Zhong** (2) — Professor, School of Life Sciences and Technology, ShanghaiTech University. Chao Zhong engineers bacterial biofilms as programmable living materials, with printable Bacillus subtilis strains whose secreted matrix carries designed protein functions. https://slst.shanghaitech.edu.cn/
 - **Charlotte Nordmoen** (2) — PhD researcher, Augmented Instruments Lab, Queen Mary University of London. Designer-researcher who builds interactive systems from wood and sensors and studies making through posthuman theory.
 - **Chidi Usanga** (2) — Researcher, University of Limerick. Participatory design researcher working on rivers and nonhuman stakeholders in sustainable development.
+- **Christian Mühl** (2) — Researcher in affective computing and brain–computer interfaces. Researcher on affective brain–computer interfaces and physiological sensing of emotion.
 - **Christopher Bellamy** (2) — Biodesigner; founder of Biocrafted. Christopher Bellamy is a British biodesigner who develops living materials with bioluminescent microalgae. https://biocrafted.com/
 - **Claudia Colmo** (2) — Researcher, CITA, Royal Danish Academy. Claudia Colmo researches living mycelium membranes at the Royal Danish Academy with Phil Ayres and Adrien Rigobello. https://doi.org/10.1017/s2977905726100900
 - **Claudia Núñez-Pacheco** (2) — Design researcher, Malmö University (previously Umeå University). Interaction design researcher working with somaesthetics, micro-phenomenology and first-person methods.
@@ -24949,6 +25228,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **NYU Integrated Design & Media Biodesign Challenge team** (2) — Student team, NYU Integrated Design & Media; Biodesign Challenge 2020–2025. Students at NYU Integrated Design & Media who took part in the Biodesign Challenge, the international competition that pairs art and design students with biologists. https://www.biodesignchallenge.org/
 - **Naohiro Isokawa** (2) — Researcher, Keio University Shonan Fujisawa Campus. Naohiro Isokawa designs aquarium systems that sense fish and tank conditions and show them as speech bubbles.
 - **Natalia Piórecka** (2) — Designer; Newcastle University / UCL. Natalia Piórecka is a designer from Newcastle University / UCL whose project MYCOsella was selected by the Green Product / Green Concept Award.
+- **Nick Merrill** (2) — Director of the Daylight Lab, UC Berkeley Center for Long-Term Cybersecurity. HCI and security researcher who studies how people and engineers imagine brain sensing and biosensors.
 - **Nirit Binyamini Ben-Meir** (2) — PhD researcher, Queen Mary University of London. HCI researcher studying how households care for houseplants and what that means for designing with living things.
 - **Nonhuman Rights Project** (2) — US civil rights organisation for nonhuman animals, founded by Steven M. Wise. The Nonhuman Rights Project files habeas corpus cases in US courts to have cognitively complex animals such as chimpanzees and elephants recognised as legal persons. https://www.nonhumanrights.org
 - **Notpla** (2) — Packaging company making materials from seaweed. Notpla, founded as Skipping Rocks Lab by Rodrigo García González and Pierre Paslier, makes edible and compostable packaging from seaweed and plants. https://www.notpla.com/
@@ -24985,6 +25265,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Sissel Tolaas** (2) — Smell researcher and artist. Sissel Tolaas is a Norwegian artist who researches, collects and reconstructs smells.
 - **Studio Drift** (2) — Artist duo Lonneke Gordijn and Ralph Nauta. Dutch studio making kinetic sculptures inspired by natural behaviour. https://studiodrift.com/
 - **Susan Loh** (2) — Design researcher, Queensland University of Technology. Interaction design researcher who has built plant-based interfaces and reviewed two decades of human-plant interaction research.
+- **Susan Stepney** (2) — Professor Emerita of Computer Science, University of York. Computer scientist working on unconventional and material computation, complex systems and artificial life.
 - **Suzanne Lee** (2) — Designer; founder of BioCouture and Biofabricate. Suzanne Lee grew garments from kombucha bacterial cellulose at Central Saint Martins, later founded the Biofabricate conference and was Chief Creative Officer at Modern Meadow. https://www.biofabricate.co/
 - **SymbioticA** (2) — Centre of excellence in biological arts at the University of Western Australia (founded 2000). SymbioticA is an artistic laboratory inside a life-science school where artists do hands-on work with biological techniques. https://www.symbiotica.uwa.edu.au/
 - **Tagny Duff** (2) — Artist-researcher and curator. Tagny Duff works with tissue culture, viruses and bookbinding to explore how biotechnology archives and transmits life.
@@ -24994,11 +25275,13 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Thang Vo-Doan** (2) — Biorobotics engineer, The University of Queensland. Thang Vo-Doan builds insect-machine hybrids, steering live insects with small electronic backpacks for search and rescue.
 - **Thomas B. DeMarse** (2) — Former Associate Professor of Biomedical Engineering, University of Florida. Neuroengineer who trained a culture of about 25,000 rat cortical neurons to stabilise a simulated aircraft, after co-developing the animat with Steve Potter.
 - **Thomas Schmickl** (2) — Professor, head of the Artificial Life Lab, University of Graz. Thomas Schmickl leads the Artificial Life Lab at the University of Graz, known for robot swarms, the EU projects ASSISI_bf and HIVEOPOLIS, and robots that live inside honeybee colonies. https://zoology.uni-graz.at/en/artificial-life-lab/
+- **Thorsten O. Zander** (2) — Professor of Neuroadaptive Human–Computer Interaction, BTU Cottbus-Senftenberg; founder of Zander Labs. Neuroscientist and engineer who introduced the term passive brain–computer interface and leads work on neuroadaptive technology.
 - **Tian Min** (2) — Researcher, Keio University. Works on sustainable and ecological tangible interfaces.
 - **Tiffany Wun** (2) — Design researcher, Everyday Design Studio, Simon Fraser University. Researcher who designs probes that bring more-than-human ideas into everyday design practice, such as vermicomposting kits.
 - **Timothy Morton** (2) — Rita Shea Guffey Chair in English, Rice University. Timothy Morton is a philosopher of ecology associated with object-oriented ontology, known for the concepts of dark ecology and hyperobjects.
 - **Timothy Van Renterghem** (2) — Environmental acoustics researcher, Department of Information Technology, Ghent University. Studies how sound travels outdoors and how vegetation, berms and barriers reduce traffic noise.
 - **Tomáš Krajník** (2) — Associate Professor, Faculty of Electrical Engineering, Czech Technical University in Prague. Roboticist who builds long-term vision and tracking systems; in the RoboRoyale project his group tracks the honeybee queen and her court inside observation hives.
+- **Tsutomu Sawai** (2) — Associate Professor, Graduate School of Humanities and Social Sciences, Hiroshima University. Tsutomu Sawai is a bioethicist working on human brain organoids, embryo models and public attitudes toward stem-cell research.
 - **Upinder Kaur** (2) — Assistant Professor, Agricultural and Biological Engineering, Purdue University. Upinder Kaur works on robotics and sensing for agriculture and living systems, including long-lived electrical interfaces to fungal mycelium.
 - **Verena Fuchsberger** (2) — Senior Scientist, Human-Computer Interaction Division, University of Salzburg. HCI researcher working on materiality, posthumanism and responsibility in interaction design.
 - **Wenjia Sun** (2) — Design researcher, National Chung Cheng University. Design researcher working on speculative design, legal fiction and nonhuman rights.
@@ -25017,6 +25300,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **iGEM Paris Bettencourt** (2) — Student synthetic-biology team at the Learning Planet Institute, Paris. iGEM Paris Bettencourt is a student team competing in the international iGEM synthetic-biology competition.
 - **iGEM Team Imperial College London** (2) — iGEM student team (2011–2014). The Imperial College London student team competed in iGEM, the International Genetically Engineered Machine competition, with a project that crossed synthetic biology and design. https://2014.igem.org/Team:Imperial
 - **mischer'traxler studio** (2) — Design studio of Katharina Mischer and Thomas Traxler. Austrian studio known for process-driven machines and installations about nature and biodiversity, such as The Idea of a Tree and Curiosity Cloud. https://mischertraxler.com
+- **Ángel Goñi-Moreno** (2) — Principal Investigator, Centre for Plant Biotechnology and Genomics (CBGP), Universidad Politécnica de Madrid. Computer scientist turned synthetic biologist who designs computation inside living cells.
 - **Đan Vy Vu** (2) — Researcher, Industrial Design, Eindhoven University of Technology. Đan Vy Vu studies how digital twins can help designers handle the uncertainty of growing materials with mycelium.
 - **3DBio Therapeutics** (1) — Regenerative medicine company, founded 2014. 3DBio Therapeutics developed AuriNovo, an ear implant printed from a patient's own cartilage cells and implanted in a clinical trial in 2022. https://www.3dbiocorp.com/
 - **51 Architecture** (1) — Architecture practice. London practice working across architecture, landscape and installations.
@@ -25199,6 +25483,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Brendan Harmon** (1) — Landscape architect; faculty at the Robert Reich School of Landscape Architecture, Louisiana State University. Landscape architect who works with laser scanning, simulation and tangible interfaces to model landscapes and how they change.
 - **Brennen Hill** (1) — Researcher; author of a NeurIPS 2025 workshop paper on organoid learning curricula. Brennen Hill writes on how learning tasks for neural organoids could be designed and evaluated.
 - **Brilliant Dyes** (1) — Company. Brilliant Dyes is a London start-up extracting pigments such as phycocyanin from cyanobacteria through a low-energy biorefinery.
+- **Bruce J. MacLennan** (1) — Associate Professor Emeritus of Electrical Engineering and Computer Science, University of Tennessee. Computer scientist working on natural, analog and embodied computation and morphogenetic engineering.
 - **Bryan C. Pijanowski** (1) — Professor of Landscape Ecology and director of the Center for Global Soundscapes, Purdue University. Landscape ecologist who records soundscapes around the world as ecological data.
 - **Budburst (Chicago Botanic Garden)** (1) — Plant phenology citizen science programme. Programme where volunteers record when plants leaf, flower and fruit. https://budburst.org/
 - **Buro Belén** (1) — Design studio (Brecht Duijf, Lenneke Langenhuijsen). Buro Belén is an Amsterdam studio working with colour, textiles and natural dyes. https://www.burobelen.com
@@ -25325,6 +25610,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Dejan Todorović** (1) — Architect. Dejan Todorović is an architect working across architectural design, scenography and visual art; he co-authored Montenegro's pavilion at the 2025 Venice Architecture Biennale. https://ars.electronica.art/negotiatinghumanity/en/view/terram-intelligere-interstitium-38638ddb450c81b1b219d502e09179f0
 - **Delphine Lewandowski** (1) — Architect and researcher, Pennsylvania State University. Architect researching biodiverse building envelopes and environmental ethics in design.
 - **Dennis Siering** (1) — Artist working between art and science. German artist who designs speculative scenarios about how nature, technology and society interact, with a recent focus on collaboration between species. https://dennissiering.com
+- **Desney Tan** (1) — Researcher in human–computer interaction and health; formerly Microsoft Research. HCI researcher known for work on physiological and brain sensing for interaction.
 - **Diana Scherer** (1) — Artist and designer. Diana Scherer trains the roots of plants to grow into patterned textile-like material, working with biologists at Radboud University. https://dianascherer.nl/
 - **Diemut Strebe** (1) — Artist, affiliate at MIT Center for Art, Science & Technology. Diemut Strebe makes works with scientific laboratories, including Sugababe, a living replica of Van Gogh's ear engineered from cells of a Van Gogh descendant and kept alive in a nutrient vitrine. https://diemutstrebe.com/
 - **Dieter Vandoren** (1) — Artist. Belgian-born artist working between music, software and experimental architecture, with a focus on spatial audiovisual instruments and environments. https://ars.electronica.art/negotiatinghumanity/en/view/komorebi-39838ddb450c811abbb7f7dfa824c778
@@ -25333,6 +25619,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Divya Verma** (1) — Designer; National Institute of Design. Divya Verma is an Indian designer whose algae leather Kudarat was Indian runner-up in the 2022 James Dyson Award.
 - **Diya Samit** (1) — Researcher, Eindhoven University of Technology. Design researcher linking biodesign and more-than-human design through relational data about soil.
 - **Dognosis** (1) — Research company training dogs to detect cancer by smell, with sensor-rich workstations. Start-up that combines trained detection dogs with sensors and machine learning to screen breath samples for cancer.
+- **Dominic Horsman** (1) — Researcher in quantum and unconventional computing; lead author of abstraction/representation theory. Physicist and computer scientist working on the foundations of physical computing.
 - **Donghyeon Ko** (1) — HCI researcher, Department of Industrial Design, KAIST. Donghyeon Ko designed BubbleTalk, which turns a person's actions near a fish tank into bubbles inside it.
 - **Droga5** (1) — Creative agency, part of Accenture Song (London and Dublin offices). Droga5 is an advertising agency; its Dublin creative-technology team under Evan Greally builds experiments that connect sensors on plants to language models. https://droga5.com/
 - **Duane Rumbaugh** (1) — Comparative psychologist (1929–2017), Yerkes National Primate Research Center and Georgia State University. Psychologist who led the LANA project, in which a chimpanzee used a computer keyboard of lexigram symbols.
@@ -25364,6 +25651,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Elias Thaddäus Pfuner** (1) — Designer; Umeå Institute of Design. Elias Thaddäus Pfuner is a designer who with Mario Kapsalis created Nemo, a coral-restoration service, the 2020 James Dyson Award national winner in Sweden. http://eliaspfuner.com
 - **Elin Tanding Sørensen** (1) — Visual artist and landscape architect, Oslo. Artist and landscape architect developing a marine landscape architecture for urban shorelines, working in and around the Oslofjord.
 - **Elisabet M. Nilsson** (1) — Associate Professor, School of Arts and Communication, Malmö University. Interaction design researcher working on design education, futures literacy and more-than-human perspectives.
+- **Elisabeth Hildt** (1) — Professor of Philosophy and Director of the Center for the Study of Ethics in the Professions, Illinois Institute of Technology. Philosopher working on neuroethics, AI ethics and brain-to-brain interfaces.
 - **Elissa Brunato** (1) — Material designer; graduate of the MA Material Futures, Central Saint Martins. Elissa Brunato works on bio-based alternatives for fashion embellishment; her Bio Iridescent Sequin was developed with RISE Research Institutes of Sweden. https://www.elissabrunato.com
 - **Ella Gale** (1) — Researcher in memristors and unconventional computing; formerly at UWE Bristol. Chemist and computer scientist who studied memristive behaviour in slime mould, proteins and other soft matter.
 - **Ella Hetherington** (1) — Designer and researcher working with bacterial ink. British designer and researcher who develops printing inks grown from bacteria. Her poster Papyrus V was commissioned for the V&A's Biocolour display (2026–2027).
@@ -25392,6 +25680,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Eörs Szathmáry** (1) — Evolutionary biologist; Centre for Ecological Research, Budapest. Eörs Szathmáry co-wrote The Major Transitions in Evolution (1995) with John Maynard Smith.
 - **F. Stephan Mayer** (1) — Professor of Psychology, Oberlin College. Social psychologist who studies how connected people feel to the natural world.
 - **Fabian Meder** (1) — Principal investigator, Surface Phenomena and Integrated Systems, The BioRobotics Institute, Sant'Anna School of Advanced Studies. Fabian Meder works on plant-hybrid energy harvesting, including living leaves that generate electricity from wind and rain, and on robots that interact electrically with organisms.
+- **Fabien Lotte** (1) — Research Director, Inria Bordeaux Sud-Ouest. BCI researcher who studies how people learn to control brain–computer interfaces and how training can be redesigned.
 - **Fadi Botros** (1) — HCI researcher, InnoVis group, University of Calgary (at the time of Go & Grow). Fadi Botros built Go & Grow, a living plant that is watered according to its owner's physical activity.
 - **Fara Peluso** (1) — Artist and designer. Fara Peluso is an Italian artist and designer in Berlin who works with algae as a living and material collaborator.
 - **FarmBot** (1) — Open-source farming robot company (founded by Rory Aronson). Company that makes an open-source CNC robot for garden beds. https://farm.bot/
@@ -25490,6 +25779,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Hannah Kerner** (1) — Assistant Professor, School of Computing and Augmented Intelligence, Arizona State University. Machine-learning researcher working on remote sensing for agriculture, food security and conservation.
 - **Haoxiang Zhang** (1) — Designer and researcher, Pratt Institute. Designer at Pratt Institute working on how autonomous robots in streets and homes should behave around companion animals.
 - **Hasti Valipour Goudarzi** (1) — Independent researcher; De Vinci Research Center. Hasti Valipour Goudarzi is a design researcher working on porous, decaying habitats for soil invertebrates. https://doi.org/10.1017/s2977905726100754
+- **Hayrettin Gürkök** (1) — HCI researcher on brain–computer interfaces and games; formerly University of Twente. HCI researcher who studied user experience and multimodal interaction with BCI games.
 - **HeHe (Helen Evans & Heiko Hansen)** (1) — Artist duo. Artists who make pollution and energy use visible in public space. http://www.hehe.org/
 - **Heiko Hamann** (1) — Professor of Computer Science, University of Konstanz; coordinator of flora robotica. Roboticist working on swarm robotics and robot–plant biohybrids.
 - **Helen Pynor** (1) — Artist working with the body, organs and life-death thresholds. Australian artist who works with organs, tissue and medical science; she made The Body is a Big Place with Peta Clancy at SymbioticA and with transplant researchers. http://www.helenpynor.com
@@ -25563,6 +25853,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **James King** (1) — Designer; Royal College of Art Design Interactions graduate. British designer whose graduate work at the Royal College of Art speculated on how lab-grown meat might look and be served.
 - **James She** (1) — Faculty member, Computational Media and Arts, The Hong Kong University of Science and Technology (Guangzhou). Researcher in computational media whose group surveys how AI reshapes the bond between companion animals and people.
 - **Jamie McLaughlin** (1) — Author of Horse Re-ID (ACI 2026). Jamie McLaughlin works on applying AI animal re-identification and drones to the management of wild horses and burros on US public lands.
+- **Jan Auernhammer** (1) — Executive Director, Center for Design Research, Stanford University. Design researcher who leads the NeuroDesign programme linking neuroscience and design thinking.
 - **Jan Dünnweber** (1) — Professor of Computer Science, Ostbayerische Technische Hochschule (OTH) Regensburg. Computer scientist working on distributed systems and software agents, applied with colleagues to early warning for bears entering villages and suburbs.
 - **Jan Fell** (1) — Researcher, National Tsing Hua University. HCI researcher studying ethics and sustainability in interaction design that involves plants.
 - **Jan Klingler** (1) — Designer. Jan Klingler is a designer whose Bacteria Lamps preserve colonies of bacteria sampled from people and places in glass. https://janklingler.com/
@@ -25709,7 +26000,9 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Laura Grebenstein** (1) — Researcher, Friedrich-Alexander-Universität Erlangen-Nürnberg (molecular communication). Laura Grebenstein builds microscale molecular-communication testbeds that use engineered bacteria to convert light into chemical signals.
 - **Laura Põld** (1) — Artist. Estonian artist (b. 1984) who combines sculpture with ceramics, rug-making and other crafts. https://helsinkibiennaali.fi/en/artist/laura-pold/
 - **Laura V. Cuaya** (1) — Researcher, Social, Cognitive and Affective Neuroscience Unit, University of Vienna. Neuroscientist who studies how dogs perceive speech and communicate with people.
+- **Laurens R. Krol** (1) — Researcher in neuroadaptive technology, BTU Cottbus-Senftenberg. Researcher on passive BCIs and neuroadaptive systems that learn from the user's implicit brain responses.
 - **Lawrence Bonassar** (1) — Professor of Biomedical Engineering and Mechanical Engineering, Cornell University. Lawrence Bonassar's lab prints cartilage from 3D scans, including patient-specific ears grown from collagen hydrogel injected into printed moulds. https://bonassar.research.engineering.cornell.edu/
+- **Lawrence J. Hettinger** (1) — Human factors researcher; lead author on neuroadaptive interface design. Human factors and ergonomics researcher who worked on adaptive interfaces and virtual environments.
 - **Le Qara** (1) — Company. Le Qara is a Peruvian biomaterials company, founded by Isemar and Jacqueline Cruz Loayza, that grows leather-like material with microorganisms.
 - **Leah M. Bowie** (1) — Sound artist and artistic researcher. Artist working with field recording, soundwalks and self-built microphones, from a disability-led practice shaped by the artist's own partial hearing loss, tinnitus and hyperacusis. https://www.researchcatalogue.net/view/3997690/4191078
 - **Leandro Erlich** (1) — Artist. Argentine artist known for installations that unsettle everyday perception, such as Swimming Pool.
@@ -25722,6 +26015,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Leonardo Hummel** (1) — Designer and researcher, University of Washington. Leonardo Hummel developed SeaWeaver, a method for building artificial reefs from hand-woven metal forms.
 - **Leonel Vásquez** (1) — Visual and sound artist. Colombian sound artist who, with his family, runs a high-mountain listening station in the Sumapaz páramo dedicated to water conservation, and builds listening architectures for rivers and wetlands.
 - **Leonidas Bleris** (1) — Professor of Bioengineering, The University of Texas at Dallas. Leonidas Bleris is a synthetic biologist who engineers genetic circuits and genome edits in human cells.
+- **Lewis Grozinger** (1) — Researcher in synthetic biology and biocomputing; Spanish National Centre for Biotechnology (CNB-CSIC). Synthetic biologist working on distributed computation in bacterial populations.
 - **Li-Qun (Andrew) Gu** (1) — Professor of Chemical and Biomedical Engineering, University of Missouri. Li-Qun Gu develops nanopore sensors for reading single molecules and applies them to diagnostics and DNA memory. https://engineering.missouri.edu/2026/mizzou-researchers-developing-a-rewritable-dna-hard-drive
 - **Lianne Toussaint** (1) — Researcher and lecturer, ArtEZ University of the Arts. Fashion and design researcher writing on biodesign, wearables and ecocentric approaches to clothing.
 - **Liberty Severs** (1) — Researcher, Institute for Philosophy II, Ruhr University Bochum. Liberty Severs works between philosophy of mind and experimental biology, testing claims about learning in organisms without nervous systems.
@@ -25799,6 +26093,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Martin Pumera** (1) — Director, Center for Advanced Functional Nanorobots, University of Chemistry and Technology Prague. Martin Pumera's group builds micro- and nanorobots, including biobots made from magnetotactic bacteria for water cleaning.
 - **Martin Wikelski** (1) — Director, Max Planck Institute of Animal Behavior. Ornithologist who leads ICARUS and Movebank, global systems for tracking small animals from space.
 - **Martín Ávila** (1) — Professor of Design, Konstfack – University College of Arts, Crafts and Design. Designer and researcher working on design for multispecies cohabitation and the ecology of artefacts.
+- **Marvin Andujar** (1) — Assistant Professor of Computer Science and Engineering, University of South Florida; Neuro-Machine Interaction Lab. HCI researcher working on brain–computer interfaces for art, education and drone control.
 - **Marília Lyra Bergamo** (1) — Researcher and artist, University of Newcastle (Australia). Artist-researcher working with artificial life, robotics and participatory design.
 - **Masashi Soga** (1) — Associate Professor, Graduate School of Agricultural and Life Sciences, University of Tokyo. Conservation ecologist who studies how and why people's direct contact with nature is declining.
 - **Mason Youngblood** (1) — Behavioural scientist; founder and executive director of the Animal Culture Observatory; co-founder of the Collective Creativity Lab at Stony Brook University. Mason Youngblood studies how songs and calls change over time in birds, whales and humans, using information theory and machine learning. https://masonyoungblood.com/
@@ -25877,6 +26172,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Nanyi Jiang** (1) — Researcher, Cornell University. HCI researcher who co-designs wearables with her companion parrot.
 - **Narges Pourjafarian** (1) — Researcher, Northeastern University. HCI researcher working on sustainable fabrication of interactive devices with bio-based materials.
 - **Natalie Alima** (1) — Architect and researcher at the School of Architecture and Urban Design, RMIT University. Natalie Alima develops 'interspecies forms' in which robotically 3D-printed scaffolds are colonised by mycelium, using agent-based algorithms to shape the printed skins.
+- **Nataliya Kosmyna** (1) — Research Scientist, MIT Media Lab (Fluid Interfaces). BCI and HCI researcher building wearable EEG systems such as AttentivU.
 - **Nate Cira** (1) — Assistant Professor, Meinig School of Biomedical Engineering, Cornell University. Nate Cira builds low-cost instruments and studies physical principles in living systems, including the moving networks of slime moulds.
 - **Nathalie Miebach** (1) — Artist. Artist who weaves weather and ocean data into sculptures and musical scores.
 - **National Academies of Sciences, Engineering, and Medicine** (1) — US non-profit institution that advises on science policy. Independent US institution that produces consensus reports; in 2021 it reviewed the science and ethics of human neural organoids, transplants and chimeras. https://www.nationalacademies.org
@@ -25988,6 +26284,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Philip Kurian** (1) — Founding Director, Quantum Biology Laboratory, Howard University. Philip Kurian leads the Quantum Biology Laboratory at Howard University and studies physical limits of information processing in living systems. https://www.quantumbiolab.com/
 - **Philip Potthast** (1) — Designer; HTW Berlin. Philip Potthast is a German designer whose bee-centred hive HIIVE was a 2021 James Dyson Award International Top 20 project. https://www.hiive.eu
 - **Philip Wijesinghe** (1) — Researcher in optics and photonics, University of St Andrews. Philip Wijesinghe works on optical imaging and light manipulation and writes commentary on biophotonics research.
+- **Philipp Kellmeyer** (1) — Neurologist and neuroethicist; Professor at the University of Mannheim and University of Freiburg. Neurologist working on the ethics and governance of neurotechnology, brain data and AI.
 - **Philips Design** (1) — Design division of Royal Philips. Philips Design ran the Design Probes programme, which explored far-future lifestyles in speculative concepts. https://www.philips.com/
 - **Phillip Gough** (1) — Lecturer in design, The University of Sydney. Phillip Gough works on biological HCI and design with living materials such as mycelium and bacterial pigments.
 - **Phool** (1) — Company. Phool, founded by Ankit Agarwal, recycles temple flower offerings from the Ganges into incense, packaging foam and Fleather. https://phool.co/
@@ -26023,6 +26320,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Rachel L. Drake** (1) — Statistical ecologist, Centre for Research into Ecological and Environmental Modelling, University of St Andrews. Works with Alison Johnston on how to draw reliable ecological conclusions from citizen-science data.
 - **Rachel Mayeri** (1) — Artist and filmmaker; Professor of Media Studies, Harvey Mudd College. Rachel Mayeri makes films and installations at the edge of art and primatology, including the Primate Cinema series of films made for chimpanzee and baboon audiences. https://www.rachelmayeri.com
 - **Rafael Luna Zelaya** (1) — Architect and researcher, School of Architecture, University of Technology Sydney. Architect who studies what he calls productive elements: building parts that are structural, performative and ornamental at once. https://faculti.net/wild-futures-ai-enabled-pollinator-nodes-for-sustainable-and-multi-species-design
+- **Rafael Yuste** (1) — Professor of Biological Sciences, Columbia University; chair of the Neurorights Foundation. Neuroscientist behind the BRAIN Initiative and the neurorights movement.
 - **Rafaela Cecconi** (1) — Designer. Rafaela Cecconi is a designer working on bio-based interfaces for the body; she showed NOOM, an electrochromic bacterial-cellulose patch, at Dutch Design Week 2026. https://ddw.nl/en/programme/noom-a-living-interface-for-menstrual-awarness
 - **Rafiu King Raji** (1) — Smart-textile researcher, Huizhou University. Smart-textile researcher who works on wearable sensors and electronic clothing.
 - **Rainforest Connection** (1) — Conservation-technology nonprofit founded by Topher White. Rainforest Connection (RFCx) builds solar-powered acoustic monitors from recycled phones that listen to forests for chainsaws and wildlife. https://rfcx.org
@@ -26112,6 +26410,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Sema Dumanli** (1) — Associate Professor of Electrical and Electronics Engineering, Boğaziçi University. Sema Dumanli designs implantable and wearable antennas, including bio-hybrid implants in which engineered bacteria change an antenna's signal.
 - **Sensor.Community** (1) — Open environmental data network (formerly Luftdaten.info, OK Lab Stuttgart). Volunteer network of home-built particulate sensors.
 - **Seokheun Choi** (1) — Professor of Electrical and Computer Engineering, Binghamton University. Seokheun Choi builds bacteria-powered biobatteries and living electronics, from paper batteries to probiotic power sources.
+- **Serena Camere** (1) — Assistant Professor, Faculty of Industrial Design Engineering, TU Delft. Design researcher on materials experience and growing materials for product design.
 - **Serina Tarkhanian** (1) — Designer and researcher. Writes on decolonial critique of more-than-human design.
 - **Seth Lazar** (1) — Professor of philosophy, Australian National University; head of the Machine Intelligence and Normative Theory (MINT) Lab. Seth Lazar works on the moral and political philosophy of AI, including the governance of AI agents. https://mintresearch.org/
 - **Seth Shipman** (1) — Associate Investigator, Gladstone Institutes; Associate Professor, UCSF. Bioengineer who turns living cells into recorders that write events into their own DNA. https://gladstone.org/people/seth-shipman
@@ -26158,11 +26457,13 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Stanford University Biodesign Challenge team** (1) — Student team, Stanford University; Biodesign Challenge 2025. Students at Stanford University who took part in the Biodesign Challenge, the international competition that pairs art and design students with biologists. Instructors include Charlotte McCurdy. https://www.biodesignchallenge.org/
 - **Stefan Kahl** (1) — Computer scientist; BirdNET lead, K. Lisa Yang Center for Conservation Bioacoustics (Cornell) and TU Chemnitz. Stefan Kahl develops deep-learning models that recognise bird and other animal sounds for biodiversity monitoring. https://birdnet.cornell.edu
 - **Stefano Nichele** (1) — Professor of Computer Science, Østfold University College and OsloMet. Stefano Nichele works on cellular automata, unconventional computing and collective intelligence.
+- **Steffen Steinert** (1) — Assistant Professor of Ethics and Philosophy of Technology, TU Delft. Philosopher of technology working on emotions, agency and brain–computer interfaces.
 - **Steffie de Gaetano** (1) — Artist-researcher, Hasselt University. Works on art-led participatory design with landscapes and more-than-human collaborators.
 - **Stella Kyratzi** (1) — Postdoctoral researcher, Department of Knowledge, Information and Innovation, Vrije Universiteit Amsterdam. Organisation researcher who studies how robots are taken up in everyday work, including robotic milking on Dutch dairy farms.
 - **Stephan Huber** (1) — Researcher, Chair of Psychological Ergonomics, Julius-Maximilians-Universität Würzburg. HCI researcher who explores co-creation with honeybees, offering them wax shapes to build on.
 - **Stephan Wensveen** (1) — Professor of Constructive Design Research, Industrial Design, Eindhoven University of Technology. Stephan Wensveen studies how products couple action and function, and how research through design produces knowledge. https://research.tue.nl/en/persons/stephan-sag-wensveen
 - **Stephanie Buijs** (1) — Animal welfare scientist, Agri-Food and Biosciences Institute (AFBI), Northern Ireland. Researcher of farm animal behaviour and welfare, including how dairy cows use automatic milking systems.
+- **Stephen H. Fairclough** (1) — Professor of Psychophysiology, Liverpool John Moores University. Psychophysiologist who defined physiological computing as a field and works on neuroergonomics and biocybernetic adaptation.
 - **Stephen Marsland** (1) — Professor, School of Mathematics and Statistics, Te Herenga Waka—Victoria University of Wellington. Mathematician and machine-learning researcher who co-develops AviaNZ, open-source software for analysing field recordings of birds.
 - **Stephen R. Kellert** (1) — Professor of Social Ecology, Yale School of the Environment (1943–2016). Social ecologist who turned the biophilia hypothesis into principles for architecture and design.
 - **Stephen Wallace** (1) — Professor of Chemical Biotechnology, University of Edinburgh. Leads a lab that engineers microbes to make chemicals from waste, including earlier routes from plastic to vanillin and paracetamol.
@@ -26194,6 +26495,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Sybille Neumeyer** (1) — Artist and researcher. Sybille Neumeyer works on insects, viruses and environmental data, combining archives, specimens and field research.
 - **Sylvain Martel** (1) — Professor, Polytechnique Montréal; director of the NanoRobotics Laboratory. Sylvain Martel pioneered steering magnetotactic bacteria with magnetic fields to move microrobots and deliver drugs.
 - **Sylvia Cifuentes** (1) — Assistant Professor of Environmental and Social Equity and Justice, Mount Holyoke College. Interdisciplinary scholar of Indigenous politics and global environmental change, with a focus on Amazonia.
+- **Søren Holm** (1) — Professor of Bioethics, University of Manchester. Bioethicist working on research ethics, stem cells and emerging biotechnologies.
 - **Tak Keung Chan** (1) — Designer; The Hong Kong Polytechnic University. Tak Keung Chan is a Hong Kong designer whose oyster-reef structure Reef of Hope won the 2025 James Dyson Award in Hong Kong. http://www.teamorz.com
 - **Takashi Ikegami** (1) — Professor, University of Tokyo; co-founder of Alternative Machine Inc.. Takashi Ikegami is an artificial-life researcher known for work on autonomy, androids such as Alter, and large-scale agent systems. https://www.alternativemachine.co.jp/
 - **Takeru Yazaki** (1) — Researcher, Inami Lab, RCAST, University of Tokyo. Designs mobile and location-based systems that support walking together and guided exploration outdoors.
@@ -26245,7 +26547,6 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Tony Fry** (1) — Design theorist; founder of The Studio at the Edge of the World. Design philosopher who writes on sustainment, defuturing and design after unsustainability.
 - **Tracy Fullerton** (1) — Professor and director of the USC Game Innovation Lab. Game designer and educator who makes experimental games.
 - **Troika** (1) — Art and design studio (Eva Rucki, Conny Freyer, Sebastien Noel). London art collective making installations and speculative objects about perception, technology and nature. https://troika.uk.com/
-- **Tsutomu Sawai** (1) — Associate Professor, Graduate School of Humanities and Social Sciences, Hiroshima University. Tsutomu Sawai is a bioethicist working on human brain organoids, embryo models and public attitudes toward stem-cell research.
 - **Tsuyoshi Shimmura** (1) — Researcher, Faculty of Agriculture, Tokyo University of Agriculture and Technology. Poultry behaviour and neuroscience researcher; with acoustic engineers he develops systems that answer chicks' calls the way a hen would.
 - **Turenscape** (1) — Landscape architecture firm. Turenscape is the landscape architecture firm founded by Kongjian Yu, known for 'sponge city' designs that work with water. https://www.turenscape.com/
 - **Tuurm** (1) — Interactive design studio founded by Zurich University of the Arts graduates. Zurich studio that builds tactile installations for museums and public spaces; its founders made SOMA at ZHdK with FinalSpark. https://tuurm.ch
