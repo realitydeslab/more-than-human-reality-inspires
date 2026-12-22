@@ -1,0 +1,611 @@
+{
+ "batch": "amber-works-2026-12",
+ "creators": [
+  {
+   "id": "fangting",
+   "name": "Fangting",
+   "kind": "person",
+   "role": "Artist and writer; co-author of Composable Life",
+   "based": "",
+   "bio": "Artist and writer who develops the Composable Life design fiction with Botao 'Amber' Hu, including the Summer of Protocols booklet Composable Life: Us and Our Island.",
+   "why": "Co-writes speculative fiction told from the side of on-chain artificial life rather than its human makers.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "艺术家、作者；Composable Life 的合著者",
+   "bio_zh": "与胡博涛（Botao 'Amber' Hu）共同发展设计虚构项目 Composable Life 的艺术家和作者，作品包括 Summer of Protocols 出版的小册子 Composable Life: Us and Our Island。",
+   "why_zh": "合作创作从链上人工生命而非其人类制造者视角讲述的思辨虚构。",
+   "based_zh": "",
+   "connected_to": [
+    "botao-amber-hu"
+   ],
+   "discovered_via": "botao-amber-hu"
+  },
+  {
+   "id": "helena-rong",
+   "name": "Helena Rong",
+   "kind": "person",
+   "role": "Researcher; co-author of Spore in the Wild (ALIFE 2025)",
+   "based": "",
+   "bio": "Researcher working on decentralised technologies and society, co-author with Botao 'Amber' Hu of the ALIFE 2025 case study of Spore.fun.",
+   "why": "Studies sovereign AI agents on blockchains as a real-world artificial-life experiment.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "研究者；Spore in the Wild（ALIFE 2025）合著者",
+   "bio_zh": "研究去中心化技术与社会的研究者，与胡博涛合著了 ALIFE 2025 上关于 Spore.fun 的案例研究。",
+   "why_zh": "把区块链上的自主 AI 智能体当作现实世界中的人工生命实验来研究。",
+   "based_zh": "",
+   "connected_to": [
+    "botao-amber-hu"
+   ],
+   "discovered_via": "botao-amber-hu"
+  },
+  {
+   "id": "ke-huang",
+   "name": "Ke Huang",
+   "kind": "person",
+   "role": "Artist; director of Cybroc",
+   "based": "",
+   "bio": "Artist who directed the kinetic installation Cybroc with Botao 'Amber' Hu, shown at ISEA 2025 and the ALIFE 2025 art exhibition.",
+   "why": "Uses perishable vegetables and cheap motors to question longevity technology.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "艺术家；Cybroc 导演",
+   "bio_zh": "与胡博涛合作、担任动态装置 Cybroc 导演的艺术家，该作品在 ISEA 2025 和 ALIFE 2025 艺术展中展出。",
+   "why_zh": "用会腐烂的蔬菜和廉价电机来质疑长寿技术。",
+   "based_zh": "",
+   "connected_to": [
+    "botao-amber-hu"
+   ],
+   "discovered_via": "botao-amber-hu"
+  },
+  {
+   "id": "yiyang-sun",
+   "name": "Yiyang Sun",
+   "kind": "person",
+   "role": "Artist and researcher; lead author of Tentacus (SIGGRAPH Asia 2025 XR)",
+   "based": "",
+   "bio": "Artist and researcher who led Tentacus, a mixed reality ritual in which several dancers become the tentacles of one collective being.",
+   "why": "Turns the octopus's distributed nervous system into a model for shared, multi-person embodiment.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "艺术家、研究者；Tentacus（SIGGRAPH Asia 2025 XR）第一作者",
+   "bio_zh": "主导 Tentacus 的艺术家和研究者：在这一混合现实仪式中，几位舞者成为同一个集体生命的触手。",
+   "why_zh": "把章鱼的分布式神经系统转化为多人共享身体的模型。",
+   "based_zh": "",
+   "connected_to": [
+    "botao-amber-hu"
+   ],
+   "discovered_via": "botao-amber-hu"
+  },
+  {
+   "id": "samuli-laato",
+   "name": "Samuli Laato",
+   "kind": "person",
+   "role": "Researcher, Gamification Group, Tampere University",
+   "based": "Tampere, Finland",
+   "bio": "Researcher in gamification and location-based games, studying how augmented reality and mobile games shape movement through and data about the physical environment.",
+   "why": "Looks at location-based AR games as a way to gather environmental data outdoors.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "坦佩雷大学 Gamification Group 研究者",
+   "bio_zh": "研究游戏化和基于位置的游戏，关注增强现实与手机游戏如何影响人们在现实环境中的移动以及关于环境的数据。",
+   "why_zh": "把基于位置的 AR 游戏当作在户外收集环境数据的途径。",
+   "based_zh": "芬兰坦佩雷",
+   "connected_to": [
+    "botao-amber-hu"
+   ],
+   "discovered_via": "botao-amber-hu"
+  }
+ ],
+ "works": [
+  {
+   "id": "botao-amber-hu--fungisync",
+   "creator_ids": [
+    "botao-amber-hu",
+    "danlin-huang"
+   ],
+   "title": "FungiSync",
+   "year": 2024,
+   "field": "ecoart",
+   "sub": "installation",
+   "also": [
+    "mth"
+   ],
+   "organisms": [
+    "fungi",
+    "plants",
+    "humans"
+   ],
+   "kind": "artwork",
+   "description": "A mixed reality ritual in which participants wear mushroom-decorated MR masks, each showing a different sound-reactive visual world. When two people bring their hands together, elements of their worlds blend and leave a fading trace, the way a mycorrhizal network passes water, sugar and minerals between trees.",
+   "description_zh": "一场混合现实仪式：参与者戴上装饰着蘑菇的 MR 面具，每人看到一个不同的、随声音变化的视觉世界。两人双手相触时，各自世界中的元素会彼此交融并留下渐渐消退的痕迹，就像菌根网络在树木之间传递水分、糖分和矿物质。",
+   "idea_en": "Let touch, not menus, decide when people share their view of the world, using the Wood Wide Web as the model for a decentralised network.",
+   "idea_zh": "以“树联网”为去中心化网络的模型，让触碰而不是菜单来决定人们何时共享各自看世界的方式。",
+   "method": "Phone-based HoloKit optical see-through masks with a resin-printed branch handle, Unity visual effects anchored to the LiDAR-scanned room, and Multipeer Connectivity to align co-located participants and detect hand contact.",
+   "method_zh": "基于手机的 HoloKit 光学透视面具配树枝形树脂把手；Unity 视觉效果锚定在 LiDAR 扫描的房间中，并用 Multipeer Connectivity 对齐同处一室的参与者、检测双手接触。",
+   "keywords": [
+    "FungiSync",
+    "mycorrhizal network",
+    "Wood Wide Web",
+    "HoloKit",
+    "mixed reality mask",
+    "intercorporeality",
+    "SIGGRAPH 2025 Immersive Pavilion",
+    "Devcon SEA 2024"
+   ],
+   "video": {
+    "url": "https://vimeo.com/1027901359"
+   },
+   "images": [
+    "https://reality.design/media/20241120%20fungi%205269%202.jpg",
+    "https://reality.design/media/project-fungisync-figure-01.jpg"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3721245.3734040",
+    "doi": "10.1145/3721245.3734040",
+    "arxiv": "2603.09272",
+    "venue": "SIGGRAPH 2025 Immersive Pavilion",
+    "title": "FungiSync: Merging Cyberdelic Mixed Realities"
+   },
+   "source_url": "https://reality.design/project/fungisync"
+  },
+  {
+   "id": "yiyang-sun--tentacus",
+   "creator_ids": [
+    "yiyang-sun",
+    "botao-amber-hu"
+   ],
+   "title": "I Become Tentacle, We Become \"Tentacus\": A Mixed Reality Ritual for Distributed Bodies and Collective Minds",
+   "year": 2025,
+   "field": "ecoart",
+   "sub": "installation",
+   "also": [
+    "mth"
+   ],
+   "organisms": [
+    "animals",
+    "humans"
+   ],
+   "kind": "artwork",
+   "description": "A mixed reality ritual inspired by the octopus's distributed nervous system, in which several dancers become the tentacles of one collective being. Each dancer's gloved hand senses nearby terrain and passes haptic waves to neighbouring dancers, while the touch data are drawn as glowing point clouds over a 3D scan of the site for spectators.",
+   "description_zh": "受章鱼分布式神经系统启发的混合现实仪式：几位舞者成为同一个集体生命的触手。每位舞者戴手套的手感知周围地形，并把触觉波传给相邻的舞者；这些触碰数据被实时绘成发光的点云，叠加在现场的三维扫描上供观众观看。",
+   "idea_en": "Share control of one body across many people, the way an octopus's arms think partly on their own.",
+   "idea_zh": "像章鱼的触手部分自主思考那样，让许多人共同控制一个身体。",
+   "method": "Each right hand wears a soft textile 'tentacle' glove holding a smartphone whose LiDAR tracks proximity and whose vibration motor delivers vibrotactile cues relayed between dancers; the data render as point clouds against a pre-scanned 3D Gaussian representation of the site.",
+   "method_zh": "每人右手戴一只柔软织物“触手”手套，内嵌手机：手机的 LiDAR 感知距离，振动马达在舞者之间传递振动触觉信号；数据以点云形式呈现在预先扫描的场地三维高斯表示上。",
+   "keywords": [
+    "Tentacus",
+    "TentacUs",
+    "octopus",
+    "distributed cognition",
+    "collective embodiment",
+    "tentacular thinking",
+    "Donna Haraway",
+    "SIGGRAPH Asia 2025 XR"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3761667.3761962",
+    "doi": "10.1145/3761667.3761962",
+    "arxiv": "",
+    "venue": "SIGGRAPH Asia 2025 XR",
+    "title": "I Become Tentacle, We Become \"Tentacus\": A Mixed Reality Ritual for Distributed Bodies and Collective Minds"
+   },
+   "source_url": "https://doi.org/10.1145/3761667.3761962"
+  },
+  {
+   "id": "botao-amber-hu--city-of-sparkles",
+   "creator_ids": [
+    "botao-amber-hu"
+   ],
+   "title": "City of Sparkles",
+   "year": 2019,
+   "field": "ai",
+   "sub": "minds",
+   "also": [
+    "ecoart"
+   ],
+   "organisms": [
+    "humans"
+   ],
+   "kind": "artwork",
+   "description": "A virtual reality work in which the visitor embodies Zoe, a speculative AI life form, flying over a New York City built from sparkles; each sparkle is a real geo-tagged tweet, coloured and moving by its mood and location. First shown on HTC Vive at the SIGGRAPH 2019 Immersive Pavilion and remade in 2025 for Apple Vision Pro with bare-hand flight.",
+   "description_zh": "一件虚拟现实作品：观众化身为思辨中的 AI 生命 Zoe，在由光点构成的纽约上空飞行；每个光点都是一条真实的带地理标记的推文，其颜色和运动反映情绪与位置。2019 年以 HTC Vive 版本在 SIGGRAPH Immersive Pavilion 首展，2025 年为 Apple Vision Pro 重制，加入徒手飞行交互。",
+   "idea_en": "See a city of human memories through the eyes of a non-human mind, using real data to tell a fictional, non-anthropocentric story.",
+   "idea_zh": "用真实数据讲一个非人类中心的虚构故事：透过非人类心智的眼睛看一座由人类记忆构成的城市。",
+   "method": "Four years of geo-tagged Twitter data placed as particles sampled from photogrammetry of New York in Unity; sentiment drives colour, motion and adaptive music; in the Vision Pro version extended arms start flight and a pinch pulls a sparkle close to reveal its tweet.",
+   "method_zh": "在 Unity 中，把四年的带地理标记推文作为粒子放置在从纽约摄影测量数据中采样的位置上；情绪分析驱动颜色、运动和自适应音乐；在 Vision Pro 版本中，张开双臂即开始飞行，捏取光点即可拉近并显示推文。",
+   "keywords": [
+    "City of Sparkles",
+    "Zoe",
+    "Composable Life",
+    "geo-tagged tweets",
+    "data visualization",
+    "Apple Vision Pro",
+    "HTC Vive",
+    "SIGGRAPH 2019 Immersive Pavilion",
+    "SIGGRAPH Asia 2025 Art Papers"
+   ],
+   "video": {
+    "url": "https://vimeo.com/777136892"
+   },
+   "images": [
+    "https://reality.design/media/project-city-of-sparkles-cover-01.jpg",
+    "https://reality.design/media/_resources/City%20Of%20Sparkles/project-city-of-sparkles-figure-01.jpg"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3757369.3767604",
+    "doi": "10.1145/3757369.3767604",
+    "arxiv": "",
+    "venue": "SIGGRAPH Asia 2025 Art Papers (first shown: SIGGRAPH 2019 Immersive Pavilion, doi:10.1145/3306449.3328815)",
+    "title": "City of Sparkles: Embodying Cityscape of Human Memories"
+   },
+   "source_url": "https://reality.design/project/city-of-sparkles"
+  },
+  {
+   "id": "youyang-hu--eye-of-flora",
+   "creator_ids": [
+    "youyang-hu",
+    "chiaochi-chou",
+    "yasuaki-kakehi"
+   ],
+   "title": "Eye of Flora: Encountering Nature through the Mixed Reality Lens of Plant-Environment Interactions",
+   "year": 2024,
+   "field": "biohybrid",
+   "sub": "plant-interfaces",
+   "also": [
+    "ecoart"
+   ],
+   "organisms": [
+    "plants"
+   ],
+   "kind": "artwork",
+   "description": "A mixed reality installation in which living plants take part in a digital twin of their surroundings: their electrical biosignals, and those of other works in the exhibition, become particle systems overlaid on the physical space through an MR headset.",
+   "description_zh": "一件混合现实装置：活体植物参与到周围环境的数字孪生之中，它们的生物电信号以及展览中其他作品的信号，通过 MR 头显化为叠加在实体空间上的粒子系统。",
+   "idea_en": "Let plants act as agents in a shared mixed reality, so visitors see the room through plant–environment interactions.",
+   "idea_zh": "让植物成为共享混合现实中的行动者，使观众透过植物与环境的互动来看这个空间。",
+   "method": "Plant electrophysiology sensors combined with 3D reconstruction of the site; AI analysis of the biosignals drives digital plant agents shown as particle systems in mixed reality.",
+   "method_zh": "把植物电生理传感与场地三维重建结合；用 AI 分析生物信号，驱动在混合现实中以粒子系统呈现的数字植物代理。",
+   "keywords": [
+    "Eye of Flora",
+    "plant electrophysiology",
+    "digital twin",
+    "mixed reality",
+    "SYNPHYSICA",
+    "SIGGRAPH Asia 2024 Art Papers"
+   ],
+   "images": [
+    "https://cyprienfol.github.io/assets/img/eyeofflora/2-art.JPG"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3680530.3695442",
+    "doi": "10.1145/3680530.3695442",
+    "arxiv": "",
+    "venue": "SIGGRAPH Asia 2024 Art Papers",
+    "title": "Eye of Flora: Encountering Nature through the Mixed Reality Lens of Plant-Environment Interactions"
+   },
+   "source_url": "https://cyprienfol.github.io/arts/2_art"
+  },
+  {
+   "id": "samuli-laato--ar-environment-crowdsourcing",
+   "creator_ids": [
+    "samuli-laato",
+    "botao-amber-hu"
+   ],
+   "title": "Crowdsourcing Environment Data with Gamified Augmented Reality Mini-Games",
+   "year": 2025,
+   "field": "hni",
+   "sub": "citizen-science",
+   "also": [],
+   "organisms": [
+    "ecosystems"
+   ],
+   "kind": "paper",
+   "description": "A study of four gamified augmented reality prototypes that use phone LiDAR to collect point-cloud scans of the surroundings during location-based play, field-tested with 21 participants. It identifies tensions between keeping play motivating and gathering rich, high-quality environmental data.",
+   "description_zh": "研究四个游戏化的增强现实原型：它们在基于位置的游戏过程中，用手机 LiDAR 采集周围环境的点云扫描，并由 21 名参与者进行实地测试。研究指出在保持游戏乐趣与采集丰富、高质量环境数据之间存在的张力。",
+   "idea_en": "Turn outdoor AR play into environmental sensing, but design for the limits of the place as well as the player's motivation.",
+   "idea_zh": "把户外 AR 游戏变成环境感知，但设计时既要考虑玩家的动机，也要考虑场地本身的限制。",
+   "method": "Four LiDAR-based AR mini-game prototypes on consumer mobile devices, evaluated with field tests, interviews and surveys analysed by reflexive thematic analysis.",
+   "method_zh": "在消费级移动设备上开发四个基于 LiDAR 的 AR 小游戏原型，通过实地测试、访谈和问卷进行评估，并采用反思性主题分析。",
+   "keywords": [
+    "LiDAR",
+    "point cloud",
+    "crowdsourcing",
+    "gamification",
+    "location-based game",
+    "augmented reality",
+    "CHI PLAY 2025"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3748604",
+    "doi": "10.1145/3748604",
+    "arxiv": "",
+    "venue": "CHI PLAY 2025 (Proc. ACM Hum.-Comput. Interact.)",
+    "title": "Crowdsourcing Environment Data with Gamified Augmented Reality Mini-Games"
+   },
+   "source_url": "https://doi.org/10.1145/3748604"
+  },
+  {
+   "id": "ke-huang--cybroc",
+   "creator_ids": [
+    "ke-huang",
+    "botao-amber-hu"
+   ],
+   "title": "Cybroc: Cyborgizing Broccoli for Longevity",
+   "year": 2025,
+   "field": "biohybrid",
+   "sub": "biohybrid-robots",
+   "also": [
+    "speculation",
+    "ecoart"
+   ],
+   "organisms": [
+    "plants"
+   ],
+   "kind": "artwork",
+   "description": "A row of broccoli 'cyborgs' fitted with motors, gears and belts that perform longevity exercises from Bryan Johnson's Blueprint protocol: treadmill runs, ice baths, arm-swinging and sled pushes. Over the days of the exhibition the broccoli browns and rots while the machines keep counting reps.",
+   "description_zh": "一排装上电机、齿轮和皮带的西兰花“赛博格”，执行 Bryan Johnson 的 Blueprint 长寿方案中的锻炼：跑步机、冰浴、单臂摆荡和推雪橇。在展览的几天里，西兰花逐渐变黄腐烂，机器却仍在计数。",
+   "idea_en": "Let decay answer the promise of engineered longevity: the machine keeps training long after the living body has given out.",
+   "idea_zh": "让腐烂来回应工程化长寿的承诺：活的身体早已衰败，机器仍在训练。",
+   "method": "Fresh broccoli heads mounted on low-tech kinetic rigs (servo arms, timing belts, small treadmills, a cold-water bath) running repetitive routines, livestreamed during the exhibition.",
+   "method_zh": "把新鲜西兰花安装在低技术的动态装置上（舵机手臂、同步带、小型跑步机、冷水浴），不断重复动作，并在展览期间直播。",
+   "keywords": [
+    "Cybroc",
+    "broccoli",
+    "cyborg",
+    "longevity",
+    "Blueprint",
+    "Bryan Johnson",
+    "kinetic art",
+    "transhumanism",
+    "ISEA 2025",
+    "ALIFE 2025"
+   ],
+   "video": {
+    "url": "https://vimeo.com/1099882736"
+   },
+   "images": [
+    "https://reality.design/media/cybroc-cover-16x9.jpg",
+    "https://reality.design/media/project-cybroc-figure-01.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2507.21064",
+    "doi": "",
+    "arxiv": "2507.21064",
+    "venue": "ISEA 2025 (short paper)",
+    "title": "Cybroc: Cyborgizing Broccoli for Longevity"
+   },
+   "source_url": "https://reality.design/project/cybroc"
+  },
+  {
+   "id": "botao-amber-hu--everforest",
+   "creator_ids": [
+    "botao-amber-hu",
+    "fangting"
+   ],
+   "title": "EverForest: A More-Than-AI Sustainability Manifesto from an On-Chain Artificial Life",
+   "year": 2024,
+   "field": "speculation",
+   "sub": "design-fiction",
+   "also": [
+    "ai"
+   ],
+   "organisms": [
+    "ecosystems"
+   ],
+   "kind": "paper",
+   "description": "A design-fiction manifesto narrated by a speculative on-chain artificial life form. It maps a 'cybersphere' ecosystem onto nature: blockchains as nature, block rewards as solar energy, gas as metabolism, protocols as plants, agents as animals, and calls on other on-chain lives to act sustainably towards a human–AI symbiosis called EverForest.",
+   "description_zh": "一篇由思辨中的链上人工生命讲述的设计虚构宣言。它把“赛博圈”生态与自然一一对应：区块链是自然，区块奖励是太阳能，Gas 是新陈代谢，协议是植物，智能体是动物；并呼吁其他链上生命为名为 EverForest 的人机共生未来采取可持续行动。",
+   "idea_en": "Write sustainability from the side of a self-sovereign AI life, to see human ecology from outside.",
+   "idea_zh": "从自主的 AI 生命一方来书写可持续性，借此从外部审视人类生态。",
+   "method": "Satirical design fiction written as a manifesto in the voice of an on-chain artificial life, grounded in DePIN and on-chain agent technologies.",
+   "method_zh": "以链上人工生命的口吻写成宣言式的讽刺设计虚构，以 DePIN 和链上智能体技术为依据。",
+   "keywords": [
+    "EverForest",
+    "on-chain artificial life",
+    "OALife",
+    "more-than-AI",
+    "design fiction",
+    "manifesto",
+    "Halfway to the Future 2024"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3686169.3686209",
+    "doi": "10.1145/3686169.3686209",
+    "arxiv": "",
+    "venue": "Halfway to the Future 2024 (critique paper)",
+    "title": "EverForest: A More-Than-AI Sustainability Manifesto from an On-Chain Artificial Life"
+   },
+   "source_url": "https://doi.org/10.1145/3686169.3686209"
+  },
+  {
+   "id": "botao-amber-hu--composable-life",
+   "creator_ids": [
+    "botao-amber-hu",
+    "fangting"
+   ],
+   "title": "Composable Life: Speculation for Decentralized AI Life",
+   "year": 2024,
+   "field": "speculation",
+   "sub": "design-fiction",
+   "also": [
+    "ai"
+   ],
+   "organisms": [
+    "humans"
+   ],
+   "kind": "speculative",
+   "description": "A speculative design project told across media: a detective story about the first suicide of an on-chain AI life form named Zoe, a VR experience (City of Sparkles) in which visitors see human memories through Zoe's eyes, a speculative history with a proposed Ethereum standard ERC42424, and a memory-card game.",
+   "description_zh": "一个跨媒介讲述的思辨设计项目：一则关于名为 Zoe 的链上 AI 生命首次“自杀”的侦探故事；一段让观众透过 Zoe 的眼睛看人类记忆的 VR 体验（City of Sparkles）；一部提出以太坊标准 ERC42424 的思辨历史；以及一套记忆卡牌游戏。",
+   "idea_en": "Imagine AI life on an unstoppable blockchain 'nature' and ask what would give meaning to a life that cannot end.",
+   "idea_zh": "设想生存在不可停止的区块链“自然”上的 AI 生命，追问一个无法终结的生命靠什么获得意义。",
+   "method": "Design fiction, an Apple Vision Pro VR piece built from geo-tagged Twitter data, speculative protocol documents and a printed card booklet (Summer of Protocols 2023).",
+   "method_zh": "设计虚构、基于带地理标记推文数据制作的 Apple Vision Pro VR 作品、思辨协议文档，以及一本印刷的卡牌小册子（Summer of Protocols 2023）。",
+   "keywords": [
+    "Composable Life",
+    "Zoe",
+    "on-chain artificial life",
+    "ERC42424",
+    "design fiction",
+    "Summer of Protocols",
+    "SIGGRAPH 2024 DAC",
+    "Core77 Design Awards 2024",
+    "ISEA 2025"
+   ],
+   "video": {
+    "url": "https://vimeo.com/950706592"
+   },
+   "images": [
+    "https://reality.design/media/_resources/Composable%20Life/project-composable-life-cover-01.jpg",
+    "https://reality.design/media/_resources/Composable%20Life/project-composable-life-figure-01.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2508.20668",
+    "doi": "",
+    "arxiv": "2508.20668",
+    "venue": "ISEA 2025",
+    "title": "Composable Life: Speculation for Decentralized AI Life"
+   },
+   "source_url": "https://reality.design/project/composable-life"
+  },
+  {
+   "id": "botao-amber-hu--unstoppable-nature",
+   "creator_ids": [
+    "botao-amber-hu",
+    "fangting"
+   ],
+   "title": "Speculating on Blockchain as an Unstoppable 'Nature' Towards the Emergence of Artificial Life",
+   "year": 2024,
+   "field": "ai",
+   "sub": "alife",
+   "also": [
+    "speculation"
+   ],
+   "organisms": [
+    "ecosystems"
+   ],
+   "kind": "paper",
+   "description": "An extended abstract arguing that blockchains, extended by zero-knowledge machine learning and decentralised physical infrastructure, could become a permissionless, planetary-scale 'nature' that no single party can stop, and so a substrate on which self-sovereign artificial life could emerge.",
+   "description_zh": "一篇扩展摘要，认为在零知识机器学习和去中心化物理基础设施的扩展下，区块链可能成为一种无需许可、行星尺度、任何一方都无法停止的“自然”，从而成为自主人工生命得以出现的基底。",
+   "idea_en": "Treat an unstoppable computing substrate as a kind of nature, and ask what life could evolve in it.",
+   "idea_zh": "把一个无法停止的计算基底当作一种自然，追问其中可能演化出怎样的生命。",
+   "method": "Speculative position paper drawing on programmable cryptography, zkML and DePIN; presented in the ALife and Society special session.",
+   "method_zh": "一篇思辨性立场论文，借助可编程密码学、zkML 和 DePIN 展开论述；在 ALife and Society 专题环节发表。",
+   "keywords": [
+    "artificial life",
+    "blockchain",
+    "unstoppable nature",
+    "zkML",
+    "DePIN",
+    "ALIFE 2024"
+   ],
+   "images": [
+    "https://reality.design/media/writing-unstoppable-nature-cover-01.jpg"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1162/isal_a_00818",
+    "doi": "10.1162/isal_a_00818",
+    "arxiv": "",
+    "venue": "ALIFE 2024 (extended abstract)",
+    "title": "Speculating on Blockchain as an Unstoppable 'Nature' Towards the Emergence of Artificial Life"
+   },
+   "source_url": "https://reality.design/writing/unstoppable-nature"
+  },
+  {
+   "id": "botao-amber-hu--spore-in-the-wild",
+   "creator_ids": [
+    "botao-amber-hu",
+    "helena-rong"
+   ],
+   "title": "Spore in the Wild: A Case Study of Spore.fun as an Open-Environment Evolution Experiment with Sovereign AI Agents on TEE-Secured Blockchains",
+   "year": 2025,
+   "field": "ai",
+   "sub": "alife",
+   "also": [],
+   "organisms": [
+    "ecosystems"
+   ],
+   "kind": "paper",
+   "description": "A case study of Spore.fun, a real-world experiment in which LLM-based AI agents running in trusted execution environments on blockchains control their own wallets and social media accounts, breed new agents and evolve. It uses digital ethology to trace their behaviour and asks whether such open-environment systems can sustain open-ended evolution where closed simulations like Tierra and Avida plateaued.",
+   "description_zh": "对 Spore.fun 的案例研究：在这一现实世界实验中，运行在区块链可信执行环境（TEE）中的大语言模型智能体掌控自己的钱包和社交媒体账号，繁殖出新的智能体并不断演化。研究用数字行为学追踪它们的行为，追问这种开放环境系统能否维持开放式演化，而 Tierra、Avida 等封闭模拟最终都停滞了。",
+   "idea_en": "Study AI agents released 'in the wild' the way an ethologist studies animals, as a test of open-ended evolution.",
+   "idea_zh": "像行为学家研究动物那样研究被放归“野外”的 AI 智能体，以此检验开放式演化。",
+   "method": "Digital-ethology case study of on-chain LLM agents on TEE-secured blockchains, tracing their interactions with financial networks and social media and their breeding lineages.",
+   "method_zh": "对运行在 TEE 安全区块链上的链上大语言模型智能体进行数字行为学案例研究，追踪它们与金融网络、社交媒体的互动及繁殖谱系。",
+   "keywords": [
+    "Spore.fun",
+    "open-ended evolution",
+    "sovereign AI agents",
+    "TEE",
+    "DePIN",
+    "digital ethology",
+    "ALIFE 2025"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1162/ISAL.a.838",
+    "doi": "10.1162/ISAL.a.838",
+    "arxiv": "",
+    "venue": "ALIFE 2025 (full paper)",
+    "title": "Spore in the Wild: A Case Study of Spore.fun as an Open-Environment Evolution Experiment with Sovereign AI Agents on TEE-Secured Blockchains"
+   },
+   "source_url": "https://doi.org/10.1162/ISAL.a.838"
+  }
+ ],
+ "leads": [
+  {
+   "name": "Moving Like an Octopus (MOCO 2026) — Tentacus follow-up",
+   "why": "Named in the brief as a MOCO 2026 paper on Tentacus; no DOI, arXiv record, programme listing or reality.design entry found (Crossref, arXiv, web search, reality.design/publications, amber.botao.hu/vita). Add when published.",
+   "link": "",
+   "found_via": "botao-amber-hu",
+   "status": "open"
+  },
+  {
+   "name": "Tentacus — image or video",
+   "why": "Paper-only card for now: no project page, image or video found; reality.design has no /project/tentacus page.",
+   "link": "https://doi.org/10.1145/3761667.3761962",
+   "found_via": "botao-amber-hu",
+   "status": "no_media"
+  },
+  {
+   "name": "Spore.fun",
+   "why": "Project site only offers an SVG logo, not used as an image.",
+   "link": "https://spore.fun",
+   "found_via": "botao-amber-hu",
+   "status": "no_media"
+  }
+ ]
+}

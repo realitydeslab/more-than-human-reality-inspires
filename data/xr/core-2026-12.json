@@ -54,7 +54,8 @@
   "living"
  ],
  "danlin-huang--feltsight": [
-  "umwelt"
+  "umwelt",
+  "embody"
  ],
  "ella-raidel--no-path": [
   "art"
@@ -128,7 +129,9 @@
   "theory"
  ],
  "jiabao-li--echovision": [
-  "umwelt"
+  "umwelt",
+  "embody",
+  "art"
  ],
  "jiabao-li--once-a-glacier": [
   "art"
@@ -306,5 +309,10 @@
  "zhuying-li--naturecapture": [
   "nature",
   "field"
+ ],
+ "botao-amber-hu--human-augmentation": [
+  "umwelt",
+  "embody",
+  "theory"
  ]
 }

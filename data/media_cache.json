@@ -52355,5 +52355,197 @@
   "ok": false,
   "type": "image",
   "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ "video:vimeo:1027901359": {
+  "url": "https://vimeo.com/1027901359",
+  "ok": true,
+  "platform": "vimeo",
+  "id": "1027901359",
+  "embeddable": true,
+  "title": "FungiSync - website",
+  "thumbnail": "https://i.vimeocdn.com/video/1951679409-6f38aa6ad8736e0dd9f3f45a91ce2446f722ba8f1f8aa92911b79951bbdba879-d?f=webp&region=us"
+ },
+ "img:https://reality.design/media/20241120%20fungi%205269%202.jpg": {
+  "url": "https://reality.design/media/20241120%20fungi%205269%202.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://reality.design/media/project-fungisync-figure-01.jpg": {
+  "url": "https://reality.design/media/project-fungisync-figure-01.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "doi:10.1145/3721245.3734040": {
+  "doi": "10.1145/3721245.3734040",
+  "ok": true,
+  "type": "doi",
+  "title": "FungiSync: Merging Cyberdelic Mixed Realities",
+  "year": 2025,
+  "venue": "Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Immersive Pavilion",
+  "url": "https://doi.org/10.1145/3721245.3734040"
+ },
+ "arxiv:2603.09272": {
+  "arxiv": "2603.09272",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Entangling Like Mycorrhizae: Mixing Realities Through Touch in \"FungiSync\"",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2603.09272"
+ },
+ "doi:10.1145/3761667.3761962": {
+  "doi": "10.1145/3761667.3761962",
+  "ok": true,
+  "type": "doi",
+  "title": "I Become Tentacle, We Become \"Tentacus\": A Mixed Reality Ritual for Distributed Bodies and Collective Minds",
+  "year": 2025,
+  "venue": "SIGGRAPH Asia 2025 XR",
+  "url": "https://doi.org/10.1145/3761667.3761962"
+ },
+ "video:vimeo:777136892": {
+  "url": "https://vimeo.com/777136892",
+  "ok": true,
+  "platform": "vimeo",
+  "id": "777136892",
+  "embeddable": true,
+  "title": "City_Of_Sparkles-website",
+  "thumbnail": "https://i.vimeocdn.com/video/1560065698-1fd9111cc88f9872af1a9d4c0c78325a61beb5cc36f8c0903d20d4e76908d40c-d?f=webp&region=us"
+ },
+ "img:https://reality.design/media/project-city-of-sparkles-cover-01.jpg": {
+  "url": "https://reality.design/media/project-city-of-sparkles-cover-01.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://reality.design/media/_resources/City%20Of%20Sparkles/project-city-of-sparkles-figure-01.jpg": {
+  "url": "https://reality.design/media/_resources/City%20Of%20Sparkles/project-city-of-sparkles-figure-01.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "doi:10.1145/3757369.3767604": {
+  "doi": "10.1145/3757369.3767604",
+  "ok": true,
+  "type": "doi",
+  "title": "City of Sparkles: Embodying Cityscape of Human Memories",
+  "year": 2025,
+  "venue": "Proceedings of the SIGGRAPH Asia 2025 Art Papers",
+  "url": "https://doi.org/10.1145/3757369.3767604"
+ },
+ "img:https://cyprienfol.github.io/assets/img/eyeofflora/2-art.JPG": {
+  "url": "https://cyprienfol.github.io/assets/img/eyeofflora/2-art.JPG",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "doi:10.1145/3680530.3695442": {
+  "doi": "10.1145/3680530.3695442",
+  "ok": true,
+  "type": "doi",
+  "title": "Eye of Flora: Encountering Nature through the Mixed Reality Lens of Plant-Environment Interactions",
+  "year": 2024,
+  "venue": "SIGGRAPH Asia 2024 Art Papers",
+  "url": "https://doi.org/10.1145/3680530.3695442"
+ },
+ "doi:10.1145/3748604": {
+  "doi": "10.1145/3748604",
+  "ok": true,
+  "type": "doi",
+  "title": "Crowdsourcing Environment Data with Gamified Augmented Reality Mini-Games",
+  "year": 2025,
+  "venue": "Proceedings of the ACM on Human-Computer Interaction",
+  "url": "https://doi.org/10.1145/3748604"
+ },
+ "video:vimeo:1099882736": {
+  "url": "https://vimeo.com/1099882736",
+  "ok": true,
+  "platform": "vimeo",
+  "id": "1099882736",
+  "embeddable": true,
+  "title": "Cybroc",
+  "thumbnail": "https://i.vimeocdn.com/video/2034950912-72f2f4cbcfbf960c6411c4b93cd36ab21c9067e50cc0794172742fe481731edc-d?f=webp&region=us"
+ },
+ "img:https://reality.design/media/cybroc-cover-16x9.jpg": {
+  "url": "https://reality.design/media/cybroc-cover-16x9.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://reality.design/media/project-cybroc-figure-01.jpg": {
+  "url": "https://reality.design/media/project-cybroc-figure-01.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2507.21064": {
+  "arxiv": "2507.21064",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Cybroc: Cyborgizing Broccoli for Longevity",
+  "year": 2025,
+  "url": "https://arxiv.org/abs/2507.21064"
+ },
+ "doi:10.1145/3686169.3686209": {
+  "doi": "10.1145/3686169.3686209",
+  "ok": true,
+  "type": "doi",
+  "title": "EverForest: A More-Than-AI Sustainability Manifesto from an On-Chain Artificial Life",
+  "year": 2024,
+  "venue": "Proceedings of the Halfway to the Future Symposium",
+  "url": "https://doi.org/10.1145/3686169.3686209"
+ },
+ "video:vimeo:950706592": {
+  "url": "https://vimeo.com/950706592",
+  "ok": true,
+  "platform": "vimeo",
+  "id": "950706592",
+  "embeddable": true,
+  "title": "Composable life 4K - website",
+  "thumbnail": "https://i.vimeocdn.com/video/1896255756-4ab53d4200e975c3daf926159b81367c059ef32da7c2381c6eb67a864af97456-d?f=webp&region=us"
+ },
+ "img:https://reality.design/media/_resources/Composable%20Life/project-composable-life-cover-01.jpg": {
+  "url": "https://reality.design/media/_resources/Composable%20Life/project-composable-life-cover-01.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://reality.design/media/_resources/Composable%20Life/project-composable-life-figure-01.jpg": {
+  "url": "https://reality.design/media/_resources/Composable%20Life/project-composable-life-figure-01.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "arxiv:2508.20668": {
+  "arxiv": "2508.20668",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Composable Life: Speculation for Decentralized AI Life",
+  "year": 2025,
+  "url": "https://arxiv.org/abs/2508.20668"
+ },
+ "img:https://reality.design/media/writing-unstoppable-nature-cover-01.jpg": {
+  "url": "https://reality.design/media/writing-unstoppable-nature-cover-01.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "doi:10.1162/isal_a_00818": {
+  "doi": "10.1162/isal_a_00818",
+  "ok": true,
+  "type": "doi",
+  "title": "Speculating on Blockchain as an Unstoppable ‘Nature’ Towards the Emergence of Artificial Life",
+  "year": 2024,
+  "venue": "The 2024 Conference on Artificial Life",
+  "url": "https://doi.org/10.1162/isal_a_00818"
+ },
+ "doi:10.1162/isal.a.838": {
+  "doi": "10.1162/isal.a.838",
+  "ok": true,
+  "type": "doi",
+  "title": "Spore in the Wild: A Case Study of Spore.fun as an Open-Environment Evolution Experiment with Sovereign AI Agents on TEE-Secured Blockchains",
+  "year": 2025,
+  "venue": "ALIFE 2025: Ciphers of Life: Proceedings of the Artificial Life Conference 2025",
+  "url": "https://doi.org/10.1162/isal.a.838"
  }
 }

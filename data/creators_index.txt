@@ -237,7 +237,7 @@ bogna-burska | Bogna Burska | 1 works
 bolt-threads | Bolt Threads | 2 works
 boqun-huang | Boqun Huang | 1 works
 botanicalls | Botanicalls | 1 works
-botao-amber-hu | Botao Amber Hu | 2 works
+botao-amber-hu | Botao Amber Hu | 12 works
 brad-hakes | Brad Hakes | 1 works
 braingeneers | Braingeneers | 2 works
 brandon-ballengee | Brandon Ballengée | 1 works
@@ -314,7 +314,7 @@ charlotte-nordmoen | Charlotte Nordmoen | 2 works
 charlotte-robinson | Charlotte L. Robinson | 4 works
 chartier-dalix | Chartier Dalix | 1 works
 chase-niesner | Chase A. Niesner | 1 works
-chiaochi-chou | Chiaochi Chou | 1 works
+chiaochi-chou | Chiaochi Chou | 2 works
 chidi-usanga | Chidi Usanga | 2 works
 chimi-om | Chimi Om | 1 works
 chitofarm | Chitofarm (Charlotte Böhning & Mary Lempres) | 1 works
@@ -405,7 +405,7 @@ daniele-quercia | Daniele Quercia | 1 works
 danielle-ooms | Daniëlle Ooms | 1 works
 danielle-trofe | Danielle Trofe | 1 works
 danielle-wilde | Danielle Wilde | 1 works
-danlin-huang | Danlin Huang | 1 works
+danlin-huang | Danlin Huang | 2 works
 dark-matter-labs | Dark Matter Labs | 1 works
 darya-holub | Darya Holub | 1 works
 dasha-tsapenko | Dasha Tsapenko | 2 works
@@ -537,6 +537,7 @@ fabian-meder | Fabian Meder | 1 works
 fabien-lotte | Fabien Lotte | 1 works
 fabienne-felder | Fabienne Felder | 2 works
 fadi-botros | Fadi Botros | 1 works
+fangting | Fangting | 3 works
 fangyuan-chang | Fangyuan Chang | 2 works
 fara-peluso | Fara Peluso | 1 works
 farmbot | FarmBot | 1 works
@@ -676,6 +677,7 @@ heidi-biggs | Heidi R. Biggs | 11 works
 heiko-hamann | Heiko Hamann | 1 works
 helen-pynor | Helen Pynor | 1 works
 helena-nikonole | Helena Nikonole | 1 works
+helena-rong | Helena Rong | 1 works
 helene-steiner | Helene Steiner | 3 works
 heli-vaataja | Heli Väätäjä | 3 works
 hemal-naik | Hemal Naik | 1 works
@@ -936,6 +938,7 @@ kavita-gonsalves | Kavita Gonsalves | 1 works
 kay-thurley | Kay Thurley | 1 works
 kazuhito-takadoi | Kazuhito Takadoi | 1 works
 kbcols-sciences | KBCols Sciences | 1 works
+ke-huang | Ke Huang | 1 works
 keel-labs | Keel Labs (formerly AlgiKnit) | 1 works
 keely-siebein | Keely Siebein | 1 works
 keer-hu | Keer Hu | 1 works
@@ -1518,6 +1521,7 @@ sam-gowland | Sam Gowland | 1 works
 sam-kriegman | Sam Kriegman | 3 works
 sam-van-aken | Sam Van Aken | 1 works
 samar-khan | Samar Khan | 1 works
+samuli-laato | Samuli Laato | 1 works
 sandra-knecht | Sandra Knecht | 1 works
 sanergy | Sanergy | 1 works
 sankalpa-ghose | Sankalpa Ghose | 2 works
@@ -1858,7 +1862,7 @@ yaniv-erlich | Yaniv Erlich | 2 works
 yanlong-chen | Yanlong Chen | 1 works
 yannick-rondelez | Yannick Rondelez | 1 works
 yanxia-li | Yanxia Li | 2 works
-yasuaki-kakehi | Yasuaki Kakehi | 7 works
+yasuaki-kakehi | Yasuaki Kakehi | 8 works
 ye-wen | Ye Wen | 1 works
 yejin-nah | Yejin Nah | 1 works
 yen-fu-chen | Yen-Fu Chen | 1 works
@@ -1873,6 +1877,7 @@ yingying-yan | Yingying Yan | 1 works
 yiran-ma | Yiran Ma | 1 works
 yiwen-dong | Yiwen Dong | 1 works
 yixiong-wang | Yixiong Wang | 1 works
+yiyang-sun | Yiyang Sun | 1 works
 yiying-wu | Yiying Wu | 1 works
 yiyue-luo | Yiyue Luo | 1 works
 ylva-fernaeus | Ylva Fernaeus | 1 works
@@ -1887,7 +1892,7 @@ yoshiho-ikeuchi | Yoshiho Ikeuchi | 1 works
 yossi-yovel | Yossi Yovel | 1 works
 youngsil-lee | Youngsil Lee | 1 works
 youp-ferket | Youp Ferket | 1 works
-youyang-hu | Youyang Hu | 3 works
+youyang-hu | Youyang Hu | 4 works
 yu-fukasawa | Yu Fukasawa | 2 works
 yu-jun-tan | Yu Jun Tan | 1 works
 yuanpeng-nie | Yuanpeng Nie | 1 works

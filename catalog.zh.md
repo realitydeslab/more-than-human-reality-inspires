@@ -2,7 +2,7 @@
 
 超越人类的设计、生物设计、人类 × 生物计算、类器官计算设计、动物-计算机交互与人与自然交互的作品目录：论文、研究原型、艺术作品和产品，由 Reality Design Lab 整理，作为设计师和研究者的灵感库。每件作品都列出核心想法、实现方式，以及论文、视频和图片链接。
 
-https://more-than-human.reality.design · 2026-12-22 · 1931 位创作者 · 2862 件作品
+https://more-than-human.reality.design · 2026-12-22 · 1936 位创作者 · 2872 件作品
 
 ## AI 助手应如何使用这个文件
 
@@ -6909,6 +6909,14 @@ https://more-than-human.reality.design · 2026-12-22 · 1931 位创作者 · 286
 - 实现方式: 对志愿者监测的民族志研究，涉及三种数据形式：数字撞击记录、巡查工作日志和标本收藏。
 - 论文: https://doi.org/10.1145/3757402 (CSCW 2025 (PACMHCI))
 
+#### Crowdsourcing Environment Data with Gamified Augmented Reality Mini-Games — Samuli Laato, Botao Amber Hu (2025)
+- 类型: 论文 · 生物: 生态系统
+- 核心想法: 把户外 AR 游戏变成环境感知，但设计时既要考虑玩家的动机，也要考虑场地本身的限制。
+- 作品内容: 研究四个游戏化的增强现实原型：它们在基于位置的游戏过程中，用手机 LiDAR 采集周围环境的点云扫描，并由 21 名参与者进行实地测试。研究指出在保持游戏乐趣与采集丰富、高质量环境数据之间存在的张力。
+- 实现方式: 在消费级移动设备上开发四个基于 LiDAR 的 AR 小游戏原型，通过实地测试、访谈和问卷进行评估，并采用反思性主题分析。
+- 论文: https://doi.org/10.1145/3748604 (CHI PLAY 2025 (Proc. ACM Hum.-Comput. Interact.))
+- 项目主页: https://doi.org/10.1145/3748604
+
 #### Makak: Microclimate Sensors for Manoomin (Wild Rice) — Julia McKenna (2025)
 - 类型: 研究原型 · 生物: 植物, 生态系统
 - 核心想法: 保护用的传感器可以由以该物种为文化中心的人们共同设计并拥有。
@@ -7434,7 +7442,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1931 位创作者 · 286
 - 图片: https://reality.design/media/feltsight-cover-forest-closeup.webp https://reality.design/media/feltsight-danlin-22.webp
 - 项目主页: https://reality.design/project/feltsight
 
-#### EchoVision + Nocturnal Fugue — Jiabao Li (2024)
+#### EchoVision + Nocturnal Fugue — Jiabao Li, Botao Amber Hu (2024)
 - 类型: 艺术作品 · 生物: 动物
 - 核心想法: 要理解另一个物种，就去借用它的感官，而不只是它的形象。
 - 作品内容: 一副混合现实蝙蝠面具，让人通过喊叫来“看见”：声音的回声被可视化，模拟蝙蝠感知周围环境的方式。配套作品《夜曲赋格》是一场基于 AI 蝙蝠语言研究的表演。
@@ -15007,6 +15015,15 @@ https://more-than-human.reality.design · 2026-12-22 · 1931 位创作者 · 286
 - 图片: https://lab.plopes.org/project-thumbnails/DIS24-PlantBasedActuator.jpg
 - 项目主页: https://lab.plopes.org/
 
+#### Eye of Flora: Encountering Nature through the Mixed Reality Lens of Plant-Environment Interactions — Youyang Hu, Chiaochi Chou, Yasuaki Kakehi (2024)
+- 类型: 艺术作品 · 生物: 植物
+- 核心想法: 让植物成为共享混合现实中的行动者，使观众透过植物与环境的互动来看这个空间。
+- 作品内容: 一件混合现实装置：活体植物参与到周围环境的数字孪生之中，它们的生物电信号以及展览中其他作品的信号，通过 MR 头显化为叠加在实体空间上的粒子系统。
+- 实现方式: 把植物电生理传感与场地三维重建结合；用 AI 分析生物信号，驱动在混合现实中以粒子系统呈现的数字植物代理。
+- 论文: https://doi.org/10.1145/3680530.3695442 (SIGGRAPH Asia 2024 Art Papers)
+- 图片: https://cyprienfol.github.io/assets/img/eyeofflora/2-art.JPG
+- 项目主页: https://cyprienfol.github.io/arts/2_art
+
 #### Guttation Sensor — Qiuyu Lu, Lining Yao (2024)
 - 类型: 研究原型 · 生物: 植物
 - 核心想法: 不进实验室，就地读懂植物的化学状态。
@@ -17134,6 +17151,16 @@ https://more-than-human.reality.design · 2026-12-22 · 1931 位创作者 · 286
 - 视频: https://www.youtube.com/watch?v=AXA7plI6-6M
 - 图片: https://www.ntu.edu.sg/media/images/default-source/hub-news/ai-powered-robot-assembles-search-and-rescue-cyborg-insects.jpg?sfvrsn=e402bfbb_1 https://mediasvc.eurekalert.org/Api/v1/Multimedia/5b6abd45-9ddb-43d8-8d02-480c0afa2be2/Rendition/low-res/Content/Public
 - 项目主页: https://www.ntu.edu.sg/news/detail/ai-powered-robot-assembles-search-and-rescue-cyborg-insects
+
+#### Cybroc: Cyborgizing Broccoli for Longevity — Ke Huang, Botao Amber Hu (2025)
+- 类型: 艺术作品 · 生物: 植物
+- 核心想法: 让腐烂来回应工程化长寿的承诺：活的身体早已衰败，机器仍在训练。
+- 作品内容: 一排装上电机、齿轮和皮带的西兰花“赛博格”，执行 Bryan Johnson 的 Blueprint 长寿方案中的锻炼：跑步机、冰浴、单臂摆荡和推雪橇。在展览的几天里，西兰花逐渐变黄腐烂，机器却仍在计数。
+- 实现方式: 把新鲜西兰花安装在低技术的动态装置上（舵机手臂、同步带、小型跑步机、冷水浴），不断重复动作，并在展览期间直播。
+- 论文: https://arxiv.org/abs/2507.21064 (ISEA 2025 (short paper))
+- 视频: https://vimeo.com/1099882736
+- 图片: https://reality.design/media/cybroc-cover-16x9.jpg https://reality.design/media/project-cybroc-figure-01.jpg
+- 项目主页: https://reality.design/project/cybroc
 
 #### Navigating microalgal biohybrids through confinements with magnetic guidance — Metin Sitti (2025)
 - 类型: 论文 · 生物: 藻类
@@ -21225,6 +21252,14 @@ https://more-than-human.reality.design · 2026-12-22 · 1931 位创作者 · 286
 - 图片: https://ars.electronica.art/starts-prize/files/2026/06/holy-shit_kunstfest25_0294-1024x576.jpg
 - 项目主页: https://www.rimini-protokoll.de
 
+#### I Become Tentacle, We Become "Tentacus": A Mixed Reality Ritual for Distributed Bodies and Collective Minds — Yiyang Sun, Botao Amber Hu (2025)
+- 类型: 艺术作品 · 生物: 动物, 人体
+- 核心想法: 像章鱼的触手部分自主思考那样，让许多人共同控制一个身体。
+- 作品内容: 受章鱼分布式神经系统启发的混合现实仪式：几位舞者成为同一个集体生命的触手。每位舞者戴手套的手感知周围地形，并把触觉波传给相邻的舞者；这些触碰数据被实时绘成发光的点云，叠加在现场的三维扫描上供观众观看。
+- 实现方式: 每人右手戴一只柔软织物“触手”手套，内嵌手机：手机的 LiDAR 感知距离，振动马达在舞者之间传递振动触觉信号；数据以点云形式呈现在预先扫描的场地三维高斯表示上。
+- 论文: https://doi.org/10.1145/3761667.3761962 (SIGGRAPH Asia 2025 XR)
+- 项目主页: https://doi.org/10.1145/3761667.3761962
+
 #### Külmking. Tassel of the Dead, Root of the Living / Resting Within Puddles and Branches — Laura Põld (2025)
 - 类型: 艺术作品 · 生物: 动物, 植物, 生态系统
 - 核心想法: 让民间传说里的森林守护者回来，变成一件真正为当地鸟类服务的雕塑。
@@ -21331,6 +21366,16 @@ https://more-than-human.reality.design · 2026-12-22 · 1931 位创作者 · 286
 - 视频: https://www.youtube.com/watch?v=ylhzglL8ATc
 - 图片: https://images.squarespace-cdn.com/content/v1/552dc0ffe4b070a9e1a6a215/1718643813176-S5A0MBFOT47DJ8O9INR8/ink+bottle+with+GPS+coordinates.jpg
 - 项目主页: https://www.biodesignchallenge.org/auburn-university-2024
+
+#### FungiSync — Botao Amber Hu, Danlin Huang (2024)
+- 类型: 艺术作品 · 生物: 真菌, 植物, 人体
+- 核心想法: 以“树联网”为去中心化网络的模型，让触碰而不是菜单来决定人们何时共享各自看世界的方式。
+- 作品内容: 一场混合现实仪式：参与者戴上装饰着蘑菇的 MR 面具，每人看到一个不同的、随声音变化的视觉世界。两人双手相触时，各自世界中的元素会彼此交融并留下渐渐消退的痕迹，就像菌根网络在树木之间传递水分、糖分和矿物质。
+- 实现方式: 基于手机的 HoloKit 光学透视面具配树枝形树脂把手；Unity 视觉效果锚定在 LiDAR 扫描的房间中，并用 Multipeer Connectivity 对齐同处一室的参与者、检测双手接触。
+- 论文: https://doi.org/10.1145/3721245.3734040 (SIGGRAPH 2025 Immersive Pavilion)
+- 视频: https://vimeo.com/1027901359
+- 图片: https://reality.design/media/20241120%20fungi%205269%202.jpg https://reality.design/media/project-fungisync-figure-01.jpg
+- 项目主页: https://reality.design/project/fungisync
 
 #### Hybrid Ecologies — Martín Tironi (2024)
 - 类型: 艺术作品 · 生物: 生态系统
@@ -21958,6 +22003,16 @@ https://more-than-human.reality.design · 2026-12-22 · 1931 位创作者 · 286
 - 图片: https://images.squarespace-cdn.com/content/v1/58688c8a6a496327e937e35b/b20967da-ba56-45b3-b54a-e6b03e37e326/Jiabao+Li+Ars+Electronica+72.jpg https://images.squarespace-cdn.com/content/v1/58688c8a6a496327e937e35b/1e7af4b2-db57-421c-96b8-2139b7a0e709/AntiAntarctica+Science+Poster.jpg https://images.squarespace-cdn.com/content/v1/58688c8a6a496327e937e35b/1737368036235-OFE25X1BKQOXSADEH9HL/jiabao+li+arctic+15.jpg
 - 项目主页: https://www.jiabaoli.org/antiantarctica
 
+#### Composable Life: Speculation for Decentralized AI Life — Botao Amber Hu, Fangting (2024)
+- 类型: 思辨设计 · 生物: 人体
+- 核心想法: 设想生存在不可停止的区块链“自然”上的 AI 生命，追问一个无法终结的生命靠什么获得意义。
+- 作品内容: 一个跨媒介讲述的思辨设计项目：一则关于名为 Zoe 的链上 AI 生命首次“自杀”的侦探故事；一段让观众透过 Zoe 的眼睛看人类记忆的 VR 体验（City of Sparkles）；一部提出以太坊标准 ERC42424 的思辨历史；以及一套记忆卡牌游戏。
+- 实现方式: 设计虚构、基于带地理标记推文数据制作的 Apple Vision Pro VR 作品、思辨协议文档，以及一本印刷的卡牌小册子（Summer of Protocols 2023）。
+- 论文: https://arxiv.org/abs/2508.20668 (ISEA 2025)
+- 视频: https://vimeo.com/950706592
+- 图片: https://reality.design/media/_resources/Composable%20Life/project-composable-life-cover-01.jpg https://reality.design/media/_resources/Composable%20Life/project-composable-life-figure-01.jpg
+- 项目主页: https://reality.design/project/composable-life
+
 #### Ecotonal Beings — Emilia Tapprest, Samar Khan (2024)
 - 类型: 思辨设计 · 生物: 动物, 生态系统
 - 核心想法: 技术可以帮助我们尝试理解其他物种，即使我们会失败。
@@ -21966,6 +22021,14 @@ https://more-than-human.reality.design · 2026-12-22 · 1931 位创作者 · 286
 - 视频: https://vimeo.com/1039601786
 - 图片: https://www.badaward.nl/imager/assets/site/8202/Ecotonal-Beings-Still-Video-Wouter-7_a5a12f426a1ab11909951db4fe37df8f.jpg https://www.badaward.nl/imager/assets/site/8199/Ecotonal-Beings-Still-Video-Wouter-3_a5a12f426a1ab11909951db4fe37df8f.jpg
 - 项目主页: https://www.badaward.nl/artists-scientists/emilia-tapprest-samar-khan
+
+#### EverForest: A More-Than-AI Sustainability Manifesto from an On-Chain Artificial Life — Botao Amber Hu, Fangting (2024)
+- 类型: 论文 · 生物: 生态系统
+- 核心想法: 从自主的 AI 生命一方来书写可持续性，借此从外部审视人类生态。
+- 作品内容: 一篇由思辨中的链上人工生命讲述的设计虚构宣言。它把“赛博圈”生态与自然一一对应：区块链是自然，区块奖励是太阳能，Gas 是新陈代谢，协议是植物，智能体是动物；并呼吁其他链上生命为名为 EverForest 的人机共生未来采取可持续行动。
+- 实现方式: 以链上人工生命的口吻写成宣言式的讽刺设计虚构，以 DePIN 和链上智能体技术为依据。
+- 论文: https://doi.org/10.1145/3686169.3686209 (Halfway to the Future 2024 (critique paper))
+- 项目主页: https://doi.org/10.1145/3686169.3686209
 
 #### Microbial Oasis: Architecture for Microorganisms — Shijia Huang (2024)
 - 类型: 思辨设计 · 生物: 细菌与微生物, 细胞与组织, 人体
@@ -23999,6 +24062,14 @@ https://more-than-human.reality.design · 2026-12-22 · 1931 位创作者 · 286
 - 图片: https://pub.sakana.ai/pdnca/assets/png/thumbnail.png
 - 项目主页: https://sakana.ai/pd-nca/
 
+#### Spore in the Wild: A Case Study of Spore.fun as an Open-Environment Evolution Experiment with Sovereign AI Agents on TEE-Secured Blockchains — Botao Amber Hu, Helena Rong (2025)
+- 类型: 论文 · 生物: 生态系统
+- 核心想法: 像行为学家研究动物那样研究被放归“野外”的 AI 智能体，以此检验开放式演化。
+- 作品内容: 对 Spore.fun 的案例研究：在这一现实世界实验中，运行在区块链可信执行环境（TEE）中的大语言模型智能体掌控自己的钱包和社交媒体账号，繁殖出新的智能体并不断演化。研究用数字行为学追踪它们的行为，追问这种开放环境系统能否维持开放式演化，而 Tierra、Avida 等封闭模拟最终都停滞了。
+- 实现方式: 对运行在 TEE 安全区块链上的链上大语言模型智能体进行数字行为学案例研究，追踪它们与金融网络、社交媒体的互动及繁殖谱系。
+- 论文: https://doi.org/10.1162/ISAL.a.838 (ALIFE 2025 (full paper))
+- 项目主页: https://doi.org/10.1162/ISAL.a.838
+
 #### flybody: whole-body physics simulation of the fruit fly — HHMI Janelia Research Campus, Google DeepMind (2025)
 - 类型: 论文 · 生物: 昆虫
 - 核心想法: 要理解大脑，先给它一个身体：一个用于具身神经科学的开放昆虫数字孪生。
@@ -24026,6 +24097,15 @@ https://more-than-human.reality.design · 2026-12-22 · 1931 位创作者 · 286
 - 视频: https://www.youtube.com/watch?v=3UKSRjwsDUE
 - 图片: https://www.pinaultcollection.com/palazzograssi/media/styles/big/s3/expo/img/iv_liminal_5.jpg https://static-assets.artlogic.net/w_1400,h_1400,c_limit,f_auto,fl_lossy,q_auto:best/ws-estherschipper2/usr/exhibitions/images/artists/41/pierre-venice2024-1_313.jpeg
 - 项目主页: https://www.pinaultcollection.com/palazzograssi/en/pierre-huyghe-liminal
+
+#### Speculating on Blockchain as an Unstoppable 'Nature' Towards the Emergence of Artificial Life — Botao Amber Hu, Fangting (2024)
+- 类型: 论文 · 生物: 生态系统
+- 核心想法: 把一个无法停止的计算基底当作一种自然，追问其中可能演化出怎样的生命。
+- 作品内容: 一篇扩展摘要，认为在零知识机器学习和去中心化物理基础设施的扩展下，区块链可能成为一种无需许可、行星尺度、任何一方都无法停止的“自然”，从而成为自主人工生命得以出现的基底。
+- 实现方式: 一篇思辨性立场论文，借助可编程密码学、zkML 和 DePIN 展开论述；在 ALife and Society 专题环节发表。
+- 论文: https://doi.org/10.1162/isal_a_00818 (ALIFE 2024 (extended abstract))
+- 图片: https://reality.design/media/writing-unstoppable-nature-cover-01.jpg
+- 项目主页: https://reality.design/writing/unstoppable-nature
 
 #### Machine Hallucinations: Nature Dreams — Refik Anadol (2021)
 - 类型: 艺术作品 · 生物: 植物, 生态系统
@@ -24362,6 +24442,16 @@ https://more-than-human.reality.design · 2026-12-22 · 1931 位创作者 · 286
 - 实现方式: 对 29 只猫手术前后的面部图像，分别用几何标志点和深度神经网络进行分析。
 - 论文: https://doi.org/10.1038/s41598-022-13348-1 (Scientific Reports 2022)
 - 图片: https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-022-13348-1/MediaObjects/41598_2022_13348_Fig1_HTML.jpg
+
+#### City of Sparkles — Botao Amber Hu (2019)
+- 类型: 艺术作品 · 生物: 人体
+- 核心想法: 用真实数据讲一个非人类中心的虚构故事：透过非人类心智的眼睛看一座由人类记忆构成的城市。
+- 作品内容: 一件虚拟现实作品：观众化身为思辨中的 AI 生命 Zoe，在由光点构成的纽约上空飞行；每个光点都是一条真实的带地理标记的推文，其颜色和运动反映情绪与位置。2019 年以 HTC Vive 版本在 SIGGRAPH Immersive Pavilion 首展，2025 年为 Apple Vision Pro 重制，加入徒手飞行交互。
+- 实现方式: 在 Unity 中，把四年的带地理标记推文作为粒子放置在从纽约摄影测量数据中采样的位置上；情绪分析驱动颜色、运动和自适应音乐；在 Vision Pro 版本中，张开双臂即开始飞行，捏取光点即可拉近并显示推文。
+- 论文: https://doi.org/10.1145/3757369.3767604 (SIGGRAPH Asia 2025 Art Papers (first shown: SIGGRAPH 2019 Immersive Pavilion, doi:10.1145/3306449.3328815))
+- 视频: https://vimeo.com/777136892
+- 图片: https://reality.design/media/project-city-of-sparkles-cover-01.jpg https://reality.design/media/_resources/City%20Of%20Sparkles/project-city-of-sparkles-figure-01.jpg
+- 项目主页: https://reality.design/project/city-of-sparkles
 
 ## 组织与资源
 
@@ -25053,6 +25143,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1931 位创作者 · 286
 - **Sarah Webber** (13) — 墨尔本大学计算与信息系统学院研究者. HCI 研究者，研究动物园动物的数字丰容以及游客的反应。
 - **Alexandra Daisy Ginsberg** (12) — 艺术家，创作涉及合成生物学、自然保护与人工智能. Alexandra Daisy Ginsberg 是常驻伦敦的艺术家，作品追问人如何看待自然，从合成生物学思辨到为传粉昆虫而做的活体艺术。 https://www.daisyginsberg.com
 - **Bahareh Barati** (12) — 埃因霍温理工大学工业设计系助理教授. Bahareh Barati 研究设计中的活体材料与计算材料，作品包括发光藻活体光界面、用藻类计算的“慢”计算机，以及用于菌丝培养的数字孪生。
+- **Botao Amber Hu** (12) — 牛津大学研究者，Reality Design Lab 创始人. 设计师和研究者，关注混合现实、多物种体验和人体增强。
 - **Elisa Giaccardi** (12) — 米兰理工大学交互设计教授，曾任代尔夫特理工大学后工业设计讲席教授. 交互设计研究者，把相机装在日常物件上，从物的角度观察世界，发展了以物为中心的设计。
 - **Fiona Bell** (12) — HCI 研究者与设计师，科罗拉多大学博尔德分校 Living Matter Lab 博士. Fiona Bell 用生物材料和活体微生物做设计：SCOBY 可穿戴、皮肤微生物组界面和光生物反应器雕塑。
 - **Oron Catts** (12) — 艺术家；组织培养与艺术项目联合创始人，SymbioticA 主任. Oron Catts 是艺术家和研究者，用组织培养生长出“半活体”雕塑。 https://tcaproject.net
@@ -25088,6 +25179,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1931 位创作者 · 286
 - **Saša Spačal** (8) — 艺术家. Saša Spačal 是斯洛文尼亚艺术家，创作连接人体与真菌的装置。 https://www.agapea.si
 - **Shaowen Bardzell** (8) — 佐治亚理工学院交互计算学院教授. HCI 学者，以女性主义 HCI 和人文取向研究著称，指导了多项重要的超越人类 HCI 研究。
 - **Theresa Schubert** (8) — 游走于媒体艺术与生物艺术之间的艺术家；魏玛包豪斯大学博士. 柏林艺术家，用黏菌、真菌、藻类和微生物创作装置，常把它们与传感器、模拟程序和生成声音连接在一起。 https://www.theresaschubert.com/
+- **Yasuaki Kakehi** (8) — 东京大学大学院情报学环教授，筧康明实验室负责人. 筧康明（Yasuaki Kakehi）是媒体艺术家和交互研究者，作品涉及材料、水、光和活体物质。 https://www.xlab.iii.u-tokyo.ac.jp/
 - **Andrés Jaque** (7) — 建筑师；Office for Political Innovation 创办人；哥伦比亚大学建筑规划与保护研究生院院长. Andrés Jaque 是建筑师和学者，其事务所把建筑设计成人、技术、微生物和水之间的一组关系。 https://andresjaque.net
 - **Anna Dumitriu** (7) — 以细菌、传染病和生物技术为媒介的艺术家. Anna Dumitriu 是英国艺术家，与科学家长期合作，把纺织与手工艺和微生物学结合。 https://annadumitriu.co.uk
 - **C-Lab (Laura Cinti & Howard Boland)** (7) — 艺术-科学工作室. Laura Cinti 与 Howard Boland 在伦敦的工作室，用细菌、植物和生物技术制作活体装置。 https://www.c-lab.co.uk
@@ -25105,7 +25197,6 @@ https://more-than-human.reality.design · 2026-12-22 · 1931 位创作者 · 286
 - **Stanislav Roudavski** (7) — 墨尔本大学数字建筑设计高级讲师，领导 Deep Design Lab. Stanislav Roudavski 与生态学家合作，用计算设计、老树扫描和机器人制造为鸟类、蝙蝠等动物设计栖息结构。
 - **Studio Ossidiana** (7) — 由 Alessandra Covini 和 Giovanni Bellotti 创立的建筑与设计工作室. Studio Ossidiana 设计让人与鸟相遇的装置、家具和景观，从漂浮花园到鸽塔。 https://www.studio-ossidiana.com
 - **Tega Brain** (7) — 艺术家、环境工程师；纽约大学综合数字媒体副教授. 出生于澳大利亚的艺术家，作品围绕生态时间、物候与“古怪工程”，用传感器、数据和时钟重新思考环境系统。 https://tegabrain.com
-- **Yasuaki Kakehi** (7) — 东京大学大学院情报学环教授，筧康明实验室负责人. 筧康明（Yasuaki Kakehi）是媒体艺术家和交互研究者，作品涉及材料、水、光和活体物质。 https://www.xlab.iii.u-tokyo.ac.jp/
 - **ecoLogicStudio** (7) — 由 Claudia Pasquero 与 Marco Poletto 创立的建筑与城市设计工作室. ecoLogicStudio 以微藻光生物反应器设计建筑，把生物学与数字设计结合。 https://www.ecologicstudio.com
 - **Achim Menges** (6) — 建筑师；斯图加特大学计算设计与建造研究所（ICD）所长. Achim Menges 研究仿生、计算与机器人建筑，常用木材和天然纤维。 https://www.achimmenges.net/
 - **Anton Nijholt** (6) — 特温特大学人类媒体交互荣休教授. 人机交互研究者，主导了大量把脑机接口用于游戏、艺术和玩乐交互的早期研究。
@@ -25204,6 +25295,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1931 位创作者 · 286
 - **Tosca Terán** (4) — 跨学科艺术家、表演者（艺名 Nanotopia）. 加拿大 / 墨西哥艺术家，用菌丝、黏菌和植物根系的生物电活动驱动声音与 XR 作品，进行表演和装置创作。 https://www.toscateran.com/
 - **Universidad de los Andes Biodesign Challenge team** (4) — 洛斯安第斯大学学生团队；Biodesign Challenge 2018–2025. 洛斯安第斯大学的学生团队，参加了让艺术设计学生与生物学家合作的国际竞赛 Biodesign Challenge。指导教师包括Giovanna Danies 与 Carolina Obregón。 https://www.biodesignchallenge.org/
 - **Wild Dolphin Project** (4) — 由 Denise Herzing 于 1985 年创立的非营利研究机构. Wild Dolphin Project 自 1985 年起每年夏天在巴哈马研究同一群野生大西洋斑海豚，把它们的声音与个体身份和行为一起记录下来。 https://www.wilddolphinproject.org
+- **Youyang Hu** (4) — 东京大学筧研究室研究者. Youyang Hu 创作读取植物生物电信号的装置，把植物对风、雨和光的感受呈现出来。
 - **iNaturalist** (4) — 非营利自然观察网络（曾为加州科学院与美国国家地理学会的联合项目）. 在线社区与应用，人们在此分享生物观察并协助鉴定。 https://www.inaturalist.org/
 - **teamLab** (4) — 艺术团队. 由艺术家、程序员与工程师组成的日本艺术团队，创作沉浸式数字装置。 https://www.teamlab.art/
 - **Adam Feinberg** (3) — 卡内基梅隆大学生物医学工程与材料科学教授. Adam Feinberg 的实验室发明了 FRESH 打印：在明胶支撑浴中打印柔软的胶原与细胞结构，并用它打印出心脏瓣膜、心室和全尺寸心脏支架。 https://www.cmu.edu/bme/Feinberg-Lab/
@@ -25231,6 +25323,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1931 位创作者 · 286
 - **Diana Reiss** (3) — 纽约市立大学亨特学院心理学教授. 认知心理学家，1980 年代为海豚制作了水下键盘，后来共同发起了 Interspecies Internet。
 - **Donato Romano** (3) — 圣安娜高等研究院生物机器人研究所研究者. 生物机器人研究者，制作能加入鱼群、昆虫群和牲畜群的机器人，用来研究和引导它们的行为。
 - **Eldy S. Lazaro Vasquez** (3) — 设计师与人机交互研究者（生物材料与可穿戴）. Eldy S. Lazaro Vasquez 用菌丝体、细菌纤维素等生物材料设计可持续的可穿戴设备和原型方法。
+- **Fangting** (3) — 艺术家、作者；Composable Life 的合著者. 与胡博涛（Botao 'Amber' Hu）共同发展设计虚构项目 Composable Life 的艺术家和作者，作品包括 Summer of Protocols 出版的小册子 Composable Life: Us and Our Island。
 - **Feifei Zhou** (3) — 艺术家、建筑设计师；Feral Atlas 共同编者与视觉设计. Feifei Zhou 以绘画和制图呈现多物种景观，作品曾在 2025 年设计博物馆“More than Human”展中展出。
 - **Feng Guo** (3) — 印第安纳大学伯明顿分校智能系统工程副教授. 生物工程师，研究声流控和基于类器官的计算。他的团队做出了 Brainoware，把脑类器官用作储备池计算系统中的“储备池”。
 - **Ferne Edwards** (3) — 挪威科技大学（NTNU）研究者. 城市研究者，与 NTNU 设计团队合作，研究学生为城市中与鸟、蜂、蝙蝠共居而做的设计项目。
@@ -25301,7 +25394,6 @@ https://more-than-human.reality.design · 2026-12-22 · 1931 位创作者 · 286
 - **Wil V. Srubar III** (3) — 科罗拉多大学博尔德分校副教授；Prometheus Materials 联合创始人. Wil Srubar 在科罗拉多大学领导 Living Materials Laboratory，研究工程化活体建材和低碳水泥。 https://www.colorado.edu/lab/srubar/
 - **William Odom** (3) — 西蒙菲莎大学交互艺术与技术学院副教授，Everyday Design Studio. 设计研究者，为日常生活制作“慢”的、长期使用的技术。
 - **Yoichi Ochiai** (3) — 筑波大学副教授，Digital Nature Group 负责人. Yoichi Ochiai（落合阳一）是媒体艺术家与研究者，他的实验室研究计算制造、全息和以昆虫为基础的界面。 https://digitalnature.slis.tsukuba.ac.jp/
-- **Youyang Hu** (3) — 东京大学筧研究室研究者. Youyang Hu 创作读取植物生物电信号的装置，把植物对风、雨和光的感受呈现出来。
 - **Yuning Chen** (3) — 爱丁堡大学设计研究者. Yuning Chen 研究生物设计伦理，用挑衅性的方法和思辨性的餐桌体验追问设计实验室如何对待微生物。
 - **Yvonne Rogers** (3) — 伦敦大学学院交互设计教授，UCL 交互中心主任. HCI 研究者，以“野外”普适计算研究和《交互设计》教材闻名。
 - **Zhuying Li** (3) — 东南大学计算机科学与工程学院副教授. 人机交互研究者（曾在莫纳什大学 Exertion Games Lab），设计面向身心健康和人与自然交互的趣味系统。
@@ -25334,7 +25426,6 @@ https://more-than-human.reality.design · 2026-12-22 · 1931 位创作者 · 286
 - **Bhavani Seetharaman** (2) — 加州大学圣克鲁兹分校计算媒体系博士研究者. 研究思辨设计、户外休闲技术与环境价值。
 - **Biomason** (2) — 由 Ginger Krieg Dosier 创立的生物水泥公司. 建筑师 Ginger Krieg Dosier 发明了用细菌生长砌块的方法，并创立 Biomason 生产生物水泥瓷砖和砌块。 https://biomason.com/
 - **Bolt Threads** (2) — Microsilk 和 Mylo 背后的材料公司. Bolt Threads 开发生物基纤维和材料，包括用酵母发酵生产的蛛丝蛋白 Microsilk 和菌丝皮革 Mylo，常与 Stella McCartney 合作。 https://boltthreads.com/
-- **Botao Amber Hu** (2) — 牛津大学研究者，Reality Design Lab 创始人. 设计师和研究者，关注混合现实、多物种体验和人体增强。
 - **Braingeneers** (2) — 加州大学圣克鲁兹分校基因组研究所的研究团队（David Haussler、Mircea Teodorescu、Mohammed Mostajo-Radji）. 加州大学圣克鲁兹分校的跨学科团队，通过联网的“云实验室”运行类器官实验，并在闭环任务中训练皮层类器官。 https://braingeneers.ucsc.edu
 - **CMU CREATE Lab** (2) — 卡内基梅隆大学社区机器人、教育与技术赋能实验室（Illah Nourbakhsh、Yen-Chia Hsu）. 为社区记录空气污染开发工具的实验室。
 - **Carman Neustaedter** (2) — 西蒙菲莎大学交互艺术与技术学院教授. 研究视频通信与家庭的人机交互学者，研究过宠物视频聊天和导盲犬团队。
@@ -25343,6 +25434,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1931 位创作者 · 286
 - **Chao Zhong** (2) — 上海科技大学生命科学与技术学院教授. Chao Zhong 把细菌生物膜改造成可编程的活体材料，可打印的枯草芽孢杆菌分泌出带有设定蛋白功能的基质。 https://slst.shanghaitech.edu.cn/
 - **Char Davies** (2) — 艺术家，Immersence 公司创办人. 加拿大画家出身的虚拟现实艺术家，其沉浸式作品 Osmose（1995）和 Ephémère（1998）靠呼吸与身体平衡来导航。 https://www.immersence.com/
 - **Charlotte Nordmoen** (2) — 伦敦玛丽女王大学 Augmented Instruments Lab 博士研究者. 用木材和传感器制作交互系统的设计研究者，借助后人类理论研究“制作”本身。
+- **Chiaochi Chou** (2) — 艺术家；台湾清华大学跨院国际博士学位学程研究者. 艺术家与研究者，与东京大学、KAIST 的合作者一起，研究跨物种音乐和基于生物信号的表演。
 - **Chidi Usanga** (2) — 利默里克大学研究者. 参与式设计研究者，关注河流以及可持续发展中的非人类利益相关者。
 - **Christa Sommerer & Laurent Mignonneau** (2) — 媒体艺术二人组，林茨艺术与设计大学界面文化系教授. Christa Sommerer 和 Laurent Mignonneau 自 1990 年代初开始创作关于人工生命的交互艺术。
 - **Christian Mühl** (2) — 情感计算与脑机接口研究者. 研究情感脑机接口以及对情绪的生理感知。
@@ -25359,6 +25451,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1931 位创作者 · 286
 - **Damien Woods** (2) — 爱尔兰梅努斯大学计算机科学教授. 计算机科学家，研究分子计算和自组装理论。
 - **Daniel Dombeck** (2) — 西北大学神经生物学教授. 神经科学家，开创了在小鼠穿行虚拟环境时成像其神经活动的方法。
 - **Daniela Rus** (2) — 麻省理工学院教授，计算机科学与人工智能实验室（CSAIL）主任. 研究分布式与软体机器人的机器人学家。
+- **Danlin Huang** (2) — 中国美术学院设计师、研究者. 设计师和研究者，常与 Reality Design Lab 合作，制作借用其他动物感官的可穿戴和混合现实体验。
 - **Dasha Tsapenko** (2) — 设计师. 旅居荷兰的乌克兰设计师，使用真菌、植物和生长出来的纺织品进行设计。
 - **Data Garden** (2) — 音乐厂牌，MIDI Sprout 与 PlantWave 的开发者. 由 Joe Patitucci 和 Alex Tyson 创立，最初是氛围音乐厂牌，2012 年开始做由植物驱动的音乐，后来推出让任何人都能“听”自家植物的设备。 https://www.plantwave.com/
 - **David Rothenberg** (2) — 音乐人、哲学家、作家；新泽西理工学院教授. 单簧管演奏者和作家，与鸟、座头鲸、昆虫和夜莺现场合奏，并写书讨论动物为何“作音乐”（《Why Birds Sing》《Thousand Mile Song》《Nightingales in Berlin》）。 http://www.davidrothenberg.net/
@@ -25781,7 +25874,6 @@ https://more-than-human.reality.design · 2026-12-22 · 1931 位创作者 · 286
 - **Charlotte McCurdy** (1) — 设计师与研究者. Charlotte McCurdy 用海洋藻类设计负碳材料和服装。 https://www.charlottemccurdy.com/
 - **Chartier Dalix** (1) — 建筑事务所. 把建筑设计为城市生物多样性载体的巴黎事务所。 https://chartier-dalix.com/
 - **Chase A. Niesner** (1) — 加州大学伯克利分校环境科学、政策与管理系研究者. 研究人与野生动物的关系以及保护工作的文化面向，与保护科学学者 Alejandra Echeverri 合作。
-- **Chiaochi Chou** (1) — 艺术家；台湾清华大学跨院国际博士学位学程研究者. 艺术家与研究者，与东京大学、KAIST 的合作者一起，研究跨物种音乐和基于生物信号的表演。
 - **Chimi Om** (1) — 昆士兰科技大学博士研究者. 研究幼儿教育中儿童的自然游戏与地方依恋。
 - **Chitofarm (Charlotte Böhning & Mary Lempres)** (1) — 设计团队. Charlotte Böhning 与 Mary Lempres 设计了以黄粉虫处理聚苯乙烯的生物消化器 Chitofarm，入围 2022 年雷克萨斯设计奖。
 - **Chris Adami** (1) — 密歇根州立大学微生物学与分子遗传学教授. Chris Adami 是物理学家、数字演化（Avida）的开创者之一，研究信息、演化与生命起源。
@@ -25845,7 +25937,6 @@ https://more-than-human.reality.design · 2026-12-22 · 1931 位创作者 · 286
 - **Danielle Wilde** (1) — 具身设计教授，于默奥设计学院 / 南丹麦大学. 设计研究者，关注具身、参与式和与食物相关的未来，包括人与微生物的关系。
 - **Danilo Olivaz & Ingvild Syntropia** (1) — 科学与艺术二人组；吉森大学 Panel on Planetary Thinking 2025 年度驻留学者. Danilo Olivaz 与 Ingvild Syntropia 为河流制作 AI 化身，先是巴西的 Rio Sagrado，后来是德国的拉恩河。 https://linktr.ee/river_avatar
 - **Daniëlle Ooms** (1) — 埃因霍温理工大学工业设计系设计师与研究者. Daniëlle Ooms 为 Teresa van Dongen 的细菌供电灯光装置 Electric Life 设计了一套采集泥土的工具包。
-- **Danlin Huang** (1) — 中国美术学院设计师、研究者. 设计师和研究者，常与 Reality Design Lab 合作，制作借用其他动物感官的可穿戴和混合现实体验。
 - **Dark Matter Labs** (1) — 战略设计与研究实验室. 国际性的设计实验室，研究气候转型所需的制度、法律和金融基础设施，包括生物区治理和超越人类生命的权利。 https://darkmatterlabs.org/
 - **Darya Holub** (1) — 建筑设计师. 设计师，与 Selin Ozasik、Pinak Bhapkar、Nikhil Narendiran 和 Baskar Bharathwaj Subramanian 共同设计了 Hypha-Lume 菌丝体展亭。
 - **Dave Soldier** (1) — 作曲家、音乐人；本名 David Sulzer，哥伦比亚大学神经科学家. 作曲家，与大象保护工作者 Richard Lair 共同创办泰国大象管弦乐团，也和其他动物以及儿童一起做音乐。 https://www.davesoldier.com
@@ -26037,6 +26128,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1931 位创作者 · 286
 - **Heiko Hamann** (1) — 康斯坦茨大学计算机科学教授，flora robotica 项目协调人. 机器人学家，研究群体机器人和机器人-植物生物混合体。
 - **Helen Pynor** (1) — 关注身体、器官与生死边界的艺术家. 澳大利亚艺术家，与器官、组织和医学研究者合作；她与 Peta Clancy 一起在 SymbioticA 和器官移植研究者的支持下完成了 The Body is a Big Place。 http://www.helenpynor.com
 - **Helena Nikonole** (1) — 艺术家、策展人. Helena Nikonole 是新媒体艺术家，创作涉及人工智能、生物艺术和 DIY 生物技术。 https://nikonole.com/
+- **Helena Rong** (1) — 研究者；Spore in the Wild（ALIFE 2025）合著者. 研究去中心化技术与社会的研究者，与胡博涛合著了 ALIFE 2025 上关于 Spore.fun 的案例研究。
 - **Hemal Naik** (1) — 马克斯·普朗克动物行为研究所计算机视觉与动物行为研究者. 计算机视觉研究者，在 Iain Couzin 的部门研究动物追踪与动物虚拟环境。
 - **Henk Jonkers** (1) — 代尔夫特理工大学可持续建筑材料教授. 微生物学家 Henk Jonkers 研发了基于细菌的自愈混凝土，由衍生公司 Basilisk 推向市场。 https://basiliskconcrete.com/en/
 - **Henning Larsen** (1) — 建筑事务所. 丹麦建筑与景观事务所。 https://henninglarsen.com/
@@ -26215,6 +26307,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1931 位创作者 · 286
 - **Kavita Gonsalves** (1) — 昆士兰科技大学艺术家、研究者. 艺术家和研究者，从事多物种叙事、位置媒体和去殖民视角的创作。
 - **Kay Thurley** (1) — 慕尼黑大学神经科学家. 用虚拟现实研究啮齿类和沙鼠空间认知的神经科学家。
 - **Kazuhito Takadoi** (1) — 艺术家. 高道一人（Kazuhito Takadoi）是旅英日本艺术家，他亲手种植用于编织雕塑的草、芦苇和枝条，获得 2019 年罗意威基金会工艺奖。 https://www.kazuhitotakadoi.com
+- **Ke Huang** (1) — 艺术家；Cybroc 导演. 与胡博涛合作、担任动态装置 Cybroc 导演的艺术家，该作品在 ISEA 2025 和 ALIFE 2025 艺术展中展出。
 - **Keel Labs (formerly AlgiKnit)** (1) — 生产海带基纱线的材料公司. Keel Labs 原名 AlgiKnit，2017 年由 Tessa Callaghan 和 Aleksandra Gosiewski 创立，用海带中提取的海藻酸盐生产 Kelsun 纱线。 https://www.keellabs.com/
 - **Keely Siebein** (1) — Siebein Acoustic 首席顾问. 建筑声学顾问，把声景方法用于建筑设计，并与专做动物收容所的建筑事务所 Animal Arts Design Studios 合作研究犬舍。 https://www.siebeinacoustic.com/
 - **Keer Hu** (1) — 设计师；同济大学设计创意学院. 胡可儿（Keer Hu）是上海的设计师，与袁硕共同设计了蓝藻可穿戴装置 Power Mutualism，获得 2022 年 Biodesign Challenge 杰出科学奖和 2021 年詹姆斯·戴森设计奖中国大陆赛区冠军。
@@ -26645,6 +26738,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1931 位创作者 · 286
 - **Sam Gowland** (1) — 诺森比亚大学研究者. 研究者，与 Dirk van der Linden 合作研究社交媒体如何影响人与城市野生动物的关系。
 - **Sam Van Aken** (1) — 艺术家；雪城大学艺术教授. 美国艺术家，用嫁接把传统水果品种保存在一棵棵有雕塑感的活树上。
 - **Samar Khan** (1) — 设计师、研究者. 设计师和研究者，与 Emilia Tapprest 共同创作影片 Ecotonal Beings。
+- **Samuli Laato** (1) — 坦佩雷大学 Gamification Group 研究者. 研究游戏化和基于位置的游戏，关注增强现实与手机游戏如何影响人们在现实环境中的移动以及关于环境的数据。
 - **San Francisco State University Biodesign Challenge team** (1) — 旧金山州立大学学生团队；Biodesign Challenge 2026. 旧金山州立大学的学生团队，参加了让艺术设计学生与生物学家合作的国际竞赛 Biodesign Challenge。设计专业学生，与该校河口与海洋科学中心合作。 https://www.biodesignchallenge.org/
 - **Sandra Knecht** (1) — 艺术家. 瑞士艺术家（1968 年生于苏黎世），与伴侣、狗和其他动物住在 Buus 村，创作涉及雕塑、现成物、摄影和食物。 https://www.labiennale.org/en/art/2026/sandra-knecht
 - **Sanergy** (1) — 公司. Sanergy 是肯尼亚的卫生设施公司，把人类粪便和有机垃圾转化为昆虫蛋白和肥料。 https://www.sanergy.com/
@@ -26899,6 +26993,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1931 位创作者 · 286
 - **Yiran Ma** (1) — 西交利物浦大学设计师与研究者. 设计研究者，制作让动物来操控人体与机器的设计探针。
 - **Yiwen Dong** (1) — 伊利诺伊大学厄巴纳-香槟分校研究者. 为智慧农场构建多模态传感系统的研究者，目标是推断动物需要什么，而不只是识别它们在做什么。
 - **Yixiong Wang** (1) — 香港科技大学（广州）计算媒体与艺术学域研究者；四川美术学院设计学院. 设计研究者，开发与蜜蜂和养蜂人一起塑造蜂巢形态的方法。
+- **Yiyang Sun** (1) — 艺术家、研究者；Tentacus（SIGGRAPH Asia 2025 XR）第一作者. 主导 Tentacus 的艺术家和研究者：在这一混合现实仪式中，几位舞者成为同一个集体生命的触手。
 - **Yiying Wu** (1) — 香港理工大学 / 悉尼大学设计研究者. 研究社区设计、日常意象与人-植物关系。
 - **Yiyue Luo** (1) — 华盛顿大学电气与计算机工程系助理教授，Wearable Intelligence Lab 负责人. Yiyue Luo 制作机器针织纺织品、柔性传感器和驱动器，包括可完全降解的软体机器人。
 - **Ylva Fernaeus** (1) — 于默奥大学设计学院教授. 交互设计研究者，以实体交互、机器人、手工艺和人机交互史的研究知名。

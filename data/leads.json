@@ -64,6 +64,14 @@
   "batch": "add-nonhuman-nonsense"
  },
  {
+  "name": "Moving Like an Octopus (MOCO 2026) — Tentacus follow-up",
+  "why": "Named in the brief as a MOCO 2026 paper on Tentacus; no DOI, arXiv record, programme listing or reality.design entry found (Crossref, arXiv, web search, reality.design/publications, amber.botao.hu/vita). Add when published.",
+  "link": "",
+  "found_via": "botao-amber-hu",
+  "status": "open",
+  "batch": "amber-works-2026-12"
+ },
+ {
   "name": "Olombria (RCA, BDC 2017)",
   "why": "BDC team that became a venture using hoverflies as pollinators; worth researching separately.",
   "link": "https://www.biodesignchallenge.org/2018-in-review",

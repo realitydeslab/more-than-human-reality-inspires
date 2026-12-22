@@ -88,6 +88,22 @@
   "batch": "aci"
  },
  {
+  "name": "Tentacus — image or video",
+  "why": "Paper-only card for now: no project page, image or video found; reality.design has no /project/tentacus page.",
+  "link": "https://doi.org/10.1145/3761667.3761962",
+  "found_via": "botao-amber-hu",
+  "status": "no_media",
+  "batch": "amber-works-2026-12"
+ },
+ {
+  "name": "Spore.fun",
+  "why": "Project site only offers an SVG logo, not used as an image.",
+  "link": "https://spore.fun",
+  "found_via": "botao-amber-hu",
+  "status": "no_media",
+  "batch": "amber-works-2026-12"
+ },
+ {
   "name": "Post-Anthropocentric Vending Machines in Japan (Keio University, BDC 2022)",
   "why": "Ginkgo Prize for Biological Futures: microbe-powered vending machines making fermented food; no image or video found.",
   "link": "https://www.biodesignchallenge.org/keio-university-2022",
