@@ -52547,5 +52547,481 @@
   "year": 2025,
   "venue": "ALIFE 2025: Ciphers of Life: Proceedings of the Artificial Life Conference 2025",
   "url": "https://doi.org/10.1162/isal.a.838"
+ },
+ "img:https://assets.super.so/098fc7c6-f5bc-4538-8b8c-3b35bfdab191/images/0d055a7c-dcfd-46a8-a6a1-3fbf1b79754e/asad.jpg": {
+  "url": "https://assets.super.so/098fc7c6-f5bc-4538-8b8c-3b35bfdab191/images/0d055a7c-dcfd-46a8-a6a1-3fbf1b79754e/asad.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://arxiv.org/html/2608.15403v1/figures/erc42424-thumbnail.png": {
+  "url": "https://arxiv.org/html/2608.15403v1/figures/erc42424-thumbnail.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "arxiv:2608.15403": {
+  "arxiv": "2608.15403",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Agent Inheritance Protocol: Speculating on Feralized Agents After Principals Die",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2608.15403"
+ },
+ "arxiv:2505.14893": {
+  "arxiv": "2505.14893",
+  "ok": true,
+  "type": "arxiv",
+  "title": "On the Day They Experience: Awakening Self-Sovereign Experiential AI Agents",
+  "year": 2025,
+  "url": "https://arxiv.org/abs/2505.14893"
+ },
+ "img:https://assets.super.so/098fc7c6-f5bc-4538-8b8c-3b35bfdab191/images/afd62d02-7102-4a26-b5b4-03df6cc2744b/image2.png": {
+  "url": "https://assets.super.so/098fc7c6-f5bc-4538-8b8c-3b35bfdab191/images/afd62d02-7102-4a26-b5b4-03df6cc2744b/image2.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto:best/artlogicstorage/estherschipper/images/view/27f99734940bcf038f91c764ff10512cj.jpg": {
+  "url": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto:best/artlogicstorage/estherschipper/images/view/27f99734940bcf038f91c764ff10512cj.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://tamikothiel.com/unexpectedgrowth/media/UnexpectedGrowth_10p_800w.jpg": {
+  "url": "https://tamikothiel.com/unexpectedgrowth/media/UnexpectedGrowth_10p_800w.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://tamikothiel.com/unexpectedgrowth/media/UnexpectedGrowth_3phases_800w.jpg": {
+  "url": "https://tamikothiel.com/unexpectedgrowth/media/UnexpectedGrowth_3phases_800w.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:lQWPHmLB_OY": {
+  "url": "https://www.youtube.com/watch?v=lQWPHmLB_OY",
+  "ok": true,
+  "platform": "youtube",
+  "id": "lQWPHmLB_OY",
+  "title": "Garden of the Anthropocene - Giant Red Algae in Salem Harbor",
+  "author": "tamiko thiel",
+  "thumbnail": "https://i.ytimg.com/vi/lQWPHmLB_OY/hqdefault.jpg"
+ },
+ "img:https://tamikothiel.com/gota/media/gota_Bullwhip_Calder_SpaceNeedle_6955c_1024w.jpg": {
+  "url": "https://tamikothiel.com/gota/media/gota_Bullwhip_Calder_SpaceNeedle_6955c_1024w.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://tamikothiel.com/gota/media/gota_Clarkia-antenna_wCaldersEagle_6865_1024w.jpg": {
+  "url": "https://tamikothiel.com/gota/media/gota_Clarkia-antenna_wCaldersEagle_6865_1024w.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:gKcmHYc4BtA": {
+  "url": "https://www.youtube.com/watch?v=gKcmHYc4BtA",
+  "ok": true,
+  "platform": "youtube",
+  "id": "gKcmHYc4BtA",
+  "title": "PLANET  ∞ | TRAILER",
+  "author": "MIFF",
+  "thumbnail": "https://i.ytimg.com/vi/gKcmHYc4BtA/hqdefault.jpg"
+ },
+ "video:youtube:InVUY9NoKds": {
+  "url": "https://www.youtube.com/watch?v=InVUY9NoKds",
+  "ok": true,
+  "platform": "youtube",
+  "id": "InVUY9NoKds",
+  "title": "Forager Teaser 2022",
+  "author": "Forager VR",
+  "thumbnail": "https://i.ytimg.com/vi/InVUY9NoKds/hqdefault.jpg"
+ },
+ "img:https://history.siggraph.org/wp-content/uploads/2024/03/2023-Immersive-Pavilion-Porter_Forager.jpg": {
+  "url": "https://history.siggraph.org/wp-content/uploads/2024/03/2023-Immersive-Pavilion-Porter_Forager.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://static.labiennale.org/cdn/ff/Q79sZuT9Vhu2ylnBVhHRZ9sp3St22qBYs-PCLkkRF-0/1797452406/public/styles/full_screen_slide/public/cinema/2023/Schede_film/970x647/Ve_Immersive/porter-gra.jpg?itok=swgkW8g7": {
+  "url": "https://static.labiennale.org/cdn/ff/Q79sZuT9Vhu2ylnBVhHRZ9sp3St22qBYs-PCLkkRF-0/1797452406/public/styles/full_screen_slide/public/cinema/2023/Schede_film/970x647/Ve_Immersive/porter-gra.jpg?itok=swgkW8g7",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "doi:10.1145/3588027.3603531": {
+  "doi": "10.1145/3588027.3603531",
+  "ok": true,
+  "type": "doi",
+  "title": "Forager",
+  "year": 2023,
+  "venue": "ACM SIGGRAPH 2023 Immersive Pavilion",
+  "url": "https://doi.org/10.1145/3588027.3603531"
+ },
+ "video:youtube:mKyiHXMCmJQ": {
+  "url": "https://www.youtube.com/watch?v=mKyiHXMCmJQ",
+  "ok": true,
+  "platform": "youtube",
+  "id": "mKyiHXMCmJQ",
+  "title": "Micro Monsters Promo",
+  "author": "Adelaide Film Festival",
+  "thumbnail": "https://i.ytimg.com/vi/mKyiHXMCmJQ/hqdefault.jpg"
+ },
+ "img:https://static.labiennale.org/cdn/ff/lwL6nPie2NpI8iI55pr9dXHEGmVFq0IigPq6d4dR_GE/1797465665/public/styles/full_screen_slide/public/cinema/2021/Schede_film/970x647/Venice_VR_Expanded/graves_micro_monsters_with_david_attenborough.jpg?itok=TECBy7QB": {
+  "url": "https://static.labiennale.org/cdn/ff/lwL6nPie2NpI8iI55pr9dXHEGmVFq0IigPq6d4dR_GE/1797465665/public/styles/full_screen_slide/public/cinema/2021/Schede_film/970x647/Venice_VR_Expanded/graves_micro_monsters_with_david_attenborough.jpg?itok=TECBy7QB",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:gW3GjN0pdAc": {
+  "url": "https://www.youtube.com/watch?v=gW3GjN0pdAc",
+  "ok": true,
+  "platform": "youtube",
+  "id": "gW3GjN0pdAc",
+  "title": "Kingdom of Plants with David Attenborough VR | Official Trailer 2022",
+  "author": "Alchemy Immersive",
+  "thumbnail": "https://i.ytimg.com/vi/gW3GjN0pdAc/hqdefault.jpg"
+ },
+ "img:https://static.labiennale.org/cdn/ff/ruDgBEergn8yAsFhzZDnAZ3878HeeqjosM_rXhJ6Dh0/1797456919/public/styles/full_screen_slide/public/cinema/2022/Schede_film/970x647/Venice_Immersive/mcewan_.jpg?itok=0JwKhTCV": {
+  "url": "https://static.labiennale.org/cdn/ff/ruDgBEergn8yAsFhzZDnAZ3878HeeqjosM_rXhJ6Dh0/1797456919/public/styles/full_screen_slide/public/cinema/2022/Schede_film/970x647/Venice_Immersive/mcewan_.jpg?itok=0JwKhTCV",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://static.labiennale.org/cdn/ff/6dMTdIekepEUdEg962S7yxDD0Aec5PO6XGe4ABJcxJs/1797457392/public/styles/full_screen_slide/public/cinema/2024/Schede_film/970x647/Ve_Immersive/museum_alive_immersive.jpg?itok=wigCczmt": {
+  "url": "https://static.labiennale.org/cdn/ff/6dMTdIekepEUdEg962S7yxDD0Aec5PO6XGe4ABJcxJs/1797457392/public/styles/full_screen_slide/public/cinema/2024/Schede_film/970x647/Ve_Immersive/museum_alive_immersive.jpg?itok=wigCczmt",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:QYX5MtOvQe4": {
+  "url": "https://www.youtube.com/watch?v=QYX5MtOvQe4",
+  "ok": true,
+  "platform": "youtube",
+  "id": "QYX5MtOvQe4",
+  "title": "MYRIAD. Where we connect. Trailer | CPH:DOX 2022",
+  "author": "CPH:DOX",
+  "thumbnail": "https://i.ytimg.com/vi/QYX5MtOvQe4/hqdefault.jpg"
+ },
+ "img:https://static.labiennale.org/cdn/ff/mekRzwuFBrWujMmgqn5ve-7lnxKEBvh8u7RLz6YSUOE/1797499588/public/styles/full_screen_slide/public/cinema/2021/Schede_film/970x647/Venice_VR_Expanded/thiele_myriad-ok2.jpg?itok=1p4B0EF6": {
+  "url": "https://static.labiennale.org/cdn/ff/mekRzwuFBrWujMmgqn5ve-7lnxKEBvh8u7RLz6YSUOE/1797499588/public/styles/full_screen_slide/public/cinema/2021/Schede_film/970x647/Venice_VR_Expanded/thiele_myriad-ok2.jpg?itok=1p4B0EF6",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:69sr8wr7ZPY": {
+  "url": "https://www.youtube.com/watch?v=69sr8wr7ZPY",
+  "ok": true,
+  "platform": "youtube",
+  "id": "69sr8wr7ZPY",
+  "title": "Sanctuaries of Silence",
+  "author": "Global Oneness Project",
+  "thumbnail": "https://i.ytimg.com/vi/69sr8wr7ZPY/hqdefault.jpg"
+ },
+ "img:https://emergencemagazine.org/app/uploads/2018/06/SoS_Mobile_002.jpg": {
+  "url": "https://emergencemagazine.org/app/uploads/2018/06/SoS_Mobile_002.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:119f0l7sqwg": {
+  "url": "https://www.youtube.com/watch?v=119f0l7sqwg",
+  "ok": true,
+  "platform": "youtube",
+  "id": "119f0l7sqwg",
+  "title": "My Africa | Official 360 Film [HD] | Conservation International",
+  "author": "Conservation International",
+  "thumbnail": "https://i.ytimg.com/vi/119f0l7sqwg/hqdefault.jpg"
+ },
+ "img:https://cdn.sanity.io/images/71jmx9y3/production/d204b93ba7e140ac3604416b882969305b742cf2-5760x3840.jpg?rect=0,415,5760,3010&w=1200&h=627&fm=jpg&fit=crop": {
+  "url": "https://cdn.sanity.io/images/71jmx9y3/production/d204b93ba7e140ac3604416b882969305b742cf2-5760x3840.jpg?rect=0,415,5760,3010&w=1200&h=627&fm=jpg&fit=crop",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "video:youtube:2cVhaMC5Iv8": {
+  "url": "https://www.youtube.com/watch?v=2cVhaMC5Iv8",
+  "ok": true,
+  "platform": "youtube",
+  "id": "2cVhaMC5Iv8",
+  "title": "Bear 71 VR Teaser",
+  "author": "National Film Board of Canada Digital Studio",
+  "thumbnail": "https://i.ytimg.com/vi/2cVhaMC5Iv8/hqdefault.jpg"
+ },
+ "img:https://bear71vr.nfb.ca/assets/images/bear-71-sharing-thumbnail.jpg": {
+  "url": "https://bear71vr.nfb.ca/assets/images/bear-71-sharing-thumbnail.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://immersive-expressions.siggraph.org/assets/works/Bear_71_VR/Bear_71_VR_1.jpg": {
+  "url": "https://immersive-expressions.siggraph.org/assets/works/Bear_71_VR/Bear_71_VR_1.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://images.squarespace-cdn.com/content/v1/573604122b8ddea9122c6ee9/1505229398769-3TSONLC7PWRUA78W1EIL/2017-18_AQUAPHOBIA03_JakobKudskSteensen_web.jpg": {
+  "url": "https://images.squarespace-cdn.com/content/v1/573604122b8ddea9122c6ee9/1505229398769-3TSONLC7PWRUA78W1EIL/2017-18_AQUAPHOBIA03_JakobKudskSteensen_web.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://images.squarespace-cdn.com/content/v1/573604122b8ddea9122c6ee9/1505229407638-SGY1Y71ZHLYCFP77H5XC/2017-18_AQUAPHOBIA04_JakobKudskSteensen_web.jpg": {
+  "url": "https://images.squarespace-cdn.com/content/v1/573604122b8ddea9122c6ee9/1505229407638-SGY1Y71ZHLYCFP77H5XC/2017-18_AQUAPHOBIA04_JakobKudskSteensen_web.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "video:youtube:vOqfc_6lq1M": {
+  "url": "https://www.youtube.com/watch?v=vOqfc_6lq1M",
+  "ok": true,
+  "platform": "youtube",
+  "id": "vOqfc_6lq1M",
+  "title": "ECOSPHERE | Oculus Quest, Oculus Go",
+  "author": "Meta VR",
+  "thumbnail": "https://i.ytimg.com/vi/vOqfc_6lq1M/hqdefault.jpg"
+ },
+ "img:https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-022-10268-y/MediaObjects/41598_2022_10268_Fig1_HTML.jpg": {
+  "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-022-10268-y/MediaObjects/41598_2022_10268_Fig1_HTML.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "doi:10.1038/s41598-022-10268-y": {
+  "doi": "10.1038/s41598-022-10268-y",
+  "ok": true,
+  "type": "doi",
+  "title": "The effects of embodying wildlife in virtual reality on conservation behaviors",
+  "year": 2022,
+  "venue": "Scientific Reports",
+  "url": "https://doi.org/10.1038/s41598-022-10268-y"
+ },
+ "doi:10.1016/j.jnc.2022.126151": {
+  "doi": "10.1016/j.jnc.2022.126151",
+  "ok": true,
+  "type": "doi",
+  "title": "Saving species in a snap: On the feasibility and efficacy of augmented reality-based wildlife interactions for conservation",
+  "year": 2022,
+  "venue": "Journal for Nature Conservation",
+  "url": "https://doi.org/10.1016/j.jnc.2022.126151"
+ },
+ "img:https://mdpi-res.com/ijgi/ijgi-12-00061/article_deploy/html/images/ijgi-12-00061-g001-550.jpg": {
+  "url": "https://mdpi-res.com/ijgi/ijgi-12-00061/article_deploy/html/images/ijgi-12-00061-g001-550.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "doi:10.3390/ijgi12020061": {
+  "doi": "10.3390/ijgi12020061",
+  "ok": true,
+  "type": "doi",
+  "title": "BiodivAR: A Cartographic Authoring Tool for the Visualization of Geolocated Media in Augmented Reality",
+  "year": 2023,
+  "venue": "ISPRS International Journal of Geo-Information",
+  "url": "https://doi.org/10.3390/ijgi12020061"
+ },
+ "doi:10.1109/ismar67309.2025.00098": {
+  "doi": "10.1109/ismar67309.2025.00098",
+  "ok": true,
+  "type": "doi",
+  "title": "Move Like an Ammonite: Personalizing Force Feedback for Avatar Embodiment in Virtual Reality",
+  "year": 2025,
+  "venue": "2025 IEEE International Symposium on Mixed and Augmented Reality (ISMAR)",
+  "url": "https://doi.org/10.1109/ismar67309.2025.00098"
+ },
+ "img:https://arxiv.org/html/2606.26364v3/figures/teaser.png": {
+  "url": "https://arxiv.org/html/2606.26364v3/figures/teaser.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "doi:10.1109/tvcg.2026.3747431": {
+  "doi": "10.1109/tvcg.2026.3747431",
+  "ok": true,
+  "type": "doi",
+  "title": "Having Dog Ears “for Real”: Effects of Active and Passive Haptics on Embodying Non-Human Body Parts in VR",
+  "year": 2026,
+  "venue": "IEEE Transactions on Visualization and Computer Graphics",
+  "url": "https://doi.org/10.1109/tvcg.2026.3747431"
+ },
+ "arxiv:2606.26364": {
+  "arxiv": "2606.26364",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Having Dog Ears \"for Real\": Effects of Active and Passive Haptics on Embodying Non-Human Body Parts in VR",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2606.26364"
+ },
+ "doi:10.1109/vrw66409.2025.00247": {
+  "doi": "10.1109/vrw66409.2025.00247",
+  "ok": true,
+  "type": "doi",
+  "title": "\"I look like a gorilla, but don’t move like one!\": Impact of Avatar-Locomotion Congruence in Virtual Reality",
+  "year": 2025,
+  "venue": "2025 IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops (VRW)",
+  "url": "https://doi.org/10.1109/vrw66409.2025.00247"
+ },
+ "doi:10.1145/3756884.3765989": {
+  "doi": "10.1145/3756884.3765989",
+  "ok": true,
+  "type": "doi",
+  "title": "Investigating How to Control Virtual Spiders While Embodying Them in Virtual Reality",
+  "year": 2025,
+  "venue": "Proceedings of the 2025 31st ACM Symposium on Virtual Reality Software and Technology",
+  "url": "https://doi.org/10.1145/3756884.3765989"
+ },
+ "doi:10.1109/cig.2019.8848005": {
+  "doi": "10.1109/cig.2019.8848005",
+  "ok": true,
+  "type": "doi",
+  "title": "The Illusion of Animal Body Ownership and Its Potential for Virtual Reality Games",
+  "year": 2019,
+  "venue": "2019 IEEE Conference on Games (CoG)",
+  "url": "https://doi.org/10.1109/cig.2019.8848005"
+ },
+ "arxiv:1907.05220": {
+  "arxiv": "1907.05220",
+  "ok": true,
+  "type": "arxiv",
+  "title": "The Illusion of Animal Body Ownership and Its Potential for Virtual Reality Games",
+  "year": 2019,
+  "url": "https://arxiv.org/abs/1907.05220"
+ },
+ "doi:10.1109/ismar-adjunct.2016.0077": {
+  "doi": "10.1109/ismar-adjunct.2016.0077",
+  "ok": true,
+  "type": "doi",
+  "title": "HORUS EYE: See the Invisible Bird and Snake Vision for Augmented Reality Information Visualization",
+  "year": 2016,
+  "venue": "2016 IEEE International Symposium on Mixed and Augmented Reality (ISMAR-Adjunct)",
+  "url": "https://doi.org/10.1109/ismar-adjunct.2016.0077"
+ },
+ "doi:10.1145/3670406": {
+  "doi": "10.1145/3670406",
+  "ok": true,
+  "type": "doi",
+  "title": "The Impact of Nature Realism on the Restorative Quality of Virtual Reality Forest Bathing",
+  "year": 2025,
+  "venue": "ACM Transactions on Applied Perception",
+  "url": "https://doi.org/10.1145/3670406"
+ },
+ "doi:10.14236/ewic/pom24.11": {
+  "doi": "10.14236/ewic/pom24.11",
+  "ok": true,
+  "type": "doi",
+  "title": "Enhancing Nature Connectedness Through Augmented Reality",
+  "year": 2024,
+  "venue": "Electronic Workshops in Computing",
+  "url": "https://doi.org/10.14236/ewic/pom24.11"
+ },
+ "doi:10.1109/ismar67309.2025.00153": {
+  "doi": "10.1109/ismar67309.2025.00153",
+  "ok": true,
+  "type": "doi",
+  "title": "Birds of a Feather Augment Together: Exploring Sonic Links Between Real and Virtual Worlds in Audio Augmented Reality",
+  "year": 2025,
+  "venue": "2025 IEEE International Symposium on Mixed and Augmented Reality (ISMAR)",
+  "url": "https://doi.org/10.1109/ismar67309.2025.00153"
+ },
+ "doi:10.1016/j.anbehav.2023.09.013": {
+  "doi": "10.1016/j.anbehav.2023.09.013",
+  "ok": true,
+  "type": "doi",
+  "title": "Validation of a novel immersive virtual reality set-up with responses of wild-caught freely moving coral reef fish",
+  "year": 2023,
+  "venue": "Animal Behaviour",
+  "url": "https://doi.org/10.1016/j.anbehav.2023.09.013"
+ },
+ "img:https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-017-12631-w/MediaObjects/41598_2017_12631_Fig1_HTML.jpg": {
+  "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-017-12631-w/MediaObjects/41598_2017_12631_Fig1_HTML.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "doi:10.1038/s41598-017-12631-w": {
+  "doi": "10.1038/s41598-017-12631-w",
+  "ok": true,
+  "type": "doi",
+  "title": "Associative visual learning by tethered bees in a controlled visual environment",
+  "year": 2017,
+  "venue": "Scientific Reports",
+  "url": "https://doi.org/10.1038/s41598-017-12631-w"
+ },
+ "img:https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fsrep34015/MediaObjects/41598_2016_Article_BFsrep34015_Fig1_HTML.jpg": {
+  "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fsrep34015/MediaObjects/41598_2016_Article_BFsrep34015_Fig1_HTML.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "doi:10.1038/srep34015": {
+  "doi": "10.1038/srep34015",
+  "ok": true,
+  "type": "doi",
+  "title": "A 2D virtual reality system for visual goal-driven navigation in zebrafish larvae",
+  "year": 2016,
+  "venue": "Scientific Reports",
+  "url": "https://doi.org/10.1038/srep34015"
+ },
+ "ytmax:lQWPHmLB_OY": {
+  "url": "https://i.ytimg.com/vi/lQWPHmLB_OY/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:gKcmHYc4BtA": {
+  "url": "https://i.ytimg.com/vi/gKcmHYc4BtA/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:InVUY9NoKds": {
+  "url": "https://i.ytimg.com/vi/InVUY9NoKds/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:mKyiHXMCmJQ": {
+  "url": "https://i.ytimg.com/vi/mKyiHXMCmJQ/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:gW3GjN0pdAc": {
+  "url": "https://i.ytimg.com/vi/gW3GjN0pdAc/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:QYX5MtOvQe4": {
+  "url": "https://i.ytimg.com/vi/QYX5MtOvQe4/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:69sr8wr7ZPY": {
+  "url": "https://i.ytimg.com/vi/69sr8wr7ZPY/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:119f0l7sqwg": {
+  "url": "https://i.ytimg.com/vi/119f0l7sqwg/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:2cVhaMC5Iv8": {
+  "url": "https://i.ytimg.com/vi/2cVhaMC5Iv8/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "ytmax:vOqfc_6lq1M": {
+  "url": "https://i.ytimg.com/vi/vOqfc_6lq1M/maxresdefault.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
  }
 }

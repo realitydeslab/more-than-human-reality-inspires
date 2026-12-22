@@ -12,6 +12,7 @@ adam-w-brown | Adam W. Brown | 4 works
 aditi-maheshwari | Aditi Maheshwari | 1 works
 adrian-david-cheok | Adrian David Cheok | 3 works
 adrian-wong | Adrian Wong | 2 works
+adrien-jouary | Adrien Jouary | 1 works
 adrien-lucca | Adrien Lucca | 1 works
 adrienne-adar | Adrienne Adar | 1 works
 aerseeds | Aerseeds (Bike & Begum Ayaskan) | 1 works
@@ -31,6 +32,7 @@ akira-wakita | Akira Wakita | 1 works
 alam-noor | Alam Noor | 1 works
 alan-smeaton | Alan Smeaton | 1 works
 albert-keung | Albert Keung | 1 works
+alchemy-immersive | Alchemy Immersive | 3 works
 alderville-first-nation | Alderville First Nation | 1 works
 alef-iury-siqueira-ferreira | Alef Iury Siqueira Ferreira | 1 works
 alejandro-alfaro | Alejandro Alfaro Enguídanos | 1 works
@@ -47,6 +49,7 @@ alexandra-dementieva | Alexandra Dementieva | 1 works
 alexandra-teixeira-riggs | Alexandra Teixeira Riggs | 2 works
 alexandra-weilenmann | Alexandra Weilenmann | 1 works
 alexandre-rossi | Alexandre Pongrácz Rossi | 1 works
+alexis-buatois | Alexis Buatois | 1 works
 alfonso-jaramillo | Alfonso Jaramillo | 1 works
 algaeing | Algaeing | 1 works
 algbio | ALGBIO (Selen Şenal & Ceyda Güneş) | 1 works
@@ -88,7 +91,7 @@ andrew-j-barnhart | Andrew J. Barnhart | 1 works
 andrew-pelling | Andrew Pelling | 2 works
 andrew-quitmeyer | Andrew Quitmeyer | 2 works
 andrew-whitcomb | Andrew Whitcomb | 1 works
-andrey-krekhov | Andrey Krekhov | 2 works
+andrey-krekhov | Andrey Krekhov | 3 works
 andy-gracie | Andy Gracie | 3 works
 angel-goni-moreno | Ángel Goñi-Moreno | 2 works
 angela-kilford | Angela Kilford | 1 works
@@ -237,7 +240,7 @@ bogna-burska | Bogna Burska | 1 works
 bolt-threads | Bolt Threads | 2 works
 boqun-huang | Boqun Huang | 1 works
 botanicalls | Botanicalls | 1 works
-botao-amber-hu | Botao Amber Hu | 12 works
+botao-amber-hu | Botao Amber Hu | 15 works
 brad-hakes | Brad Hakes | 1 works
 braingeneers | Braingeneers | 2 works
 brandon-ballengee | Brandon Ballengée | 1 works
@@ -362,6 +365,7 @@ colleen-flanigan | Colleen Flanigan | 1 works
 colorifix | Colorifix | 1 works
 compassion-in-machine-learning | Compassion in Machine Learning (CaML) | 1 works
 con-slobodchikoff | Con Slobodchikoff | 2 works
+conservation-international | Conservation International | 1 works
 constitutional-court-of-colombia | Constitutional Court of Colombia | 2 works
 constitutional-court-of-ecuador | Constitutional Court of Ecuador | 2 works
 cooking-sections | Cooking Sections | 1 works
@@ -397,7 +401,9 @@ daniel-dombeck | Daniel Dombeck | 2 works
 daniel-hellmann | Daniel Hellmann (Soya the Cow) | 1 works
 daniel-kohlsdorf | Daniel Kohlsdorf | 1 works
 daniel-kotowski | Daniel Kotowski | 1 works
+daniel-pimentel | Daniel Pimentel | 2 works
 daniel-preston | Daniel Preston | 1 works
+daniel-steegmann-mangrane | Daniel Steegmann Mangrané | 1 works
 daniel-wangpraseurt | Daniel Wangpraseurt | 1 works
 daniela-rus | Daniela Rus | 2 works
 daniela-vallentin | Daniela Vallentin | 1 works
@@ -493,6 +499,7 @@ eleni-stavrinidou | Eleni Stavrinidou | 1 works
 eleos-ai-research | Eleos AI Research | 1 works
 eli-strauss | Eli D. Strauss | 1 works
 elias-pfuner | Elias Thaddäus Pfuner | 1 works
+elie-zananiri | Elie Zananiri | 1 works
 elin-tanding-sorensen | Elin Tanding Sørensen | 1 works
 elio-caccavale | Elio Caccavale | 2 works
 elisa-giaccardi | Elisa Giaccardi | 12 works
@@ -507,6 +514,7 @@ elmar-noeth | Elmar Nöth | 1 works
 elvin-karana | Elvin Karana | 16 works
 emanuele-coccia | Emanuele Coccia | 1 works
 embassy-of-the-north-sea | Embassy of the North Sea | 1 works
+emergence-magazine | Emergence Magazine | 1 works
 emilia-sanchez-chiquetti | Emilia Sánchez Chiquetti | 1 works
 emilia-tapprest | Emilia Tapprest | 1 works
 emilie-gibert | Émilie Gibert | 1 works
@@ -537,7 +545,7 @@ fabian-meder | Fabian Meder | 1 works
 fabien-lotte | Fabien Lotte | 1 works
 fabienne-felder | Fabienne Felder | 2 works
 fadi-botros | Fadi Botros | 1 works
-fangting | Fangting | 3 works
+fangting | Fangting | 4 works
 fangyuan-chang | Fangyuan Chang | 2 works
 fara-peluso | Fara Peluso | 1 works
 farmbot | FarmBot | 1 works
@@ -557,7 +565,7 @@ fernando-galdon | Fernando Galdon | 1 works
 fernando-laposse | Fernando Laposse | 1 works
 ferne-edwards | Ferne Edwards | 3 works
 ferran-altarriba-bertran | Ferran Altarriba Bertran | 8 works
-filmtank | Filmtank | 1 works
+filmtank | Filmtank | 2 works
 finalspark | FinalSpark | 6 works
 finn-petrie | Finn Petrie | 1 works
 fiona-bell | Fiona Bell | 12 works
@@ -677,7 +685,7 @@ heidi-biggs | Heidi R. Biggs | 11 works
 heiko-hamann | Heiko Hamann | 1 works
 helen-pynor | Helen Pynor | 1 works
 helena-nikonole | Helena Nikonole | 1 works
-helena-rong | Helena Rong | 1 works
+helena-rong | Helena Rong | 3 works
 helene-steiner | Helene Steiner | 3 works
 heli-vaataja | Heli Väätäjä | 3 works
 hemal-naik | Hemal Naik | 1 works
@@ -767,12 +775,13 @@ ivana-macek | Ivana Maček | 1 works
 izabela-swica | Izabela Świca | 1 works
 izak-tait | Izak Tait | 1 works
 jack-reed | Jack Reed | 1 works
+jacob-bhattacharyya | Jacob Bhattacharyya | 1 works
 jacqueline-chien | Jacqueline T. Chien | 1 works
 jae-eun-shin | Jae-eun Shin | 1 works
 jae-rhim-lee | Jae Rhim Lee | 1 works
 jake-peacock | Jake Peacock | 2 works
 jakob-foerster | Jakob Foerster | 1 works
-jakob-kudsk-steensen | Jakob Kudsk Steensen | 4 works
+jakob-kudsk-steensen | Jakob Kudsk Steensen | 5 works
 jakob-kukula | Jakob Kukula | 1 works
 jakob-von-uexkull | Jakob von Uexküll | 1 works
 jalila-essaidi | Jalila Essaïdi | 2 works
@@ -812,6 +821,7 @@ jennifer-t-harrower | Juniper (Jennifer T.) Harrower | 1 works
 jenny-sabin | Jenny E. Sabin | 1 works
 jeremy-bailenson | Jeremy Bailenson | 4 works
 jeremy-chen | Jeremy Chen | 1 works
+jeremy-mendes | Jeremy Mendes | 1 works
 jerome-ardouin | Jérôme Ardouin | 1 works
 jesse-adler | Jesse Adler | 1 works
 jessica-dias | Jessica Dias | 1 works
@@ -842,6 +852,7 @@ joaquin-fargas | Joaquín Fargas | 1 works
 jodi-forlizzi | Jodi Forlizzi | 1 works
 joe-davis | Joe Davis | 6 works
 joel-fredericks | Joel Fredericks | 2 works
+joel-lehman | Joel Lehman | 1 works
 joelle-alcaidinho | Joelle Alcaidinho | 2 works
 johan-redstrom | Johan Redström | 4 works
 johanna-just | Johanna Just | 1 works
@@ -897,6 +908,7 @@ julian-schwarze | Julian Schwarze | 1 works
 julie-augustin | Julie Augustin | 1 works
 julie-elie | Julie Elie | 2 works
 julie-freeman | Julie Freeman | 1 works
+julien-mercier | Julien Mercier | 1 works
 jun-rekimoto | Jun Rekimoto | 2 works
 jun-shintake | Jun Shintake | 1 works
 jun-yao | Jun Yao | 1 works
@@ -905,6 +917,7 @@ justine-emard | Justine Emard | 1 works
 ka-kei-lee | Kalvin (Ka Kei) Lee | 1 works
 kaito-sakoda | Kaito Sakoda | 1 works
 kanaka-rajan | Kanaka Rajan | 1 works
+kangsoo-kim | Kangsoo Kim | 1 works
 karen-alim | Karen Alim | 2 works
 karen-antorveza | Karen Antorveza | 1 works
 karen-bakker | Karen Bakker | 2 works
@@ -1007,6 +1020,7 @@ leah-barclay | Leah Barclay | 3 works
 leah-m-bowie | Leah M. Bowie | 1 works
 leandro-erlich | Leandro Erlich | 1 works
 leandro-lopez | Leandro Lopez | 1 works
+leanne-allison | Leanne Allison | 1 works
 lei-xia | Lei Xia | 1 works
 lely | Lely | 2 works
 lena-smirnova | Lena Smirnova | 5 works
@@ -1083,6 +1097,7 @@ malai | Malai | 1 works
 malgorzata-zboinska | Malgorzata A. Zboinska | 1 works
 maliheh-ghajargar | Maliheh Ghajargar | 1 works
 manuel-simoes | Manuel Simões | 1 works
+manuel-vidal | Manuel Vidal | 1 works
 manuhuia-barcham | Manuhuia Barcham | 1 works
 marc-hassenzahl | Marc Hassenzahl | 2 works
 marc-laurin-schimke | Marc-Laurin Schimke | 1 works
@@ -1214,6 +1229,7 @@ mohamed-elhoseiny | Mohamed Elhoseiny | 1 works
 mohammed-mostajo-radji | Mohammed A. Mostajo-Radji | 2 works
 molecular-information-systems-lab | Molecular Information Systems Lab (MISL) | 1 works
 mome-biodesign | Moholy-Nagy University of Art and Design Biodesign Challenge team | 1 works
+momoko-seto | Momoko Seto | 1 works
 monc | Monc | 1 works
 monica-gagliano | Monica Gagliano | 1 works
 monica-hartvigsen | Monica Louise Hartvigsen | 1 works
@@ -1261,6 +1277,7 @@ nervous-system | Nervous System | 1 works
 nest-makerspace-biodesign | Nest Makerspace Biodesign Challenge team | 1 works
 nestle-purina | Nestlé Purina PetCare | 1 works
 netta-ofer | Netta Ofer | 6 works
+neven-elsayed | Neven ElSayed | 1 works
 new-reality-company | New Reality Company | 1 works
 next-nature-network | Next Nature Network | 4 works
 nga-iwi-o-taranaki | Ngā Iwi o Taranaki | 1 works
@@ -1398,9 +1415,11 @@ philip-kurian | Philip Kurian | 1 works
 philip-potthast | Philip Potthast | 1 works
 philip-wijesinghe | Philip Wijesinghe | 1 works
 philipp-kellmeyer | Philipp Kellmeyer | 1 works
+philipp-thayer | Philipp Thayer | 1 works
 philips-design | Philips Design | 1 works
 phillip-gough | Phillip Gough | 1 works
 phool | Phool | 1 works
+phoria | PHORIA | 1 works
 phycolabs | PhycoLabs | 1 works
 pia-spangenberger | Pia Spangenberger | 1 works
 pierre-huyghe | Pierre Huyghe | 7 works
@@ -1435,6 +1454,7 @@ rachel-ann-arredondo | Rachel Ann Arredondo | 1 works
 rachel-armstrong | Rachel Armstrong | 8 works
 rachel-clarke | Rachel Clarke | 4 works
 rachel-drake | Rachel L. Drake | 1 works
+rachel-masters | Rachel Masters | 1 works
 rachel-mayeri | Rachel Mayeri | 1 works
 rachel-metzgar | Rachel C. Metzgar | 1 works
 rachel-stephen-kaplan | Rachel & Stephen Kaplan | 1 works
@@ -1521,6 +1541,7 @@ sam-gowland | Sam Gowland | 1 works
 sam-kriegman | Sam Kriegman | 3 works
 sam-van-aken | Sam Van Aken | 1 works
 samar-khan | Samar Khan | 1 works
+samuel-chovanec | Samuel Chovanec | 1 works
 samuli-laato | Samuli Laato | 1 works
 sandra-knecht | Sandra Knecht | 1 works
 sanergy | Sanergy | 1 works
@@ -1594,6 +1615,7 @@ shonali-shetty | Shonali Shetty | 1 works
 shruti-rao | Shruti Rao | 1 works
 shu-wang | Shu Wang | 1 works
 shuai-zou | Shuai Zou | 1 works
+shun-kondoh | Shun Kondoh | 1 works
 shuran-fan | Shuran Fan | 1 works
 shuting-liu | Shuting Liu | 1 works
 shuyi-sun | Shuyi Sun | 5 works
@@ -1695,6 +1717,7 @@ takuya-isomura | Takuya Isomura | 2 works
 tal-dvir | Tal Dvir | 1 works
 tamara-henderson | Tamara Henderson | 1 works
 tamara-orjola | Tamara Orjola | 1 works
+tamiko-thiel | Tamiko Thiel | 2 works
 tandem-repeat | Tandem Repeat | 1 works
 tania-candiani | Tania Candiani | 1 works
 tanya-berger-wolf | Tanya Berger-Wolf | 1 works
@@ -1740,6 +1763,7 @@ tian-min | Tian Min | 2 works
 tianjin-university | Tianjin University Haptics & Brain-Computer Interface Team | 1 works
 tianming-wang | Tianming Wang | 1 works
 tien-huynh | Tien Huynh | 1 works
+tiffany-d-do | Tiffany D. Do | 1 works
 tiffany-wun | Tiffany Wun | 2 works
 tiger-id-project | Tiger ID Project | 1 works
 till-fastnacht | Till Fastnacht | 1 works
@@ -1839,6 +1863,7 @@ william-gaver | William Gaver | 1 works
 william-myers | William Myers | 1 works
 william-odom | William Odom | 3 works
 william-steptoe | William Steptoe | 1 works
+winslow-porter | Winslow Porter | 1 works
 wolfgang-buttress | Wolfgang Buttress | 1 works
 woohun-lee | Woohun Lee | 1 works
 world-resources-institute | World Resources Institute | 1 works

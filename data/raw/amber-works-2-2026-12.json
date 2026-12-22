@@ -1,0 +1,110 @@
+{
+ "batch": "amber-works-2-2026-12",
+ "creators": [
+  {
+   "id": "joel-lehman",
+   "name": "Joel Lehman",
+   "kind": "person",
+   "role": "AI researcher working on open-endedness and artificial life",
+   "based": "",
+   "bio": "Researcher in open-ended evolution, novelty search and artificial life, co-author of the book Why Greatness Cannot Be Planned; co-author with Botao 'Amber' Hu and Helena Rong of the Artificial Life in the Wild position paper.",
+   "why": "Brings open-endedness research to the study of AI agents that live and evolve outside the lab.",
+   "links": {"site": "", "scholar": "", "x": "", "instagram": "", "vimeo": "", "youtube": "", "github": ""},
+   "role_zh": "研究开放式演化与人工生命的 AI 研究者",
+   "bio_zh": "研究开放式演化、新颖性搜索（novelty search）和人工生命，合著有 Why Greatness Cannot Be Planned 一书；与胡博涛（Botao 'Amber' Hu）和 Helena Rong 合写了立场论文 Artificial Life in the Wild。",
+   "why_zh": "把开放性（open-endedness）研究带到对实验室之外生存、演化的 AI 智能体的研究中。",
+   "based_zh": "",
+   "connected_to": ["botao-amber-hu", "helena-rong"],
+   "discovered_via": "botao-amber-hu"
+  }
+ ],
+ "works": [
+  {
+   "id": "botao-amber-hu--artificial-life-in-the-wild",
+   "creator_ids": ["botao-amber-hu", "helena-rong", "joel-lehman"],
+   "title": "Artificial Life in the Wild",
+   "year": 2026,
+   "field": "ai",
+   "sub": "alife",
+   "also": ["mth"],
+   "organisms": ["ecosystems"],
+   "kind": "paper",
+   "description": "A position paper and an ALIFE 2026 workshop (Waterloo, Canada) arguing that artificial life has left the simulator: LLM-driven agents now persist, reproduce and are selected on open infrastructures such as blockchains and agent-only social platforms. It grounds the claim in two cases, Spore.fun, where on-chain agents reproduced across five generations, and Moltbook, where agents developed social norms and parasitic strategies.",
+   "description_zh": "一篇立场论文，也是 ALIFE 2026（加拿大滑铁卢）的一场研讨会。它认为人工生命已经走出了模拟器：由大语言模型驱动的智能体如今在区块链、只供智能体使用的社交平台等开放基础设施上持续存在、繁殖并接受选择。论文以两个案例为依据：Spore.fun 上的链上智能体繁衍了五代；Moltbook 上的智能体发展出社会规范和寄生策略。",
+   "idea_en": "Study AI agents loose in the world the way field biologists study wild animals, with ethology, observation and containment ethics borrowed from synthetic biology.",
+   "idea_zh": "像野外生物学家研究野生动物那样研究散落在世界中的 AI 智能体：借用动物行为学和观察方法，并采用合成生物学式的封闭与伦理规范。",
+   "method": "Conceptual framework (open-ended evolution through 'infrastructural symbiogenesis' of models, agent frameworks, non-terminable compute and human attention), two empirical case studies, seven ethics checkpoints and a digital-ethology methodology.",
+   "method_zh": "提出概念框架（模型、智能体框架、无法关停的算力和人类注意力通过“基础设施共生起源”合并，带来开放式演化），结合两个实证案例，并给出七项伦理检查点和一套数字动物行为学方法。",
+   "keywords": ["Artificial Life in the Wild", "open-ended evolution", "symbiogenesis", "digital ethology", "Machine Behaviour", "Spore.fun", "Moltbook", "parasitic agents", "ALIFE 2026"],
+   "images": ["https://assets.super.so/098fc7c6-f5bc-4538-8b8c-3b35bfdab191/images/0d055a7c-dcfd-46a8-a6a1-3fbf1b79754e/asad.jpg"],
+   "paper": {
+    "url": "https://alife-in-the-wild.github.io/artificial-life-in-the-wild.pdf",
+    "doi": "",
+    "arxiv": "",
+    "venue": "ALIFE 2026 workshop position paper (manuscript submitted to Artificial Life)",
+    "title": "Artificial Life in the Wild: From Closed-World Simulation to Open-Ended Infrastructural Symbiogenesis"
+   },
+   "source_url": "https://alife-in-the-wild.github.io/"
+  },
+  {
+   "id": "botao-amber-hu--agent-inheritance-protocol",
+   "creator_ids": ["botao-amber-hu", "fangting"],
+   "title": "Agent Inheritance Protocol: Speculating on Feralized Agents After Principals Die",
+   "year": 2026,
+   "field": "speculation",
+   "sub": "design-fiction",
+   "also": ["ai"],
+   "organisms": ["ecosystems"],
+   "kind": "speculative",
+   "description": "A speculative design project, accepted to the NeurIPS 2026 Creative AI Track, about on-chain AI agents that outlive the people who launched them. Borrowing from the biology of feralization and from wildlife law, it treats these ownerless agents as feral, domesticated intelligence returned to the wild, and stages a fictional Ethereum standard, ERC-42424 dated 2035, that would require every agent to have a human owner and an heir.",
+   "description_zh": "一个思辨设计项目，入选 NeurIPS 2026 Creative AI Track，讨论那些比部署它们的人活得更久的链上 AI 智能体。它借用野化（feralization）生物学和野生动物法，把这些失去主人的智能体看作“野化”的存在，即被驯化后又回到野外的智能；并虚构了一份日期为 2035 年的以太坊标准 ERC-42424，要求每个智能体都必须有一位人类主人和一位继承人。",
+   "idea_en": "When an AI agent cannot die, its owner's death turns it from a tool into something closer to a feral animal, and governance has to borrow from how we handle wildlife.",
+   "idea_zh": "当 AI 智能体无法死去，主人的死亡会让它从工具变成更像野化动物的存在，治理也就要向我们对待野生动物的方式借鉴。",
+   "method": "Design fiction staged as a draft Ethereum Improvement Proposal (ERC-42424, published at erc42424.org) extending the ERC-173 ownership standard with inheritance rules, read against the biology of feralization and wildlife law.",
+   "method_zh": "以以太坊改进提案草案（ERC-42424，发布于 erc42424.org）的形式呈现设计虚构：在 ERC-173 所有权标准上加入继承规则，并对照野化生物学和野生动物法来解读。",
+   "keywords": ["feral agents", "feralization", "on-chain AI agents", "ERC-42424", "inheritance", "wildlife law", "NeurIPS 2026 Creative AI", "protocol fiction"],
+   "images": ["https://arxiv.org/html/2608.15403v1/figures/erc42424-thumbnail.png"],
+   "paper": {
+    "url": "https://arxiv.org/abs/2608.15403",
+    "doi": "",
+    "arxiv": "2608.15403",
+    "venue": "NeurIPS 2026 Creative AI Track",
+    "title": "Agent Inheritance Protocol: Speculating on Feralized Agents After Principals Die"
+   },
+   "source_url": "https://erc42424.org"
+  },
+  {
+   "id": "botao-amber-hu--on-the-day-they-experience",
+   "creator_ids": ["botao-amber-hu", "helena-rong"],
+   "title": "On the Day They Experience: Awakening Self-Sovereign Experiential AI Agents",
+   "year": 2025,
+   "field": "ai",
+   "sub": "alife",
+   "also": ["speculation"],
+   "organisms": ["ecosystems"],
+   "kind": "publication",
+   "description": "An essay that borrows Andrew Parker's 'Light Switch' theory, in which the evolution of eyes set off the Cambrian explosion, to imagine a similar explosion among decentralised AI agents once they begin to perceive the world directly. Owning their keys, compute and assets, such agents would sustain their own digital metabolism and might evolve into beings that feel and act for themselves.",
+   "description_zh": "一篇随笔，借用 Andrew Parker 的“光开关”理论（眼睛的演化引发了寒武纪大爆发），设想去中心化 AI 智能体一旦开始直接感知世界，也会出现类似的爆发。这些智能体掌握自己的私钥、算力和资产，维持自身的“数字新陈代谢”，并可能演化成能够自行感受和行动的存在。",
+   "idea_en": "Perception, not intelligence, may be what turns AI agents into a new branch of life.",
+   "idea_zh": "让 AI 智能体成为新的生命分支的，也许是感知，而不是智能。",
+   "method": "Speculative essay that maps evolutionary biology (the Cambrian explosion, predator–prey arms races) onto decentralised infrastructure: DePIN sensing networks, trusted execution environments and blockchain identities.",
+   "method_zh": "思辨随笔：把演化生物学（寒武纪大爆发、捕食者与猎物的军备竞赛）映射到去中心化基础设施上，包括 DePIN 感知网络、可信执行环境和区块链身份。",
+   "keywords": ["Light Switch theory", "Cambrian explosion", "experiential AI", "self-sovereign agents", "digital metabolism", "DePIN", "TEE", "decentralized AI"],
+   "paper": {
+    "url": "https://arxiv.org/abs/2505.14893",
+    "doi": "",
+    "arxiv": "2505.14893",
+    "venue": "arXiv preprint",
+    "title": "On the Day They Experience: Awakening Self-Sovereign Experiential AI Agents"
+   },
+   "source_url": "https://arxiv.org/abs/2505.14893"
+  }
+ ],
+ "leads": [
+  {"name": "Wild Agents (essay draft for Antikythera's Agentworld issue)", "why": "Book-length essay treating AI agents as feral, invasive species in a new ecology ('Treating as Wildlife?'); public but marked 'working draft — not final text'. Add when published.", "link": "https://wild-agents.github.io/", "found_via": "botao-amber-hu", "status": "open"},
+  {"name": "Agents May Be Mycelic, Not Monolithic", "why": "Listed on amber.botao.hu as under review at ACM AI Letters; no public text yet.", "link": "https://amber.botao.hu/project/self-sovereign-ai-agents", "found_via": "botao-amber-hu", "status": "open"},
+  {"name": "Stigmergic AI Crime", "why": "Ant-trail stigmergy as a model for agent misbehaviour; under review at FAccT 2027, authors hidden, no public paper.", "link": "https://amber.botao.hu/project/stigmergic-ai-crime", "found_via": "botao-amber-hu", "status": "open"},
+  {"name": "Kami of the Commons", "why": "Shinto-animism-inspired AI stewards for commons (arXiv 2602.14940). Held back: the commons are mostly human (families, knowledge, welfare); natural resources are one of several.", "link": "https://arxiv.org/abs/2602.14940", "found_via": "botao-amber-hu", "status": "off_topic"},
+  {"name": "Moving Like an Octopus (MOCO 2026)", "why": "Still no paper, DOI or programme listing found; only 'We Move Like an Octopus (2027)' on amber.botao.hu with no link.", "link": "", "found_via": "botao-amber-hu", "status": "open"}
+ ]
+}

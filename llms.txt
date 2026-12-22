@@ -2,7 +2,7 @@
 
 > A catalog of More-than-Human Design, Animal–Computer Interaction, Human–Nature Interaction, Bio Design, Biocomputing, Organoid Computing, Eco Art, Speculation & Politics and AI × Nonhuman: papers, prototypes, artworks and products, compiled by Reality Design Lab as idea material for designers and researchers. Each work lists its core idea, how it works, and links to its paper, video and images.
 
-1936 creators, 2872 works (More-than-Human Design (402), Animal–Computer Interaction (372), Human–Nature Interaction (249), Bio Design (686), Biocomputing (492), Organoid Computing (102), Eco Art (274), Speculation & Politics (107), AI × Nonhuman (188)), 1569 with papers, 640 organizations & resources, updated 2026-12-22. Bilingual (English / Simplified Chinese).
+1961 creators, 2904 works (More-than-Human Design (402), Animal–Computer Interaction (375), Human–Nature Interaction (261), Bio Design (686), Biocomputing (492), Organoid Computing (102), Eco Art (288), Speculation & Politics (108), AI × Nonhuman (190)), 1588 with papers, 640 organizations & resources, updated 2026-12-22. Bilingual (English / Simplified Chinese).
 
 ## Full catalog
 
@@ -13,14 +13,14 @@
 ## Fields (static HTML, one page per field and language)
 
 - [More-than-Human Design](https://more-than-human.reality.design/field/mth.html): 402 works — Design research that decenters the human: co-designing with other species, caring and noticing, and the methods and theory behind it. ([中文](https://more-than-human.reality.design/field/mth.zh.html))
-- [Animal–Computer Interaction](https://more-than-human.reality.design/field/aci.html): 372 works — Technology used by, designed with and designed for animals: pets, working animals, zoo residents, livestock and wildlife, and the ethics of involving them. ([中文](https://more-than-human.reality.design/field/aci.zh.html))
-- [Human–Nature Interaction](https://more-than-human.reality.design/field/hni.html): 249 works — Technology that changes how people notice, experience and relate to nature: outdoors, in gardens, through citizen science, extended senses and mediated nature. ([中文](https://more-than-human.reality.design/field/hni.zh.html))
+- [Animal–Computer Interaction](https://more-than-human.reality.design/field/aci.html): 375 works — Technology used by, designed with and designed for animals: pets, working animals, zoo residents, livestock and wildlife, and the ethics of involving them. ([中文](https://more-than-human.reality.design/field/aci.zh.html))
+- [Human–Nature Interaction](https://more-than-human.reality.design/field/hni.html): 261 works — Technology that changes how people notice, experience and relate to nature: outdoors, in gardens, through citizen science, extended senses and mediated nature. ([中文](https://more-than-human.reality.design/field/hni.zh.html))
 - [Bio Design](https://more-than-human.reality.design/field/bio.html): 686 works — Living organisms as material and collaborator: grown materials, microbial fabrication, living architecture and bio art. ([中文](https://more-than-human.reality.design/field/bio.zh.html))
 - [Biocomputing](https://more-than-human.reality.design/field/biohybrid.html): 492 works — Interfaces and computers that include living organisms: plants as sensors, fungi and slime moulds that compute, microbes in wearables, biohybrid robots. ([中文](https://more-than-human.reality.design/field/biohybrid.zh.html))
 - [Organoid Computing](https://more-than-human.reality.design/field/organoid.html): 102 works — Brain organoids and living neurons as computers: research, platforms, art and the design and ethics questions they raise. ([中文](https://more-than-human.reality.design/field/organoid.zh.html))
-- [Eco Art](https://more-than-human.reality.design/field/ecoart.html): 274 works — Art made with, for and about other species and ecosystems: interspecies art, restorative and land art, ecological media and installations. ([中文](https://more-than-human.reality.design/field/ecoart.zh.html))
-- [Speculation & Politics](https://more-than-human.reality.design/field/speculation.html): 107 works — Design fiction, the rights and politics of nonhumans, and new myths and rituals for living with other beings. ([中文](https://more-than-human.reality.design/field/speculation.zh.html))
-- [AI × Nonhuman](https://more-than-human.reality.design/field/ai.html): 188 works — AI that decodes animal communication, speaks for nonhumans, watches over ecosystems, simulates artificial life, or raises questions of nonhuman minds. ([中文](https://more-than-human.reality.design/field/ai.zh.html))
+- [Eco Art](https://more-than-human.reality.design/field/ecoart.html): 288 works — Art made with, for and about other species and ecosystems: interspecies art, restorative and land art, ecological media and installations. ([中文](https://more-than-human.reality.design/field/ecoart.zh.html))
+- [Speculation & Politics](https://more-than-human.reality.design/field/speculation.html): 108 works — Design fiction, the rights and politics of nonhumans, and new myths and rituals for living with other beings. ([中文](https://more-than-human.reality.design/field/speculation.zh.html))
+- [AI × Nonhuman](https://more-than-human.reality.design/field/ai.html): 190 works — AI that decodes animal communication, speaks for nonhumans, watches over ecosystems, simulates artificial life, or raises questions of nonhuman minds. ([中文](https://more-than-human.reality.design/field/ai.zh.html))
 
 ## Website
 

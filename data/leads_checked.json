@@ -88,6 +88,14 @@
   "batch": "aci"
  },
  {
+  "name": "Kami of the Commons",
+  "why": "Shinto-animism-inspired AI stewards for commons (arXiv 2602.14940). Held back: the commons are mostly human (families, knowledge, welfare); natural resources are one of several.",
+  "link": "https://arxiv.org/abs/2602.14940",
+  "found_via": "botao-amber-hu",
+  "status": "off_topic",
+  "batch": "amber-works-2-2026-12"
+ },
+ {
   "name": "Tentacus — image or video",
   "why": "Paper-only card for now: no project page, image or video found; reality.design has no /project/tentacus page.",
   "link": "https://doi.org/10.1145/3761667.3761962",
@@ -1614,5 +1622,29 @@
   "found_via": "char-davies",
   "status": "no_media",
   "batch": "xr-2026-12"
+ },
+ {
+  "name": "Playing for a Better Future (Emmerich, Krekhov, Krüger, CHI PLAY 2024)",
+  "why": "Animal avatars (Endling, Bee Simulator) improve implicit attitudes, but the games are flat-screen, not XR.",
+  "link": "https://doi.org/10.1145/3677096",
+  "found_via": "andrey-krekhov",
+  "status": "off_topic",
+  "batch": "xr-more-2026-12"
+ },
+ {
+  "name": "WWF Free Rivers (AR app, 2018)",
+  "why": "ARKit tabletop river landscape showing dam impacts on people and wildlife; no official video or verifiable image found.",
+  "link": "https://apps.apple.com/us/app/id1349935575",
+  "found_via": "seed",
+  "status": "no_media",
+  "batch": "xr-more-2026-12"
+ },
+ {
+  "name": "Thank You for Sharing Your World (Kodansha VR Lab, 2023)",
+  "why": "VR film about how a blind person experiences the world; human umwelt, not nonhuman.",
+  "link": "https://store.steampowered.com/app/2676920",
+  "found_via": "seed",
+  "status": "off_topic",
+  "batch": "xr-more-2026-12"
  }
 ]

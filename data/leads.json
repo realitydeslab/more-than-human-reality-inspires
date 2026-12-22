@@ -64,6 +64,38 @@
   "batch": "add-nonhuman-nonsense"
  },
  {
+  "name": "Wild Agents (essay draft for Antikythera's Agentworld issue)",
+  "why": "Book-length essay treating AI agents as feral, invasive species in a new ecology ('Treating as Wildlife?'); public but marked 'working draft — not final text'. Add when published.",
+  "link": "https://wild-agents.github.io/",
+  "found_via": "botao-amber-hu",
+  "status": "open",
+  "batch": "amber-works-2-2026-12"
+ },
+ {
+  "name": "Agents May Be Mycelic, Not Monolithic",
+  "why": "Listed on amber.botao.hu as under review at ACM AI Letters; no public text yet.",
+  "link": "https://amber.botao.hu/project/self-sovereign-ai-agents",
+  "found_via": "botao-amber-hu",
+  "status": "open",
+  "batch": "amber-works-2-2026-12"
+ },
+ {
+  "name": "Stigmergic AI Crime",
+  "why": "Ant-trail stigmergy as a model for agent misbehaviour; under review at FAccT 2027, authors hidden, no public paper.",
+  "link": "https://amber.botao.hu/project/stigmergic-ai-crime",
+  "found_via": "botao-amber-hu",
+  "status": "open",
+  "batch": "amber-works-2-2026-12"
+ },
+ {
+  "name": "Moving Like an Octopus (MOCO 2026)",
+  "why": "Still no paper, DOI or programme listing found; only 'We Move Like an Octopus (2027)' on amber.botao.hu with no link.",
+  "link": "",
+  "found_via": "botao-amber-hu",
+  "status": "open",
+  "batch": "amber-works-2-2026-12"
+ },
+ {
   "name": "Moving Like an Octopus (MOCO 2026) — Tentacus follow-up",
   "why": "Named in the brief as a MOCO 2026 paper on Tentacus; no DOI, arXiv record, programme listing or reality.design entry found (Crossref, arXiv, web search, reality.design/publications, amber.botao.hu/vita). Add when published.",
   "link": "",
@@ -4614,5 +4646,61 @@
   "found_via": "jeremy-bailenson",
   "status": "open",
   "batch": "xr-2026-12"
+ },
+ {
+  "name": "Reawakening Sensibility to the More than Human (Gillies & Zhang, ACM Interactions 2025)",
+  "why": "Forum essay possibly about VR and more-than-human sensibility; full text not readable here, so VR centrality unverified.",
+  "link": "https://doi.org/10.1145/3767697",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "xr-more-2026-12"
+ },
+ {
+  "name": "Pudica (Keisuke Itoh, Venice Immersive 2024)",
+  "why": "Mixed reality experience with a shy fictional plant; fantasy plant rather than a real one.",
+  "link": "https://www.labiennale.org/en/cinema/2024/venice-immersive/pudica",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "xr-more-2026-12"
+ },
+ {
+  "name": "Earth Speakr (Olafur Eliasson, 2020)",
+  "why": "AR app in which children give voice to objects and the planet; more about children's voices than nonhuman beings.",
+  "link": "https://www.dezeen.com/2020/08/11/earth-speakr-olafur-eliasson-app-ar-design-technology/",
+  "found_via": "olafur-eliasson",
+  "status": "open",
+  "batch": "xr-more-2026-12"
+ },
+ {
+  "name": "Terratic Animism (Jakob Kudsk Steensen, 2017)",
+  "why": "Room-scale VR winter forest framed as digital animism; weaker nonhuman focus than Aquaphobia.",
+  "link": "https://www.jakobsteensen.com/terratic-animism",
+  "found_via": "jakob-kudsk-steensen",
+  "status": "open",
+  "batch": "xr-more-2026-12"
+ },
+ {
+  "name": "Sentient Flux (Nicola Plant) — 'Embodiment and the Perception of Nonhuman Sentience in VR Interactive Art' (2024)",
+  "why": "VR art about perceived sentience in interactive particles, not living beings.",
+  "link": "https://doi.org/10.3366/edinburgh/9781399523424.003.0007",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "xr-more-2026-12"
+ },
+ {
+  "name": "Geng et al. 2022, visual learning in VR upregulates IEG expression in bee mushroom bodies (Communications Biology)",
+  "why": "Follow-up of the honey bee VR paradigm; sibling of the Buatois work.",
+  "link": "https://doi.org/10.1038/s42003-022-03075-8",
+  "found_via": "alexis-buatois",
+  "status": "open",
+  "batch": "xr-more-2026-12"
+ },
+ {
+  "name": "Condition One (Sundance New Frontier 2016)",
+  "why": "Mobile VR series on habitats of endangered species; media not checked.",
+  "link": "https://history.sundance.org/films/9026/condition_one",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "xr-more-2026-12"
  }
 ]

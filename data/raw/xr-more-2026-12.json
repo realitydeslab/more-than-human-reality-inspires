@@ -1,0 +1,1919 @@
+{
+ "batch": "xr-more-2026-12",
+ "creators": [
+  {
+   "id": "daniel-steegmann-mangrane",
+   "name": "Daniel Steegmann Mangrané",
+   "kind": "person",
+   "role": "Artist",
+   "based": "Rio de Janeiro, Brazil",
+   "bio": "Barcelona-born artist based in Rio de Janeiro whose sculptures, films and installations are built around the Brazilian Atlantic Forest.",
+   "why": "Made one of the first gallery VR works to place visitors inside a scanned rainforest.",
+   "links": {
+    "site": "https://estherschipper.com/artists/52-daniel-steegmann-mangrane/",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "艺术家",
+   "bio_zh": "生于巴塞罗那、定居里约热内卢的艺术家，雕塑、影像和装置都围绕巴西大西洋森林展开。",
+   "why_zh": "最早在美术馆里用 VR 把观众放进一片扫描雨林的艺术家之一。",
+   "based_zh": "里约热内卢，巴西",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "tamiko-thiel",
+   "name": "Tamiko Thiel",
+   "kind": "person",
+   "role": "Media artist",
+   "based": "Munich, Germany",
+   "bio": "American media artist working in Munich who has made site-specific augmented reality works since 2010, many about climate change and ocean ecosystems.",
+   "why": "Uses geolocated AR to show ecosystems that climate change may produce in real public places.",
+   "links": {
+    "site": "https://tamikothiel.com/",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "媒体艺术家",
+   "bio_zh": "在慕尼黑工作的美国媒体艺术家，自 2010 年起创作在地增强现实作品，许多关于气候变化和海洋生态。",
+   "why_zh": "用基于地理位置的 AR，在真实公共空间里呈现气候变化可能带来的生态系统。",
+   "based_zh": "慕尼黑，德国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "momoko-seto",
+   "name": "Momoko Seto",
+   "kind": "person",
+   "role": "Filmmaker and artist",
+   "based": "Paris, France",
+   "bio": "Tokyo-born filmmaker living in France whose Planet series uses macro and time-lapse filming to imagine worlds after humans.",
+   "why": "Turns small organisms into the giants of a post-human ecosystem, now also in VR.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "电影人、艺术家",
+   "bio_zh": "生于东京、定居法国的电影人，其“Planet”系列用微距和延时摄影想象人类之后的世界。",
+   "why_zh": "把微小生物变成后人类生态系统中的巨物，并把这一系列带进了 VR。",
+   "based_zh": "巴黎，法国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "winslow-porter",
+   "name": "Winslow Porter",
+   "kind": "person",
+   "role": "Immersive artist and producer",
+   "based": "New York, US",
+   "bio": "Producer and director of immersive works; co-founder of New Reality Company (Tree) and co-creator of the fungal VR experience Forager.",
+   "why": "Makes multisensory VR in which visitors take the place of a tree or a mushroom.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "沉浸式艺术家、制片人",
+   "bio_zh": "沉浸式作品的制片人与导演，New Reality Company（Tree）联合创办人，也是真菌 VR 体验 Forager 的联合创作者。",
+   "why_zh": "做多感官的 VR，让观众成为一棵树或一朵蘑菇。",
+   "based_zh": "纽约，美国",
+   "connected_to": [
+    "new-reality-company",
+    "elie-zananiri"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "elie-zananiri",
+   "name": "Elie Zananiri",
+   "kind": "person",
+   "role": "Creative technologist",
+   "based": "New York, US",
+   "bio": "Creative technologist and technical director of Forager, responsible for its volumetric time-lapse capture of fungi.",
+   "why": "Developed the time-lapse photogrammetry that lets mushrooms grow around a VR visitor.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "创意技术专家",
+   "bio_zh": "创意技术专家，Forager 的技术总监，负责其真菌体积延时拍摄。",
+   "why_zh": "开发了延时摄影测量技术，让蘑菇在 VR 观众身边生长。",
+   "based_zh": "纽约，美国",
+   "connected_to": [
+    "winslow-porter"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "alchemy-immersive",
+   "name": "Alchemy Immersive",
+   "kind": "studio",
+   "role": "Immersive production studio of Atlantic Productions (Anthony Geffen)",
+   "based": "London, UK",
+   "bio": "London studio that makes VR and mixed reality natural history experiences narrated by David Attenborough, often with Meta.",
+   "why": "Brought macro and time-lapse natural history filmmaking into stereoscopic VR and mixed reality.",
+   "links": {
+    "site": "https://atlanticproductions.co.uk/",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "Atlantic Productions（Anthony Geffen）旗下的沉浸式制作工作室",
+   "bio_zh": "伦敦工作室，与 Meta 等合作制作由 David Attenborough 解说的自然史 VR 和混合现实体验。",
+   "why_zh": "把微距与延时的自然史拍摄带进了立体 VR 和混合现实。",
+   "based_zh": "伦敦，英国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "emergence-magazine",
+   "name": "Emergence Magazine",
+   "kind": "company",
+   "role": "Online magazine and media studio on ecology, culture and spirituality",
+   "based": "Inverness, US",
+   "bio": "Online publication that produces essays, films, podcasts and VR stories about the relationship between people and the living world.",
+   "why": "Commissioned Sanctuaries of Silence, a VR listening journey into one of the quietest forests in North America.",
+   "links": {
+    "site": "https://emergencemagazine.org/",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "关注生态、文化与灵性的线上杂志和媒体工作室",
+   "bio_zh": "线上刊物，制作关于人与生命世界之关系的文章、影片、播客和 VR 故事。",
+   "why_zh": "出品了 Sanctuaries of Silence：一次进入北美最安静森林之一的 VR 聆听之旅。",
+   "based_zh": "因弗内斯，美国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "conservation-international",
+   "name": "Conservation International",
+   "kind": "lab",
+   "role": "Nonprofit conservation organisation",
+   "based": "Arlington, US",
+   "bio": "International nonprofit working on nature conservation with local communities; it runs a VR programme of 360° films from conservation sites.",
+   "why": "Uses VR films to bring audiences and decision-makers to wildlife and communities they would not otherwise meet.",
+   "links": {
+    "site": "https://www.conservation.org/",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "非营利自然保护组织",
+   "bio_zh": "与当地社区合作开展自然保护的国际非营利组织，设有一个拍摄保护现场 360° 影片的 VR 项目。",
+   "why_zh": "用 VR 影片把观众和决策者带到他们原本无法见到的野生动物和社区身边。",
+   "based_zh": "阿灵顿，美国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "leanne-allison",
+   "name": "Leanne Allison",
+   "kind": "person",
+   "role": "Filmmaker",
+   "based": "Canmore, Canada",
+   "bio": "Canadian filmmaker who works on wildlife and wilderness; co-director of the interactive documentary Bear 71 for the National Film Board of Canada.",
+   "why": "Tells a wildlife story through the trail cameras and tracking collars that watch the animal.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "电影人",
+   "bio_zh": "关注野生动物和荒野的加拿大电影人，为加拿大国家电影局联合执导互动纪录片 Bear 71。",
+   "why_zh": "借助监视动物的红外相机和追踪项圈来讲述一个野生动物的故事。",
+   "based_zh": "坎莫尔，加拿大",
+   "connected_to": [
+    "jeremy-mendes"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "jeremy-mendes",
+   "name": "Jeremy Mendes",
+   "kind": "person",
+   "role": "Interactive artist",
+   "based": "Vancouver, Canada",
+   "bio": "Canadian interactive documentary maker; co-director of Bear 71 and its 2017 WebVR version.",
+   "why": "Turned an interactive web documentary about a grizzly into a VR world built from surveillance data.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "互动艺术家",
+   "bio_zh": "加拿大互动纪录片创作者，Bear 71 及其 2017 年 WebVR 版本的联合导演。",
+   "why_zh": "把一部关于灰熊的互动网络纪录片改造成由监控数据构成的 VR 世界。",
+   "based_zh": "温哥华，加拿大",
+   "connected_to": [
+    "leanne-allison"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "phoria",
+   "name": "PHORIA",
+   "kind": "studio",
+   "role": "Immersive media studio",
+   "based": "Melbourne, Australia",
+   "bio": "Australian studio that makes VR and AR experiences; produced the VR documentary series ecosphere with WWF and Oculus.",
+   "why": "Used 180° VR to take viewers into biodiversity hotspots with the people who protect them.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "沉浸式媒体工作室",
+   "bio_zh": "澳大利亚的 VR 与 AR 工作室，与 WWF 和 Oculus 合作制作了 VR 纪录片系列 ecosphere。",
+   "why_zh": "用 180° VR 把观众带进生物多样性热点地区，见到保护它们的人。",
+   "based_zh": "墨尔本，澳大利亚",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "daniel-pimentel",
+   "name": "Daniel Pimentel",
+   "kind": "person",
+   "role": "Assistant Professor, School of Journalism and Communication, University of Oregon",
+   "based": "Eugene, US",
+   "bio": "Media psychologist who studies how VR and AR experiences of wildlife change empathy and conservation behaviour.",
+   "why": "Showed experimentally that embodying a threatened sea turtle in VR can reverse 'compassion fade'.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "俄勒冈大学新闻与传播学院助理教授",
+   "bio_zh": "媒体心理学家，研究 VR 和 AR 中的野生动物体验如何改变同理心与保护行为。",
+   "why_zh": "用实验表明：在 VR 中化身为濒危海龟，可以扭转“同情消退”。",
+   "based_zh": "尤金，美国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "julien-mercier",
+   "name": "Julien Mercier",
+   "kind": "person",
+   "role": "Researcher, HEIG-VD (HES-SO)",
+   "based": "Yverdon-les-Bains, Switzerland",
+   "bio": "Geovisualisation researcher who develops BiodivAR, a web tool for authoring location-based AR about biodiversity.",
+   "why": "Lets teachers and naturalists place biodiversity media in outdoor AR without programming.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "HEIG-VD（HES-SO）研究员",
+   "bio_zh": "地理可视化研究者，开发了用于创作生物多样性主题位置 AR 的网页工具 BiodivAR。",
+   "why_zh": "让教师和博物爱好者无需编程，就能把生物多样性内容放进户外 AR。",
+   "based_zh": "伊韦尔东莱班，瑞士",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "shun-kondoh",
+   "name": "Shun Kondoh",
+   "kind": "person",
+   "role": "Researcher, Narumi Lab, University of Tokyo",
+   "based": "Tokyo, Japan",
+   "bio": "VR researcher who studies how haptic feedback can make avatars with very different bodies feel like one's own.",
+   "why": "Tunes the felt resistance of one's own limbs so a non-human avatar body feels plausible.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "东京大学鸣海研究室研究者",
+   "bio_zh": "VR 研究者，研究触觉反馈如何让身体结构差异很大的化身也像自己的身体。",
+   "why_zh": "调节自己四肢感受到的阻力，让非人类化身的身体显得可信。",
+   "based_zh": "东京，日本",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "tiffany-d-do",
+   "name": "Tiffany D. Do",
+   "kind": "person",
+   "role": "Assistant Professor, Drexel University",
+   "based": "Philadelphia, US",
+   "bio": "VR researcher studying avatars, embodiment and social VR communities.",
+   "why": "Studies how people come to feel non-human body parts, such as animal ears, as their own.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "德雷塞尔大学助理教授",
+   "bio_zh": "研究化身、具身和社交 VR 社群的 VR 研究者。",
+   "why_zh": "研究人们如何把动物耳朵等非人类身体部位感受为自己的一部分。",
+   "based_zh": "费城，美国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "kangsoo-kim",
+   "name": "Kangsoo Kim",
+   "kind": "person",
+   "role": "Assistant Professor, University of Calgary",
+   "based": "Calgary, Canada",
+   "bio": "Researcher in VR, AR and virtual humans who leads the University of Calgary's Multi-User Reality lab.",
+   "why": "Studies how the way an animal avatar moves shapes identification with it.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "卡尔加里大学助理教授",
+   "bio_zh": "研究 VR、AR 和虚拟人的学者，负责卡尔加里大学的多用户现实实验室。",
+   "why_zh": "研究动物化身的移动方式如何影响人对它的认同。",
+   "based_zh": "卡尔加里，加拿大",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "philipp-thayer",
+   "name": "Philipp Thayer",
+   "kind": "person",
+   "role": "Researcher, University of Central Florida",
+   "based": "Orlando, US",
+   "bio": "VR researcher who studies embodiment of non-humanoid avatars such as spiders.",
+   "why": "Compared ways of moving eight virtual legs with two arms and two legs.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "中佛罗里达大学研究者",
+   "bio_zh": "研究蜘蛛等非人形化身具身感的 VR 研究者。",
+   "why_zh": "比较了用两只手两条腿操控八条虚拟腿的不同方式。",
+   "based_zh": "奥兰多，美国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "neven-elsayed",
+   "name": "Neven ElSayed",
+   "kind": "person",
+   "role": "Researcher, University of South Australia",
+   "based": "Adelaide, Australia",
+   "bio": "Augmented reality and visualisation researcher at the Wearable Computer Lab.",
+   "why": "Borrowed bird and snake vision as models for how AR could reveal hidden information.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "南澳大学研究者",
+   "bio_zh": "可穿戴计算实验室的增强现实与可视化研究者。",
+   "why_zh": "借用鸟类和蛇类的视觉，作为 AR 揭示隐藏信息的模型。",
+   "based_zh": "阿德莱德，澳大利亚",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "rachel-masters",
+   "name": "Rachel Masters",
+   "kind": "person",
+   "role": "Researcher, Colorado State University",
+   "based": "Fort Collins, US",
+   "bio": "Computer scientist studying how VR nature and VR forest bathing should be designed to restore people.",
+   "why": "Asks how realistic virtual nature must be to help.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "科罗拉多州立大学研究者",
+   "bio_zh": "研究如何设计 VR 自然与 VR 森林浴以帮助人恢复的计算机科学家。",
+   "why_zh": "追问虚拟自然要多逼真才有效。",
+   "based_zh": "柯林斯堡，美国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "samuel-chovanec",
+   "name": "Samuel Chovanec",
+   "kind": "person",
+   "role": "Researcher, Moholy-Nagy University of Art and Design",
+   "based": "Budapest, Hungary",
+   "bio": "Designer and researcher working on augmented reality and nature connectedness.",
+   "why": "Uses AR to stage an encounter with a single extinct grass species.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "莫霍利-纳吉艺术与设计大学研究者",
+   "bio_zh": "研究增强现实与自然联结的设计师和研究者。",
+   "why_zh": "用 AR 安排一次与一种已灭绝禾草的相遇。",
+   "based_zh": "布达佩斯，匈牙利",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "jacob-bhattacharyya",
+   "name": "Jacob Bhattacharyya",
+   "kind": "person",
+   "role": "Researcher, University of Glasgow",
+   "based": "Glasgow, UK",
+   "bio": "HCI researcher in Stephen Brewster's group studying audio augmented reality.",
+   "why": "Lets real bird calls in the environment drive what happens in an AR experience.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "格拉斯哥大学研究者",
+   "bio_zh": "Stephen Brewster 团队中研究声音增强现实的人机交互研究者。",
+   "why_zh": "让环境中真实的鸟鸣来驱动 AR 体验中发生的事。",
+   "based_zh": "格拉斯哥，英国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "manuel-vidal",
+   "name": "Manuel Vidal",
+   "kind": "person",
+   "role": "Researcher, Institut de Neurosciences de la Timone (CNRS / Aix-Marseille Université)",
+   "based": "Marseille, France",
+   "bio": "Neuroscientist who builds immersive VR set-ups for perception research, including one for coral reef fish.",
+   "why": "Built a real-time 3D VR arena for freely swimming reef fish.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "蒂莫内神经科学研究所研究者（CNRS / 艾克斯-马赛大学）",
+   "bio_zh": "为感知研究搭建沉浸式 VR 装置的神经科学家，其中包括一套给珊瑚礁鱼用的。",
+   "why_zh": "为自由游动的珊瑚礁鱼搭建了实时三维 VR 场地。",
+   "based_zh": "马赛，法国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "alexis-buatois",
+   "name": "Alexis Buatois",
+   "kind": "person",
+   "role": "Researcher, Research Center on Animal Cognition (CNRS, Toulouse)",
+   "based": "Toulouse, France",
+   "bio": "Behavioural neuroscientist who developed virtual reality paradigms for studying visual learning in honey bees.",
+   "why": "Put tethered honey bees on a treadmill inside a projected visual world.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "动物认知研究中心研究者（CNRS，图卢兹）",
+   "bio_zh": "行为神经科学家，开发了研究蜜蜂视觉学习的虚拟现实范式。",
+   "why_zh": "把系留的蜜蜂放在跑步球上，置身于投影出的视觉世界中。",
+   "based_zh": "图卢兹，法国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "adrien-jouary",
+   "name": "Adrien Jouary",
+   "kind": "person",
+   "role": "Neuroscientist, École Normale Supérieure (Sumbre lab)",
+   "based": "Paris, France",
+   "bio": "Neuroscientist who built a closed-loop visual virtual reality for zebrafish larvae.",
+   "why": "Showed that a head-fixed larva can hunt virtual prey in a world that updates with its tail.",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "role_zh": "高等师范学院（Sumbre 实验室）神经科学家",
+   "bio_zh": "为斑马鱼幼鱼搭建闭环视觉虚拟现实的神经科学家。",
+   "why_zh": "表明头部固定的幼鱼也能在随尾部动作更新的世界里捕捉虚拟猎物。",
+   "based_zh": "巴黎，法国",
+   "connected_to": [],
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "daniel-steegmann-mangrane--phantom",
+   "creator_ids": [
+    "daniel-steegmann-mangrane"
+   ],
+   "title": "Phantom (Kingdom of all the animals and all the beasts is my name)",
+   "year": 2015,
+   "field": "ecoart",
+   "sub": "installation",
+   "organisms": [
+    "plants",
+    "ecosystems"
+   ],
+   "kind": "artwork",
+   "description": "A walkable VR installation, first shown at the New Museum Triennial in New York in 2015, that places visitors in a black-and-white point-cloud scan of Brazil's Atlantic Forest. As they walk, roots, leaves and canopy flicker and dissolve around them.",
+   "description_zh": "一件可行走的 VR 装置，2015 年首次在纽约新美术馆三年展展出。观众置身于巴西大西洋森林的黑白点云扫描之中，边走边看根系、叶片和树冠在身边闪烁、消散。",
+   "idea_en": "A threatened forest can be carried into a gallery as a spectral, walkable presence rather than a picture.",
+   "idea_zh": "受威胁的森林可以以幽灵般、可行走的存在被带进美术馆，而不是一张图片。",
+   "method": "ScanLAB Projects laser-scanned the Mata Atlântica; visitors wear an Oculus Rift and walk without controllers while OptiTrack tracks their bodies through the room.",
+   "method_zh": "ScanLAB Projects 对大西洋森林做了激光扫描；观众戴 Oculus Rift，无需手柄，在 OptiTrack 追踪下用身体走过整个空间。",
+   "keywords": [
+    "Mata Atlântica",
+    "Atlantic Forest",
+    "ScanLAB Projects",
+    "point cloud",
+    "New Museum Triennial",
+    "Oculus Rift"
+   ],
+   "also": [
+    "hni"
+   ],
+   "approaches": [
+    "translate"
+   ],
+   "disciplines": [
+    "art"
+   ],
+   "images": [
+    "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto:best/artlogicstorage/estherschipper/images/view/27f99734940bcf038f91c764ff10512cj.jpg"
+   ],
+   "source_url": "https://estherschipper.com/artists/52-daniel-steegmann-mangrane/works/10219"
+  },
+  {
+   "id": "tamiko-thiel--unexpected-growth",
+   "creator_ids": [
+    "tamiko-thiel"
+   ],
+   "title": "Unexpected Growth",
+   "year": 2018,
+   "field": "ecoart",
+   "sub": "eco-media",
+   "organisms": [
+    "ecosystems",
+    "animals"
+   ],
+   "kind": "artwork",
+   "description": "A site-specific AR installation commissioned by the Whitney Museum of American Art for its sixth-floor terrace (2018–19). Through a tablet, visitors see a coral reef made of plastic waste growing over the terrace and slowly bleaching over the course of the day.",
+   "description_zh": "惠特尼美国艺术博物馆委托的在地 AR 装置（2018–19），位于博物馆六楼露台。观众通过平板看到一片由塑料垃圾构成的珊瑚礁长满露台，并在一天中慢慢白化。",
+   "idea_en": "Show ocean futures on a city rooftop: coral made of the trash that threatens it.",
+   "idea_zh": "在城市屋顶上呈现海洋的未来：由威胁珊瑚的垃圾长成的珊瑚。",
+   "method": "Geolocated AR app made with the artist /p; the virtual coral grows by rule-based generation and its colour changes with the time of day.",
+   "method_zh": "与艺术家 /p 合作的定位 AR 应用；虚拟珊瑚按规则生成生长，颜色随一天中的时间变化。",
+   "keywords": [
+    "Whitney Museum",
+    "coral bleaching",
+    "plastic waste",
+    "augmented reality",
+    "/p",
+    "site-specific AR"
+   ],
+   "approaches": [
+    "translate",
+    "speculate"
+   ],
+   "disciplines": [
+    "art"
+   ],
+   "images": [
+    "https://tamikothiel.com/unexpectedgrowth/media/UnexpectedGrowth_10p_800w.jpg",
+    "https://tamikothiel.com/unexpectedgrowth/media/UnexpectedGrowth_3phases_800w.jpg"
+   ],
+   "source_url": "https://tamikothiel.com/unexpectedgrowth/"
+  },
+  {
+   "id": "tamiko-thiel--gardens-of-the-anthropocene",
+   "creator_ids": [
+    "tamiko-thiel"
+   ],
+   "title": "Gardens of the Anthropocene",
+   "year": 2016,
+   "field": "ecoart",
+   "sub": "eco-media",
+   "organisms": [
+    "plants",
+    "algae",
+    "ecosystems"
+   ],
+   "kind": "artwork",
+   "description": "A geolocated AR installation commissioned by the Seattle Art Museum for its Olympic Sculpture Park in 2016. Visitors with a phone find mutated future plants derived from local species that tolerate drought or warmer seas, such as a flying bullwhip kelp and a giant red-tide alga.",
+   "description_zh": "西雅图艺术博物馆 2016 年为奥林匹克雕塑公园委托的定位 AR 装置。观众用手机在园中找到由本地耐旱或耐暖海物种演变而来的未来植物，比如会飞的公牛藻和巨大的赤潮藻。",
+   "idea_en": "Place speculative climate-adapted species in the park where their ancestors grow today.",
+   "idea_zh": "把推想出来的、适应气候变化的物种放在它们的祖先今天生长的公园里。",
+   "method": "Plants were modelled with advice from climate scientists at the University of Washington and placed at GPS coordinates through the Layar AR app.",
+   "method_zh": "植物模型参考了华盛顿大学气候科学家的意见，并通过 Layar AR 应用放置在 GPS 坐标上。",
+   "keywords": [
+    "Seattle Art Museum",
+    "Olympic Sculpture Park",
+    "Nereocystis",
+    "Alexandrium catenella",
+    "Layar",
+    "climate change"
+   ],
+   "also": [
+    "speculation"
+   ],
+   "approaches": [
+    "speculate"
+   ],
+   "disciplines": [
+    "art"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=lQWPHmLB_OY"
+   },
+   "images": [
+    "https://tamikothiel.com/gota/media/gota_Bullwhip_Calder_SpaceNeedle_6955c_1024w.jpg",
+    "https://tamikothiel.com/gota/media/gota_Clarkia-antenna_wCaldersEagle_6865_1024w.jpg"
+   ],
+   "source_url": "https://tamikothiel.com/gota/"
+  },
+  {
+   "id": "momoko-seto--planet-infinity",
+   "creator_ids": [
+    "momoko-seto"
+   ],
+   "title": "Planet ∞",
+   "year": 2017,
+   "field": "ecoart",
+   "sub": "eco-media",
+   "organisms": [
+    "animals",
+    "fungi",
+    "ecosystems"
+   ],
+   "kind": "artwork",
+   "description": "A seven-minute VR film set in a near future in which humans are extinct: a flooded world where giant carnivorous tadpoles, mushrooms and other small organisms, filmed up close, take over the landscape.",
+   "description_zh": "一部 7 分钟的 VR 影片，设定在人类已经灭绝的近未来：在被淹没的世界里，近距离拍摄的巨型食肉蝌蚪、蘑菇和其他小生物占据了整片地貌。",
+   "idea_en": "Scale small creatures up to landscape size and the post-human world becomes theirs.",
+   "idea_zh": "把小生物放大到地貌的尺度，后人类的世界就成了它们的。",
+   "method": "Macro and time-lapse photography of real organisms composited into a 360° stereoscopic world; co-produced by ARTE France and Awkeye.",
+   "method_zh": "把真实生物的微距和延时摄影合成为 360° 立体世界；由 ARTE France 与 Awkeye 联合出品。",
+   "keywords": [
+    "Planet series",
+    "tadpoles",
+    "post-human",
+    "ARTE",
+    "360° VR",
+    "time-lapse"
+   ],
+   "approaches": [
+    "speculate",
+    "translate"
+   ],
+   "disciplines": [
+    "art"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=gKcmHYc4BtA"
+   },
+   "source_url": "https://2017.nouveaucinema.ca/en/films/planet-8734"
+  },
+  {
+   "id": "winslow-porter--forager",
+   "creator_ids": [
+    "winslow-porter",
+    "elie-zananiri"
+   ],
+   "title": "Forager",
+   "year": 2022,
+   "field": "ecoart",
+   "sub": "installation",
+   "organisms": [
+    "fungi"
+   ],
+   "kind": "artwork",
+   "description": "A multisensory VR experience that follows the life cycle of fungi from spore to mycelium, fruiting body and decay, with touch and scent added to sight and sound. It was shown at SIGGRAPH (2022, 2023 Immersive Pavilion), SXSW and Venice Immersive 2023.",
+   "description_zh": "一个多感官 VR 体验，跟随真菌从孢子、菌丝、子实体到腐解的整个生命周期，在视听之外加入触觉和气味。曾在 SIGGRAPH（2022 年、2023 年 Immersive Pavilion）、SXSW 和 2023 年威尼斯沉浸单元展出。",
+   "idea_en": "Shrink the visitor to the scale and time of a mushroom so its growth becomes an event.",
+   "idea_zh": "把观众缩小到蘑菇的尺度和时间，让它的生长成为一件大事。",
+   "method": "Volumetric time-lapse photogrammetry of mushrooms grown during a residency at the Smallhold mushroom farm in Brooklyn, played back in VR with haptic and scent cues.",
+   "method_zh": "在布鲁克林 Smallhold 蘑菇农场驻留期间对蘑菇做体积延时摄影测量，在 VR 中回放，并配合触觉和气味提示。",
+   "keywords": [
+    "mycology",
+    "time-lapse photogrammetry",
+    "volumetric capture",
+    "Smallhold",
+    "Venice Immersive",
+    "scent"
+   ],
+   "also": [
+    "bio"
+   ],
+   "approaches": [
+    "translate"
+   ],
+   "disciplines": [
+    "art"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=InVUY9NoKds"
+   },
+   "images": [
+    "https://history.siggraph.org/wp-content/uploads/2024/03/2023-Immersive-Pavilion-Porter_Forager.jpg",
+    "https://static.labiennale.org/cdn/ff/Q79sZuT9Vhu2ylnBVhHRZ9sp3St22qBYs-PCLkkRF-0/1797452406/public/styles/full_screen_slide/public/cinema/2023/Schede_film/970x647/Ve_Immersive/porter-gra.jpg?itok=swgkW8g7"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3588027.3603531",
+    "doi": "10.1145/3588027.3603531",
+    "arxiv": "",
+    "venue": "ACM SIGGRAPH 2023 Immersive Pavilion",
+    "title": "Forager"
+   },
+   "source_url": "https://www.labiennale.org/en/cinema/2023/venice-immersive/forager"
+  },
+  {
+   "id": "alchemy-immersive--micro-monsters",
+   "creator_ids": [
+    "alchemy-immersive"
+   ],
+   "title": "Micro Monsters with David Attenborough",
+   "year": 2020,
+   "field": "ecoart",
+   "sub": "eco-media",
+   "organisms": [
+    "insects",
+    "animals"
+   ],
+   "kind": "artwork",
+   "description": "A five-episode VR series, directed by Elliot Graves and narrated by David Attenborough, that shrinks viewers to insect scale: a scorpion fights a centipede, aphids clone themselves, green ants build, a trapdoor spider ambushes. Shown in Venice VR Expanded 2021.",
+   "description_zh": "一部五集 VR 系列，由 Elliot Graves 执导、David Attenborough 解说，把观众缩小到昆虫的尺度：蝎子与蜈蚣搏斗、蚜虫自我克隆、绿蚁筑巢、活板门蛛伏击。入选 2021 年威尼斯 VR Expanded 单元。",
+   "idea_en": "At insect scale, arthropods stop being pests and become characters with lives.",
+   "idea_zh": "到了昆虫的尺度，节肢动物不再是害虫，而是有自己生活的角色。",
+   "method": "Stereoscopic 180° macro camera rigs and VFX compositing, delivered in 8K 3D at 60 fps for Oculus Quest and PC headsets.",
+   "method_zh": "立体 180° 微距摄影机组加视效合成，以 8K 3D、60 帧发布在 Oculus Quest 和 PC 头显上。",
+   "keywords": [
+    "David Attenborough",
+    "Oculus TV",
+    "Venice VR Expanded",
+    "arthropods",
+    "Portia spider",
+    "stereoscopic 180°"
+   ],
+   "approaches": [
+    "translate"
+   ],
+   "disciplines": [
+    "art",
+    "science"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=mKyiHXMCmJQ"
+   },
+   "images": [
+    "https://static.labiennale.org/cdn/ff/lwL6nPie2NpI8iI55pr9dXHEGmVFq0IigPq6d4dR_GE/1797465665/public/styles/full_screen_slide/public/cinema/2021/Schede_film/970x647/Venice_VR_Expanded/graves_micro_monsters_with_david_attenborough.jpg?itok=TECBy7QB"
+   ],
+   "source_url": "https://www.labiennale.org/en/cinema/2021/lineup/venice-vr-expanded/micro-monsters-david-attenborough"
+  },
+  {
+   "id": "alchemy-immersive--kingdom-of-plants-vr",
+   "creator_ids": [
+    "alchemy-immersive"
+   ],
+   "title": "Kingdom of Plants with David Attenborough (VR)",
+   "year": 2022,
+   "field": "ecoart",
+   "sub": "eco-media",
+   "organisms": [
+    "plants",
+    "fungi"
+   ],
+   "kind": "artwork",
+   "description": "A three-part VR series directed by Iona McEwan and narrated by David Attenborough about the hidden lives of plants: carnivorous plants, fungi, seed structures and pine defences, shown at Venice Immersive 2022 and again in 2025.",
+   "description_zh": "一部三集 VR 系列，由 Iona McEwan 执导、David Attenborough 解说，讲述植物隐秘的生活：食虫植物、真菌、种子结构和松树的防御。入选 2022 年威尼斯沉浸单元，2025 年再度展出。",
+   "idea_en": "Speed plant time up and zoom in until plants visibly act.",
+   "idea_zh": "加快植物的时间、拉近镜头，直到植物的“行动”肉眼可见。",
+   "method": "Time-lapse and macro footage combined with computer graphics, produced with Meta Quest.",
+   "method_zh": "延时与微距素材结合计算机图形，与 Meta Quest 合作制作。",
+   "keywords": [
+    "David Attenborough",
+    "Venice Immersive",
+    "carnivorous plants",
+    "time-lapse",
+    "Meta Quest",
+    "plant behaviour"
+   ],
+   "approaches": [
+    "translate"
+   ],
+   "disciplines": [
+    "art",
+    "science"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=gW3GjN0pdAc"
+   },
+   "images": [
+    "https://static.labiennale.org/cdn/ff/ruDgBEergn8yAsFhzZDnAZ3878HeeqjosM_rXhJ6Dh0/1797456919/public/styles/full_screen_slide/public/cinema/2022/Schede_film/970x647/Venice_Immersive/mcewan_.jpg?itok=0JwKhTCV"
+   ],
+   "source_url": "https://labiennale.org/en/node/11123"
+  },
+  {
+   "id": "alchemy-immersive--museum-alive-immersive",
+   "creator_ids": [
+    "alchemy-immersive"
+   ],
+   "title": "Museum Alive Immersive with David Attenborough",
+   "year": 2024,
+   "field": "ecoart",
+   "sub": "eco-media",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "artwork",
+   "description": "A ten-minute mixed reality experience shown at Venice Immersive 2024: guided by David Attenborough, the user picks a fossil from a virtual museum and watches the extinct animal come back to life in their own room.",
+   "description_zh": "一个 10 分钟的混合现实体验，入选 2024 年威尼斯沉浸单元：在 David Attenborough 的引导下，用户从虚拟博物馆中选出一块化石，看着这种已灭绝的动物在自己的房间里复活。",
+   "idea_en": "Bring extinct animals into the domestic space rather than sending people to a museum.",
+   "idea_zh": "把灭绝的动物带进家里，而不是把人送进博物馆。",
+   "method": "Passthrough mixed reality on a standalone headset with scientifically based animations of prehistoric animals, produced by Atlantic Productions.",
+   "method_zh": "在一体机头显上用透视混合现实呈现基于科学复原的史前动物动画，由 Atlantic Productions 制作。",
+   "keywords": [
+    "David Attenborough",
+    "Venice Immersive",
+    "fossils",
+    "extinct species",
+    "mixed reality",
+    "Natural History Museum"
+   ],
+   "approaches": [
+    "translate"
+   ],
+   "disciplines": [
+    "art",
+    "science"
+   ],
+   "images": [
+    "https://static.labiennale.org/cdn/ff/6dMTdIekepEUdEg962S7yxDD0Aec5PO6XGe4ABJcxJs/1797457392/public/styles/full_screen_slide/public/cinema/2024/Schede_film/970x647/Ve_Immersive/museum_alive_immersive.jpg?itok=wigCczmt"
+   ],
+   "source_url": "https://www.labiennale.org/en/cinema/2024/venice-immersive/museum-alive-immersive-david-attenborough"
+  },
+  {
+   "id": "filmtank--myriad-where-we-connect",
+   "creator_ids": [
+    "filmtank"
+   ],
+   "title": "MYRIAD. Where we connect",
+   "year": 2021,
+   "field": "ecoart",
+   "sub": "eco-media",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "artwork",
+   "description": "A 3D 360° VR documentary, directed by Lena Thiele, Sebastian Baurmann and Dirk Hoffmann, that follows the migrations of a northern bald ibis, an Arctic fox and a green sea turtle through landscapes changed by humans. In competition at Venice VR Expanded 2021.",
+   "description_zh": "一部 3D 360° VR 纪录片，由 Lena Thiele、Sebastian Baurmann 和 Dirk Hoffmann 执导，跟随一只隐鹮、一只北极狐和一只绿海龟穿越被人类改变的地貌迁徙。入围 2021 年威尼斯 VR Expanded 竞赛单元。",
+   "idea_en": "Tell the Anthropocene through three animals' journeys rather than through human statistics.",
+   "idea_zh": "通过三种动物的旅程讲述人类世，而不是通过人的统计数据。",
+   "method": "Stylised 3D animation built with scientific advisers (including the Museum für Naturkunde Berlin), produced by Filmtank with the Interactive Media Foundation.",
+   "method_zh": "在科学顾问（包括柏林自然历史博物馆）参与下制作的风格化三维动画，由 Filmtank 与 Interactive Media Foundation 出品。",
+   "keywords": [
+    "animal migration",
+    "Anthropocene",
+    "northern bald ibis",
+    "Arctic fox",
+    "green sea turtle",
+    "Venice VR Expanded"
+   ],
+   "approaches": [
+    "translate"
+   ],
+   "disciplines": [
+    "art",
+    "science"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=QYX5MtOvQe4"
+   },
+   "images": [
+    "https://static.labiennale.org/cdn/ff/mekRzwuFBrWujMmgqn5ve-7lnxKEBvh8u7RLz6YSUOE/1797499588/public/styles/full_screen_slide/public/cinema/2021/Schede_film/970x647/Venice_VR_Expanded/thiele_myriad-ok2.jpg?itok=1p4B0EF6"
+   ],
+   "source_url": "https://www.labiennale.org/en/cinema/2021/lineup/venice-vr-expanded/myriad-where-we-connect-vr-experience"
+  },
+  {
+   "id": "emergence-magazine--sanctuaries-of-silence",
+   "creator_ids": [
+    "emergence-magazine"
+   ],
+   "title": "Sanctuaries of Silence",
+   "year": 2018,
+   "field": "ecoart",
+   "sub": "eco-media",
+   "organisms": [
+    "plants",
+    "ecosystems"
+   ],
+   "kind": "artwork",
+   "description": "A VR film by Adam Loften and Emmanuel Vaughan-Lee in which acoustic ecologist Gordon Hempton guides viewers through the Hoh Rain Forest in Olympic National Park, one of the quietest places in North America, and argues that natural silence is disappearing.",
+   "description_zh": "Adam Loften 与 Emmanuel Vaughan-Lee 的 VR 影片：声学生态学家 Gordon Hempton 带观众走进奥林匹克国家公园的霍河雨林——北美最安静的地方之一，并指出自然的寂静正在消失。",
+   "idea_en": "Use VR for listening: the forest's soundscape, not its view, is the subject.",
+   "idea_zh": "把 VR 用来聆听：主角是森林的声景，而不是它的风景。",
+   "method": "360° film with spatial audio recorded in the Hoh Rain Forest; also released as a 360° video and an audio story.",
+   "method_zh": "在霍河雨林录制空间音频的 360° 影片；同时以 360° 视频和音频故事形式发布。",
+   "keywords": [
+    "Gordon Hempton",
+    "acoustic ecology",
+    "Hoh Rain Forest",
+    "Olympic National Park",
+    "noise pollution",
+    "360° video"
+   ],
+   "also": [
+    "hni"
+   ],
+   "approaches": [
+    "translate"
+   ],
+   "disciplines": [
+    "art"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=69sr8wr7ZPY"
+   },
+   "images": [
+    "https://emergencemagazine.org/app/uploads/2018/06/SoS_Mobile_002.jpg"
+   ],
+   "source_url": "https://emergencemagazine.org/story/sanctuaries-of-silence/"
+  },
+  {
+   "id": "conservation-international--my-africa",
+   "creator_ids": [
+    "conservation-international"
+   ],
+   "title": "My Africa",
+   "year": 2018,
+   "field": "ecoart",
+   "sub": "eco-media",
+   "organisms": [
+    "animals",
+    "humans"
+   ],
+   "kind": "artwork",
+   "description": "A 360° VR film, directed by David Allen and narrated by Lupita Nyong'o, set at the Reteti Elephant Sanctuary in northern Kenya, the first community-owned elephant sanctuary in Africa, where Samburu keepers raise orphaned elephants. It premiered at Tribeca 2018; a location-based version, Elephant Keeper, lets visitors bottle-feed a calf.",
+   "description_zh": "一部 360° VR 影片，由 David Allen 执导、Lupita Nyong'o 解说，拍摄于肯尼亚北部的 Reteti 大象保护区——非洲第一个社区自有的大象保护区，桑布鲁族饲养员在这里抚养孤儿小象。2018 年在翠贝卡电影节首映；定点版本 Elephant Keeper 让观众亲手给小象喂奶。",
+   "idea_en": "Put viewers in the role of a keeper caring for a wild animal, alongside the community that protects it.",
+   "idea_zh": "让观众站在饲养员的位置照料一只野生动物，与保护它的社区站在一起。",
+   "method": "360° stereoscopic filming in the Namunyak Wildlife Conservancy, released in seven languages including Samburu and Swahili.",
+   "method_zh": "在 Namunyak 野生动物保护地进行 360° 立体拍摄，以包括桑布鲁语和斯瓦希里语在内的七种语言发布。",
+   "keywords": [
+    "Reteti Elephant Sanctuary",
+    "Samburu",
+    "Lupita Nyong'o",
+    "Tribeca",
+    "360° film",
+    "elephants"
+   ],
+   "also": [
+    "aci"
+   ],
+   "approaches": [
+    "advocate",
+    "care"
+   ],
+   "disciplines": [
+    "art"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=119f0l7sqwg"
+   },
+   "images": [
+    "https://cdn.sanity.io/images/71jmx9y3/production/d204b93ba7e140ac3604416b882969305b742cf2-5760x3840.jpg?rect=0,415,5760,3010&w=1200&h=627&fm=jpg&fit=crop"
+   ],
+   "source_url": "https://www.conservation.org/virtual-reality/my-africa"
+  },
+  {
+   "id": "leanne-allison--bear-71-vr",
+   "creator_ids": [
+    "leanne-allison",
+    "jeremy-mendes"
+   ],
+   "title": "Bear 71 VR",
+   "year": 2017,
+   "field": "ecoart",
+   "sub": "eco-media",
+   "organisms": [
+    "animals",
+    "ecosystems"
+   ],
+   "kind": "artwork",
+   "description": "A WebVR reworking of the National Film Board of Canada's interactive documentary about a female grizzly in Banff National Park, known to rangers only by her tag number. Viewers move through an abstract, data-made landscape of trail-camera images, highways and railways that cut through her range.",
+   "description_zh": "加拿大国家电影局互动纪录片的 WebVR 改编版，讲述班夫国家公园一头雌性灰熊的故事——护林员只知道她的编号。观众穿过由红外相机图像、公路和铁路数据构成的抽象地貌，这些线路切割着她的活动范围。",
+   "idea_en": "Tell a wild animal's life through the surveillance that watches it, and let the viewer feel watched too.",
+   "idea_zh": "通过监视野生动物的技术来讲述它的一生，也让观众感到被注视。",
+   "method": "Built with Google's WebVR and Chrome teams to run in a browser and headset; narrated by Mia Kirshner as the bear; co-produced with IDFA DocLab and Sound and Vision.",
+   "method_zh": "与谷歌 WebVR 和 Chrome 团队合作开发，可在浏览器和头显中运行；由 Mia Kirshner 以熊的口吻讲述；与 IDFA DocLab 和 Sound and Vision 联合制作。",
+   "keywords": [
+    "grizzly bear",
+    "Banff National Park",
+    "National Film Board of Canada",
+    "WebVR",
+    "trail cameras",
+    "IDFA DocLab"
+   ],
+   "also": [
+    "aci"
+   ],
+   "approaches": [
+    "translate",
+    "advocate"
+   ],
+   "disciplines": [
+    "art"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=2cVhaMC5Iv8"
+   },
+   "images": [
+    "https://bear71vr.nfb.ca/assets/images/bear-71-sharing-thumbnail.jpg",
+    "https://immersive-expressions.siggraph.org/assets/works/Bear_71_VR/Bear_71_VR_1.jpg"
+   ],
+   "source_url": "https://bear71vr.nfb.ca/"
+  },
+  {
+   "id": "jakob-kudsk-steensen--aquaphobia",
+   "creator_ids": [
+    "jakob-kudsk-steensen"
+   ],
+   "title": "Aquaphobia",
+   "year": 2017,
+   "field": "ecoart",
+   "sub": "installation",
+   "organisms": [
+    "bacteria",
+    "plants",
+    "ecosystems"
+   ],
+   "kind": "artwork",
+   "description": "A room-scale VR work in which the visitor follows a microbe-like aquatic creature through a virtual version of Louis Valentino Jr. Park and Pier in Brooklyn, a waterfront mixing red clay, pre-urban plants and futuristic forms, framed as a break-up story between visitor and landscape.",
+   "description_zh": "一件房间尺度的 VR 作品：观众跟随一个类似微生物的水生生物，穿过布鲁克林 Louis Valentino Jr. 公园和码头的虚拟版本——那里混合着红黏土、城市化之前的植物和未来感的形态，整个体验被设定为观众与这片地景之间的一段分手故事。",
+   "idea_en": "Link a human fear of water to a waterfront ecosystem seen through a microbe's eyes.",
+   "idea_zh": "把人对水的恐惧，与一个透过微生物之眼看到的滨水生态系统联系起来。",
+   "method": "Game-engine environment built from field recordings and 3D scans of the Brooklyn shoreline, shown as room-scale VR and as a cinematic video.",
+   "method_zh": "用布鲁克林海岸的现场录音和三维扫描在游戏引擎中搭建环境，以房间尺度 VR 和电影式视频两种形式呈现。",
+   "keywords": [
+    "Brooklyn waterfront",
+    "microbe",
+    "room-scale VR",
+    "Red Hook",
+    "game engine",
+    "water"
+   ],
+   "approaches": [
+    "translate"
+   ],
+   "disciplines": [
+    "art"
+   ],
+   "images": [
+    "https://images.squarespace-cdn.com/content/v1/573604122b8ddea9122c6ee9/1505229398769-3TSONLC7PWRUA78W1EIL/2017-18_AQUAPHOBIA03_JakobKudskSteensen_web.jpg",
+    "https://images.squarespace-cdn.com/content/v1/573604122b8ddea9122c6ee9/1505229407638-SGY1Y71ZHLYCFP77H5XC/2017-18_AQUAPHOBIA04_JakobKudskSteensen_web.jpg"
+   ],
+   "source_url": "https://www.jakobsteensen.com/aquaphobia"
+  },
+  {
+   "id": "phoria--ecosphere",
+   "creator_ids": [
+    "phoria"
+   ],
+   "title": "ecosphere",
+   "year": 2020,
+   "field": "ecoart",
+   "sub": "eco-media",
+   "organisms": [
+    "animals",
+    "ecosystems",
+    "humans"
+   ],
+   "kind": "artwork",
+   "description": "A free 180° 3D VR documentary series made with WWF, Silverback Films and Oculus and narrated by Anna Friel. Its first episodes take viewers to the savannahs of Kenya, the rainforests of Borneo and the coral reefs of Raja Ampat, alongside the people who protect them.",
+   "description_zh": "一部免费的 180° 3D VR 纪录片系列，与 WWF、Silverback Films 和 Oculus 合作制作，由 Anna Friel 解说。最初几集带观众走进肯尼亚草原、婆罗洲雨林和拉贾安帕特珊瑚礁，与守护它们的人在一起。",
+   "idea_en": "Pair wildlife with the communities who conserve it, so the hotspot is seen as a shared home.",
+   "idea_zh": "把野生动物与守护它们的社区放在一起，让热点地区被看作共同的家园。",
+   "method": "High-resolution 180° stereoscopic filming by the Silverback Films natural history team, released on Oculus Quest and Go.",
+   "method_zh": "由 Silverback Films 自然史团队进行高分辨率 180° 立体拍摄，发布在 Oculus Quest 和 Go 上。",
+   "keywords": [
+    "WWF",
+    "Silverback Films",
+    "Oculus",
+    "Raja Ampat",
+    "Borneo",
+    "biodiversity hotspots"
+   ],
+   "approaches": [
+    "advocate",
+    "translate"
+   ],
+   "disciplines": [
+    "art"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=vOqfc_6lq1M"
+   },
+   "source_url": "https://www.meta.com/blog/celebrate-world-oceans-day-with-ecosphere-available-now-on-oculus-quest-/"
+  },
+  {
+   "id": "daniel-pimentel--embodying-wildlife-vr",
+   "creator_ids": [
+    "daniel-pimentel"
+   ],
+   "title": "The effects of embodying wildlife in virtual reality on conservation behaviors",
+   "year": 2022,
+   "field": "hni",
+   "sub": "umwelt",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "Four experiments on 'compassion fade', the tendency to care less as victims become more numerous. Embodying a threatened loggerhead sea turtle in VR offset and even reversed the effect, and raised charitable giving when one rather than many turtles was at risk.",
+   "description_zh": "四项关于“同情消退”（受害者越多、人越不在乎）的实验。在 VR 中化身为濒危的蠵龟能抵消甚至扭转这一效应，而且当受威胁的是一只而不是许多只海龟时，捐款更多。",
+   "idea_en": "Becoming one animal in VR can make its species' losses feel personal.",
+   "idea_zh": "在 VR 中成为一只动物，能让这个物种的损失变得切身。",
+   "method": "Custom VR simulation with visuo-tactile body transfer into a sea turtle, tested in lab and field studies (N = 60, 98, 90, 25) with donation and behaviour measures.",
+   "method_zh": "定制 VR 模拟，通过视觉-触觉同步让人“转移”进海龟身体，在实验室和现场研究中检验（样本量 60、98、90、25），测量捐款与行为。",
+   "keywords": [
+    "Caretta caretta",
+    "compassion fade",
+    "body transfer",
+    "conservation behaviour",
+    "loggerhead sea turtle",
+    "virtual embodiment"
+   ],
+   "also": [
+    "aci"
+   ],
+   "approaches": [
+    "translate"
+   ],
+   "disciplines": [
+    "science"
+   ],
+   "images": [
+    "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-022-10268-y/MediaObjects/41598_2022_10268_Fig1_HTML.jpg"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41598-022-10268-y",
+    "doi": "10.1038/s41598-022-10268-y",
+    "arxiv": "",
+    "venue": "Scientific Reports 12, 2022",
+    "title": "The effects of embodying wildlife in virtual reality on conservation behaviors"
+   }
+  },
+  {
+   "id": "daniel-pimentel--penguin-rescue-ar",
+   "creator_ids": [
+    "daniel-pimentel"
+   ],
+   "title": "Saving species in a snap: augmented reality-based wildlife interactions for conservation",
+   "year": 2022,
+   "field": "hni",
+   "sub": "nature-connection",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "A Snapchat AR lens, Penguin Rescue!, in which users clean an oil-slicked virtual penguin. Over 63,000 people used it worldwide, and a controlled study (N = 80) found it increased connectedness with the species, driven by the penguin's social presence and plausibility.",
+   "description_zh": "一个 Snapchat AR 滤镜 Penguin Rescue!，让用户清洗一只沾满油污的虚拟企鹅。全球有六万三千多人使用；一项对照研究（N = 80）发现它增加了人与这一物种的联结，起作用的是企鹅的社交临场感和可信度。",
+   "idea_en": "A short AR care task on a phone can make people feel closer to a species they will never meet.",
+   "idea_zh": "手机上一次简短的 AR 照护任务，就能让人觉得自己与一个永远不会见到的物种更亲近。",
+   "method": "Mobile AR lens distributed on Snapchat, followed by a within-subjects experiment measuring connectedness, environmental concern and intentions.",
+   "method_zh": "在 Snapchat 上发布的移动 AR 滤镜，随后进行被试内实验，测量联结感、环境关切和行为意向。",
+   "keywords": [
+    "Snapchat lens",
+    "Penguin Rescue!",
+    "oil spill",
+    "mobile AR",
+    "biophilia",
+    "social presence"
+   ],
+   "approaches": [
+    "care",
+    "translate"
+   ],
+   "disciplines": [
+    "science"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.jnc.2022.126151",
+    "doi": "10.1016/j.jnc.2022.126151",
+    "arxiv": "",
+    "venue": "Journal for Nature Conservation 66, 2022",
+    "title": "Saving species in a snap: On the feasibility and efficacy of augmented reality-based wildlife interactions for conservation"
+   }
+  },
+  {
+   "id": "julien-mercier--biodivar",
+   "creator_ids": [
+    "julien-mercier"
+   ],
+   "title": "BiodivAR: A Cartographic Authoring Tool for the Visualization of Geolocated Media in Augmented Reality",
+   "year": 2023,
+   "field": "hni",
+   "sub": "outdoor",
+   "organisms": [
+    "plants",
+    "animals",
+    "ecosystems"
+   ],
+   "kind": "paper",
+   "description": "BiodivAR is an open-source web tool for making location-based AR experiences about biodiversity: authors place points of interest on a map, and visitors outdoors find the attached media around them. The paper also tests how poor GPS accuracy affects usability.",
+   "description_zh": "BiodivAR 是一个开源网页工具，用于制作关于生物多样性的位置 AR 体验：作者在地图上放置兴趣点，户外的访客就能在身边找到对应的内容。论文还测试了 GPS 精度不足如何影响可用性。",
+   "idea_en": "Give teachers and naturalists a map-based way to write biodiversity into the landscape in AR.",
+   "idea_zh": "给教师和博物爱好者一种基于地图的方式，用 AR 把生物多样性写进风景里。",
+   "method": "User-centred design with co-designed use cases, built on open web standards; a comparative user test with and without geolocation data.",
+   "method_zh": "以用户为中心、基于共同设计用例的开发，采用开放网页标准；并做了有无地理定位数据的对比用户测试。",
+   "keywords": [
+    "location-based AR",
+    "biodiversity education",
+    "authoring tool",
+    "GNSS",
+    "WebXR",
+    "outdoor learning"
+   ],
+   "approaches": [
+    "interface"
+   ],
+   "disciplines": [
+    "interaction"
+   ],
+   "images": [
+    "https://mdpi-res.com/ijgi/ijgi-12-00061/article_deploy/html/images/ijgi-12-00061-g001-550.jpg"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.3390/ijgi12020061",
+    "doi": "10.3390/ijgi12020061",
+    "arxiv": "",
+    "venue": "ISPRS International Journal of Geo-Information 12(2), 2023",
+    "title": "BiodivAR: A Cartographic Authoring Tool for the Visualization of Geolocated Media in Augmented Reality"
+   },
+   "source_url": "https://www.mdpi.com/2220-9964/12/2/61"
+  },
+  {
+   "id": "shun-kondoh--move-like-an-ammonite",
+   "creator_ids": [
+    "shun-kondoh"
+   ],
+   "title": "Move Like an Ammonite: Personalizing Force Feedback for Avatar Embodiment in Virtual Reality",
+   "year": 2025,
+   "field": "hni",
+   "sub": "umwelt",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "When an avatar's body differs greatly from the user's, such as an ammonite's, sight alone gives weak embodiment. A wearable haptic device changes how heavy, viscous or stiff the user's own limbs feel to match the avatar, and Bayesian optimisation tunes this for each person.",
+   "description_zh": "当化身的身体与用户差别很大（例如一只菊石）时，单靠视觉很难产生具身感。一个可穿戴触觉设备会改变用户自己四肢的沉重、黏滞或僵硬感，以匹配化身，并用贝叶斯优化为每个人分别调参。",
+   "idea_en": "To feel like another creature, change how your own body resists moving.",
+   "idea_zh": "要感觉自己像另一种生物，就改变自己身体运动时的阻力。",
+   "method": "Wearable device modulating movement impedance (inertia, viscosity, stiffness), with per-user Bayesian optimisation of perceived plausibility.",
+   "method_zh": "可穿戴设备调节运动阻抗（惯性、黏性、刚度），按每位用户对“可信度”的感受做贝叶斯优化。",
+   "keywords": [
+    "ammonite",
+    "Proteus effect",
+    "force feedback",
+    "Bayesian optimization",
+    "non-human avatar",
+    "body ownership"
+   ],
+   "approaches": [
+    "interface"
+   ],
+   "disciplines": [
+    "interaction"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1109/ismar67309.2025.00098",
+    "doi": "10.1109/ismar67309.2025.00098",
+    "arxiv": "",
+    "venue": "IEEE ISMAR 2025",
+    "title": "Move Like an Ammonite: Personalizing Force Feedback for Avatar Embodiment in Virtual Reality"
+   }
+  },
+  {
+   "id": "tiffany-d-do--having-dog-ears",
+   "creator_ids": [
+    "tiffany-d-do"
+   ],
+   "title": "Having Dog Ears “for Real”: Effects of Active and Passive Haptics on Embodying Non-Human Body Parts in VR",
+   "year": 2026,
+   "field": "hni",
+   "sub": "umwelt",
+   "organisms": [
+    "animals",
+    "humans"
+   ],
+   "kind": "paper",
+   "description": "A survey of social VR communities found animal ears to be the most commonly embodied non-human body part. In a study (N = 28) where participants touched virtual dog ears on their avatar, a physical headband (passive haptics) gave the strongest embodiment; adding vibrating gloves reduced the benefit.",
+   "description_zh": "一项面向社交 VR 社群的调查发现，动物耳朵是最常被“具身”的非人类身体部位。在一项研究（N = 28）中，参与者触摸自己化身上的虚拟狗耳，戴一个实体头箍（被动触觉）带来的具身感最强，再加上振动手套反而削弱了效果。",
+   "idea_en": "A simple physical prop does more than vibration to make an animal body part feel like yours.",
+   "idea_zh": "一个简单的实物道具，比振动更能让动物的身体部位感觉属于你。",
+   "method": "Online survey (n = 63) followed by a 2×2 within-subjects study of vibrotactile gloves and a physical headband.",
+   "method_zh": "在线调查（n = 63）之后，进行振动手套与实体头箍的 2×2 被试内研究。",
+   "keywords": [
+    "dog ears",
+    "social VR",
+    "passive haptics",
+    "sense of embodiment",
+    "non-human body parts",
+    "avatar"
+   ],
+   "approaches": [
+    "interface"
+   ],
+   "disciplines": [
+    "interaction"
+   ],
+   "images": [
+    "https://arxiv.org/html/2606.26364v3/figures/teaser.png"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1109/tvcg.2026.3747431",
+    "doi": "10.1109/tvcg.2026.3747431",
+    "arxiv": "2606.26364",
+    "venue": "IEEE Transactions on Visualization and Computer Graphics, 2026",
+    "title": "Having Dog Ears “for Real”: Effects of Active and Passive Haptics on Embodying Non-Human Body Parts in VR"
+   }
+  },
+  {
+   "id": "kangsoo-kim--gorilla-avatar-locomotion",
+   "creator_ids": [
+    "kangsoo-kim"
+   ],
+   "title": "\"I look like a gorilla, but don’t move like one!\": Impact of Avatar-Locomotion Congruence in Virtual Reality",
+   "year": 2025,
+   "field": "hni",
+   "sub": "umwelt",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "A VR study (N = 30) crossing two avatars (human and gorilla) with two ways of moving (human-like arm-swing and gorilla-like arm-roll). When the movement matched the body, people identified more with their avatar and enjoyed the experience more.",
+   "description_zh": "一项 VR 研究（N = 30）把两种化身（人类和大猩猩）与两种移动方式（人类式摆臂和大猩猩式臂滚）交叉组合。当移动方式与身体相符时，人们对化身的认同更强，体验也更好。",
+   "idea_en": "An animal avatar works best when you also move the way that animal moves.",
+   "idea_zh": "动物化身要好用，得让你也按那种动物的方式移动。",
+   "method": "2×2 within-subjects study measuring avatar identification and user experience in a VR locomotion task.",
+   "method_zh": "2×2 被试内研究，在 VR 移动任务中测量化身认同与用户体验。",
+   "keywords": [
+    "gorilla avatar",
+    "locomotion",
+    "arm-roll",
+    "avatar identification",
+    "congruence",
+    "non-human avatar"
+   ],
+   "approaches": [
+    "interface"
+   ],
+   "disciplines": [
+    "interaction"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1109/vrw66409.2025.00247",
+    "doi": "10.1109/vrw66409.2025.00247",
+    "arxiv": "",
+    "venue": "IEEE VR 2025 Abstracts and Workshops",
+    "title": "\"I look like a gorilla, but don’t move like one!\": Impact of Avatar-Locomotion Congruence in Virtual Reality"
+   }
+  },
+  {
+   "id": "philipp-thayer--embodying-virtual-spiders",
+   "creator_ids": [
+    "philipp-thayer"
+   ],
+   "title": "Investigating How to Control Virtual Spiders While Embodying Them in Virtual Reality",
+   "year": 2025,
+   "field": "hni",
+   "sub": "umwelt",
+   "organisms": [
+    "animals",
+    "insects"
+   ],
+   "kind": "paper",
+   "description": "An exploratory study (N = 20) comparing four ways to control an embodied virtual spider: a standard controller, hand control, half-body control and full-body control. Half-body control gave the best balance of usability and low exertion while keeping embodiment comparable.",
+   "description_zh": "一项探索性研究（N = 20），比较操控具身虚拟蜘蛛的四种方式：标准手柄、手部控制、半身控制和全身控制。半身控制在可用性和低疲劳之间取得了最好的平衡，具身感也不逊色。",
+   "idea_en": "To be an eight-legged animal, map only part of your body: full mapping is tiring without feeling more real.",
+   "idea_zh": "要成为八条腿的动物，只映射身体的一部分就够了：全身映射更累，却不会更真实。",
+   "method": "Repeated-measures VR study measuring embodiment, usability and perceived exertion across four control mappings.",
+   "method_zh": "重复测量的 VR 研究，比较四种控制映射下的具身感、可用性和主观疲劳。",
+   "keywords": [
+    "spider avatar",
+    "non-humanoid embodiment",
+    "body mapping",
+    "full-body tracking",
+    "VRST",
+    "arachnid"
+   ],
+   "approaches": [
+    "interface"
+   ],
+   "disciplines": [
+    "interaction"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3756884.3765989",
+    "doi": "10.1145/3756884.3765989",
+    "arxiv": "",
+    "venue": "ACM VRST 2025",
+    "title": "Investigating How to Control Virtual Spiders While Embodying Them in Virtual Reality"
+   }
+  },
+  {
+   "id": "andrey-krekhov--illusion-of-animal-body-ownership",
+   "creator_ids": [
+    "andrey-krekhov"
+   ],
+   "title": "The Illusion of Animal Body Ownership and Its Potential for Virtual Reality Games",
+   "year": 2019,
+   "field": "hni",
+   "sub": "umwelt",
+   "organisms": [
+    "animals",
+    "insects"
+   ],
+   "kind": "paper",
+   "description": "A study of how different body-tracking approaches let players control VR creatures such as spiders and bats. Virtual body ownership also arose for non-humanoid bodies and in some cases was stronger than for human-like avatars; a survey showed broad interest in such experiences.",
+   "description_zh": "研究不同的身体追踪方式如何让玩家在 VR 中操控蜘蛛、蝙蝠等生物。非人形身体同样能产生虚拟身体所有感，某些情况下甚至强于类人化身；一项调查显示人们普遍对这类体验感兴趣。",
+   "idea_en": "Body ownership is not limited to human shapes; a spider or bat body can feel like one's own.",
+   "idea_zh": "身体所有感并不限于人的形状；蜘蛛或蝙蝠的身体也能感觉像自己的。",
+   "method": "Comparison of tracking-to-body mappings for animal avatars in VR, with body ownership questionnaires and an online survey.",
+   "method_zh": "在 VR 中比较动物化身的追踪-身体映射方案，结合身体所有感问卷和在线调查。",
+   "keywords": [
+    "animal avatars",
+    "virtual body ownership",
+    "spider",
+    "bat",
+    "IEEE CoG",
+    "VR games"
+   ],
+   "approaches": [
+    "interface"
+   ],
+   "disciplines": [
+    "interaction"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1109/cig.2019.8848005",
+    "doi": "10.1109/cig.2019.8848005",
+    "arxiv": "1907.05220",
+    "venue": "IEEE Conference on Games (CoG) 2019",
+    "title": "The Illusion of Animal Body Ownership and Its Potential for Virtual Reality Games"
+   }
+  },
+  {
+   "id": "neven-elsayed--horus-eye",
+   "creator_ids": [
+    "neven-elsayed"
+   ],
+   "title": "HORUS EYE: See the Invisible Bird and Snake Vision for Augmented Reality Information Visualization",
+   "year": 2016,
+   "field": "hni",
+   "sub": "umwelt",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "An AR visualisation technique inspired by bird and snake vision: like a raptor's sharp focus or a snake's heat sensing, it highlights data of interest directly in the real scene in response to the user's queries.",
+   "description_zh": "一种受鸟类和蛇类视觉启发的 AR 可视化技术：像猛禽的锐利聚焦或蛇的热感应那样，按用户的查询在真实场景中直接突出感兴趣的数据。",
+   "idea_en": "Animal senses can be design models for new ways of seeing in AR.",
+   "idea_zh": "动物的感官可以成为 AR 新观看方式的设计模型。",
+   "method": "Work-in-progress context-based visualisation that overlays filtered views on the camera image, with two adaptations and use cases.",
+   "method_zh": "进行中的基于情境的可视化方法，在摄像头画面上叠加过滤后的视图，给出两种变体和若干用例。",
+   "keywords": [
+    "bird vision",
+    "snake vision",
+    "infrared",
+    "AR visualization",
+    "ISMAR",
+    "Horus"
+   ],
+   "approaches": [
+    "translate"
+   ],
+   "disciplines": [
+    "interaction"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1109/ismar-adjunct.2016.0077",
+    "doi": "10.1109/ismar-adjunct.2016.0077",
+    "arxiv": "",
+    "venue": "IEEE ISMAR-Adjunct 2016",
+    "title": "HORUS EYE: See the Invisible Bird and Snake Vision for Augmented Reality Information Visualization"
+   }
+  },
+  {
+   "id": "rachel-masters--vr-forest-bathing-realism",
+   "creator_ids": [
+    "rachel-masters"
+   ],
+   "title": "The Impact of Nature Realism on the Restorative Quality of Virtual Reality Forest Bathing",
+   "year": 2024,
+   "field": "hni",
+   "sub": "digital-nature",
+   "organisms": [
+    "plants",
+    "ecosystems"
+   ],
+   "kind": "paper",
+   "description": "A VR forest bathing study comparing a low-realism and a high-realism virtual forest. Only perceived restorativeness differed significantly, though stress measures trended in favour of the realistic forest.",
+   "description_zh": "一项 VR 森林浴研究，比较低逼真度和高逼真度的虚拟森林。只有主观恢复感存在显著差异，不过压力指标也有偏向逼真森林的趋势。",
+   "idea_en": "How real virtual nature must look is an open design question, not a given.",
+   "idea_zh": "虚拟自然要多逼真，是一个有待回答的设计问题，而不是理所当然。",
+   "method": "Between-condition VR study measuring perceived restorativeness, stress and cybersickness in two forest environments of different fidelity.",
+   "method_zh": "VR 对照研究，在两种不同逼真度的森林环境中测量主观恢复感、压力和晕动症。",
+   "keywords": [
+    "forest bathing",
+    "shinrin-yoku",
+    "realism",
+    "restorative environments",
+    "virtual nature",
+    "cybersickness"
+   ],
+   "approaches": [
+    "translate"
+   ],
+   "disciplines": [
+    "science"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3670406",
+    "doi": "10.1145/3670406",
+    "arxiv": "",
+    "venue": "ACM Transactions on Applied Perception, 2024",
+    "title": "The Impact of Nature Realism on the Restorative Quality of Virtual Reality Forest Bathing"
+   }
+  },
+  {
+   "id": "samuel-chovanec--ar-extinct-grass",
+   "creator_ids": [
+    "samuel-chovanec"
+   ],
+   "title": "Enhancing Nature Connectedness Through Augmented Reality",
+   "year": 2024,
+   "field": "hni",
+   "sub": "nature-connection",
+   "organisms": [
+    "plants"
+   ],
+   "kind": "paper",
+   "description": "A gamified AR prototype tells the story of Puccinellia pannonica, an extinct Hungarian grass. In an exploratory case study, overall nature connectedness rose only slightly, but connection to the specific species and actors in the story rose more.",
+   "description_zh": "一个游戏化 AR 原型，讲述已灭绝的匈牙利禾草 Puccinellia pannonica 的故事。探索性案例研究中，整体的自然联结只略有提升，但对这一物种及故事中各个角色的联结提升更多。",
+   "idea_en": "AR may work best for focused encounters with one species rather than for 'nature' in general.",
+   "idea_zh": "AR 也许最适合与某一个物种的聚焦相遇，而不是泛泛的“自然”。",
+   "method": "Unreal Engine 5 AR app with 3D models and narrative; Inclusion of Nature in Self scale before and after, plus qualitative feedback.",
+   "method_zh": "用 Unreal Engine 5 开发的 AR 应用，包含三维模型和叙事；体验前后用“自然纳入自我”量表测量，并收集质性反馈。",
+   "keywords": [
+    "Puccinellia pannonica",
+    "extinct species",
+    "technobiophilia",
+    "Deleuze",
+    "Inclusion of Nature in Self",
+    "Unreal Engine 5"
+   ],
+   "approaches": [
+    "translate"
+   ],
+   "disciplines": [
+    "interaction",
+    "art"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.14236/ewic/pom24.11",
+    "doi": "10.14236/ewic/pom24.11",
+    "arxiv": "",
+    "venue": "Politics of the Machines (POM) 2024, Electronic Workshops in Computing",
+    "title": "Enhancing Nature Connectedness Through Augmented Reality"
+   }
+  },
+  {
+   "id": "jacob-bhattacharyya--sonic-links-aar",
+   "creator_ids": [
+    "jacob-bhattacharyya"
+   ],
+   "title": "Birds of a Feather Augment Together: Exploring Sonic Links Between Real and Virtual Worlds in Audio Augmented Reality",
+   "year": 2025,
+   "field": "hni",
+   "sub": "outdoor",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "Two audio AR applications use real sounds around the user, such as bird calls and car engines, to drive what happens: a game spawns virtual entities when a bird sings, and a music player filters itself in response. 'Sonic linking' made AR more engaging and changed how people related to their surroundings.",
+   "description_zh": "两个声音 AR 应用用用户周围的真实声音（如鸟鸣和汽车引擎）来驱动体验：一个游戏在鸟鸣时生成虚拟角色，一个音乐播放器随之改变滤波。“声音联结”让 AR 更吸引人，也改变了人与周围环境的关系。",
+   "idea_en": "Let real birdsong, not GPS, be the trigger that ties virtual content to the world.",
+   "idea_zh": "让真实的鸟鸣而不是 GPS 成为把虚拟内容与世界相连的触发器。",
+   "method": "Real-time sound classification of environmental audio feeding two AAR prototypes, compared with unlinked versions in user studies.",
+   "method_zh": "对环境声音做实时分类并驱动两个声音 AR 原型，在用户研究中与不联动的版本对比。",
+   "keywords": [
+    "audio augmented reality",
+    "bird calls",
+    "sonic linking",
+    "sound classification",
+    "ISMAR",
+    "soundscape"
+   ],
+   "approaches": [
+    "interface"
+   ],
+   "disciplines": [
+    "interaction"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1109/ismar67309.2025.00153",
+    "doi": "10.1109/ismar67309.2025.00153",
+    "arxiv": "",
+    "venue": "IEEE ISMAR 2025",
+    "title": "Birds of a Feather Augment Together: Exploring Sonic Links Between Real and Virtual Worlds in Audio Augmented Reality"
+   }
+  },
+  {
+   "id": "manuel-vidal--coral-reef-fish-vr",
+   "creator_ids": [
+    "manuel-vidal"
+   ],
+   "title": "Validation of a novel immersive virtual reality set-up with responses of wild-caught freely moving coral reef fish",
+   "year": 2023,
+   "field": "aci",
+   "sub": "aci-theory",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "An immersive VR arena with real-time animated 3D scenes for freely swimming fish. Groups of wild-caught postlarval convict surgeonfish approached virtual corals and conspecifics, fled from virtual predators (bluefin jacks), and told predators apart from harmless species.",
+   "description_zh": "一个为自由游动的鱼设计的沉浸式 VR 场地，实时渲染动画三维场景。野外捕获的横带刺尾鱼后期幼鱼群会靠近虚拟珊瑚和同类，逃离虚拟捕食者（蓝鳍鲹），并能分辨捕食者与无害物种。",
+   "idea_en": "VR lets researchers ask a reef fish which visual cues matter without putting it near real predators.",
+   "idea_zh": "VR 让研究者无需让鱼接近真正的捕食者，就能询问它哪些视觉线索重要。",
+   "method": "Real-time rendered 3D scenarios displayed around a tank, with tracked behaviour of groups of five Acanthurus triostegus postlarvae in Moorea.",
+   "method_zh": "在水箱周围显示实时渲染的三维场景，追踪莫雷阿岛五尾一组的 Acanthurus triostegus 幼鱼的行为。",
+   "keywords": [
+    "Acanthurus triostegus",
+    "coral reef",
+    "fish VR",
+    "predator recognition",
+    "habitat selection",
+    "Moorea"
+   ],
+   "approaches": [
+    "interface"
+   ],
+   "disciplines": [
+    "science"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.anbehav.2023.09.013",
+    "doi": "10.1016/j.anbehav.2023.09.013",
+    "arxiv": "",
+    "venue": "Animal Behaviour 205, 2023",
+    "title": "Validation of a novel immersive virtual reality set-up with responses of wild-caught freely moving coral reef fish"
+   },
+   "source_url": "https://www.biorxiv.org/content/10.1101/2022.11.01.514726v1"
+  },
+  {
+   "id": "alexis-buatois--honeybee-vr-learning",
+   "creator_ids": [
+    "alexis-buatois"
+   ],
+   "title": "Associative visual learning by tethered bees in a controlled visual environment",
+   "year": 2017,
+   "field": "aci",
+   "sub": "aci-theory",
+   "organisms": [
+    "insects"
+   ],
+   "kind": "paper",
+   "description": "Honey bees tethered on a spherical treadmill learned to tell apart visual stimuli projected in front of them, one paired with sugar and the other with quinine. This opened a way to study bee visual learning while recording from the brain.",
+   "description_zh": "系留在球形跑步机上的蜜蜂学会区分投射在面前的两种视觉刺激，一种配糖水，一种配奎宁。这为一边记录脑活动一边研究蜜蜂视觉学习开辟了途径。",
+   "idea_en": "A virtual visual world lets an insect learn while staying still enough to be studied.",
+   "idea_zh": "虚拟的视觉世界让昆虫既能学习，又保持足够静止以便研究。",
+   "method": "Video projection in front of a walking bee on an air-supported ball, compared with free-flying bees in a miniature Y-maze.",
+   "method_zh": "在气浮球上行走的蜜蜂面前进行视频投影，并与在微型 Y 迷宫中自由飞行的蜜蜂作比较。",
+   "keywords": [
+    "Apis mellifera",
+    "spherical treadmill",
+    "visual learning",
+    "virtual reality",
+    "Y-maze",
+    "insect cognition"
+   ],
+   "approaches": [
+    "interface"
+   ],
+   "disciplines": [
+    "science"
+   ],
+   "images": [
+    "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-017-12631-w/MediaObjects/41598_2017_12631_Fig1_HTML.jpg"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41598-017-12631-w",
+    "doi": "10.1038/s41598-017-12631-w",
+    "arxiv": "",
+    "venue": "Scientific Reports 7, 2017",
+    "title": "Associative visual learning by tethered bees in a controlled visual environment"
+   }
+  },
+  {
+   "id": "adrien-jouary--zebrafish-2d-vr",
+   "creator_ids": [
+    "adrien-jouary"
+   ],
+   "title": "A 2D virtual reality system for visual goal-driven navigation in zebrafish larvae",
+   "year": 2016,
+   "field": "aci",
+   "sub": "aci-theory",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "A closed-loop visual VR for head-fixed zebrafish larvae: the larva's tail movements are decoded into intended swimming, and the projected world updates accordingly. Larvae swam toward moving stimuli and captured virtual prey, but did worse when feedback was delayed.",
+   "description_zh": "为头部固定的斑马鱼幼鱼设计的闭环视觉 VR：把幼鱼的尾部动作解码为它想要的游动，投影的世界随之更新。幼鱼会朝运动刺激游去、捕捉虚拟猎物，而当反馈被延迟时表现变差。",
+   "idea_en": "A virtual world driven by a fish's own tail reveals how much it relies on continuous visual feedback.",
+   "idea_zh": "由鱼自己的尾巴驱动的虚拟世界，揭示了它多么依赖连续的视觉反馈。",
+   "method": "A library of free-swimming behaviours maps tail shape to displacement; this model drives real-time updates of a projected visual scene.",
+   "method_zh": "用自由游动行为库建立尾部形态与位移的映射，以此驱动投影视觉场景的实时更新。",
+   "keywords": [
+    "Danio rerio",
+    "closed-loop",
+    "prey capture",
+    "visual feedback",
+    "head-fixed",
+    "neuroethology"
+   ],
+   "approaches": [
+    "interface"
+   ],
+   "disciplines": [
+    "science"
+   ],
+   "images": [
+    "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fsrep34015/MediaObjects/41598_2016_Article_BFsrep34015_Fig1_HTML.jpg"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/srep34015",
+    "doi": "10.1038/srep34015",
+    "arxiv": "",
+    "venue": "Scientific Reports 6, 2016",
+    "title": "A 2D virtual reality system for visual goal-driven navigation in zebrafish larvae"
+   }
+  }
+ ],
+ "leads": [
+  {
+   "name": "Reawakening Sensibility to the More than Human (Gillies & Zhang, ACM Interactions 2025)",
+   "why": "Forum essay possibly about VR and more-than-human sensibility; full text not readable here, so VR centrality unverified.",
+   "link": "https://doi.org/10.1145/3767697",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Playing for a Better Future (Emmerich, Krekhov, Krüger, CHI PLAY 2024)",
+   "why": "Animal avatars (Endling, Bee Simulator) improve implicit attitudes, but the games are flat-screen, not XR.",
+   "link": "https://doi.org/10.1145/3677096",
+   "found_via": "andrey-krekhov",
+   "status": "off_topic"
+  },
+  {
+   "name": "Pudica (Keisuke Itoh, Venice Immersive 2024)",
+   "why": "Mixed reality experience with a shy fictional plant; fantasy plant rather than a real one.",
+   "link": "https://www.labiennale.org/en/cinema/2024/venice-immersive/pudica",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Earth Speakr (Olafur Eliasson, 2020)",
+   "why": "AR app in which children give voice to objects and the planet; more about children's voices than nonhuman beings.",
+   "link": "https://www.dezeen.com/2020/08/11/earth-speakr-olafur-eliasson-app-ar-design-technology/",
+   "found_via": "olafur-eliasson",
+   "status": "open"
+  },
+  {
+   "name": "WWF Free Rivers (AR app, 2018)",
+   "why": "ARKit tabletop river landscape showing dam impacts on people and wildlife; no official video or verifiable image found.",
+   "link": "https://apps.apple.com/us/app/id1349935575",
+   "found_via": "seed",
+   "status": "no_media"
+  },
+  {
+   "name": "Terratic Animism (Jakob Kudsk Steensen, 2017)",
+   "why": "Room-scale VR winter forest framed as digital animism; weaker nonhuman focus than Aquaphobia.",
+   "link": "https://www.jakobsteensen.com/terratic-animism",
+   "found_via": "jakob-kudsk-steensen",
+   "status": "open"
+  },
+  {
+   "name": "Thank You for Sharing Your World (Kodansha VR Lab, 2023)",
+   "why": "VR film about how a blind person experiences the world; human umwelt, not nonhuman.",
+   "link": "https://store.steampowered.com/app/2676920",
+   "found_via": "seed",
+   "status": "off_topic"
+  },
+  {
+   "name": "Sentient Flux (Nicola Plant) — 'Embodiment and the Perception of Nonhuman Sentience in VR Interactive Art' (2024)",
+   "why": "VR art about perceived sentience in interactive particles, not living beings.",
+   "link": "https://doi.org/10.3366/edinburgh/9781399523424.003.0007",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Geng et al. 2022, visual learning in VR upregulates IEG expression in bee mushroom bodies (Communications Biology)",
+   "why": "Follow-up of the honey bee VR paradigm; sibling of the Buatois work.",
+   "link": "https://doi.org/10.1038/s42003-022-03075-8",
+   "found_via": "alexis-buatois",
+   "status": "open"
+  },
+  {
+   "name": "Condition One (Sundance New Frontier 2016)",
+   "why": "Mobile VR series on habitats of endangered species; media not checked.",
+   "link": "https://history.sundance.org/films/9026/condition_one",
+   "found_via": "seed",
+   "status": "open"
+  }
+ ]
+}
