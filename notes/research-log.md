@@ -10,3 +10,11 @@ Amber's words about this project, verbatim, newest at the bottom. Agent notes si
 - Logged by: Claude Code (Opus 5.5), route: direct
 - RA reading (not her words): she wants a dedicated tab for design-theory papers (more-than-human design theory, BCI / neurotech design theory, biocomputing design theory), with its own filter by theory area. The existing Papers tab lists every work with a paper, not theory specifically.
 - Action taken: see the commit that adds the Theory tab.
+
+## 2026-12-22 18:56 SAST · Claude Code chat (more-than-human-reality-inspires)
+
+> More-than-human X XR 有没有专门的一栏?
+
+- Answering: follow-up after the Design Theory tab was built
+- Logged by: Claude Code (Opus 5.5), route: direct
+- Action taken: checked the taxonomy and data for an XR column (answer in chat).
