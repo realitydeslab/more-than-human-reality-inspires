@@ -36,3 +36,11 @@ Amber's words about this project, verbatim, newest at the bottom. Agent notes si
 - Logged by: Claude Code (Opus 5.5), route: direct
 - RA reading (not her words): approval to build the XR column; "with gallery" = show it as an image-card gallery (not a table like Design Theory), filterable by XR sub-theme.
 - Action taken: see the commit that adds the XR tab.
+
+## 2026-12-22 21:00 SAST · Claude Code chat (more-than-human-reality-inspires)
+
+> push
+
+- Answering: my question whether to publish the More-than-Human × XR tab (139 works, 29 new)
+- Logged by: Claude Code (Opus 5.5), route: direct
+- Action taken: published via tools/publish.sh.
