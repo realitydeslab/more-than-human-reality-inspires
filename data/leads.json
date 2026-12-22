@@ -4558,5 +4558,53 @@
   "found_via": "bad-award",
   "status": "open",
   "batch": "user-picks"
+ },
+ {
+  "name": "Am I a Bunny? (Bindman et al., CHI 2018)",
+  "why": "360° animated film where viewers occupy a bunny's role; about role perception and empathy rather than nonhuman embodiment as such.",
+  "link": "https://dblp.org/rec/conf/chi/BindmanCSC18",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "xr-2026-12"
+ },
+ {
+  "name": "Reiser & Dickinson — A modular display system for insect behavioral neuroscience (2008)",
+  "why": "Standard LED-arena 'flight simulator' for flies (DOI 10.1016/j.jneumeth.2007.07.019, verified); held back as a pure lab tool without a design framing.",
+  "link": "https://doi.org/10.1016/j.jneumeth.2007.07.019",
+  "found_via": "daniel-dombeck",
+  "status": "open",
+  "batch": "xr-2026-12"
+ },
+ {
+  "name": "Christa Sommerer & Laurent Mignonneau — A-Volve (1994)",
+  "why": "Artificial creatures in a water pool that visitors shape and touch; landmark mixed-reality artificial-life work, project page not found in this pass.",
+  "link": "https://interface.ufg.ac.at/christa-laurent/",
+  "found_via": "christa-sommerer-laurent-mignonneau",
+  "status": "open",
+  "batch": "xr-2026-12"
+ },
+ {
+  "name": "Lisa Jackson — Biidaaban: First Light (2018)",
+  "why": "Indigenous-futurist VR of Toronto overgrown by nature; NFB page URL did not resolve.",
+  "link": "https://www.nfb.ca/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "xr-2026-12"
+ },
+ {
+  "name": "Moscow-region dairy cows wearing VR headsets (2019)",
+  "why": "Widely reported farm trial of VR headsets on cows; press-only, no verifiable study, so held back.",
+  "link": "",
+  "found_via": "austin-stewart",
+  "status": "open",
+  "batch": "xr-2026-12"
+ },
+ {
+  "name": "Jeremy Bailenson — Experience on Demand (book, 2018)",
+  "why": "Popular book on VR including the cow/coral and tree-cutting studies; would fit theory.",
+  "link": "https://vhil.stanford.edu/",
+  "found_via": "jeremy-bailenson",
+  "status": "open",
+  "batch": "xr-2026-12"
  }
 ]

@@ -89,5 +89,12 @@
   "zh": "设计理论专栏",
   "note_en": "A new Design Theory tab gathers 341 theory papers and books on designing beyond the human, filterable by theory area. This update adds 34 of them: 21 on brain–computer interfaces and neurotechnology (passive BCI and neuroadaptive technology, physiological computing, a conceptual space for EEG interfaces, neurodesign, brain art, neurorights and the ethics of brain data) and 13 on biocomputing and living interfaces (material computation, design rules for biotic games, living artefacts, cellular computers beyond Turing, the ethics of organoid intelligence).",
   "note_zh": "新的“设计理论”专栏汇集了 341 篇关于超越人类的设计的理论论文与著作，可按理论方向筛选。本次新增其中 34 篇：21 篇关于脑机接口与神经技术（被动式脑机接口与神经自适应技术、生理计算、脑电接口的概念空间、神经设计、脑艺术、神经权利与脑数据伦理），13 篇关于生物计算与活体界面（材料计算、生物游戏的设计规则、活体制品、超越图灵的细胞计算机、类器官智能的伦理）。"
+ },
+ {
+  "date": "2026-12-22",
+  "en": "More-than-Human × XR tab",
+  "zh": "超越人类 × XR 专栏",
+  "note_en": "A new More-than-Human × XR gallery gathers 139 works of virtual, augmented and mixed reality beyond the human, filterable by eight themes: embodying other beings, other senses and umwelten, virtual and restorative nature, AR and mixed reality in the field, immersive eco art, living matter in mixed reality, XR for animals, and theory and critique. 29 works are new, among them Char Davies's Osmose and Ephémère, Placeholder, Trans Plant, Second Livestock, FreemoVR, MouseGoggles, SpiderVision, FlyVIZ and studies of embodying cows, coral and trees in VR.",
+  "note_zh": "新的“超越人类 × XR”专栏收录 139 件超越人类的虚拟、增强与混合现实作品，可按八个主题筛选：化身为其他生命、其他感官与环境界、虚拟自然与疗愈、户外 AR 与混合现实、沉浸式生态艺术、混合现实中的活体、为动物设计的 XR，以及理论与批判。其中 29 件为新增，包括 Char Davies 的 Osmose 与 Ephémère、Placeholder、Trans Plant、Second Livestock、FreemoVR、MouseGoggles、SpiderVision、FlyVIZ，以及在 VR 中化身为牛、珊瑚和树的研究。"
  }
 ]

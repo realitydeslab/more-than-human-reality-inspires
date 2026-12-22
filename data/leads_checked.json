@@ -1590,5 +1590,13 @@
   "found_via": "bad-award",
   "status": "no_media",
   "batch": "user-picks"
+ },
+ {
+  "name": "Char Davies — Osmose mini-documentary (YouTube bsT59fp8LpY)",
+  "why": "33-minute documentary cited in recent literature; embedding is disabled (oEmbed 401), so not used as the work's video.",
+  "link": "https://www.youtube.com/watch?v=bsT59fp8LpY",
+  "found_via": "char-davies",
+  "status": "no_media",
+  "batch": "xr-2026-12"
  }
 ]

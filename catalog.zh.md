@@ -2,7 +2,7 @@
 
 超越人类的设计、生物设计、人类 × 生物计算、类器官计算设计、动物-计算机交互与人与自然交互的作品目录：论文、研究原型、艺术作品和产品，由 Reality Design Lab 整理，作为设计师和研究者的灵感库。每件作品都列出核心想法、实现方式，以及论文、视频和图片链接。
 
-https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 2833 件作品
+https://more-than-human.reality.design · 2026-12-22 · 1931 位创作者 · 2862 件作品
 
 ## AI 助手应如何使用这个文件
 
@@ -3148,6 +3148,14 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - 论文: https://doi.org/10.1215/22011919-3615934 (Environmental Humanities 2015)
 - 项目主页: https://doi.org/10.1215/22011919-3615934
 
+#### Homuncular Flexibility in Virtual Reality — Andrea Stevenson Won, Jeremy Bailenson (2015)
+- 类型: 论文 · 生物: 人体
+- 核心想法: 身体图式足够可塑，非人类的身体是可以学会的——这正是所有动物化身的前提。
+- 作品内容: 检验 Jaron Lanier 的设想：人能学会操控与自己截然不同的身体。参与者学习使用多出第三只手臂、或手臂与腿的控制被互换的化身，经过短暂练习后表现良好。
+- 实现方式: 两项实验，使用全身追踪和头显，把手腕旋转映射到新增的化身肢体上，或互换四肢控制，以任务表现来衡量。
+- 论文: https://doi.org/10.1111/jcc4.12107 (Journal of Computer-Mediated Communication 20(3), 2015)
+- 项目主页: https://doi.org/10.1111/jcc4.12107
+
 #### Material Ecology — Neri Oxman (2015)
 - 类型: 论文 · 生物: 生态系统
 - 核心想法: 像自然生长一样设计物体：形态、材料与环境同时决定。
@@ -6087,12 +6095,29 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - 论文: https://doi.org/10.1145/3613904.3641994 (CHI 2024)
 - 图片: https://arxiv.org/html/2402.15439v1/Figures/Epis_Bene.png
 
+#### MouseGoggles: an immersive virtual reality headset for mouse neuroscience and behavior — Schaffer–Nishimura Lab (2024)
+- 类型: 论文 · 生物: 动物
+- 核心想法: 按小鼠眼睛定制的头显，能让虚拟世界真实到吓它一跳。
+- 作品内容: 为头部固定的小鼠制作的微型双目 VR 头显，用智能手表屏幕和小透镜搭成，成本不到 200 美元，并带眼动追踪和瞳孔测量。没受过训练的小鼠戴上它后会对逼近的物体做出惊跳反应，而在投影屏幕式 VR 中很少这样。
+- 实现方式: 开源头显，每只眼一块圆形屏幕加菲涅尔透镜，用游戏引擎搭建 VR 环境，配红外眼动相机，并通过视觉皮层和海马记录来验证。
+- 论文: https://doi.org/10.1038/s41592-024-02540-y (Nature Methods 22, 2025)
+- 图片: https://news.cornell.edu/sites/default/files/styles/breakout/public/2024-12/1218_mouse.jpg?itok=_Rnoa9zh
+- 项目主页: https://news.cornell.edu/stories/2024/12/mousegoggles-offer-immersive-look-neural-activity
+
 #### The Day After: Ethical Considerations for the End of Enriching Animal Research Projects — Jennifer Cunha, Clara Mancini (2024)
 - 类型: 论文 · 生物: 动物
 - 核心想法: 要像规划开始一样，认真规划动物研究的结束。
 - 作品内容: 讨论当一个为动物提供丰富化技术的研究项目结束、设备被撤走时，动物会面临什么。
 - 实现方式: 以长期的鹦鹉平板研究为基础进行伦理分析，提出项目收尾时的责任。
 - 论文: https://doi.org/10.1145/3702336.3702345 (ACI 2024)
+
+#### Full field-of-view virtual reality goggles for mice — Daniel Dombeck (2023)
+- 类型: 论文 · 生物: 动物
+- 核心想法: 对动物来说，沉浸意味着把真实的房间从视野里拿掉，而不只是加一张画面。
+- 作品内容: iMRSIV 是一副覆盖小鼠全部视野、把周围实验室完全挡住的眼镜。与投影屏幕相比，小鼠更快学会虚拟任务，并对头顶逼近的“捕食者”做出僵住或逃跑的反应。
+- 实现方式: 为跑步机上头部固定的小鼠设计的透镜加屏幕眼镜，配合双光子成像观察海马位置细胞。
+- 论文: https://doi.org/10.1016/j.neuron.2023.11.019 (Neuron, 2023)
+- 项目主页: https://doi.org/10.1016/j.neuron.2023.11.019
 
 #### Substituting Animals with Biohybrid Robots: Speculative Interactions with Animal-Robot Hybrids — Ziming Wang (2023)
 - 类型: 思辨设计 · 生物: 动物
@@ -6170,6 +6195,14 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - 论文: https://doi.org/10.1145/3493842.3493893 (ACI 2021)
 - 视频: https://www.youtube.com/watch?v=jKV5uoLWlUQ
 
+#### Animals in Virtual Environments — Hemal Naik (2020)
+- 类型: 论文 · 生物: 动物, 昆虫
+- 核心想法: 动物 VR 是与人类 VR 平行的一个领域，对临场感和沉浸感有自己的答案。
+- 作品内容: 一篇面向 VR 与可视化社区的综述，梳理了神经科学和行为学研究中为动物构建的虚拟环境——从被固定的昆虫、头部固定的小鼠到自由游动的鱼——并讨论人类 VR 研究能从中学到什么。
+- 实现方式: 文献综述，按物种、显示方式、追踪方式以及每种装置所达到的沉浸类型来组织。
+- 论文: https://doi.org/10.1109/TVCG.2020.2973063 (IEEE TVCG 26(5), IEEE VR 2020)
+- 项目主页: https://arxiv.org/abs/1912.12763
+
 #### A Method for Evaluating Animal Usability (MEAU) — Luisa Ruge, Clara Mancini (2019)
 - 类型: 论文 · 生物: 动物
 - 核心想法: 只要懂得狗的行为意味着什么，就可以衡量一个界面对狗的可用性。
@@ -6233,6 +6266,23 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - 论文: https://doi.org/10.1016/j.ijhcs.2016.04.008 (International Journal of Human-Computer Studies 2017)
 - 项目主页: https://www.open.ac.uk/blogs/ACI/
 
+#### Virtual reality for freely moving animals (FreemoVR) — Straw Lab (2017)
+- 类型: 论文 · 生物: 动物, 昆虫
+- 核心想法: 只要显示画面跟随动物自己的视点，就能让它沉浸其中，而不必把它固定住。
+- 作品内容: FreemoVR 让自由飞行的果蝇、游动的斑马鱼和行走的小鼠置身虚拟世界中，画面随追踪到的动物眼睛位置实时更新，使一根虚拟柱子或一群虚拟鱼无论从哪里看都像实物。
+- 实现方式: 实时三维追踪动物，在场地的墙面与地面上进行透视校正渲染，在果蝇、鱼和小鼠身上验证。
+- 论文: https://doi.org/10.1038/nmeth.4399 (Nature Methods 14, 2017)
+- 图片: https://www.imp.ac.at/fileadmin/_processed_/a/d/csm_freemovr-fish_1a6145e335.jpg https://strawlab.org/assets/freemovr/freemovr-principle.png
+- 项目主页: https://strawlab.org/freemovr
+
+#### Virtual reality systems for rodents — Kay Thurley (2017)
+- 类型: 论文 · 生物: 动物
+- 核心想法: 每一套啮齿动物 VR 都是一种设计妥协：在动物能做什么和实验者能测什么之间取舍。
+- 作品内容: 综述用于大鼠、小鼠和沙鼠的虚拟现实系统：跑步机和气浮球、投影穹顶与屏幕，以及在约束、沉浸与自然运动之间的取舍。
+- 实现方式: 对啮齿动物 VR 的硬件、软件和行为范式进行的叙述性综述。
+- 论文: https://doi.org/10.1093/cz/zow070 (Current Zoology 63(1), 2017)
+- 项目主页: https://doi.org/10.1093/cz/zow070
+
 #### Becoming with: towards the inclusion of animals as participants in design processes — Michelle Westerlaken (2016)
 - 类型: 论文 · 生物: 动物
 - 核心想法: 只要设计者学会解读并追随动物的反应，动物就能塑造设计结果。
@@ -6250,6 +6300,15 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - 论文: https://doi.org/10.1145/2995257.3012022 (ACI 2016)
 - 视频: https://www.youtube.com/watch?v=PhzLnO11lms
 
+#### Insect stereopsis demonstrated using a 3D insect cinema — Vivek Nityananda (2016)
+- 类型: 论文 · 生物: 昆虫
+- 核心想法: 电影院可以为昆虫的眼睛重建，而它的反应会告诉我们它如何看世界。
+- 作品内容: 戴着用蜂蜡固定的小号彩色 3D 眼镜的螳螂，观看一部模拟小虫的 3D 影片。只有当立体深度把小虫放在可捕捉的距离内时，螳螂才会出击，证明了螳螂拥有立体视觉。
+- 实现方式: 红绿立体显示，滤色片按螳螂的感光细胞选择，眼镜用蜂蜡粘贴，以出击行为对照模拟深度来评分。
+- 论文: https://doi.org/10.1038/srep18718 (Scientific Reports 6, 2016)
+- 图片: https://pxl-nclacuk.terminalfour.net/filters:quality(70)/filters:format(webp)/prod01/channel_8/press/mediav8/press-office/legacy/2016/wwwnclacuk/press-office/images/press-releases-legacy/mantis-on-table-standard-image.jpg https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fsrep18718/MediaObjects/41598_2016_Article_BFsrep18718_Fig1_HTML.jpg
+- 项目主页: https://www.ncl.ac.uk/press/articles/archive/2016/01/3dglassesformantises
+
 #### Power, participation, and the dog internet — Shaun Lawson (2016)
 - 类型: 书与文章 · 生物: 动物
 - 核心想法: 宠物科技常常替动物说话，却不让动物自己说话。
@@ -6257,6 +6316,14 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - 实现方式: 借助参与式设计中关于权力的观点，批判性地解读市售宠物设备和应用。
 - 论文: https://doi.org/10.1145/2942442 (ACM Interactions 2016)
 - 图片: https://figures.semanticscholar.org/e3b048e823e348442503208dc33e1eb4ad07e2d5/5-Figure2-1.png https://figures.semanticscholar.org/e3b048e823e348442503208dc33e1eb4ad07e2d5/4-Figure1-1.png
+
+#### A virtual reality paradigm for the study of visually mediated behaviour and cognition in spiders — Tina Peckmezian (2015)
+- 类型: 论文 · 生物: 动物
+- 核心想法: 即便是长着八只眼、脑子很小的动物，也能获得一个它当真的虚拟世界。
+- 作品内容: 为跳蛛搭建的虚拟现实装置：被固定的蜘蛛在漂浮球上行走，屏幕上的场景随它的步伐变化，从而可以在受控条件下测试蜘蛛看到了什么、学会了什么。
+- 实现方式: 把蜘蛛固定在气浮球形跑步机上，面对显示屏，闭环渲染虚拟刺激。
+- 论文: https://doi.org/10.1016/j.anbehav.2015.06.018 (Animal Behaviour 107, 2015)
+- 项目主页: https://doi.org/10.1016/j.anbehav.2015.06.018
 
 #### Problematising Upstream Technology through Speculative Design: The Case of Quantified Cats and Dogs — Shaun Lawson (2015)
 - 类型: 思辨设计 · 生物: 动物
@@ -6290,6 +6357,14 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - 论文: https://doi.org/10.1145/2468356.2468736 (CHI EA 2013)
 - 视频: https://www.youtube.com/watch?v=b7hrtlKnp1g
 
+#### Real neuroscience in virtual worlds — Daniel Dombeck (2012)
+- 类型: 论文 · 生物: 动物, 昆虫
+- 核心想法: 对动物而言，当自身运动与所见画面形成闭环时，虚拟世界才可信。
+- 作品内容: Daniel Dombeck 与 Michael Reiser 的简短综述，认为果蝇和小鼠的虚拟现实让研究者能在记录神经元的同时研究自然行为，并说明了什么让虚拟世界对动物来说可信。
+- 实现方式: 综述昆虫和啮齿类的闭环视觉 VR 及其与电生理和成像的结合。
+- 论文: https://doi.org/10.1016/j.conb.2011.10.015 (Current Opinion in Neurobiology 22(1), 2012)
+- 项目主页: https://doi.org/10.1016/j.conb.2011.10.015
+
 #### Animal-computer interaction: a manifesto — Clara Mancini (2011)
 - 类型: 论文 · 生物: 动物
 - 核心想法: 动物也是用户，面向它们的技术应当围绕它们的需求来设计。
@@ -6298,6 +6373,14 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - 论文: https://doi.org/10.1145/1978822.1978836 (ACM Interactions 2011)
 - 视频: https://www.youtube.com/watch?v=TMOJSpXfRoI
 - 项目主页: https://www.open.ac.uk/blogs/ACI/
+
+#### Rats are able to navigate in virtual environments — Christian Hölscher (2005)
+- 类型: 论文 · 生物: 动物
+- 核心想法: 啮齿动物能学会在一个只由投影光构成的世界里认路。
+- 作品内容: 在投影穹顶中、跑在气垫球上的大鼠，学会了借助视觉地标在虚拟迷宫里找到有奖励的位置——这是啮齿动物能把虚拟世界当作“地方”的早期证据。
+- 实现方式: 气浮球形跑步机、环形投影幕和带地标的虚拟场地的闭环渲染，以食物为奖励。
+- 论文: https://doi.org/10.1242/jeb.01371 (Journal of Experimental Biology 208(3), 2005)
+- 项目主页: https://doi.org/10.1242/jeb.01371
 
 #### Mirror self-recognition in the bottlenose dolphin — Diana Reiss (2001)
 - 类型: 论文 · 生物: 动物
@@ -6475,6 +6558,15 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - 论文: https://doi.org/10.1145/3563657.3596102 (DIS 2023)
 - 视频: https://www.youtube.com/watch?v=79Zub_3LUL8
 
+#### Becoming nature: effects of embodying a tree in immersive virtual reality on nature relatedness — Pia Spangenberger (2022)
+- 类型: 论文 · 生物: 植物, 人体
+- 核心想法: 化身为树时的沉浸程度，比使用哪种设备更重要。
+- 作品内容: 参与者化身一棵树，一组用头显，一组用桌面屏幕。无论哪种条件，人们感到越沉浸，与自然的联结感提升得越多；但头显本身并没有带来更强的效果。
+- 实现方式: 混合方法实验（N = 28），比较同一段化身树木体验在沉浸式 VR 与桌面屏幕上的效果，测量自然联结、换位思考和沉浸感。
+- 论文: https://doi.org/10.1038/s41598-022-05184-0 (Scientific Reports 12, 2022)
+- 图片: https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-022-05184-0/MediaObjects/41598_2022_5184_Fig1_HTML.png
+- 项目主页: https://www.nature.com/articles/s41598-022-05184-0
+
 #### From-The-Wild: Towards Co-Designing For and From Nature — Ferran Altarriba Bertran (2022)
 - 类型: 论文 · 生物: 生态系统, 植物, 人体
 - 核心想法: 把设计工作坊搬进森林，让森林回应。
@@ -6551,6 +6643,14 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - 视频: https://www.youtube.com/watch?v=5kY24DUm0VM
 - 图片: https://www.deeptimewalk.org/wp-content/uploads/2018/04/facebook.jpg https://www.deeptimewalk.org/wp-content/uploads/2018/06/devices-mobile-home-june2018.png
 - 项目主页: https://artifact-archive.org/whole-archive
+
+#### Experiencing Nature: Embodying Animals in Immersive Virtual Environments Increases Inclusion of Nature in Self and Involvement With Nature — Sun Joo (Grace) Ahn, Jeremy Bailenson (2016)
+- 类型: 论文 · 生物: 动物, 人体
+- 核心想法: 真正改变人与自然联结感的，是“成为”动物，而不是“观看”动物。
+- 作品内容: 参与者在沉浸式 VR 中要么化身一头被送往屠宰场的奶牛，要么化身一片正在酸化的珊瑚礁上的珊瑚；对照组则以视频观看同样的场景。化身动物让人更觉得自然是自我的一部分，也更关心自然。
+- 实现方式: 实验室实验：使用头显与全身追踪（化身奶牛时四肢着地爬行），与视频条件对比，用“自我中的自然”量表和后续行为来测量。
+- 论文: https://doi.org/10.1111/jcc4.12173 (Journal of Computer-Mediated Communication 21(6), 2016)
+- 项目主页: https://doi.org/10.1111/jcc4.12173
 
 #### Forest — Seekrtech (2014)
 - 类型: 产品与平台 · 生物: 植物, 人体
@@ -7362,6 +7462,14 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - 图片: https://covers.openlibrary.org/b/id/12835209-L.jpg?default=false
 - 项目主页: https://edyong.me/an-immense-world
 
+#### Navigation and perception of spatial layout in virtual echo-acoustic space — Lore Thaler (2020)
+- 类型: 论文 · 生物: 人体, 动物
+- 核心想法: 虚拟声学世界可以在普通人身上训练出类似蝙蝠的感官。
+- 作品内容: 14 名蒙眼的明眼人在 10 周内进行了 20 次训练，只靠回声在虚拟路线中导航。他们变得更快、碰撞更少；三位失明的回声定位专家未经训练也完成了同样的任务，验证了这个虚拟回声空间。
+- 实现方式: 通过耳机双耳渲染的虚拟回声声学环境，在训练前后测量导航表现（碰撞、用时）和对空间布局的判断。
+- 论文: https://doi.org/10.1016/j.cognition.2020.104185 (Cognition 197, 2020)
+- 项目主页: https://doi.org/10.1016/j.cognition.2020.104185
+
 #### Stymphalian Birds — Audrey Briot (2020)
 - 类型: 艺术作品 · 生物: 动物
 - 核心想法: 一根羽毛可以是传感器：把传统羽饰工艺当作让触觉延伸到身体之外的方式。
@@ -7379,6 +7487,30 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - 图片: https://figures.semanticscholar.org/3ff60a467f128e5a507f697f3d4ffc46df17a371/500px/4-Figure1-1.png https://figures.semanticscholar.org/3ff60a467f128e5a507f697f3d4ffc46df17a371/500px/4-Figure2-1.png
 - 项目主页: https://doi.org/10.1145/3446002.3446120
 
+#### Beyond Human: Animals as an Escape from Stereotype Avatars in Virtual Reality Games — Andrey Krekhov (2019)
+- 类型: 论文 · 生物: 动物, 人体
+- 核心想法: 动物身体是 VR 化身的一片设计空间，而不只是噱头。
+- 作品内容: 玩家在 VR 中化身蝎子、犀牛和鸟，操控方式和游戏机制都围绕每种动物的能力设计，比如带毒刺的尾巴或翅膀。玩家很享受这些非人类身体，而且对化身的身体拥有感越强，游戏乐趣就越高。
+- 实现方式: 用户研究：头显 VR 加身体追踪，把人的动作映射到带尾的蝎子、四足的犀牛和有翼的鸟身上，用身体拥有感和游戏乐趣问卷测量。
+- 论文: https://doi.org/10.1145/3311350.3347172 (CHI PLAY 2019)
+- 项目主页: https://doi.org/10.1145/3311350.3347172
+
+#### Echo-House: Exploring a Virtual Environment by Using Echolocation — Ronny Andrade (2018)
+- 类型: 论文 · 生物: 人体, 动物
+- 核心想法: 回声定位可以作为一种游戏来学习，把一种动物感官向人打开。
+- 作品内容: 一座靠聆听模拟回声来探索的虚拟房屋，就像蝙蝠和部分盲人所做的那样，目的是让盲人和视障用户也能进入虚拟环境。回声定位让参与者对空间有了更好的感知，但他们需要额外支持才能自信地在其中移动。
+- 实现方式: 游戏引擎环境，通过耳机播放模拟的声波反射，并以定向与行动能力为重点进行用户研究评估。
+- 论文: https://doi.org/10.1145/3292147.3292163 (OzCHI 2018)
+- 项目主页: https://doi.org/10.1145/3292147.3292163
+
+#### Inside Tumucumaque — Filmtank (2018)
+- 类型: 艺术作品 · 生物: 动物, 生态系统
+- 核心想法: 同一个地方，五种环境界：换一具身体，就会看到雨林对每个物种来说有多么不同。
+- 作品内容: 以巴西 Tumucumaque 雨林保护区中一片林间空地为场景的 VR 装置，2018 年 4 月在 ZKM 卡尔斯鲁厄首展。观众依次化身五种当地特有动物——黑凯门鳄、角雕、吸血蝠、箭毒蛙和亚马逊巨人食鸟蛛——通过它们各自的感知去体验同一个地方。
+- 实现方式: 由 Artificial Rome 开发的风格化实时 VR 环境，柏林自然历史博物馆提供科学支持，把每种动物的感官转译为人能感知的视觉和声音效果。
+- 图片: https://www.datocms-assets.com/354/1537879238-frognight.jpg?w=800&auto=compress%2Cenhance&fm=jpg https://www.datocms-assets.com/354/1537879253-harpyie02s.jpg?w=800&auto=compress%2Cenhance&fm=jpg
+- 项目主页: https://www.filmtank.de/en/productions/installations-and-vr/inside-tumucumaque/
+
 #### Rewilding Wearables (Cyborganic BW-V2) — Patricia (Tricia) Flanagan, Raune Frankjær (2018)
 - 类型: 研究原型 · 生物: 昆虫, 生态系统, 人体
 - 核心想法: 一个让人像昆虫那样感知景观的“义肢头”。
@@ -7387,6 +7519,14 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - 论文: https://doi.org/10.1145/3173225.3173316 (TEI 2018)
 - 图片: https://triciaflanagan.com/wp-content/uploads/FlanaganBambooWhisperLandscape.jpg https://figures.semanticscholar.org/8d087eb7bfc8746894aca72d2a168c7d176219af/3-Figure2-1.png
 - 项目主页: https://artifact-archive.org/whole-archive
+
+#### VR Animals: Surreal Body Ownership in Virtual Reality Games — Andrey Krekhov (2018)
+- 类型: 论文 · 生物: 动物, 人体
+- 核心想法: 如何把人的四肢映射到动物身体上，决定了玩家是否觉得自己就是那只动物。
+- 作品内容: 一项进行中的研究，比较了在 VR 中操控三种动物的五种方式，从第三人称“伙伴”视角到第一人称全身追踪。探索性研究表明，虚拟身体拥有感同样适用于动物身体。
+- 实现方式: 原型 VR 环境，为三种动物设计了五种操控方式，通过探索性研究和访谈来评估。
+- 论文: https://doi.org/10.1145/3270316.3271531 (CHI PLAY 2018 Extended Abstracts)
+- 项目主页: https://doi.org/10.1145/3270316.3271531
 
 #### GoatMan: A Holiday from Being Human — Thomas Thwaites (2016)
 - 类型: 思辨设计 · 生物: 动物, 人体
@@ -7421,6 +7561,32 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - 实现方式: 手臂和手的动作驱动鸟类飞行模型；平台随之俯仰、侧倾和升降，头戴显示器、风扇、声音和气味加强了身体代入。
 - 视频: https://www.youtube.com/watch?v=rzBUvydKUAA
 - 项目主页: https://www.rs-online.com/designspark/birdly-making-a-flying-virtual-reality-experience-truly-immersive
+
+#### SpiderVision: Extending the Human Field of View for Augmented Awareness — Kevin Fan (2014)
+- 类型: 研究原型 · 生物: 人体, 动物
+- 核心想法: 借用动物的视野，但只在需要时才叠加进来。
+- 作品内容: 一套装有前后摄像头的头戴显示器，让佩戴者看到身后发生的事。只有当身后有东西移动时，后方画面才会叠加进来，带来受蜘蛛多眼启发的近 360 度感知。
+- 实现方式: 视频透视式头显加后置摄像头；运动检测触发后方画面以半透明方式叠加到前方画面上。
+- 论文: https://doi.org/10.1145/2582051.2582100 (Augmented Human 2014)
+- 视频: https://www.youtube.com/watch?v=QKqzXNQ8j8s
+- 项目主页: https://www.media.mit.edu/publications/spidervision-extending-the-human-field-of-view-for-augmented-awareness/
+
+#### Human Tails: Ownership and Control of Extended Humanoid Avatars — William Steptoe (2013)
+- 类型: 论文 · 生物: 人体, 动物
+- 核心想法: 人可以“拥有”一个自己从未有过的动物身体部位。
+- 作品内容: 32 名参与者在类 CAVE 系统中操控一个尾椎处长出尾巴的化身，用尾巴去挡开物体。当尾巴跟随他们的臀部动作而不是随机摆动时，他们操控得更好、拥有感更强，面对冲向尾巴的虚拟威胁时也更紧张。
+- 实现方式: 类 CAVE 沉浸式系统加全身动作捕捉，尾巴由臀部运动驱动，配合有目标的阻挡任务和威胁测试来测量拥有感。
+- 论文: https://doi.org/10.1109/TVCG.2013.32 (IEEE TVCG 19(4), IEEE VR 2013)
+- 项目主页: https://doi.org/10.1109/TVCG.2013.32
+
+#### FlyVIZ: A Novel Display Device to Provide Humans with 360° Vision by Coupling Catadioptric Camera with HMD — Jérôme Ardouin (2012)
+- 类型: 研究原型 · 生物: 人体, 昆虫
+- 核心想法: 人能很快适应类似苍蝇的全景视野。
+- 作品内容: 一顶头盔，顶上装有全景折反射摄像头，画面展开后送入头显，让佩戴者像苍蝇一样一眼看到四周。早期用户很快学会了伸手取物、察觉周围的人。
+- 实现方式: 头顶装折反射全景摄像头，实时变换图像以适配头显屏幕，并做了非正式的用户试验；后来用 Oculus Rift 重制。
+- 论文: https://doi.org/10.1145/2407336.2407344 (VRST 2012)
+- 图片: https://history.siggraph.org/wp-content/uploads/2022/03/2016-ETech-06-Andrade_Enjoy-360-01.jpg
+- 项目主页: https://history.siggraph.org/experience/enjoy-360-vision-with-the-flyviz-by-guillermo-nouviale-ardouin-marchand-marchal-et-al/
 
 #### Animal Superpowers — Chris Woebken, Kenichi Okada (2007)
 - 类型: 思辨设计 · 生物: 动物, 昆虫, 人体
@@ -7890,6 +8056,15 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - 图片: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/382310/7fbe4fbde5ef9c1ccb70a176da3c6736f6c78231/capsule_616x353.jpg
 - 项目主页: https://play.eco/
 
+#### Immersive Virtual Reality Field Trips Facilitate Learning About Climate Change — David M. Markowitz, Jeremy Bailenson (2018)
+- 类型: 论文 · 生物: 生态系统, 动物, 人体
+- 核心想法: 一次去往无法亲临之地的 VR 旅行，可以教会人们像海洋酸化这样看不见的过程。
+- 作品内容: 四项面向学生和成人的研究使用了“斯坦福海洋酸化体验”：一次 VR 水下礁石实地考察，体验者看着二氧化碳进入海水，看到海洋生物衰退。人们在场景中探索得越多，学到的越多。
+- 实现方式: 在课堂和实验室中进行的头显 VR 课程，前后测知识，并记录头部运动来衡量探索程度。
+- 论文: https://doi.org/10.3389/fpsyg.2018.02364 (Frontiers in Psychology 9, 2018)
+- 图片: https://www.frontiersin.org/files/Articles/421569/xml-images/fpsyg-09-02364-g0001.webp
+- 项目主页: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.02364/full
+
 #### Digital-Nature Hybrids in a Walled Kitchen Garden — Liz Edwards, Paul Coulton (2017)
 - 类型: 论文 · 生物: 植物, 人体
 - 核心想法: 花园里的解说，可以随着花园一起生长。
@@ -7958,6 +8133,14 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - 实现方式: LED 光源与可再现瑞利散射的纳米结构材料，源于因苏布里亚大学 Paolo Di Trapani 的研究。
 - 视频: https://www.youtube.com/watch?v=0ot649VWF8Q
 - 项目主页: https://www.coelux.com/
+
+#### Short- and long-term effects of embodied experiences in immersive virtual environments on environmental locus of control and behavior — Sun Joo (Grace) Ahn, Jeremy Bailenson (2014)
+- 类型: 论文 · 生物: 植物, 人体
+- 核心想法: 在 VR 中亲身感受到的后果，比文字或视频描述更能改变环保行为。
+- 作品内容: 在 VR 中用带触觉反馈的“电锯”亲手砍倒一棵虚拟树的人，事后用纸比只阅读或观看砍树视频的人更少，一周后仍更相信自己的行为会影响环境。
+- 实现方式: 组间实验：头显加一个会振动的操纵杆充当电锯，与文字、视频条件比较，并用不显眼的纸巾用量来测量行为。
+- 论文: https://doi.org/10.1016/j.chb.2014.07.025 (Computers in Human Behavior 39, 2014)
+- 项目主页: https://doi.org/10.1016/j.chb.2014.07.025
 
 #### Melbourne Urban Forest Visual: Trees with Email Addresses — City of Melbourne Urban Forest team (2013)
 - 类型: 产品与平台 · 生物: 植物
@@ -8142,6 +8325,15 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - 论文: https://doi.org/10.1145/3643834.3660745 (DIS 2024)
 - 图片: https://figures.semanticscholar.org/f81172c3e1be018e35a4b8466cfac9131a402cfe/4-Figure7-1.png
 
+#### Enable, Reconnect and Augment: A New ERA of Virtual Nature Research and Application — Sigbjørn Litleskare (2020)
+- 类型: 论文 · 生物: 生态系统, 人体
+- 核心想法: 把虚拟自然设计成通往真实自然的桥梁，而不是它的替代品。
+- 作品内容: 一篇概念性论文，为虚拟自然提出三种角色：让无法外出的人也能体验自然（使能），让人重新与真实自然连接（重连），以及增强户外体验（增强）；并警告不要把虚拟自然当作替代品。
+- 实现方式: 对虚拟自然研究的叙述性综述，以 ERA 框架组织，并提出研究议程。
+- 论文: https://doi.org/10.3390/ijerph17051738 (International Journal of Environmental Research and Public Health 17(5), 2020)
+- 图片: https://mdpi-res.com/ijerph/ijerph-17-01738/article_deploy/html/images/ijerph-17-01738-g001.png
+- 项目主页: https://www.mdpi.com/1660-4601/17/5/1738
+
 #### HCI Outdoors: Theory, Design, Methods and Applications — Michael D. Jones, Jonna Häkkilä (2020)
 - 类型: 书与文章 · 生物: 生态系统, 人体
 - 核心想法: 户外是一个独立的设计情境，有其自身的价值：独处、风险与断联。
@@ -8149,6 +8341,14 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - 实现方式: 收录理论、野外研究方法与户外系统案例等章节。
 - 论文: https://doi.org/10.1007/978-3-030-45289-6 (Springer Human–Computer Interaction Series 2020)
 - 图片: https://covers.openlibrary.org/b/isbn/9783030452889-L.jpg?default=false
+
+#### Virtual reality as a tool for environmental conservation and fundraising — Katherine M. Nelson (2020)
+- 类型: 论文 · 生物: 生态系统, 人体
+- 核心想法: 沉浸程度和信息框架共同决定一部 VR 自然影片能否转化为行动。
+- 作品内容: 在印度尼西亚对 1006 人进行的现场实验：一部五分钟的珊瑚礁影片以 360 度 VR 或普通单向画面播放，配以正面或负面信息，看完后可以捐款。在游客样本中，配负面信息的 360 度影片募得的捐款最多。
+- 实现方式: 2×2 现场实验（头显中的 360 度影片对比单向影片，正面对比负面框架），另设无视频对照组，测量情绪和真实捐款。
+- 论文: https://doi.org/10.1371/journal.pone.0223631 (PLOS ONE 15(4), 2020)
+- 项目主页: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0223631
 
 #### HCI in the Garden — Margot Brereton (2019)
 - 类型: 论文 · 生物: 植物, 昆虫, 生态系统
@@ -20845,6 +21045,15 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - 图片: https://web.archive.org/web/20190609042052im_/http://www.nyu.edu/projects/xdesign/feralrobots/pics/coverimage.jpg https://web.archive.org/web/20190609042052im_/http://www.nyu.edu/projects/xdesign/feralrobots/pics/cornelldogsq.jpg
 - 项目主页: https://web.archive.org/web/20190609042052/http://www.nyu.edu/projects/xdesign/feralrobots/
 
+#### Placeholder — Brenda Laurel, Rachel Strickland (1993)
+- 类型: 艺术作品 · 生物: 动物, 生态系统
+- 核心想法: 在 VR 中化身动物，不只是换个外形，还要换掉声音和行动方式。
+- 作品内容: 在班夫艺术中心与 Interval Research 合作完成的双人虚拟现实作品。参与者探索以班夫附近真实地点为原型的洞穴、瀑布和石林景观；触碰岩画就能变成蜘蛛、蛇、鱼或乌鸦——这些“智能服装”改变他们的外形、声音和动作，化身乌鸦时要拍动手臂才能飞。
+- 实现方式: 头显与身体追踪，每种生物各有实时变声滤镜；场景取自现场拍摄的视频和录音；乌鸦的飞行由手势驱动。
+- 论文: https://doi.org/10.1145/178951.178967 (ACM SIGGRAPH Computer Graphics 28(2), 1994)
+- 图片: https://tauzero.com/Brenda_Laurel/Placeholder/CGQ_back_cover_collage.jpg
+- 项目主页: https://tauzero.com/Rob_Tow/Placeholder/CGQ_Placeholder.html
+
 #### Forest Walk — Janet Cardiff & George Bures Miller (1991)
 - 类型: 艺术作品 · 生物: 植物, 生态系统, 人体
 - 核心想法: 把一段录制的行走叠加在真实森林上，让人对它更敏锐。
@@ -21606,6 +21815,31 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - 视频: https://www.youtube.com/watch?v=xESM4aX5LYc
 - 项目主页: https://massmoca.org/
 
+#### Ephémère — Char Davies (1998)
+- 类型: 艺术作品 · 生物: 植物, 生态系统, 人体
+- 核心想法: 以“无常”为核心的虚拟景观：一切都在消逝，身体与大地被画成同一个循环。
+- 作品内容: Davies 的第二件沉浸式虚拟作品，1998 年在加拿大国家美术馆首展。沉浸者以呼吸和平衡移动，穿过上下叠置的三个层次——地表景观、地下的土地和身体内部；种子发芽，溪水流动，各种形体随季节出现又消逝。
+- 实现方式: 沿用 Osmose 的呼吸与平衡界面（头显加动作追踪背心），实时图像和声音随季节变化，也随沉浸者的目光所及而改变。
+- 图片: https://www.immersence.com/images/ephemere/Eph_Seed_Bloom_600.jpg https://www.immersence.com/images/ephemere/016_Ephemere_Installation_View_2.jpg
+- 项目主页: https://www.immersence.com/ephemere/
+
+#### Osmose — Char Davies (1995)
+- 类型: 艺术作品 · 生物: 植物, 生态系统, 人体
+- 核心想法: 用呼吸和平衡而不是手柄在虚拟自然中移动，让身体而不是眼睛来引领体验。
+- 作品内容: 1995 年首次在蒙特利尔当代艺术馆展出的沉浸式虚拟环境。“沉浸者”戴上头显和一件监测呼吸与平衡的背心，在森林、池塘、林间空地和地下世界中漂浮：吸气上升，呼气下沉。
+- 实现方式: 在 SGI 系统上运行的实时三维图像与空间化声音，由头显和测量呼吸与身体倾斜的胸部背心驱动；画面中的形体半透明，没有坚硬的轮廓。
+- 论文: https://doi.org/10.1145/240806.240808 (ACM SIGGRAPH Computer Graphics 30(4), 1996)
+- 图片: https://www.immersence.com/images/osmose/Osm_Tree_Pond_600.jpg https://www.immersence.com/images/osmose/26_Immersant-in-Osmose_600px.jpg
+- 项目主页: https://www.immersence.com/osmose/
+
+#### Trans Plant — Christa Sommerer & Laurent Mignonneau (1995)
+- 类型: 艺术作品 · 生物: 植物, 人体
+- 核心想法: 观众的身体就是园丁：动作是培育虚拟森林的唯一界面。
+- 作品内容: 为东京都写真美术馆创作的装置。观众走进半圆形的房间，在大屏幕上看到自己置身于一片虚拟丛林：走到哪里，草就长到哪里；站着不动时会长出树和灌木；植物的种类、大小和颜色取决于观众的步速、体型、张开的手臂和身体的前后倾斜。
+- 实现方式: 艺术家获得专利的“3D 视频抠像”技术，无需穿戴任何设备就把观众的摄像机影像放入实时三维植物世界；植物生长由追踪到的动作生成。
+- 图片: https://interface.ufg.ac.at/christa-laurent/Transplant02.jpeg
+- 项目主页: https://interface.ufg.ac.at/christa-laurent/Transplant.html
+
 #### Strandbeest — Theo Jansen (1990)
 - 类型: 艺术作品 · 生物: 生态系统
 - 核心想法: 把机器当作一个新物种，一代代演化以在某个栖息地中生存。
@@ -21932,6 +22166,14 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - 实现方式: 与 Pei Ying Lin、Dimitris Stamatis 和 Jasmina Weiss 一起，依据具体植物的繁殖生物学设计思辨物件。
 - 图片: https://artlaboratory-berlin.org/wp-content/uploads/2021/05/GOOD_Opening_PSY-Visitor-1_Foto-Tursic.jpg https://artlaboratory-berlin.org/wp-content/uploads/2021/05/SL_DSC_0947.jpg
 - 项目主页: https://artlaboratory-berlin.org/exhibitions/strange-encounters-with-vegetal-others/
+
+#### Second Livestock — Austin Stewart (2014)
+- 类型: 思辨设计 · 生物: 动物
+- 核心想法: “为动物打造”的 VR 恰恰可以揭示圈养的逻辑，而不是解决它。
+- 作品内容: 一个讽刺性提案：给关在笼中的工厂化养殖鸡戴上 VR 头显、装上全向跑步机，让它们足不出笼就能在共享的虚拟“散养场”里漫步。Stewart 一本正经地展示它，还为人类观众做了一个由 Oculus Rift 和行走球组成的可用演示。
+- 实现方式: 虚构的产品发布会，配一个可运行的人类原型（Oculus Rift 头显加定制全向跑步机）和一个虚拟牧场环境。
+- 视频: https://vimeo.com/104902241
+- 项目主页: https://www.cbsnews.com/news/virtual-reality-for-chickens/
 
 ### 权利、政治与治理
 
@@ -24928,6 +25170,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - **Hong Luo** (4) — 莫纳什大学 Exertion Games Lab 研究者. 人机交互研究者，设计以身体和触摸连接人与植物的系统。
 - **Imageomics Institute** (4) — 美国国家科学基金会资助的图像组学研究所，由俄亥俄州立大学牵头. 图像组学研究所开发能从生物图像（从博物馆标本到红外相机照片）中读取生物性状的机器学习方法。 https://imageomics.osu.edu/
 - **Jakob Kudsk Steensen** (4) — 用游戏引擎、野外录音和生态研究创作的艺术家. 丹麦艺术家，以野外考察、扫描和录音为基础，把真实生态系统重建为沉浸式装置、VR 和 AR 作品。 https://jakobsteensen.com/
+- **Jeremy Bailenson** (4) — 斯坦福大学传播学教授，虚拟人交互实验室（VHIL）创始主任. 研究虚拟现实心理学二十余年，包括用 VR 进行气候与海洋教育。 https://vhil.stanford.edu/
 - **Jiwei Zhou** (4) — 代尔夫特理工大学工业设计工程学院设计研究者. 周纪伟（Jiwei Zhou）用蓝藻设计活体人造物，并研究人们在日常生活中如何照料它们。
 - **Johan Redström** (4) — 于默奥大学于默奥设计学院教授. 设计理论家，研究设计如何定义“物”，以及数字时代物件本质的变化。
 - **John Dabiri** (4) — 加州理工学院航空与机械工程百年教授. 流体力学家，研究水母的游动，并把活水母改造成探测海洋的生物混合体。 https://dabirilab.com/
@@ -25075,6 +25318,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - **Andrea Bandoni** (2) — 里斯本大学美术学院设计师与研究者. Andrea Bandoni 是巴西设计师，研究亚马孙的手工艺，以及借助活树进行的生物制造。
 - **Andrew Pelling** (2) — 渥太华大学物理与生物学教授，pHacktory 创始人. Andrew Pelling 的实验室把哺乳动物细胞培养在苹果、芦笋等植物切出的支架上，并把配方作为开源硬件与流程发布。 https://www.pellinglab.net/
 - **Andrew Quitmeyer** (2) — Digital Naturalism Laboratories（Dinalab）创始人，前新加坡国立大学助理教授. 设计师，与生物学家一起在丛林里现场改造电子设备。 https://www.digitalnaturalism.org/
+- **Andrey Krekhov** (2) — 杜伊斯堡-埃森大学虚拟现实与游戏研究者. VR 与游戏研究者，研究玩家如何体验有四条腿、翅膀或尾巴的动物化身。
 - **Ann Morrison** (2) — 交互设计研究者，曾任职于奥尔堡大学，现任职于南昆士兰大学. 研究者，为猎犬设计了振动触觉背心，也为动物园里的鸭嘴兽做了可自主触发的造浪装置。
 - **Anna Duraj-Thatte** (2) — 弗吉尼亚理工大学生物系统工程系助理教授；SMART Living Materials Lab. 合成生物学家，改造大肠杆菌分泌 curli 蛋白纳米纤维，让其自组装成可打印、可降解的活体材料。
 - **Anne Galloway** (2) — 惠灵顿维多利亚大学副教授，More-Than-Human Lab 创始人. 设计民族志与思辨设计研究者，研究人、动物与技术之间的关系，包括养羊业。
@@ -25097,8 +25341,10 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - **Ceren Ozgen** (2) — 得克萨斯大学奥斯汀分校设计系助理教授. 设计研究者，发展面向超越人类设计的具身、基于身体动作的工作坊方法。
 - **Cesar & Lois** (2) — 由 Lucy HG Solomon 与 Cesar Baio 组成的艺术团体. 活跃于美国与巴西的艺术团体，创作把菌丝、植物、细菌等生命系统与人工智能和网络连接起来的装置。 https://cesarandlois.org
 - **Chao Zhong** (2) — 上海科技大学生命科学与技术学院教授. Chao Zhong 把细菌生物膜改造成可编程的活体材料，可打印的枯草芽孢杆菌分泌出带有设定蛋白功能的基质。 https://slst.shanghaitech.edu.cn/
+- **Char Davies** (2) — 艺术家，Immersence 公司创办人. 加拿大画家出身的虚拟现实艺术家，其沉浸式作品 Osmose（1995）和 Ephémère（1998）靠呼吸与身体平衡来导航。 https://www.immersence.com/
 - **Charlotte Nordmoen** (2) — 伦敦玛丽女王大学 Augmented Instruments Lab 博士研究者. 用木材和传感器制作交互系统的设计研究者，借助后人类理论研究“制作”本身。
 - **Chidi Usanga** (2) — 利默里克大学研究者. 参与式设计研究者，关注河流以及可持续发展中的非人类利益相关者。
+- **Christa Sommerer & Laurent Mignonneau** (2) — 媒体艺术二人组，林茨艺术与设计大学界面文化系教授. Christa Sommerer 和 Laurent Mignonneau 自 1990 年代初开始创作关于人工生命的交互艺术。
 - **Christian Mühl** (2) — 情感计算与脑机接口研究者. 研究情感脑机接口以及对情绪的生理感知。
 - **Christopher Bellamy** (2) — 生物设计师；Biocrafted 创始人. Christopher Bellamy 是英国生物设计师，研发含有发光微藻的活体材料。 https://biocrafted.com/
 - **Claudia Colmo** (2) — 研究员，丹麦皇家艺术学院 CITA. Claudia Colmo 在丹麦皇家艺术学院与 Phil Ayres、Adrien Rigobello 合作研究活体菌丝膜。 https://doi.org/10.1017/s2977905726100900
@@ -25111,6 +25357,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - **Constitutional Court of Ecuador** (2) — 厄瓜多尔最高宪法法院. 厄瓜多尔是第一个把自然权利写进宪法的国家（2008 年），其宪法法院在一系列标志性案件中执行这些权利。
 - **César Rodríguez-Garavito** (2) — 纽约大学法学院法学教授；More-Than-Human Life（MOTH）项目创始主任. 哥伦比亚法学学者与一线律师，研究自然权利、气候诉讼和地球权利。
 - **Damien Woods** (2) — 爱尔兰梅努斯大学计算机科学教授. 计算机科学家，研究分子计算和自组装理论。
+- **Daniel Dombeck** (2) — 西北大学神经生物学教授. 神经科学家，开创了在小鼠穿行虚拟环境时成像其神经活动的方法。
 - **Daniela Rus** (2) — 麻省理工学院教授，计算机科学与人工智能实验室（CSAIL）主任. 研究分布式与软体机器人的机器人学家。
 - **Dasha Tsapenko** (2) — 设计师. 旅居荷兰的乌克兰设计师，使用真菌、植物和生长出来的纺织品进行设计。
 - **Data Garden** (2) — 音乐厂牌，MIDI Sprout 与 PlantWave 的开发者. 由 Joe Patitucci 和 Alex Tyson 创立，最初是氛围音乐厂牌，2012 年开始做由植物驱动的音乐，后来推出让任何人都能“听”自家植物的设备。 https://www.plantwave.com/
@@ -25264,6 +25511,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - **Shijia Huang** (2) — 从事生物打印与微生物栖息地设计的设计师. Shijia Huang 在 2024 年荷兰设计周展出了 Microbial Oasis——一个用生物打印的人体组织为微生物提供栖息地的思辨设计。
 - **Sissel Tolaas** (2) — 气味研究者、艺术家. Sissel Tolaas 是挪威艺术家，研究、收集并重建气味。
 - **Studio Drift** (2) — 艺术家二人组 Lonneke Gordijn 与 Ralph Nauta. 荷兰工作室，以自然行为为灵感创作动态雕塑。 https://studiodrift.com/
+- **Sun Joo (Grace) Ahn** (2) — 佐治亚大学广告学教授，先进人机生态系统中心主任. 传播学研究者，研究沉浸式虚拟环境中的具身体验如何改变态度与行为。
 - **Susan Loh** (2) — 昆士兰科技大学设计研究者. 交互设计研究者，做过以植物为界面的装置，并系统回顾了二十年的人-植物交互研究。
 - **Susan Stepney** (2) — 约克大学计算机科学荣休教授. 计算机科学家，研究非常规计算、材料计算、复杂系统与人工生命。
 - **Suzanne Lee** (2) — 设计师；BioCouture 与 Biofabricate 创始人. Suzanne Lee 在中央圣马丁学院用康普茶细菌纤维素生长服装，后来创办 Biofabricate 大会，并担任 Modern Meadow 首席创意官。 https://www.biofabricate.co/
@@ -25360,6 +25608,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - **Andrea Lavazza** (1) — 哲学家，阿雷佐国际大学中心高级研究员. 心灵哲学家和神经伦理学家，与 Marcello Massimini 最早提出了如何评估脑类器官可能具有的意识。
 - **Andrea Macruz** (1) — 同济大学设计创意学院副教授. 建筑师和设计师，从事仿生、多物种和结合神经科学的设计。
 - **Andrea Polli** (1) — 新墨西哥大学艺术与生态教授. 以空气、天气和气候数据创作的环境艺术家。
+- **Andrea Stevenson Won** (1) — 康奈尔大学传播学副教授，虚拟具身实验室主任. 研究化身与具身的学者，与 Jaron Lanier、Jeremy Bailenson 一起为“小人形可塑性”建立了实证研究路线。
 - **Andrea Wiggins** (1) — 内布拉斯加大学奥马哈分校信息系统副教授. 信息科学家，研究公民科学项目如何组织与管理数据。
 - **Andreas Komninos** (1) — 帕特雷大学计算机工程与信息学系研究者. 移动与普适计算研究者。
 - **Andrew J. Barnhart** (1) — 生命伦理研究者，研究类器官智能的治理. Andrew J. Barnhart 撰写关于神经类器官和类器官智能的伦理文章，关注可操作的治理方式。
@@ -25421,6 +25670,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - **Aula Future + FirstHand Biodesign Challenge team** (1) — Aula Future + FirstHand学生团队；Biodesign Challenge 2023. Aula Future + FirstHand的学生团队，参加了让艺术设计学生与生物学家合作的国际竞赛 Biodesign Challenge。 https://www.biodesignchallenge.org/
 - **Aung Pyae** (1) — 人机交互研究者. Aung Pyae 研究生成式 AI 如何支持设计，包括超越人类的设计。
 - **Aurélie Mosse** (1) — 设计师与研究者，巴黎国立高等装饰艺术学院 EnsadLab 副教授，ImpressioVivo 项目负责人. Aurélie Mosse 研究响应性材料和生物来源材料，她的 ImpressioVivo 项目把 3D 打印与细菌诱导钙化结合，制造可循环材料。
+- **Austin Stewart** (1) — 艺术家与设计师，曾任爱荷华州立大学综合工作室艺术助理教授. 以讽刺性设计提案闻名的艺术家，用虚拟现实来评论技术与动物养殖。
 - **Avril Corroon** (1) — 艺术家. Avril Corroon 是爱尔兰艺术家，她的装置借助霉菌、发酵和食物来探讨住房与劳动问题。 https://www.avrilcorroon.com/
 - **Axel Erlandson** (1) — 农民与塑树人（1884–1964）. 瑞典裔美国农民 Axel Erlandson 把树嫁接、弯折成篮子、拱门和梯子的形状，并于 1947 年开放了 Tree Circus（树木马戏团）。
 - **Axel G. Rossberg** (1) — 伦敦玛丽女王大学生态学家. Axel Rossberg 是理论生态学家，研究群落生态学和生物多样性监测方法。
@@ -25480,6 +25730,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - **Botanicalls** (1) — 项目团队：Kati London、Rob Faludi、Kate Hartman、Rebecca Bray. 2006 年在纽约大学 ITP 组成的团队，让室内植物通过电话、后来通过 Twitter 发声。 https://www.botanicalls.com/
 - **Brad Hakes** (1) — 艺术家；得克萨斯大学奥斯汀分校. Brad Hakes 是艺术家，他关于与蜘蛛共处的系列干预作品 Orbweaver 获得 2023 年 Biodesign Challenge 亚军。
 - **Brandon Ballengée** (1) — 艺术家、生物学家. Brandon Ballengée 是美国艺术家兼生物学家，研究两栖动物畸形和物种衰退。 https://brandonballengee.com
+- **Brenda Laurel** (1) — 交互设计师、研究者，《Computers as Theatre》作者. 交互叙事的设计者与理论家，在 Interval Research 与班夫艺术中心共同导演了 VR 项目 Placeholder。
 - **Brendan Harmon** (1) — 景观设计师；路易斯安那州立大学 Robert Reich 景观建筑学院教师. 景观设计师，用激光扫描、模拟和可触界面为景观及其变化建模。
 - **Brennen Hill** (1) — 研究者；NeurIPS 2025 研讨会论文（类器官学习课程）的作者. Brennen Hill 研究如何为神经类器官设计和评估学习任务。
 - **Brilliant Dyes** (1) — 公司. Brilliant Dyes 是伦敦的初创公司，通过低能耗生物精炼从蓝藻中提取藻蓝蛋白等色素。
@@ -25535,8 +25786,8 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - **Chitofarm (Charlotte Böhning & Mary Lempres)** (1) — 设计团队. Charlotte Böhning 与 Mary Lempres 设计了以黄粉虫处理聚苯乙烯的生物消化器 Chitofarm，入围 2022 年雷克萨斯设计奖。
 - **Chris Adami** (1) — 密歇根州立大学微生物学与分子遗传学教授. Chris Adami 是物理学家、数字演化（Avida）的开创者之一，研究信息、演化与生命起源。
 - **Chris Woebken** (1) — 设计师、研究者；Extrapolation Factory 联合创办人. Chris Woebken 是一位设计研究者，毕业于皇家艺术学院 Design Interactions 专业，制作思辨性的可穿戴设备并开发参与式未来方法。 https://www.chriswoebken.com
-- **Christa Sommerer & Laurent Mignonneau** (1) — 媒体艺术二人组，林茨艺术与设计大学界面文化系教授. Christa Sommerer 和 Laurent Mignonneau 自 1990 年代初开始创作关于人工生命的交互艺术。
 - **Christian Brems** (1) — 艺术家. Christian Brems 是丹麦艺术家，以声音、植物和思辨生物声学为创作题材。
+- **Christian Hölscher** (1) — 神经科学家，图宾根大学早期啮齿类 VR 研究的第一作者. 神经科学家，与图宾根 Hanspeter Mallot 团队一起测试大鼠能否在虚拟世界中导航。
 - **Christian Kerrigan** (1) — 艺术家、建筑师. Christian Kerrigan 是艺术家兼建筑师，用会生长、会自组织的物质（包括原细胞和树木）来绘画和拍片。
 - **Christian Rutz** (1) — 圣安德鲁斯大学生物学教授；国际生物记录学会创会主席. Christian Rutz 是行为生态学家，以研究会使用工具的新喀鸦和夏威夷乌鸦以及动物携带式追踪标签而知名。 https://www.st-andrews.ac.uk/biology/people/cr68
 - **Christien Meindertsma** (1) — 设计师. Christien Meindertsma 是荷兰设计师，以追溯亚麻、羊毛、猪等材料的完整生命历程而著称。 http://www.christienmeindertsma.com
@@ -25601,6 +25852,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - **David Benqué** (1) — 设计师、研究者；皇家艺术学院 Design Interactions 毕业. David Benqué 是法国设计师和研究者，关注图表、预测以及科学技术中的政治。 https://davidbenque.com/
 - **David Dunn** (1) — 作曲家与声音艺术家，加州大学圣克鲁兹分校研究者. 作曲家，录制并用其他物种与环境的声音进行创作，包括树木内部的声学生命。
 - **David H. Gracias** (1) — 约翰斯·霍普金斯大学化学与生物分子工程教授. 以自折叠微器件闻名的工程师。他的团队做出了能像贝壳一样合拢、包住脑类器官的三维微电极阵列。
+- **David M. Markowitz** (1) — 密歇根州立大学传播学副教授. 传播学研究者，在斯坦福读博期间主持了关于海洋酸化 VR 实地考察的研究。
 - **David OReilly** (1) — 艺术家、动画师、游戏设计师. 爱尔兰艺术家，作品包括游戏 Mountain、Everything，以及电影《Her》中的动画。 https://www.davidoreilly.com
 - **David Omer** (1) — 耶路撒冷希伯来大学 Safra 脑科学中心首席研究员. David Omer 的实验室研究普通狨猴声音交流的神经基础。
 - **Dean Brown** (1) — 伦敦大学金史密斯学院 Interaction Research Studio 设计师、研究者. Interaction Research Studio 成员，该工作室为日常和公共场所设计研究型产品。
@@ -25696,6 +25948,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - **Fernanda Viégas & Martin Wattenberg** (1) — 数据可视化艺术家与研究者（哈佛大学，曾在 Google PAIR）. 以艺术化的公共数据展示闻名的可视化二人组。
 - **Fernando Galdon** (1) — 英国皇家艺术学院产品设计系高级导师. Fernando Galdon 从事再生材料与家具的教学和研究，并把它们的美学概括为“Bio-Brutalism”（生物粗野主义）。
 - **Fernando Laposse** (1) — 设计师；Studio Fernando Laposse 创始人. 墨西哥设计师，把玉米苞叶、剑麻和丝瓜络等植物纤维做成材料，常与乡村社区长期合作。 https://www.fernandolaposse.com/
+- **Filmtank** (1) — 纪录片与沉浸式媒体制作公司. 制作纪录片与互动装置的公司，曾与 Interactive Media Foundation 合作制作 VR 作品。 https://www.filmtank.de/
 - **Finn Petrie** (1) — 艺术家. 生活在但尼丁（Ōtepoti）的艺术家，用古树的激光雷达扫描 3D 打印瓷器，并把它们放入地景之中。
 - **Fiona McDonald** (1) — 关注生态、传感器与代码的媒体艺术家. 爱尔兰媒体艺术家，受过生物化学、美术和多媒体系统训练。她多年与生态学家一起在爱尔兰重新湿化的泥炭地工作，把碳通量数据转化为缓慢的绘画、雕塑和表演。 http://www.fionamcdonald.digital/
 - **Fiona Pardington** (1) — 摄影师. 具有毛利（Ngāi Tahu、Kāti Māmoe、Ngāti Kahungunu）和苏格兰血统的摄影师，以拍摄博物馆中的鸟类标本、人像翻模和毛利珍宝的大幅静物而闻名；2026 年代表新西兰参加威尼斯双年展。
@@ -25784,6 +26037,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - **Heiko Hamann** (1) — 康斯坦茨大学计算机科学教授，flora robotica 项目协调人. 机器人学家，研究群体机器人和机器人-植物生物混合体。
 - **Helen Pynor** (1) — 关注身体、器官与生死边界的艺术家. 澳大利亚艺术家，与器官、组织和医学研究者合作；她与 Peta Clancy 一起在 SymbioticA 和器官移植研究者的支持下完成了 The Body is a Big Place。 http://www.helenpynor.com
 - **Helena Nikonole** (1) — 艺术家、策展人. Helena Nikonole 是新媒体艺术家，创作涉及人工智能、生物艺术和 DIY 生物技术。 https://nikonole.com/
+- **Hemal Naik** (1) — 马克斯·普朗克动物行为研究所计算机视觉与动物行为研究者. 计算机视觉研究者，在 Iain Couzin 的部门研究动物追踪与动物虚拟环境。
 - **Henk Jonkers** (1) — 代尔夫特理工大学可持续建筑材料教授. 微生物学家 Henk Jonkers 研发了基于细菌的自愈混凝土，由衍生公司 Basilisk 推向市场。 https://basiliskconcrete.com/en/
 - **Henning Larsen** (1) — 建筑事务所. 丹麦建筑与景观事务所。 https://henninglarsen.com/
 - **Herobeat Studios** (1) — 独立游戏工作室. 开发了《Endling: Extinction is Forever》的西班牙工作室。 https://herobeatstudios.com
@@ -25931,6 +26185,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - **Jun Yao** (1) — 马萨诸塞大学阿默斯特分校电子与计算机工程副教授. Jun Yao 研发生物来源的电子器件，包括能从湿度和蒸发中发电的蛋白纳米线与生物膜器件。
 - **Juniper (Jennifer T.) Harrower** (1) — 艺术家、生态学家，Algae Society BioArt Design Lab 联合创始人. 横跨生物艺术和植物-微生物生态学的艺术家和生态学者。
 - **Justine Emard** (1) — 结合神经科学、机器人和机器学习的视觉艺术家. 法国艺术家，结合摄影、影像、机器人和人工智能；作品数据来自蜜蜂、大脑和仿人机器人。 https://justineemard.com
+- **Jérôme Ardouin** (1) — 虚拟现实研究者（ESIEA / Inria 雷恩）. VR 研究者，制作了让人获得 360 度视野的头显 FlyVIZ。
 - **K. Cassie Kresnye** (1) — 研究者，印第安纳大学伯明顿分校博士. 人机交互研究者，为救助孤儿负鼠设计了智能栖息箱，并研究野生动物救助中心的志愿者工作。
 - **KBCols Sciences** (1) — 公司. KBCols Sciences 由 Vaishali Kulkarni 创立，用从印度生物多样性中分离的细菌生产天然纺织色素。 https://www.kbcolssciences.com/
 - **Kaito Sakoda** (1) — 公立函馆未来大学研究者. Kaito Sakoda 研究用活体生物进行制作，特别是把黏菌当作绘画和电路的介质。
@@ -25950,6 +26205,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - **Kate Scardifield** (1) — 艺术家与材料研究者，悉尼科技大学. 在雕塑、纺织与材料科学之间工作，与海洋科学家一起用藻类和废弃贝壳开发建筑与工艺材料。 https://www.katescardifield.com/
 - **Katerina Malisova** (1) — 爱琴海大学产品与系统设计工程系博士研究者. 交互设计研究者，开发面向超越人类设计的思辨式共创方法。
 - **Kateřina Černá** (1) — Halmstad University 研究者. Kateřina Černá 是 Halmstad University 的人机交互研究者，也是 I.N.S.E.C.T. 团体的成员，该团体每年举办以超越人类的设计为主题的夏令营。
+- **Katherine M. Nelson** (1) — 莱布尼茨热带海洋研究中心环境经济学研究者. 研究保护行为以及沉浸式媒体对捐款的影响。
 - **Katherine W. Song** (1) — 代尔夫特理工大学 Knowledge and Intelligence Design 助理教授. Katherine W. Song 有电子工程与人机交互背景，研究可持续、可降解的交互设备和电子器件。
 - **Kathy High** (1) — 伦斯勒理工学院视频与新媒体教授. 美国艺术家和教育者，关注活体系统、动物感知和生物技术伦理，在 Sanctuary for Independent Media 主持 NATURE Lab。 https://www.kathyhigh.com
 - **Kati Roover** (1) — 以影像探讨环境变化与“水女性主义”的艺术家. 爱沙尼亚—芬兰艺术家（1982 年生），她诗意的影像作品讨论人类与非人类世界的共存、自然科学、去殖民、神话诗学叙事和水女性主义。
@@ -25957,6 +26213,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - **Katt Grover** (1) — 朴次茅斯大学研究者. 设计研究者，与朴次茅斯自然历史博物馆合作，为馆藏制作低成本全息影像和动作捕捉化身。
 - **Katta Spiel** (1) — 维也纳工业大学人机交互组助理教授. 人机交互研究者，工作于批判性可及性研究、残障与技术设计的交叉处。
 - **Kavita Gonsalves** (1) — 昆士兰科技大学艺术家、研究者. 艺术家和研究者，从事多物种叙事、位置媒体和去殖民视角的创作。
+- **Kay Thurley** (1) — 慕尼黑大学神经科学家. 用虚拟现实研究啮齿类和沙鼠空间认知的神经科学家。
 - **Kazuhito Takadoi** (1) — 艺术家. 高道一人（Kazuhito Takadoi）是旅英日本艺术家，他亲手种植用于编织雕塑的草、芦苇和枝条，获得 2019 年罗意威基金会工艺奖。 https://www.kazuhitotakadoi.com
 - **Keel Labs (formerly AlgiKnit)** (1) — 生产海带基纱线的材料公司. Keel Labs 原名 AlgiKnit，2017 年由 Tessa Callaghan 和 Aleksandra Gosiewski 创立，用海带中提取的海藻酸盐生产 Kelsun 纱线。 https://www.keellabs.com/
 - **Keely Siebein** (1) — Siebein Acoustic 首席顾问. 建筑声学顾问，把声景方法用于建筑设计，并与专做动物收容所的建筑事务所 Animal Arts Design Studios 合作研究犬舍。 https://www.siebeinacoustic.com/
@@ -25976,6 +26233,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - **Keri Facer** (1) — 布里斯托大学教育与社会未来教授，曾任 Futurelab 研究主任. 教育研究者，在 Futurelab 主导了早期移动学习实验。
 - **Kevin Blackistone** (1) — 艺术家与研究者，林茨艺术设计大学. Kevin Blackistone 创作把活体微生物培养与机器人和自动成像结合起来的装置。
 - **Kevin Coffey** (1) — 华盛顿大学精神病学与行为科学系神经科学家. 研究者，共同开发了 DeepSqueak：用深度学习检测并分类啮齿动物超声波叫声的软件。
+- **Kevin Fan** (1) — 增强人类系统方向的人机交互研究者. 开发扩展人类感知的可穿戴系统的研究者，与庆应义塾大学和新加坡科技设计大学合作。
 - **Kevin Warwick** (1) — 考文垂大学工程学荣休教授，曾任职于雷丁大学. 控制论研究者，以在自己身上做植入实验闻名；他在雷丁大学的团队做出了由培养的大鼠神经元驱动的轮式机器人 Gordon。
 - **Kichwa People of Sarayaku** (1) — 厄瓜多尔亚马孙 Bobonaza 河流域的 Kichwa 原住民. 帕斯塔萨省 Bobonaza 河畔约 1200 至 1400 人的 Kichwa 社区；2021 年因“活的森林”提案获联合国开发计划署赤道奖。 https://sarayaku.org/en/declaracion/
 - **Kitti Butter** (1) — 莫霍利-纳吉艺术与设计大学（MOME）设计师. 设计师，为野生传粉者设计城市栖息地。
@@ -26038,6 +26296,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - **Lizette Reitsma** (1) — 马尔默大学艺术与传播学院交互设计高级讲师. 参与式设计研究者，与原住民和地方社区合作研究气候知识。
 - **Logan Shockey** (1) — 科罗拉多大学博尔德分校设计研究者. 设计以微生物为基础的交互物件。
 - **Loggerhead Instruments** (1) — 生物声学设备公司；Haikubox 的制造者. 由 David Mann 领导的公司，制造用于海洋研究的声学记录器，以及后院听鸟设备 Haikubox。 https://haikubox.com/
+- **Lore Thaler** (1) — 杜伦大学心理学教授. 研究人类回声定位以及人如何通过声音感知空间的心理学家。
 - **Lotte Wigman** (1) — 设计师；埃因霍温设计学院. Lotte Wigman 是来自埃因霍温设计学院的设计师，项目 Negotiating Boundaries 入选绿色产品奖 / 绿色概念奖。
 - **Louis Liebenberg** (1) — CyberTracker Conservation 创始人. 追踪者和科学家，共同创建了 CyberTracker，让不识字的追踪专家也能记录动物观察数据。
 - **Louis Rice** (1) — 西英格兰大学建筑学副教授. 建筑师和城市研究者，研究参与式设计以及非人类行动者在塑造场所中的作用。
@@ -26289,6 +26548,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - **Phillip Gough** (1) — 悉尼大学设计讲师. Phillip Gough 研究生物人机交互，以及用菌丝体、细菌色素等活体材料进行设计。
 - **Phool** (1) — 公司. Phool 由 Ankit Agarwal 创立，把恒河边寺庙的献花回收制成香、包装泡沫和花卉皮革 Fleather。 https://phool.co/
 - **PhycoLabs** (1) — 公司. PhycoLabs 是巴西生物技术初创公司，用海藻开发纺织纤维。 https://www.phycolabs.com/
+- **Pia Spangenberger** (1) — 柏林工业大学教育技术与环境心理学研究者. 研究用于环境教育的严肃游戏和沉浸式媒体。
 - **Pierre Charreau, Martin Hertig & Pauline Lemberger** (1) — 设计师；洛桑艺术大学. 把家中仙人掌变成触摸感应乐器的洛桑艺术大学学生。
 - **Pili** (1) — 生物基色彩公司，由 Thomas Landrain、Jérémie Blache 与 Guillaume Boissonnat 于 2015 年创立. Pili 起源于巴黎社区实验室 La Paillasse 的「用细菌生长墨水」项目，现在为纺织与油墨工业规模生产生物基染料和颜料。 https://www.pili.bio/
 - **Pinar Yoldas** (1) — 艺术家；加州大学圣地亚哥分校教授. Pinar Yoldas 是土耳其裔艺术家和建筑师，设计思辨性的生物。 https://www.pinaryoldas.info
@@ -26319,6 +26579,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - **Rachel C. Metzgar** (1) — AE Studio 与普林斯顿大学研究人员；Neuromatch“AI 感知力学者计划”成员. 认知科学研究者，研究人类与人工的心智如何判断其他存在是否拥有心智。
 - **Rachel L. Drake** (1) — 统计生态学者，圣安德鲁斯大学 Centre for Research into Ecological and Environmental Modelling. 她与 Alison Johnston 合作，研究如何从公民科学数据中得出可靠的生态学结论。
 - **Rachel Mayeri** (1) — 艺术家、电影人；Harvey Mudd College 媒体研究教授. Rachel Mayeri 在艺术与灵长类学的交界处创作电影和装置，代表作是为黑猩猩和狒狒观众拍摄的《Primate Cinema》系列。 https://www.rachelmayeri.com
+- **Rachel Strickland** (1) — 建筑师、影像作者、交互设计师. 建筑师和影像作者，共同导演了 Placeholder，并拍摄了其纪录影像。
 - **Rafael Luna Zelaya** (1) — 建筑师与研究者，悉尼科技大学建筑学院. 建筑师，研究他所说的“生产性构件”：同时承担结构、功能与装饰的建筑部件。 https://faculti.net/wild-futures-ai-enabled-pollinator-nodes-for-sustainable-and-multi-species-design
 - **Rafael Yuste** (1) — 哥伦比亚大学生物科学教授，神经权利基金会主席. 神经科学家，推动了美国 BRAIN Initiative 和神经权利运动。
 - **Rafaela Cecconi** (1) — 设计师. Rafaela Cecconi 是一位研究身体生物基界面的设计师，在 2026 年荷兰设计周展出了电致变色细菌纤维素贴片 NOOM。 https://ddw.nl/en/programme/noom-a-living-interface-for-menstrual-awarness
@@ -26358,6 +26619,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - **Roee Diamant** (1) — University of Haifa 海洋技术教授. Roee Diamant 在 University of Haifa 带领水下声学研究，包括海洋哺乳动物声音的检测与分析。
 - **Roger Payne** (1) — 生物学家（1935–2023），Ocean Alliance 创始人. 鲸类生物学家，与 Scott McVay 一起发现座头鲸会“唱歌”。
 - **RojoNegro** (1) — 艺术团体（María Sosa 与 Noé Martínez）. 由 María Sosa 和 Noé Martínez 组成的墨西哥艺术团体，从原住民、非裔墨西哥人和乡村的宇宙观中汲取仪式、陶瓷、盐与声音；2026 年代表墨西哥参加威尼斯双年展。
+- **Ronny Andrade** (1) — 墨尔本大学人机交互研究者. 研究无障碍游戏和虚拟环境中的回声定位。
 - **Rosa Ma Alsina-Pagès** (1) — 拉蒙·尤以大学 La Salle 学院 Human-Environment Research（HER）课题组教授. 声学信号处理学者，把声音事件检测用于城市、自然声景和农场动物。
 - **Rosie Broadhead** (1) — 益生菌纺织品设计师与研究者；中央圣马丁毕业生. 研究服装如何与皮肤微生物组相互作用的设计师，与微生物学家 Chris Callewaert 合作。
 - **Ross J. Gardiner** (1) — 生态学机器学习研究者. Ross J. Gardiner 与 Benno I. Simmons、Sareh Rowlands 合作，研究用于生物多样性监测的机器学习。
@@ -26393,6 +26655,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - **Satoshi Nakamura** (1) — 明治大学综合数理学部（先端媒体科学）教授. 以趣味交互技术见长的人机交互研究者；他与中川由贵合作开发了让水族馆游客通过画图认出每只企鹅的系统。
 - **Savannah College of Art and Design Biodesign Challenge team** (1) — 萨凡纳艺术设计学院学生团队；Biodesign Challenge 2026. 萨凡纳艺术设计学院的学生团队，参加了让艺术设计学生与生物学家合作的国际竞赛 Biodesign Challenge。该校 2026 年的入围项目涉及工程微生物群落和仿生河流过滤器。 https://www.biodesignchallenge.org/
 - **Sawyer Fuller** (1) — 华盛顿大学机械工程系教员，自主昆虫机器人实验室负责人. 机器人学家，制造昆虫尺寸的飞行机器人，以及借用昆虫生物结构的传感器。
+- **Schaffer–Nishimura Lab** (1) — 康奈尔大学 Chris Schaffer 与 Nozomi Nishimura 的生物医学工程实验室. 开发光学与神经技术工具的实验室，包括给小鼠用的低成本 VR 头显。
 - **School of Visual Arts Biodesign Challenge team** (1) — 纽约视觉艺术学院学生团队；Biodesign Challenge 2016. 纽约视觉艺术学院的学生团队，参加了让艺术设计学生与生物学家合作的国际竞赛 Biodesign Challenge。 https://www.biodesignchallenge.org/
 - **School of the Art Institute of Chicago Biodesign Challenge team** (1) — 芝加哥艺术学院（SAIC）学生团队；Biodesign Challenge 2021–2024. 芝加哥艺术学院（SAIC）的学生团队，参加了让艺术设计学生与生物学家合作的国际竞赛 Biodesign Challenge。 https://www.biodesignchallenge.org/
 - **Scott McCrickard** (1) — 弗吉尼亚理工大学计算机系人机交互学者. 人机交互学者，主持弗吉尼亚理工大学关于“步道上的技术”的研究：设备如何改变徒步和户外时间。
@@ -26434,6 +26697,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - **Shuran Fan** (1) — 武汉大学设计研究者. 为日常自然体验设计可穿戴与仿生形态的界面。
 - **Shuting Liu** (1) — 研究者，华南农业大学. Shuting Liu 是华南农业大学的材料研究者，与 Xuejie Zhang 合作，把余辉荧光粉注入多肉植物叶片，让活植物发光。 https://doi.org/10.1016/j.matt.2025.102370
 - **Si Shi** (1) — 中山大学（深圳）生物医学工程学院研究者. Si Shi 研究用于生物电子的工程活体材料，把经过基因改造的细菌组装成导电网络。
+- **Sigbjørn Litleskare** (1) — 挪威东南大学公共健康与自然暴露研究者. 研究真实与虚拟自然接触对健康的影响。
 - **Sihan Wang** (1) — 上海科技大学创意与艺术学院设计研究者. 设计面向城市生态意识的思辨性、去人类中心的人造物。
 - **Sihwa Park** (1) — 媒体艺术家、计算艺术研究者. Sihwa Park 创作交互装置与数据可视化，关注机器如何观看和生成世界。
 - **Silvia Ruzanka** (1) — 伦斯勒理工学院艺术家与讲师. Silvia Ruzanka 是媒体艺术家，创作游戏和故障艺术，其中包括一款由捕蝇草来玩的电子游戏。
@@ -26470,6 +26734,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - **Steve North** (1) — 埃克塞特大学人马互动研究者. 研究马与人如何交流，并制作机器马耳这类面向马的原型。
 - **Stijn Ossevoort** (1) — 交互设计师；埃因霍温理工大学工业设计系. 与 Miguel Bruns 合作设计了会对风作出反应的连衣裙 Flare，并在 TEI 2023 提出“自然现象的参与”作为交互设计的强概念。
 - **Strange Loop Games** (1) — 游戏工作室. 开发多人生态与经济模拟游戏《Eco》的工作室。
+- **Straw Lab** (1) — 弗赖堡大学 Andrew Straw 的神经生物学实验室. 用闭环虚拟现实研究果蝇等动物视觉引导行为的实验室。 https://strawlab.org/
 - **Stuart Gray** (1) — 布里斯托大学工程设计讲师. 工程师和设计师，领导 Gorilla Game Lab，与布里斯托动物园的大猩猩一起制作模块化认知谜题。
 - **Studio Det Levende Hus** (1) — 丹麦生物基建筑工作室. 丹麦工作室，与门业公司 Rebound 合作开发门、吸音板和吊顶等菌丝体建筑构件。
 - **Studio Makkink & Bey** (1) — 设计工作室（Rianne Makkink 与 Jurgen Bey）. Studio Makkink & Bey 是鹿特丹的设计工作室，工作横跨建筑、景观与物件。 https://www.studiomakkinkbey.nl
@@ -26537,6 +26802,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - **Timo Jokela** (1) — 环境艺术家，拉普兰大学荣休教授. 芬兰环境艺术家、艺术教育者，长期与北方的森林、冰雪和社区一起创作。
 - **Timothy Merritt** (1) — 奥尔堡大学计算机科学系副教授. Timothy Merritt 研究形变界面、实体界面和活体媒介界面。
 - **Tina Gorjanc** (1) — 斯洛文尼亚设计师与研究者，毕业于中央圣马丁 MA Material Futures. Tina Gorjanc 研究时尚领域生物技术的法律与伦理问题，用思辨原型揭示遗传信息保护中的漏洞。 https://www.tinagorjanc.com
+- **Tina Peckmezian** (1) — 行为科学研究者，曾任职于麦考瑞大学. 研究蜘蛛认知，搭建了最早的跳蛛虚拟现实装置之一。
 - **Tobie Kerridge** (1) — 设计师与研究者，伦敦大学金史密斯学院. 英国设计师，毕业于皇家艺术学院 Design Interactions 专业，研究如何用设计让公众参与科学。
 - **Toledoans for Safe Water** (1) — 美国俄亥俄州托莱多市的公民团体. 为回应托莱多 2014 年的饮水危机而成立的草根团体；它与 Community Environmental Legal Defense Fund 一起起草了《伊利湖权利法案》，并征集签名把它送上公投。 https://www.michiganpublic.org/environment-science/2020-02-28/lake-erie-bill-of-rights-declared-unconstitutional
 - **Tom McClelland** (1) — 剑桥大学科学史与科学哲学系认知科学哲学讲师. Tom McClelland 是心灵哲学家，研究意识、注意力与 AI 感知能力。
@@ -26581,6 +26847,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - **Vinciane Despret** (1) — 列日大学科学哲学家. Vinciane Despret 是哲学家，研究科学家与动物在研究中如何相互塑造，从鸟类到灵长类。
 - **Viola Arduini** (1) — 设计师、人机交互研究者. Viola Arduini 是设计师，与 Eldy S. Lazaro Vasquez 和 Mirela Alistar 合作研究会对液体作出反应的生物材料与身体。 https://doi.org/10.1145/3731459.3774473
 - **Vito Gentile** (1) — 巴勒莫大学泛在系统与界面组研究者. Vito Gentile 研究公共空间中的泛在显示与无接触交互。
+- **Vivek Nityananda** (1) — 纽卡斯尔大学行为生态学家. 研究昆虫视觉与认知，在 Jenny Read 的团队中给螳螂戴上了 3D 眼镜。
 - **Vivian Xu** (1) — 在生物媒介与电子媒介之间工作的媒体艺术家、研究者. Vivian Xu（徐薇）把蚕等昆虫与电子和计算结合，制作混合机器和可穿戴装置。
 - **Vollebak** (1) — 服装公司（Steve 与 Nick Tidball）. Vollebak 是伦敦的服装公司，以实验性服装著称，其中包括一件由植物和藻类制成的 T 恤。 https://www.vollebak.com
 - **Warwick Anderson** (1) — 悉尼大学科学史与医学史学者. 医生出身的历史学家，书写行星健康与疾病生态学的历史和伦理。
@@ -26598,6 +26865,7 @@ https://more-than-human.reality.design · 2026-12-22 · 1905 位创作者 · 283
 - **WildWatch team (NID Ahmedabad)** (1) — 印度国立设计学院学生团队. 印度国立设计学院的学生，以野生动物碰撞预警系统 WildWatch 获得 2024 年 Terra Carta 设计实验室奖。
 - **William Gaver** (1) — 设计研究者；隶属于 The Open University 与 Northumbria University. William Gaver 是设计研究者，以“通过设计做研究”、文化探针和游戏性设计闻名。为了与动物园里的动物开展设计工作，他先在英国一家动物园做了一年多的饲养员志愿者。
 - **William Myers** (1) — 策展人、作者、教师. William Myers 是常驻阿姆斯特丹的美国策展人，书写生命系统在设计与艺术中的应用。 https://www.william-myers.com
+- **William Steptoe** (1) — 虚拟现实研究者，曾任职于伦敦大学学院. 研究化身与远程临场，探索人能否“拥有”并操控额外的身体部位。
 - **Wolfgang Buttress** (1) — 艺术家、雕塑家. 英国艺术家，常与科学家合作创作关于景观与自然的大型雕塑，最知名的作品是由实时蜜蜂信号驱动的 The Hive。 https://www.wolfgangbuttress.com/
 - **Woohun Lee** (1) — 韩国科学技术院工业设计系教授. 工业设计教授，他的实验室为养鱼设计了 BubbleTalk，为猫咪直播设计了 MeowPlayLive。
 - **World Resources Institute** (1) — 全球研究型非营利组织. 运营 Global Forest Watch 的研究机构。

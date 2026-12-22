@@ -51990,5 +51990,370 @@
   "year": 2026,
   "venue": "AJOB Neuroscience",
   "url": "https://doi.org/10.1080/21507740.2026.2649180"
+ },
+ "img:https://www.immersence.com/images/osmose/Osm_Tree_Pond_600.jpg": {
+  "url": "https://www.immersence.com/images/osmose/Osm_Tree_Pond_600.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://www.immersence.com/images/osmose/26_Immersant-in-Osmose_600px.jpg": {
+  "url": "https://www.immersence.com/images/osmose/26_Immersant-in-Osmose_600px.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "doi:10.1145/240806.240808": {
+  "doi": "10.1145/240806.240808",
+  "ok": true,
+  "type": "doi",
+  "title": "Osmose",
+  "year": 1996,
+  "venue": "ACM SIGGRAPH Computer Graphics",
+  "url": "https://doi.org/10.1145/240806.240808"
+ },
+ "img:https://www.immersence.com/images/ephemere/Eph_Seed_Bloom_600.jpg": {
+  "url": "https://www.immersence.com/images/ephemere/Eph_Seed_Bloom_600.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://www.immersence.com/images/ephemere/016_Ephemere_Installation_View_2.jpg": {
+  "url": "https://www.immersence.com/images/ephemere/016_Ephemere_Installation_View_2.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://tauzero.com/Brenda_Laurel/Placeholder/CGQ_back_cover_collage.jpg": {
+  "url": "https://tauzero.com/Brenda_Laurel/Placeholder/CGQ_back_cover_collage.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "doi:10.1145/178951.178967": {
+  "doi": "10.1145/178951.178967",
+  "ok": true,
+  "type": "doi",
+  "title": "Placeholder",
+  "year": 1994,
+  "venue": "ACM SIGGRAPH Computer Graphics",
+  "url": "https://doi.org/10.1145/178951.178967"
+ },
+ "video:vimeo:104902241": {
+  "url": "https://vimeo.com/104902241",
+  "ok": true,
+  "platform": "vimeo",
+  "id": "104902241",
+  "embeddable": true,
+  "title": "Second Livestock Full Presentation",
+  "thumbnail": "https://i.vimeocdn.com/video/487562777-577c8760d7d84af741f34dfeca82372acd64360de9a512e834f1c9dfea84e49a-d?f=webp&region=us"
+ },
+ "img:https://www.datocms-assets.com/354/1537879238-frognight.jpg?w=800&auto=compress%2Cenhance&fm=jpg": {
+  "url": "https://www.datocms-assets.com/354/1537879238-frognight.jpg?w=800&auto=compress%2Cenhance&fm=jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://www.datocms-assets.com/354/1537879253-harpyie02s.jpg?w=800&auto=compress%2Cenhance&fm=jpg": {
+  "url": "https://www.datocms-assets.com/354/1537879253-harpyie02s.jpg?w=800&auto=compress%2Cenhance&fm=jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://interface.ufg.ac.at/christa-laurent/Transplant02.jpeg": {
+  "url": "https://interface.ufg.ac.at/christa-laurent/Transplant02.jpeg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "doi:10.1111/jcc4.12173": {
+  "doi": "10.1111/jcc4.12173",
+  "ok": true,
+  "type": "doi",
+  "title": "Experiencing Nature: Embodying Animals in Immersive Virtual Environments Increases Inclusion of Nature in Self and Involvement With Nature",
+  "year": 2016,
+  "venue": "Journal of Computer-Mediated Communication",
+  "url": "https://doi.org/10.1111/jcc4.12173"
+ },
+ "doi:10.1016/j.chb.2014.07.025": {
+  "doi": "10.1016/j.chb.2014.07.025",
+  "ok": true,
+  "type": "doi",
+  "title": "Short- and long-term effects of embodied experiences in immersive virtual environments on environmental locus of control and behavior",
+  "year": 2014,
+  "venue": "Computers in Human Behavior",
+  "url": "https://doi.org/10.1016/j.chb.2014.07.025"
+ },
+ "img:https://www.frontiersin.org/files/Articles/421569/xml-images/fpsyg-09-02364-g0001.webp": {
+  "url": "https://www.frontiersin.org/files/Articles/421569/xml-images/fpsyg-09-02364-g0001.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "doi:10.3389/fpsyg.2018.02364": {
+  "doi": "10.3389/fpsyg.2018.02364",
+  "ok": true,
+  "type": "doi",
+  "title": "Immersive Virtual Reality Field Trips Facilitate Learning About Climate Change",
+  "year": 2018,
+  "venue": "Frontiers in Psychology",
+  "url": "https://doi.org/10.3389/fpsyg.2018.02364"
+ },
+ "doi:10.1111/jcc4.12107": {
+  "doi": "10.1111/jcc4.12107",
+  "ok": true,
+  "type": "doi",
+  "title": "Homuncular Flexibility in Virtual Reality",
+  "year": 2015,
+  "venue": "Journal of Computer-Mediated Communication",
+  "url": "https://doi.org/10.1111/jcc4.12107"
+ },
+ "doi:10.1145/3311350.3347172": {
+  "doi": "10.1145/3311350.3347172",
+  "ok": true,
+  "type": "doi",
+  "title": "Beyond Human",
+  "year": 2019,
+  "venue": "Proceedings of the Annual Symposium on Computer-Human Interaction in Play",
+  "url": "https://doi.org/10.1145/3311350.3347172"
+ },
+ "doi:10.1145/3270316.3271531": {
+  "doi": "10.1145/3270316.3271531",
+  "ok": true,
+  "type": "doi",
+  "title": "VR Animals",
+  "year": 2018,
+  "venue": "Proceedings of the 2018 Annual Symposium on Computer-Human Interaction in Play Companion Extended Abstracts",
+  "url": "https://doi.org/10.1145/3270316.3271531"
+ },
+ "doi:10.1109/tvcg.2013.32": {
+  "doi": "10.1109/tvcg.2013.32",
+  "ok": true,
+  "type": "doi",
+  "title": "Human Tails: Ownership and Control of Extended Humanoid Avatars",
+  "year": 2013,
+  "venue": "IEEE Transactions on Visualization and Computer Graphics",
+  "url": "https://doi.org/10.1109/tvcg.2013.32"
+ },
+ "img:https://www.imp.ac.at/fileadmin/_processed_/a/d/csm_freemovr-fish_1a6145e335.jpg": {
+  "url": "https://www.imp.ac.at/fileadmin/_processed_/a/d/csm_freemovr-fish_1a6145e335.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://strawlab.org/assets/freemovr/freemovr-principle.png": {
+  "url": "https://strawlab.org/assets/freemovr/freemovr-principle.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "doi:10.1038/nmeth.4399": {
+  "doi": "10.1038/nmeth.4399",
+  "ok": true,
+  "type": "doi",
+  "title": "Virtual reality for freely moving animals",
+  "year": 2017,
+  "venue": "Nature Methods",
+  "url": "https://doi.org/10.1038/nmeth.4399"
+ },
+ "doi:10.1109/tvcg.2020.2973063": {
+  "doi": "10.1109/tvcg.2020.2973063",
+  "ok": true,
+  "type": "doi",
+  "title": "Animals in Virtual Environments",
+  "year": 2020,
+  "venue": "IEEE Transactions on Visualization and Computer Graphics",
+  "url": "https://doi.org/10.1109/tvcg.2020.2973063"
+ },
+ "arxiv:1912.12763": {
+  "arxiv": "1912.12763",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Animals in Virtual Environments",
+  "year": 2019,
+  "url": "https://arxiv.org/abs/1912.12763"
+ },
+ "doi:10.1093/cz/zow070": {
+  "doi": "10.1093/cz/zow070",
+  "ok": true,
+  "type": "doi",
+  "title": "Virtual reality systems for rodents",
+  "year": 2017,
+  "venue": "Current Zoology",
+  "url": "https://doi.org/10.1093/cz/zow070"
+ },
+ "img:https://pxl-nclacuk.terminalfour.net/filters:quality(70)/filters:format(webp)/prod01/channel_8/press/mediav8/press-office/legacy/2016/wwwnclacuk/press-office/images/press-releases-legacy/mantis-on-table-standard-image.jpg": {
+  "url": "https://pxl-nclacuk.terminalfour.net/filters:quality(70)/filters:format(webp)/prod01/channel_8/press/mediav8/press-office/legacy/2016/wwwnclacuk/press-office/images/press-releases-legacy/mantis-on-table-standard-image.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fsrep18718/MediaObjects/41598_2016_Article_BFsrep18718_Fig1_HTML.jpg": {
+  "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fsrep18718/MediaObjects/41598_2016_Article_BFsrep18718_Fig1_HTML.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "doi:10.1038/srep18718": {
+  "doi": "10.1038/srep18718",
+  "ok": true,
+  "type": "doi",
+  "title": "Insect stereopsis demonstrated using a 3D insect cinema",
+  "year": 2016,
+  "venue": "Scientific Reports",
+  "url": "https://doi.org/10.1038/srep18718"
+ },
+ "doi:10.1016/j.anbehav.2015.06.018": {
+  "doi": "10.1016/j.anbehav.2015.06.018",
+  "ok": true,
+  "type": "doi",
+  "title": "A virtual reality paradigm for the study of visually mediated behaviour and cognition in spiders",
+  "year": 2015,
+  "venue": "Animal Behaviour",
+  "url": "https://doi.org/10.1016/j.anbehav.2015.06.018"
+ },
+ "img:https://news.cornell.edu/sites/default/files/styles/breakout/public/2024-12/1218_mouse.jpg?itok=_Rnoa9zh": {
+  "url": "https://news.cornell.edu/sites/default/files/styles/breakout/public/2024-12/1218_mouse.jpg?itok=_Rnoa9zh",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "doi:10.1038/s41592-024-02540-y": {
+  "doi": "10.1038/s41592-024-02540-y",
+  "ok": true,
+  "type": "doi",
+  "title": "MouseGoggles: an immersive virtual reality headset for mouse neuroscience and behavior",
+  "year": 2025,
+  "venue": "Nature Methods",
+  "url": "https://doi.org/10.1038/s41592-024-02540-y"
+ },
+ "doi:10.1016/j.neuron.2023.11.019": {
+  "doi": "10.1016/j.neuron.2023.11.019",
+  "ok": true,
+  "type": "doi",
+  "title": "Full field-of-view virtual reality goggles for mice",
+  "year": 2023,
+  "venue": "Neuron",
+  "url": "https://doi.org/10.1016/j.neuron.2023.11.019"
+ },
+ "doi:10.1016/j.conb.2011.10.015": {
+  "doi": "10.1016/j.conb.2011.10.015",
+  "ok": true,
+  "type": "doi",
+  "title": "Real neuroscience in virtual worlds",
+  "year": 2012,
+  "venue": "Current Opinion in Neurobiology",
+  "url": "https://doi.org/10.1016/j.conb.2011.10.015"
+ },
+ "doi:10.1242/jeb.01371": {
+  "doi": "10.1242/jeb.01371",
+  "ok": true,
+  "type": "doi",
+  "title": "Rats are able to navigate in virtual environments",
+  "year": 2005,
+  "venue": "Journal of Experimental Biology",
+  "url": "https://doi.org/10.1242/jeb.01371"
+ },
+ "video:youtube:QKqzXNQ8j8s": {
+  "url": "https://www.youtube.com/watch?v=QKqzXNQ8j8s",
+  "ok": true,
+  "platform": "youtube",
+  "id": "QKqzXNQ8j8s",
+  "title": "SpiderVision",
+  "author": "Kevin Fan",
+  "thumbnail": "https://i.ytimg.com/vi/QKqzXNQ8j8s/hqdefault.jpg"
+ },
+ "doi:10.1145/2582051.2582100": {
+  "doi": "10.1145/2582051.2582100",
+  "ok": true,
+  "type": "doi",
+  "title": "SpiderVision",
+  "year": 2014,
+  "venue": "Proceedings of the 5th Augmented Human International Conference",
+  "url": "https://doi.org/10.1145/2582051.2582100"
+ },
+ "img:https://history.siggraph.org/wp-content/uploads/2022/03/2016-ETech-06-Andrade_Enjoy-360-01.jpg": {
+  "url": "https://history.siggraph.org/wp-content/uploads/2022/03/2016-ETech-06-Andrade_Enjoy-360-01.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "doi:10.1145/2407336.2407344": {
+  "doi": "10.1145/2407336.2407344",
+  "ok": true,
+  "type": "doi",
+  "title": "FlyVIZ",
+  "year": 2012,
+  "venue": "Proceedings of the 18th ACM symposium on Virtual reality software and technology",
+  "url": "https://doi.org/10.1145/2407336.2407344"
+ },
+ "doi:10.1145/3292147.3292163": {
+  "doi": "10.1145/3292147.3292163",
+  "ok": true,
+  "type": "doi",
+  "title": "Echo-house",
+  "year": 2018,
+  "venue": "Proceedings of the 30th Australian Conference on Computer-Human Interaction",
+  "url": "https://doi.org/10.1145/3292147.3292163"
+ },
+ "doi:10.1016/j.cognition.2020.104185": {
+  "doi": "10.1016/j.cognition.2020.104185",
+  "ok": true,
+  "type": "doi",
+  "title": "Navigation and perception of spatial layout in virtual echo-acoustic space",
+  "year": 2020,
+  "venue": "Cognition",
+  "url": "https://doi.org/10.1016/j.cognition.2020.104185"
+ },
+ "img:https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-022-05184-0/MediaObjects/41598_2022_5184_Fig1_HTML.png": {
+  "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-022-05184-0/MediaObjects/41598_2022_5184_Fig1_HTML.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "doi:10.1038/s41598-022-05184-0": {
+  "doi": "10.1038/s41598-022-05184-0",
+  "ok": true,
+  "type": "doi",
+  "title": "Becoming nature: effects of embodying a tree in immersive virtual reality on nature relatedness",
+  "year": 2022,
+  "venue": "Scientific Reports",
+  "url": "https://doi.org/10.1038/s41598-022-05184-0"
+ },
+ "doi:10.1371/journal.pone.0223631": {
+  "doi": "10.1371/journal.pone.0223631",
+  "ok": true,
+  "type": "doi",
+  "title": "Virtual reality as a tool for environmental conservation and fundraising",
+  "year": 2020,
+  "venue": "PLOS ONE",
+  "url": "https://doi.org/10.1371/journal.pone.0223631"
+ },
+ "img:https://mdpi-res.com/ijerph/ijerph-17-01738/article_deploy/html/images/ijerph-17-01738-g001.png": {
+  "url": "https://mdpi-res.com/ijerph/ijerph-17-01738/article_deploy/html/images/ijerph-17-01738-g001.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "doi:10.3390/ijerph17051738": {
+  "doi": "10.3390/ijerph17051738",
+  "ok": true,
+  "type": "doi",
+  "title": "Enable, Reconnect and Augment: A New ERA of Virtual Nature Research and Application",
+  "year": 2020,
+  "venue": "International Journal of Environmental Research and Public Health",
+  "url": "https://doi.org/10.3390/ijerph17051738"
+ },
+ "ytmax:QKqzXNQ8j8s": {
+  "url": "https://i.ytimg.com/vi/QKqzXNQ8j8s/maxresdefault.jpg",
+  "ok": false,
+  "type": "image",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ "yt720:QKqzXNQ8j8s": {
+  "url": "https://i.ytimg.com/vi/QKqzXNQ8j8s/hq720.jpg",
+  "ok": false,
+  "type": "image",
+  "error": "HTTPError: HTTP Error 404: Not Found"
  }
 }

@@ -1530,6 +1530,14 @@
  },
  "updates": [
   {
+   "date": "2026-12-22",
+   "en": "More-than-Human × XR tab",
+   "zh": "超越人类 × XR 专栏",
+   "note_en": "A new More-than-Human × XR gallery gathers 139 works of virtual, augmented and mixed reality beyond the human, filterable by eight themes: embodying other beings, other senses and umwelten, virtual and restorative nature, AR and mixed reality in the field, immersive eco art, living matter in mixed reality, XR for animals, and theory and critique. 29 works are new, among them Char Davies's Osmose and Ephémère, Placeholder, Trans Plant, Second Livestock, FreemoVR, MouseGoggles, SpiderVision, FlyVIZ and studies of embodying cows, coral and trees in VR.",
+   "note_zh": "新的“超越人类 × XR”专栏收录 139 件超越人类的虚拟、增强与混合现实作品，可按八个主题筛选：化身为其他生命、其他感官与环境界、虚拟自然与疗愈、户外 AR 与混合现实、沉浸式生态艺术、混合现实中的活体、为动物设计的 XR，以及理论与批判。其中 29 件为新增，包括 Char Davies 的 Osmose 与 Ephémère、Placeholder、Trans Plant、Second Livestock、FreemoVR、MouseGoggles、SpiderVision、FlyVIZ，以及在 VR 中化身为牛、珊瑚和树的研究。",
+   "n": 29
+  },
+  {
    "date": "2026-12-21",
    "en": "Design Theory tab",
    "zh": "设计理论专栏",
@@ -12466,7 +12474,7 @@
    "why_zh": "Interactive Plant Growing（1992）是最早把真实植物当作界面的艺术作品之一。",
    "based_zh": "林茨，奥地利",
    "discovered_via": "seed",
-   "work_count": 1,
+   "work_count": 2,
    "disciplines": [
     "art"
    ]
@@ -42424,6 +42432,472 @@
    "disciplines": [
     "art"
    ]
+  },
+  {
+   "id": "char-davies",
+   "links": {
+    "site": "https://www.immersence.com/"
+   },
+   "connected_to": [],
+   "name": "Char Davies",
+   "kind": "person",
+   "role": "Artist; founder of Immersence Inc.",
+   "based": "Canada",
+   "bio": "Canadian painter turned virtual-reality artist whose immersive works Osmose (1995) and Ephémère (1998) are navigated by breath and balance.",
+   "why": "Showed in the 1990s that VR could dissolve the boundary between body and landscape instead of extending the screen.",
+   "role_zh": "艺术家，Immersence 公司创办人",
+   "bio_zh": "加拿大画家出身的虚拟现实艺术家，其沉浸式作品 Osmose（1995）和 Ephémère（1998）靠呼吸与身体平衡来导航。",
+   "why_zh": "在 1990 年代就证明，VR 可以消解身体与自然景观之间的边界，而不只是一块延伸出来的屏幕。",
+   "based_zh": "加拿大",
+   "discovered_via": "seed",
+   "work_count": 2
+  },
+  {
+   "id": "brenda-laurel",
+   "links": {},
+   "connected_to": [
+    "rachel-strickland"
+   ],
+   "name": "Brenda Laurel",
+   "kind": "person",
+   "role": "Interaction designer, researcher and author of Computers as Theatre",
+   "based": "US",
+   "bio": "Designer and theorist of interactive narrative who co-directed the Placeholder VR project at Interval Research and the Banff Centre.",
+   "why": "Placeholder was one of the first VR works to let people take on animal bodies and voices in a shared landscape.",
+   "role_zh": "交互设计师、研究者，《Computers as Theatre》作者",
+   "bio_zh": "交互叙事的设计者与理论家，在 Interval Research 与班夫艺术中心共同导演了 VR 项目 Placeholder。",
+   "why_zh": "Placeholder 是最早让人在共享景观中化身动物身体和声音的 VR 作品之一。",
+   "based_zh": "美国",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "rachel-strickland",
+   "links": {},
+   "connected_to": [
+    "brenda-laurel"
+   ],
+   "name": "Rachel Strickland",
+   "kind": "person",
+   "role": "Architect, filmmaker and interaction designer",
+   "based": "US",
+   "bio": "Architect and video maker who co-directed Placeholder and documented it on film.",
+   "why": "Brought an architect's attention to real places into early VR, modelling Placeholder on sites around Banff.",
+   "role_zh": "建筑师、影像作者、交互设计师",
+   "bio_zh": "建筑师和影像作者，共同导演了 Placeholder，并拍摄了其纪录影像。",
+   "why_zh": "把建筑师对真实场所的关注带进早期 VR：Placeholder 的场景取自班夫周边的真实地点。",
+   "based_zh": "美国",
+   "discovered_via": "brenda-laurel",
+   "work_count": 1
+  },
+  {
+   "id": "austin-stewart",
+   "links": {},
+   "connected_to": [],
+   "name": "Austin Stewart",
+   "kind": "person",
+   "role": "Artist and designer; former assistant professor of integrated studio arts, Iowa State University",
+   "based": "Ames, US",
+   "bio": "Artist whose satirical design proposals use virtual reality to comment on technology and animal agriculture.",
+   "why": "Second Livestock turned 'VR for animals' into a critique of factory farming.",
+   "role_zh": "艺术家与设计师，曾任爱荷华州立大学综合工作室艺术助理教授",
+   "bio_zh": "以讽刺性设计提案闻名的艺术家，用虚拟现实来评论技术与动物养殖。",
+   "why_zh": "Second Livestock 把“给动物用的 VR”变成了对工厂化养殖的批判。",
+   "based_zh": "美国艾姆斯",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "filmtank",
+   "links": {
+    "site": "https://www.filmtank.de/"
+   },
+   "connected_to": [],
+   "name": "Filmtank",
+   "kind": "studio",
+   "role": "Documentary and immersive media production company",
+   "based": "Berlin, Germany",
+   "bio": "Production company for documentary films and interactive installations, including VR works made with the Interactive Media Foundation.",
+   "why": "Produced Inside Tumucumaque, a VR piece that moves visitors through the perception of five rainforest animals.",
+   "role_zh": "纪录片与沉浸式媒体制作公司",
+   "bio_zh": "制作纪录片与互动装置的公司，曾与 Interactive Media Foundation 合作制作 VR 作品。",
+   "why_zh": "制作了 Inside Tumucumaque：一件让观众依次通过五种雨林动物的感知去看世界的 VR 作品。",
+   "based_zh": "德国柏林",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "sun-joo-grace-ahn",
+   "links": {},
+   "connected_to": [
+    "jeremy-bailenson"
+   ],
+   "name": "Sun Joo (Grace) Ahn",
+   "kind": "person",
+   "role": "Professor of advertising and director of the Center for Advanced Computer-Human Ecosystems, University of Georgia",
+   "based": "Athens, US",
+   "bio": "Communication researcher who studies how embodied experiences in immersive virtual environments change attitudes and behaviour.",
+   "why": "Her studies of embodying a cow or a coral, and of cutting down a virtual tree, are among the most cited evidence on VR and nature connection.",
+   "role_zh": "佐治亚大学广告学教授，先进人机生态系统中心主任",
+   "bio_zh": "传播学研究者，研究沉浸式虚拟环境中的具身体验如何改变态度与行为。",
+   "why_zh": "她关于化身奶牛或珊瑚、以及在 VR 中砍树的研究，是 VR 与自然联结方面被引用最多的证据之一。",
+   "based_zh": "美国雅典",
+   "discovered_via": "seed",
+   "work_count": 2
+  },
+  {
+   "id": "jeremy-bailenson",
+   "links": {
+    "site": "https://vhil.stanford.edu/"
+   },
+   "connected_to": [
+    "andrea-stevenson-won",
+    "david-markowitz",
+    "sun-joo-grace-ahn"
+   ],
+   "name": "Jeremy Bailenson",
+   "kind": "person",
+   "role": "Professor of communication and founding director of the Virtual Human Interaction Lab, Stanford University",
+   "based": "Stanford, US",
+   "bio": "Researcher who has studied the psychology of virtual reality for over two decades, including VR for climate and ocean education.",
+   "why": "His lab produced much of the early empirical work on embodying nonhuman bodies and on immersive nature experiences.",
+   "role_zh": "斯坦福大学传播学教授，虚拟人交互实验室（VHIL）创始主任",
+   "bio_zh": "研究虚拟现实心理学二十余年，包括用 VR 进行气候与海洋教育。",
+   "why_zh": "他的实验室产出了大量关于化身非人类身体和沉浸式自然体验的早期实证研究。",
+   "based_zh": "美国斯坦福",
+   "discovered_via": "seed",
+   "work_count": 4
+  },
+  {
+   "id": "david-markowitz",
+   "links": {},
+   "connected_to": [
+    "jeremy-bailenson"
+   ],
+   "name": "David M. Markowitz",
+   "kind": "person",
+   "role": "Associate Professor of communication, Michigan State University",
+   "based": "East Lansing, US",
+   "bio": "Communication scientist who, as a Stanford PhD student, led studies of VR field trips about ocean acidification.",
+   "why": "Showed that a VR underwater field trip can teach climate science in real classrooms.",
+   "role_zh": "密歇根州立大学传播学副教授",
+   "bio_zh": "传播学研究者，在斯坦福读博期间主持了关于海洋酸化 VR 实地考察的研究。",
+   "why_zh": "证明了 VR 水下“实地考察”可以在真实课堂中教授气候科学。",
+   "based_zh": "美国东兰辛",
+   "discovered_via": "jeremy-bailenson",
+   "work_count": 1
+  },
+  {
+   "id": "andrea-stevenson-won",
+   "links": {},
+   "connected_to": [
+    "jeremy-bailenson"
+   ],
+   "name": "Andrea Stevenson Won",
+   "kind": "person",
+   "role": "Associate Professor of communication; director of the Virtual Embodiment Lab, Cornell University",
+   "based": "Ithaca, US",
+   "bio": "Researcher of avatars and embodiment who coined the empirical programme of 'homuncular flexibility' with Jaron Lanier and Jeremy Bailenson.",
+   "why": "Her work asks how far a human brain can learn to control a body that is not human-shaped.",
+   "role_zh": "康奈尔大学传播学副教授，虚拟具身实验室主任",
+   "bio_zh": "研究化身与具身的学者，与 Jaron Lanier、Jeremy Bailenson 一起为“小人形可塑性”建立了实证研究路线。",
+   "why_zh": "她的研究追问：人脑能在多大程度上学会操控一具非人形的身体。",
+   "based_zh": "美国伊萨卡",
+   "discovered_via": "jeremy-bailenson",
+   "work_count": 1
+  },
+  {
+   "id": "andrey-krekhov",
+   "links": {},
+   "connected_to": [],
+   "name": "Andrey Krekhov",
+   "kind": "person",
+   "role": "Researcher in virtual reality and games, University of Duisburg-Essen",
+   "based": "Duisburg, Germany",
+   "bio": "VR and games researcher who studied how players experience animal avatars with four legs, wings or tails.",
+   "why": "Designed and tested control schemes that let people inhabit a bird, a spider or a tiger in VR.",
+   "role_zh": "杜伊斯堡-埃森大学虚拟现实与游戏研究者",
+   "bio_zh": "VR 与游戏研究者，研究玩家如何体验有四条腿、翅膀或尾巴的动物化身。",
+   "why_zh": "设计并测试了让人在 VR 中化身鸟、蜘蛛或老虎的操控方式。",
+   "based_zh": "德国杜伊斯堡",
+   "discovered_via": "seed",
+   "work_count": 2
+  },
+  {
+   "id": "william-steptoe",
+   "links": {},
+   "connected_to": [],
+   "name": "William Steptoe",
+   "kind": "person",
+   "role": "Virtual reality researcher, formerly University College London",
+   "based": "London, UK",
+   "bio": "Researcher of avatars and telepresence who studied whether people can own and control an extra body part.",
+   "why": "Human Tails is a key experiment on body ownership of non-human anatomy in VR.",
+   "role_zh": "虚拟现实研究者，曾任职于伦敦大学学院",
+   "bio_zh": "研究化身与远程临场，探索人能否“拥有”并操控额外的身体部位。",
+   "why_zh": "Human Tails 是 VR 中关于非人类身体结构的身体拥有感的关键实验。",
+   "based_zh": "英国伦敦",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "straw-lab",
+   "links": {
+    "site": "https://strawlab.org/"
+   },
+   "connected_to": [],
+   "name": "Straw Lab",
+   "kind": "lab",
+   "role": "Neurobiology lab of Andrew Straw, University of Freiburg",
+   "based": "Freiburg, Germany",
+   "bio": "Lab studying visually guided behaviour in flies and other animals with closed-loop virtual reality.",
+   "why": "Built FreemoVR, a virtual reality for freely moving flies, fish and mice.",
+   "role_zh": "弗赖堡大学 Andrew Straw 的神经生物学实验室",
+   "bio_zh": "用闭环虚拟现实研究果蝇等动物视觉引导行为的实验室。",
+   "why_zh": "构建了 FreemoVR：给自由活动的果蝇、鱼和小鼠用的虚拟现实。",
+   "based_zh": "德国弗赖堡",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "hemal-naik",
+   "links": {},
+   "connected_to": [],
+   "name": "Hemal Naik",
+   "kind": "person",
+   "role": "Researcher in computer vision and animal behaviour, Max Planck Institute of Animal Behavior",
+   "based": "Konstanz, Germany",
+   "bio": "Computer vision researcher working with Iain Couzin's department on tracking and virtual environments for animals.",
+   "why": "Wrote the main survey of virtual environments built for animals, from the XR community's side.",
+   "role_zh": "马克斯·普朗克动物行为研究所计算机视觉与动物行为研究者",
+   "bio_zh": "计算机视觉研究者，在 Iain Couzin 的部门研究动物追踪与动物虚拟环境。",
+   "why_zh": "从 XR 研究社区的角度，写了关于“为动物构建的虚拟环境”的主要综述。",
+   "based_zh": "德国康斯坦茨",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "kay-thurley",
+   "links": {},
+   "connected_to": [],
+   "name": "Kay Thurley",
+   "kind": "person",
+   "role": "Neuroscientist, Ludwig-Maximilians-Universität München",
+   "based": "Munich, Germany",
+   "bio": "Neuroscientist who studies spatial cognition in rodents and gerbils using virtual reality.",
+   "why": "Reviewed the design choices behind rodent VR systems.",
+   "role_zh": "慕尼黑大学神经科学家",
+   "bio_zh": "用虚拟现实研究啮齿类和沙鼠空间认知的神经科学家。",
+   "why_zh": "综述了啮齿类 VR 系统背后的设计取舍。",
+   "based_zh": "德国慕尼黑",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "vivek-nityananda",
+   "links": {},
+   "connected_to": [],
+   "name": "Vivek Nityananda",
+   "kind": "person",
+   "role": "Behavioural ecologist, Newcastle University",
+   "based": "Newcastle, UK",
+   "bio": "Researcher of insect vision and cognition who, in Jenny Read's group, put 3D glasses on praying mantises.",
+   "why": "Showed that stereoscopic display tricks made for humans can be rebuilt for an insect's eyes.",
+   "role_zh": "纽卡斯尔大学行为生态学家",
+   "bio_zh": "研究昆虫视觉与认知，在 Jenny Read 的团队中给螳螂戴上了 3D 眼镜。",
+   "why_zh": "证明了为人设计的立体显示技巧可以为昆虫的眼睛重新设计。",
+   "based_zh": "英国纽卡斯尔",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "tina-peckmezian",
+   "links": {},
+   "connected_to": [],
+   "name": "Tina Peckmezian",
+   "kind": "person",
+   "role": "Behavioural scientist, formerly Macquarie University",
+   "based": "Sydney, Australia",
+   "bio": "Researcher of spider cognition who built one of the first virtual reality setups for jumping spiders.",
+   "why": "Brought VR to an arachnid with keen vision.",
+   "role_zh": "行为科学研究者，曾任职于麦考瑞大学",
+   "bio_zh": "研究蜘蛛认知，搭建了最早的跳蛛虚拟现实装置之一。",
+   "why_zh": "把 VR 带给了一种视力敏锐的蛛形动物。",
+   "based_zh": "澳大利亚悉尼",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "schaffer-nishimura-lab",
+   "links": {},
+   "connected_to": [],
+   "name": "Schaffer–Nishimura Lab",
+   "kind": "lab",
+   "role": "Biomedical engineering lab of Chris Schaffer and Nozomi Nishimura, Cornell University",
+   "based": "Ithaca, US",
+   "bio": "Lab developing optical and neurotechnology tools, including low-cost VR headsets for mice.",
+   "why": "Built MouseGoggles, a VR headset made for a mouse's eyes.",
+   "role_zh": "康奈尔大学 Chris Schaffer 与 Nozomi Nishimura 的生物医学工程实验室",
+   "bio_zh": "开发光学与神经技术工具的实验室，包括给小鼠用的低成本 VR 头显。",
+   "why_zh": "制作了 MouseGoggles：为小鼠眼睛设计的 VR 头显。",
+   "based_zh": "美国伊萨卡",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "daniel-dombeck",
+   "links": {},
+   "connected_to": [],
+   "name": "Daniel Dombeck",
+   "kind": "person",
+   "role": "Professor of neurobiology, Northwestern University",
+   "based": "Evanston, US",
+   "bio": "Neuroscientist who pioneered imaging of neural activity in mice navigating virtual environments.",
+   "why": "His lab developed iMRSIV goggles and argued for VR as a serious tool for neuroscience.",
+   "role_zh": "西北大学神经生物学教授",
+   "bio_zh": "神经科学家，开创了在小鼠穿行虚拟环境时成像其神经活动的方法。",
+   "why_zh": "他的实验室开发了 iMRSIV 眼镜，并论证了 VR 是神经科学的严肃工具。",
+   "based_zh": "美国埃文斯顿",
+   "discovered_via": "seed",
+   "work_count": 2
+  },
+  {
+   "id": "christian-holscher",
+   "links": {},
+   "connected_to": [],
+   "name": "Christian Hölscher",
+   "kind": "person",
+   "role": "Neuroscientist; first author of early rodent VR work at the University of Tübingen",
+   "based": "Germany",
+   "bio": "Neuroscientist who, with Hanspeter Mallot's group in Tübingen, tested whether rats can navigate a virtual world.",
+   "why": "Early evidence that a rodent will treat a projected world as a place.",
+   "role_zh": "神经科学家，图宾根大学早期啮齿类 VR 研究的第一作者",
+   "bio_zh": "神经科学家，与图宾根 Hanspeter Mallot 团队一起测试大鼠能否在虚拟世界中导航。",
+   "why_zh": "早期证据：啮齿动物会把投影出的世界当作一个“地方”。",
+   "based_zh": "德国",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "kevin-fan",
+   "links": {
+    "youtube": "https://www.youtube.com/watch?v=QKqzXNQ8j8s"
+   },
+   "connected_to": [],
+   "name": "Kevin Fan",
+   "kind": "person",
+   "role": "HCI researcher in augmented human systems",
+   "based": "Japan",
+   "bio": "Researcher who built wearable systems that extend human perception, developed with Keio University and the Singapore University of Technology and Design.",
+   "why": "SpiderVision borrows the idea of an animal's wide field of view for human awareness.",
+   "role_zh": "增强人类系统方向的人机交互研究者",
+   "bio_zh": "开发扩展人类感知的可穿戴系统的研究者，与庆应义塾大学和新加坡科技设计大学合作。",
+   "why_zh": "SpiderVision 借用了动物宽视野的概念来增强人的感知。",
+   "based_zh": "日本",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "jerome-ardouin",
+   "links": {},
+   "connected_to": [],
+   "name": "Jérôme Ardouin",
+   "kind": "person",
+   "role": "Virtual reality researcher (ESIEA / Inria Rennes)",
+   "based": "France",
+   "bio": "VR researcher who built FlyVIZ, a head-mounted display that gives people 360-degree vision.",
+   "why": "FlyVIZ lets a person try an insect-like panoramic field of view.",
+   "role_zh": "虚拟现实研究者（ESIEA / Inria 雷恩）",
+   "bio_zh": "VR 研究者，制作了让人获得 360 度视野的头显 FlyVIZ。",
+   "why_zh": "FlyVIZ 让人体验类似昆虫的全景视野。",
+   "based_zh": "法国",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "ronny-andrade",
+   "links": {},
+   "connected_to": [],
+   "name": "Ronny Andrade",
+   "kind": "person",
+   "role": "HCI researcher, University of Melbourne",
+   "based": "Melbourne, Australia",
+   "bio": "Researcher of accessible games and echolocation in virtual environments.",
+   "why": "Echo-House lets players find their way through a virtual house by echoes, as bats and some blind people do.",
+   "role_zh": "墨尔本大学人机交互研究者",
+   "bio_zh": "研究无障碍游戏和虚拟环境中的回声定位。",
+   "why_zh": "Echo-House 让玩家像蝙蝠和部分盲人那样，靠回声在虚拟房屋里找路。",
+   "based_zh": "澳大利亚墨尔本",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "lore-thaler",
+   "links": {},
+   "connected_to": [],
+   "name": "Lore Thaler",
+   "kind": "person",
+   "role": "Professor of psychology, Durham University",
+   "based": "Durham, UK",
+   "bio": "Psychologist who studies human echolocation and how people perceive space through sound.",
+   "why": "Her group built virtual echo-acoustic spaces to test whether people can learn to navigate by echoes.",
+   "role_zh": "杜伦大学心理学教授",
+   "bio_zh": "研究人类回声定位以及人如何通过声音感知空间的心理学家。",
+   "why_zh": "她的团队构建了虚拟回声声学空间，测试人能否学会靠回声导航。",
+   "based_zh": "英国杜伦",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "pia-spangenberger",
+   "links": {},
+   "connected_to": [],
+   "name": "Pia Spangenberger",
+   "kind": "person",
+   "role": "Researcher in educational technology and environmental psychology, TU Berlin",
+   "based": "Berlin, Germany",
+   "bio": "Researcher who studies serious games and immersive media for environmental education.",
+   "why": "Ran a controlled study of embodying a tree in VR and its effect on nature relatedness.",
+   "role_zh": "柏林工业大学教育技术与环境心理学研究者",
+   "bio_zh": "研究用于环境教育的严肃游戏和沉浸式媒体。",
+   "why_zh": "开展了关于在 VR 中化身一棵树及其对自然联结影响的对照研究。",
+   "based_zh": "德国柏林",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "katherine-m-nelson",
+   "links": {},
+   "connected_to": [],
+   "name": "Katherine M. Nelson",
+   "kind": "person",
+   "role": "Researcher in environmental economics, Leibniz Centre for Tropical Marine Research",
+   "based": "Bremen, Germany",
+   "bio": "Researcher who studies conservation behaviour and the effect of immersive media on donations.",
+   "why": "Tested whether VR films raise more money for conservation than ordinary video.",
+   "role_zh": "莱布尼茨热带海洋研究中心环境经济学研究者",
+   "bio_zh": "研究保护行为以及沉浸式媒体对捐款的影响。",
+   "why_zh": "测试了 VR 影片是否比普通视频为自然保护募得更多捐款。",
+   "based_zh": "德国不来梅",
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "sigbjorn-litleskare",
+   "links": {},
+   "connected_to": [],
+   "name": "Sigbjørn Litleskare",
+   "kind": "person",
+   "role": "Researcher in public health and nature exposure, University of South-Eastern Norway",
+   "based": "Norway",
+   "bio": "Researcher who studies the health effects of real and virtual nature exposure.",
+   "why": "Co-wrote a framework that sorts virtual nature into uses that enable, reconnect or augment.",
+   "role_zh": "挪威东南大学公共健康与自然暴露研究者",
+   "bio_zh": "研究真实与虚拟自然接触对健康的影响。",
+   "why_zh": "共同提出了把虚拟自然的用途分为“使能、重连、增强”三类的框架。",
+   "based_zh": "挪威",
+   "discovered_via": "seed",
+   "work_count": 1
   }
  ],
  "works": [
@@ -51552,6 +52026,9 @@
    "approaches": [
     "interface"
    ],
+   "xr": [
+    "living"
+   ],
    "disciplines": [
     "science"
    ],
@@ -52484,6 +52961,10 @@
    "also": [],
    "approaches": [
     "translate"
+   ],
+   "xr": [
+    "umwelt",
+    "theory"
    ],
    "disciplines": [
     "interaction"
@@ -62843,6 +63324,9 @@
    "video": {},
    "images": [],
    "also": [],
+   "xr": [
+    "animals"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -81685,6 +82169,9 @@
    "approaches": [
     "translate"
    ],
+   "xr": [
+    "art"
+   ],
    "disciplines": [
     "art"
    ],
@@ -93502,6 +93989,59 @@
    "added": "2026-09-27"
   },
   {
+   "also": [
+    "biohybrid"
+   ],
+   "keywords": [
+    "MouseGoggles",
+    "mouse VR",
+    "headset",
+    "looming",
+    "open hardware",
+    "Cornell"
+   ],
+   "id": "schaffer-nishimura-lab--mousegoggles",
+   "creator_ids": [
+    "schaffer-nishimura-lab"
+   ],
+   "title": "MouseGoggles: an immersive virtual reality headset for mouse neuroscience and behavior",
+   "year": 2024,
+   "field": "aci",
+   "sub": "aci-theory",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "interface"
+   ],
+   "disciplines": [
+    "science"
+   ],
+   "description": "A miniature binocular VR headset for head-fixed mice, built for under $200 from smartwatch displays and small lenses, with eye tracking and pupil measurement. Naive mice flinched at looming objects in the goggles, which they rarely do with projector-screen VR.",
+   "description_zh": "为头部固定的小鼠制作的微型双目 VR 头显，用智能手表屏幕和小透镜搭成，成本不到 200 美元，并带眼动追踪和瞳孔测量。没受过训练的小鼠戴上它后会对逼近的物体做出惊跳反应，而在投影屏幕式 VR 中很少这样。",
+   "idea_en": "A headset shaped for a mouse's eyes makes the virtual world real enough to startle it.",
+   "idea_zh": "按小鼠眼睛定制的头显，能让虚拟世界真实到吓它一跳。",
+   "method": "Open-source headset with two circular displays and Fresnel lenses per eye, a game-engine VR environment, infrared eye cameras, and validation by recordings in visual cortex and hippocampus.",
+   "method_zh": "开源头显，每只眼一块圆形屏幕加菲涅尔透镜，用游戏引擎搭建 VR 环境，配红外眼动相机，并通过视觉皮层和海马记录来验证。",
+   "images": [
+    "https://news.cornell.edu/sites/default/files/styles/breakout/public/2024-12/1218_mouse.jpg?itok=_Rnoa9zh"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41592-024-02540-y",
+    "doi": "10.1038/s41592-024-02540-y",
+    "arxiv": "",
+    "venue": "Nature Methods 22, 2025",
+    "title": "MouseGoggles: an immersive virtual reality headset for mouse neuroscience and behavior"
+   },
+   "source_url": "https://news.cornell.edu/stories/2024/12/mousegoggles-offer-immersive-look-neural-activity",
+   "video": {},
+   "xr": [
+    "animals"
+   ],
+   "added": "2026-12-22"
+  },
+  {
    "id": "surayyn-uthayaselvan--multispecies-envelopes",
    "creator_ids": [
     "surayyn-uthayaselvan"
@@ -100770,6 +101310,57 @@
    "added": "2026-09-27"
   },
   {
+   "also": [
+    "biohybrid"
+   ],
+   "keywords": [
+    "iMRSIV",
+    "mouse VR",
+    "goggles",
+    "place cells",
+    "looming predator",
+    "Northwestern"
+   ],
+   "id": "daniel-dombeck--imrsiv-goggles",
+   "creator_ids": [
+    "daniel-dombeck"
+   ],
+   "title": "Full field-of-view virtual reality goggles for mice",
+   "year": 2023,
+   "field": "aci",
+   "sub": "aci-theory",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "interface"
+   ],
+   "disciplines": [
+    "science"
+   ],
+   "description": "iMRSIV, goggles that cover a mouse's full field of view and hide the lab around it. Mice learned virtual tasks faster than with projection screens and reacted to an overhead looming 'predator' with freezing or running.",
+   "description_zh": "iMRSIV 是一副覆盖小鼠全部视野、把周围实验室完全挡住的眼镜。与投影屏幕相比，小鼠更快学会虚拟任务，并对头顶逼近的“捕食者”做出僵住或逃跑的反应。",
+   "idea_en": "Immersion for an animal means removing the real room from its view, not just adding a picture.",
+   "idea_zh": "对动物来说，沉浸意味着把真实的房间从视野里拿掉，而不只是加一张画面。",
+   "method": "Head-mounted lens-and-display goggles for head-fixed mice on a treadmill, combined with two-photon imaging of hippocampal place cells.",
+   "method_zh": "为跑步机上头部固定的小鼠设计的透镜加屏幕眼镜，配合双光子成像观察海马位置细胞。",
+   "paper": {
+    "url": "https://doi.org/10.1016/j.neuron.2023.11.019",
+    "doi": "10.1016/j.neuron.2023.11.019",
+    "arxiv": "",
+    "venue": "Neuron, 2023",
+    "title": "Full field-of-view virtual reality goggles for mice"
+   },
+   "source_url": "https://doi.org/10.1016/j.neuron.2023.11.019",
+   "video": {},
+   "images": [],
+   "xr": [
+    "animals"
+   ],
+   "added": "2026-12-22"
+  },
+  {
    "id": "lianne-toussaint--fungi-fabrics",
    "creator_ids": [
     "lianne-toussaint"
@@ -106672,6 +107263,10 @@
    "approaches": [
     "translate"
    ],
+   "xr": [
+    "umwelt",
+    "theory"
+   ],
    "disciplines": [
     "theory"
    ],
@@ -107187,6 +107782,58 @@
     "science"
    ],
    "added": "2026-09-27"
+  },
+  {
+   "also": [],
+   "keywords": [
+    "tree embodiment",
+    "nature relatedness",
+    "perspective taking",
+    "virtual reality",
+    "environmental education"
+   ],
+   "id": "pia-spangenberger--becoming-nature",
+   "creator_ids": [
+    "pia-spangenberger"
+   ],
+   "title": "Becoming nature: effects of embodying a tree in immersive virtual reality on nature relatedness",
+   "year": 2022,
+   "field": "hni",
+   "sub": "nature-connection",
+   "organisms": [
+    "plants",
+    "humans"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "translate"
+   ],
+   "disciplines": [
+    "science"
+   ],
+   "description": "Participants embodied a tree, either in a head-mounted display or on a desktop screen. Across both conditions, the more immersed people felt, the more their nature relatedness rose, although the headset itself did not produce a stronger effect.",
+   "description_zh": "参与者化身一棵树，一组用头显，一组用桌面屏幕。无论哪种条件，人们感到越沉浸，与自然的联结感提升得越多；但头显本身并没有带来更强的效果。",
+   "idea_en": "How immersed people feel while being a tree matters more than which device they use.",
+   "idea_zh": "化身为树时的沉浸程度，比使用哪种设备更重要。",
+   "method": "Mixed-methods experiment (N = 28) comparing immersive VR and desktop viewing of the same tree-embodiment experience, with nature-relatedness, perspective-taking and immersion measures.",
+   "method_zh": "混合方法实验（N = 28），比较同一段化身树木体验在沉浸式 VR 与桌面屏幕上的效果，测量自然联结、换位思考和沉浸感。",
+   "images": [
+    "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-022-05184-0/MediaObjects/41598_2022_5184_Fig1_HTML.png"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41598-022-05184-0",
+    "doi": "10.1038/s41598-022-05184-0",
+    "arxiv": "",
+    "venue": "Scientific Reports 12, 2022",
+    "title": "Becoming nature: effects of embodying a tree in immersive virtual reality on nature relatedness"
+   },
+   "source_url": "https://www.nature.com/articles/s41598-022-05184-0",
+   "video": {},
+   "xr": [
+    "embody",
+    "nature"
+   ],
+   "added": "2026-12-22"
   },
   {
    "id": "sarah-selby--between-the-lines",
@@ -115776,6 +116423,9 @@
     "care",
     "interface"
    ],
+   "xr": [
+    "animals"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -121962,6 +122612,59 @@
    "added": "2026-09-27"
   },
   {
+   "also": [
+    "hni"
+   ],
+   "keywords": [
+    "animal VR",
+    "survey",
+    "Iain Couzin",
+    "immersion",
+    "behavioural neuroscience"
+   ],
+   "id": "hemal-naik--animals-in-virtual-environments",
+   "creator_ids": [
+    "hemal-naik"
+   ],
+   "title": "Animals in Virtual Environments",
+   "year": 2020,
+   "field": "aci",
+   "sub": "aci-theory",
+   "organisms": [
+    "animals",
+    "insects"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "science",
+    "interaction"
+   ],
+   "description": "A survey, written for the VR and visualisation community, of virtual environments built for animals in neuroscience and behaviour research — from tethered insects and head-fixed mice to freely moving fish — and of what VR research on humans could learn from them.",
+   "description_zh": "一篇面向 VR 与可视化社区的综述，梳理了神经科学和行为学研究中为动物构建的虚拟环境——从被固定的昆虫、头部固定的小鼠到自由游动的鱼——并讨论人类 VR 研究能从中学到什么。",
+   "idea_en": "Animal VR is a parallel field to human VR, with its own answers about presence and immersion.",
+   "idea_zh": "动物 VR 是与人类 VR 平行的一个领域，对临场感和沉浸感有自己的答案。",
+   "method": "Literature review organised by species, display, tracking and the kind of immersion each setup achieves.",
+   "method_zh": "文献综述，按物种、显示方式、追踪方式以及每种装置所达到的沉浸类型来组织。",
+   "paper": {
+    "url": "https://doi.org/10.1109/TVCG.2020.2973063",
+    "doi": "10.1109/tvcg.2020.2973063",
+    "arxiv": "1912.12763",
+    "venue": "IEEE TVCG 26(5), IEEE VR 2020",
+    "title": "Animals in Virtual Environments"
+   },
+   "source_url": "https://arxiv.org/abs/1912.12763",
+   "video": {},
+   "images": [],
+   "xr": [
+    "animals",
+    "theory"
+   ],
+   "added": "2026-12-22"
+  },
+  {
    "id": "carvey-ehren-maigue--aureus",
    "creator_ids": [
     "carvey-ehren-maigue"
@@ -122802,6 +123505,9 @@
    "approaches": [
     "co-create"
    ],
+   "xr": [
+    "animals"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -123166,6 +123872,61 @@
     "product"
    ],
    "added": "2026-09-28"
+  },
+  {
+   "also": [
+    "mth"
+   ],
+   "keywords": [
+    "virtual nature",
+    "ERA framework",
+    "green exercise",
+    "restoration",
+    "substitution"
+   ],
+   "id": "sigbjorn-litleskare--era-virtual-nature",
+   "creator_ids": [
+    "sigbjorn-litleskare"
+   ],
+   "title": "Enable, Reconnect and Augment: A New ERA of Virtual Nature Research and Application",
+   "year": 2020,
+   "field": "hni",
+   "sub": "hni-theory",
+   "organisms": [
+    "ecosystems",
+    "humans"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "science",
+    "theory"
+   ],
+   "description": "A conceptual paper that proposes three roles for virtual nature: to enable nature experiences for people who cannot get outdoors, to reconnect people with real nature, and to augment outdoor experiences — and warns against treating virtual nature as a replacement.",
+   "description_zh": "一篇概念性论文，为虚拟自然提出三种角色：让无法外出的人也能体验自然（使能），让人重新与真实自然连接（重连），以及增强户外体验（增强）；并警告不要把虚拟自然当作替代品。",
+   "idea_en": "Design virtual nature as a bridge to real nature, not a substitute for it.",
+   "idea_zh": "把虚拟自然设计成通往真实自然的桥梁，而不是它的替代品。",
+   "method": "Narrative review of virtual nature studies organised into the ERA framework, with a research agenda.",
+   "method_zh": "对虚拟自然研究的叙述性综述，以 ERA 框架组织，并提出研究议程。",
+   "images": [
+    "https://mdpi-res.com/ijerph/ijerph-17-01738/article_deploy/html/images/ijerph-17-01738-g001.png"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.3390/ijerph17051738",
+    "doi": "10.3390/ijerph17051738",
+    "arxiv": "",
+    "venue": "International Journal of Environmental Research and Public Health 17(5), 2020",
+    "title": "Enable, Reconnect and Augment: A New ERA of Virtual Nature Research and Application"
+   },
+   "source_url": "https://www.mdpi.com/1660-4601/17/5/1738",
+   "video": {},
+   "xr": [
+    "nature",
+    "theory"
+   ],
+   "added": "2026-12-22"
   },
   {
    "id": "merlin-sheldrake--entangled-life",
@@ -124943,6 +125704,55 @@
     "material"
    ],
    "added": "2026-09-27"
+  },
+  {
+   "also": [],
+   "keywords": [
+    "human echolocation",
+    "virtual acoustics",
+    "binaural",
+    "navigation",
+    "Durham University"
+   ],
+   "id": "lore-thaler--virtual-echo-acoustic-space",
+   "creator_ids": [
+    "lore-thaler"
+   ],
+   "title": "Navigation and perception of spatial layout in virtual echo-acoustic space",
+   "year": 2020,
+   "field": "hni",
+   "sub": "umwelt",
+   "organisms": [
+    "humans",
+    "animals"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "translate"
+   ],
+   "disciplines": [
+    "science"
+   ],
+   "description": "Fourteen blindfolded sighted people trained for 20 sessions over 10 weeks to navigate virtual routes by echoes alone. They became faster and collided less, and three blind echolocation experts completed the same tasks without training, validating the virtual echo space.",
+   "description_zh": "14 名蒙眼的明眼人在 10 周内进行了 20 次训练，只靠回声在虚拟路线中导航。他们变得更快、碰撞更少；三位失明的回声定位专家未经训练也完成了同样的任务，验证了这个虚拟回声空间。",
+   "idea_en": "A virtual acoustic world can train a bat-like sense in ordinary people.",
+   "idea_zh": "虚拟声学世界可以在普通人身上训练出类似蝙蝠的感官。",
+   "method": "Virtual echo-acoustic environments rendered binaurally over headphones, with navigation (collisions, time) and spatial-layout judgements measured before and after training.",
+   "method_zh": "通过耳机双耳渲染的虚拟回声声学环境，在训练前后测量导航表现（碰撞、用时）和对空间布局的判断。",
+   "paper": {
+    "url": "https://doi.org/10.1016/j.cognition.2020.104185",
+    "doi": "10.1016/j.cognition.2020.104185",
+    "arxiv": "",
+    "venue": "Cognition 197, 2020",
+    "title": "Navigation and perception of spatial layout in virtual echo-acoustic space"
+   },
+   "source_url": "https://doi.org/10.1016/j.cognition.2020.104185",
+   "video": {},
+   "images": [],
+   "xr": [
+    "umwelt"
+   ],
+   "added": "2026-12-22"
   },
   {
    "id": "elias-pfuner--nemo",
@@ -126727,6 +127537,56 @@
    "added": "2026-09-27"
   },
   {
+   "also": [],
+   "keywords": [
+    "conservation VR",
+    "360 video",
+    "donation",
+    "coral reef",
+    "empathy"
+   ],
+   "id": "katherine-m-nelson--vr-conservation-fundraising",
+   "creator_ids": [
+    "katherine-m-nelson"
+   ],
+   "title": "Virtual reality as a tool for environmental conservation and fundraising",
+   "year": 2020,
+   "field": "hni",
+   "sub": "hni-theory",
+   "organisms": [
+    "ecosystems",
+    "humans"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "science"
+   ],
+   "description": "Field experiments with 1,006 people in Indonesia compared a five-minute coral reef film shown as 360-degree VR or as flat film, with a positive or negative message, followed by a chance to donate. Among tourists, the 360-degree film with a negative message drew the largest donations.",
+   "description_zh": "在印度尼西亚对 1006 人进行的现场实验：一部五分钟的珊瑚礁影片以 360 度 VR 或普通单向画面播放，配以正面或负面信息，看完后可以捐款。在游客样本中，配负面信息的 360 度影片募得的捐款最多。",
+   "idea_en": "Immersion and message framing together decide whether a VR nature film turns into action.",
+   "idea_zh": "沉浸程度和信息框架共同决定一部 VR 自然影片能否转化为行动。",
+   "method": "2×2 field experiment (360-degree vs unidirectional film in a headset, positive vs negative framing) plus a no-video control, measuring emotions and real donations.",
+   "method_zh": "2×2 现场实验（头显中的 360 度影片对比单向影片，正面对比负面框架），另设无视频对照组，测量情绪和真实捐款。",
+   "paper": {
+    "url": "https://doi.org/10.1371/journal.pone.0223631",
+    "doi": "10.1371/journal.pone.0223631",
+    "arxiv": "",
+    "venue": "PLOS ONE 15(4), 2020",
+    "title": "Virtual reality as a tool for environmental conservation and fundraising"
+   },
+   "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0223631",
+   "video": {},
+   "images": [],
+   "xr": [
+    "nature",
+    "theory"
+   ],
+   "added": "2026-12-22"
+  },
+  {
    "id": "werewool--protein-fibres",
    "creator_ids": [
     "werewool"
@@ -127867,6 +128727,58 @@
     "art"
    ],
    "added": "2026-09-28"
+  },
+  {
+   "also": [
+    "aci"
+   ],
+   "keywords": [
+    "animal avatars",
+    "body ownership",
+    "VR games",
+    "scorpion",
+    "rhino",
+    "bird"
+   ],
+   "id": "andrey-krekhov--beyond-human",
+   "creator_ids": [
+    "andrey-krekhov"
+   ],
+   "title": "Beyond Human: Animals as an Escape from Stereotype Avatars in Virtual Reality Games",
+   "year": 2019,
+   "field": "hni",
+   "sub": "umwelt",
+   "organisms": [
+    "animals",
+    "humans"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "translate"
+   ],
+   "disciplines": [
+    "interaction"
+   ],
+   "description": "Players embodied a scorpion, a rhino and a bird in VR, with controls and game mechanics built on each animal's abilities, such as a stinging tail or wings. They enjoyed the nonhuman bodies, and the stronger their sense of owning the avatar, the more they enjoyed the game.",
+   "description_zh": "玩家在 VR 中化身蝎子、犀牛和鸟，操控方式和游戏机制都围绕每种动物的能力设计，比如带毒刺的尾巴或翅膀。玩家很享受这些非人类身体，而且对化身的身体拥有感越强，游戏乐趣就越高。",
+   "idea_en": "Animal bodies are a design space for VR avatars, not a novelty.",
+   "idea_zh": "动物身体是 VR 化身的一片设计空间，而不只是噱头。",
+   "method": "User study with head-mounted VR and body tracking, mapping human movement onto a six-legged tailed scorpion, a quadruped rhino and a winged bird, measured with body-ownership and enjoyment questionnaires.",
+   "method_zh": "用户研究：头显 VR 加身体追踪，把人的动作映射到带尾的蝎子、四足的犀牛和有翼的鸟身上，用身体拥有感和游戏乐趣问卷测量。",
+   "paper": {
+    "url": "https://doi.org/10.1145/3311350.3347172",
+    "doi": "10.1145/3311350.3347172",
+    "arxiv": "",
+    "venue": "CHI PLAY 2019",
+    "title": "Beyond Human: Animals as an Escape from Stereotype Avatars in Virtual Reality Games"
+   },
+   "source_url": "https://doi.org/10.1145/3311350.3347172",
+   "video": {},
+   "images": [],
+   "xr": [
+    "embody"
+   ],
+   "added": "2026-12-22"
   },
   {
    "id": "elissa-brunato--bio-iridescent-sequin",
@@ -136254,6 +137166,55 @@
    "added": "2026-09-27"
   },
   {
+   "also": [],
+   "keywords": [
+    "echolocation",
+    "audio game",
+    "bat",
+    "accessibility",
+    "virtual environment"
+   ],
+   "id": "ronny-andrade--echo-house",
+   "creator_ids": [
+    "ronny-andrade"
+   ],
+   "title": "Echo-House: Exploring a Virtual Environment by Using Echolocation",
+   "year": 2018,
+   "field": "hni",
+   "sub": "umwelt",
+   "organisms": [
+    "humans",
+    "animals"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "translate"
+   ],
+   "disciplines": [
+    "interaction"
+   ],
+   "description": "A virtual house that people explore by listening to simulated echoes, as bats and some blind people do, built to make virtual environments accessible to blind and visually impaired users. Echolocation gave participants a better sense of the space, though they needed support to move through it with confidence.",
+   "description_zh": "一座靠聆听模拟回声来探索的虚拟房屋，就像蝙蝠和部分盲人所做的那样，目的是让盲人和视障用户也能进入虚拟环境。回声定位让参与者对空间有了更好的感知，但他们需要额外支持才能自信地在其中移动。",
+   "idea_en": "Echolocation can be learned as a game, opening an animal sense to people.",
+   "idea_zh": "回声定位可以作为一种游戏来学习，把一种动物感官向人打开。",
+   "method": "Game-engine environment with simulated sound reflections played over headphones, evaluated in a user study of orientation and mobility.",
+   "method_zh": "游戏引擎环境，通过耳机播放模拟的声波反射，并以定向与行动能力为重点进行用户研究评估。",
+   "paper": {
+    "url": "https://doi.org/10.1145/3292147.3292163",
+    "doi": "10.1145/3292147.3292163",
+    "arxiv": "",
+    "venue": "OzCHI 2018",
+    "title": "Echo-House: Exploring a Virtual Environment by Using Echolocation"
+   },
+   "source_url": "https://doi.org/10.1145/3292147.3292163",
+   "video": {},
+   "images": [],
+   "xr": [
+    "umwelt"
+   ],
+   "added": "2026-12-22"
+  },
+  {
    "id": "strange-loop-games--eco",
    "creator_ids": [
     "strange-loop-games"
@@ -136906,6 +137867,59 @@
    "added": "2026-09-27"
   },
   {
+   "also": [],
+   "keywords": [
+    "ocean acidification",
+    "Stanford Ocean Acidification Experience",
+    "climate education",
+    "VR field trip",
+    "coral reef"
+   ],
+   "id": "david-markowitz--vr-field-trips-climate",
+   "creator_ids": [
+    "david-markowitz",
+    "jeremy-bailenson"
+   ],
+   "title": "Immersive Virtual Reality Field Trips Facilitate Learning About Climate Change",
+   "year": 2018,
+   "field": "hni",
+   "sub": "digital-nature",
+   "organisms": [
+    "ecosystems",
+    "animals",
+    "humans"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "translate"
+   ],
+   "disciplines": [
+    "science"
+   ],
+   "description": "Four studies with students and adults used the Stanford Ocean Acidification Experience, a VR field trip to an underwater reef where visitors watch carbon dioxide enter the sea and see marine life decline. Learning gains grew with how much people explored the scene.",
+   "description_zh": "四项面向学生和成人的研究使用了“斯坦福海洋酸化体验”：一次 VR 水下礁石实地考察，体验者看着二氧化碳进入海水，看到海洋生物衰退。人们在场景中探索得越多，学到的越多。",
+   "idea_en": "A VR trip to a place you cannot visit can teach invisible processes like acidification.",
+   "idea_zh": "一次去往无法亲临之地的 VR 旅行，可以教会人们像海洋酸化这样看不见的过程。",
+   "method": "Head-mounted VR lessons in classrooms and labs, with knowledge tests before and after and logged head movement as a measure of exploration.",
+   "method_zh": "在课堂和实验室中进行的头显 VR 课程，前后测知识，并记录头部运动来衡量探索程度。",
+   "images": [
+    "https://www.frontiersin.org/files/Articles/421569/xml-images/fpsyg-09-02364-g0001.webp"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.3389/fpsyg.2018.02364",
+    "doi": "10.3389/fpsyg.2018.02364",
+    "arxiv": "",
+    "venue": "Frontiers in Psychology 9, 2018",
+    "title": "Immersive Virtual Reality Field Trips Facilitate Learning About Climate Change"
+   },
+   "source_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.02364/full",
+   "video": {},
+   "xr": [
+    "nature"
+   ],
+   "added": "2026-12-22"
+  },
+  {
    "id": "ursula-damm--insect-songs",
    "creator_ids": [
     "ursula-damm"
@@ -136954,6 +137968,60 @@
     "art"
    ],
    "added": "2026-09-27"
+  },
+  {
+   "also": [
+    "ecoart",
+    "aci"
+   ],
+   "keywords": [
+    "Inside Tumucumaque",
+    "Filmtank",
+    "Interactive Media Foundation",
+    "Artificial Rome",
+    "Museum für Naturkunde",
+    "ZKM",
+    "animal perception"
+   ],
+   "id": "filmtank--inside-tumucumaque",
+   "creator_ids": [
+    "filmtank"
+   ],
+   "title": "Inside Tumucumaque",
+   "year": 2018,
+   "field": "hni",
+   "sub": "umwelt",
+   "organisms": [
+    "animals",
+    "ecosystems"
+   ],
+   "kind": "artwork",
+   "approaches": [
+    "translate"
+   ],
+   "disciplines": [
+    "art",
+    "science"
+   ],
+   "description": "A VR installation set in a clearing of Brazil's Tumucumaque rainforest reserve, premiered at ZKM Karlsruhe in April 2018. Visitors take on the bodies of five endemic animals — black caiman, harpy eagle, vampire bat, poison frog and goliath tarantula — and experience the same place through each one's perception.",
+   "description_zh": "以巴西 Tumucumaque 雨林保护区中一片林间空地为场景的 VR 装置，2018 年 4 月在 ZKM 卡尔斯鲁厄首展。观众依次化身五种当地特有动物——黑凯门鳄、角雕、吸血蝠、箭毒蛙和亚马逊巨人食鸟蛛——通过它们各自的感知去体验同一个地方。",
+   "idea_en": "One place, five umwelten: switching bodies shows how differently a rainforest exists for each species.",
+   "idea_zh": "同一个地方，五种环境界：换一具身体，就会看到雨林对每个物种来说有多么不同。",
+   "method": "Real-time stylised VR environment developed by Artificial Rome with scientific input from the Museum für Naturkunde Berlin, translating each animal's senses into visual and sound effects a human can perceive.",
+   "method_zh": "由 Artificial Rome 开发的风格化实时 VR 环境，柏林自然历史博物馆提供科学支持，把每种动物的感官转译为人能感知的视觉和声音效果。",
+   "images": [
+    "https://www.datocms-assets.com/354/1537879238-frognight.jpg?w=800&auto=compress%2Cenhance&fm=jpg",
+    "https://www.datocms-assets.com/354/1537879253-harpyie02s.jpg?w=800&auto=compress%2Cenhance&fm=jpg"
+   ],
+   "source_url": "https://www.filmtank.de/en/productions/installations-and-vr/inside-tumucumaque/",
+   "video": {},
+   "paper": {},
+   "xr": [
+    "umwelt",
+    "embody",
+    "art"
+   ],
+   "added": "2026-12-22"
   },
   {
    "id": "spela-petric--reading-lips",
@@ -139907,6 +140975,56 @@
     "interaction"
    ],
    "added": "2026-09-27"
+  },
+  {
+   "also": [
+    "aci"
+   ],
+   "keywords": [
+    "VR animals",
+    "body ownership",
+    "avatar control mapping",
+    "CHI PLAY"
+   ],
+   "id": "andrey-krekhov--vr-animals",
+   "creator_ids": [
+    "andrey-krekhov"
+   ],
+   "title": "VR Animals: Surreal Body Ownership in Virtual Reality Games",
+   "year": 2018,
+   "field": "hni",
+   "sub": "umwelt",
+   "organisms": [
+    "animals",
+    "humans"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "translate"
+   ],
+   "disciplines": [
+    "interaction"
+   ],
+   "description": "Work in progress that compares five ways to control three animals in VR, from a third-person companion view to first-person full-body tracking. An exploratory study suggested that virtual body ownership also works for animal bodies.",
+   "description_zh": "一项进行中的研究，比较了在 VR 中操控三种动物的五种方式，从第三人称“伙伴”视角到第一人称全身追踪。探索性研究表明，虚拟身体拥有感同样适用于动物身体。",
+   "idea_en": "How you map human limbs onto an animal body decides whether players feel they are that animal.",
+   "idea_zh": "如何把人的四肢映射到动物身体上，决定了玩家是否觉得自己就是那只动物。",
+   "method": "Prototype VR environment with five control schemes for three animals, evaluated in an exploratory study with interviews.",
+   "method_zh": "原型 VR 环境，为三种动物设计了五种操控方式，通过探索性研究和访谈来评估。",
+   "paper": {
+    "url": "https://doi.org/10.1145/3270316.3271531",
+    "doi": "10.1145/3270316.3271531",
+    "arxiv": "",
+    "venue": "CHI PLAY 2018 Extended Abstracts",
+    "title": "VR Animals: Surreal Body Ownership in Virtual Reality Games"
+   },
+   "source_url": "https://doi.org/10.1145/3270316.3271531",
+   "video": {},
+   "images": [],
+   "xr": [
+    "embody"
+   ],
+   "added": "2026-12-22"
   },
   {
    "id": "oron-catts--vapour-meat",
@@ -142866,6 +143984,9 @@
     "interface",
     "care"
    ],
+   "xr": [
+    "animals"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -145612,6 +146733,110 @@
    "added": "2026-09-28"
   },
   {
+   "also": [
+    "hni"
+   ],
+   "keywords": [
+    "FreemoVR",
+    "Drosophila",
+    "zebrafish",
+    "mouse",
+    "closed-loop VR",
+    "Andrew Straw"
+   ],
+   "id": "straw-lab--freemovr",
+   "creator_ids": [
+    "straw-lab"
+   ],
+   "title": "Virtual reality for freely moving animals (FreemoVR)",
+   "year": 2017,
+   "field": "aci",
+   "sub": "aci-theory",
+   "organisms": [
+    "animals",
+    "insects"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "interface"
+   ],
+   "disciplines": [
+    "science"
+   ],
+   "description": "FreemoVR puts freely flying fruit flies, swimming zebrafish and walking mice into virtual worlds that update to each animal's tracked eye position, so a virtual post or a virtual school of fish looks solid from wherever the animal goes.",
+   "description_zh": "FreemoVR 让自由飞行的果蝇、游动的斑马鱼和行走的小鼠置身虚拟世界中，画面随追踪到的动物眼睛位置实时更新，使一根虚拟柱子或一群虚拟鱼无论从哪里看都像实物。",
+   "idea_en": "Animals can be immersed without being tied down if the display follows their own point of view.",
+   "idea_zh": "只要显示画面跟随动物自己的视点，就能让它沉浸其中，而不必把它固定住。",
+   "method": "Real-time 3D tracking of the animal combined with perspective-corrected rendering on the arena's walls and floor, tested with flies, fish and mice.",
+   "method_zh": "实时三维追踪动物，在场地的墙面与地面上进行透视校正渲染，在果蝇、鱼和小鼠身上验证。",
+   "images": [
+    "https://www.imp.ac.at/fileadmin/_processed_/a/d/csm_freemovr-fish_1a6145e335.jpg",
+    "https://strawlab.org/assets/freemovr/freemovr-principle.png"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/nmeth.4399",
+    "doi": "10.1038/nmeth.4399",
+    "arxiv": "",
+    "venue": "Nature Methods 14, 2017",
+    "title": "Virtual reality for freely moving animals"
+   },
+   "source_url": "https://strawlab.org/freemovr",
+   "video": {},
+   "xr": [
+    "animals"
+   ],
+   "added": "2026-12-22"
+  },
+  {
+   "also": [],
+   "keywords": [
+    "rodent VR",
+    "spherical treadmill",
+    "gerbil",
+    "navigation",
+    "spatial cognition"
+   ],
+   "id": "kay-thurley--vr-systems-for-rodents",
+   "creator_ids": [
+    "kay-thurley"
+   ],
+   "title": "Virtual reality systems for rodents",
+   "year": 2017,
+   "field": "aci",
+   "sub": "aci-theory",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "science"
+   ],
+   "description": "A review of the virtual reality systems used with rats, mice and gerbils: treadmills and air-floated balls, projection domes and screens, and the trade-offs between restraint, immersion and natural movement.",
+   "description_zh": "综述用于大鼠、小鼠和沙鼠的虚拟现实系统：跑步机和气浮球、投影穹顶与屏幕，以及在约束、沉浸与自然运动之间的取舍。",
+   "idea_en": "Every rodent VR is a design compromise between what the animal can do and what the experimenter can measure.",
+   "idea_zh": "每一套啮齿动物 VR 都是一种设计妥协：在动物能做什么和实验者能测什么之间取舍。",
+   "method": "Narrative review of hardware, software and behavioural paradigms for rodent VR.",
+   "method_zh": "对啮齿动物 VR 的硬件、软件和行为范式进行的叙述性综述。",
+   "paper": {
+    "url": "https://doi.org/10.1093/cz/zow070",
+    "doi": "10.1093/cz/zow070",
+    "arxiv": "",
+    "venue": "Current Zoology 63(1), 2017",
+    "title": "Virtual reality systems for rodents"
+   },
+   "source_url": "https://doi.org/10.1093/cz/zow070",
+   "video": {},
+   "images": [],
+   "xr": [
+    "animals",
+    "theory"
+   ],
+   "added": "2026-12-22"
+  },
+  {
    "id": "tracy-fullerton--walden-a-game",
    "creator_ids": [
     "tracy-fullerton"
@@ -148150,6 +149375,59 @@
    "added": "2026-09-27"
   },
   {
+   "also": [
+    "mth"
+   ],
+   "keywords": [
+    "animal embodiment",
+    "cow",
+    "coral",
+    "inclusion of nature in self",
+    "Virtual Human Interaction Lab"
+   ],
+   "id": "sun-joo-grace-ahn--experiencing-nature-embodying-animals",
+   "creator_ids": [
+    "sun-joo-grace-ahn",
+    "jeremy-bailenson"
+   ],
+   "title": "Experiencing Nature: Embodying Animals in Immersive Virtual Environments Increases Inclusion of Nature in Self and Involvement With Nature",
+   "year": 2016,
+   "field": "hni",
+   "sub": "nature-connection",
+   "organisms": [
+    "animals",
+    "humans"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "translate"
+   ],
+   "disciplines": [
+    "science",
+    "interaction"
+   ],
+   "description": "Participants in immersive VR either became a cow on its way to a slaughterhouse or a coral on an acidifying reef, or watched the same events on video. Embodying the animal increased how much people felt nature to be part of themselves and their concern for it.",
+   "description_zh": "参与者在沉浸式 VR 中要么化身一头被送往屠宰场的奶牛，要么化身一片正在酸化的珊瑚礁上的珊瑚；对照组则以视频观看同样的场景。化身动物让人更觉得自然是自我的一部分，也更关心自然。",
+   "idea_en": "Being the animal, not watching it, is what moves people's sense of connection with nature.",
+   "idea_zh": "真正改变人与自然联结感的，是“成为”动物，而不是“观看”动物。",
+   "method": "Lab experiments with head-mounted displays and full-body tracking (crawling on all fours as a cow), compared with video conditions, measured by the Inclusion of Nature in Self scale and follow-up behaviour.",
+   "method_zh": "实验室实验：使用头显与全身追踪（化身奶牛时四肢着地爬行），与视频条件对比，用“自我中的自然”量表和后续行为来测量。",
+   "paper": {
+    "url": "https://doi.org/10.1111/jcc4.12173",
+    "doi": "10.1111/jcc4.12173",
+    "arxiv": "",
+    "venue": "Journal of Computer-Mediated Communication 21(6), 2016",
+    "title": "Experiencing Nature: Embodying Animals in Immersive Virtual Environments Increases Inclusion of Nature in Self and Involvement With Nature"
+   },
+   "source_url": "https://doi.org/10.1111/jcc4.12173",
+   "video": {},
+   "images": [],
+   "xr": [
+    "embody"
+   ],
+   "added": "2026-12-22"
+  },
+  {
    "id": "rachel-armstrong--experimental-architecture-unconventional-computing",
    "creator_ids": [
     "rachel-armstrong"
@@ -149047,6 +150325,9 @@
    "approaches": [
     "translate"
    ],
+   "xr": [
+    "art"
+   ],
    "disciplines": [
     "art"
    ],
@@ -149491,6 +150772,60 @@
     "science"
    ],
    "added": "2026-09-27"
+  },
+  {
+   "also": [
+    "hni"
+   ],
+   "keywords": [
+    "praying mantis",
+    "stereopsis",
+    "3D glasses",
+    "insect cinema",
+    "Jenny Read",
+    "Newcastle University"
+   ],
+   "id": "vivek-nityananda--insect-3d-cinema",
+   "creator_ids": [
+    "vivek-nityananda"
+   ],
+   "title": "Insect stereopsis demonstrated using a 3D insect cinema",
+   "year": 2016,
+   "field": "aci",
+   "sub": "aci-theory",
+   "organisms": [
+    "insects"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "translate"
+   ],
+   "disciplines": [
+    "science"
+   ],
+   "description": "Praying mantises wearing tiny coloured 3D glasses, fixed with beeswax, watched a 3D film of a simulated bug. They struck at it only when the stereo depth placed it within catching range, proving that mantises see in 3D.",
+   "description_zh": "戴着用蜂蜡固定的小号彩色 3D 眼镜的螳螂，观看一部模拟小虫的 3D 影片。只有当立体深度把小虫放在可捕捉的距离内时，螳螂才会出击，证明了螳螂拥有立体视觉。",
+   "idea_en": "A cinema can be rebuilt for an insect's eyes, and its reactions tell us how it sees.",
+   "idea_zh": "电影院可以为昆虫的眼睛重建，而它的反应会告诉我们它如何看世界。",
+   "method": "Anaglyph 3D display with colour filters chosen for mantis photoreceptors, glasses attached with beeswax, and strike behaviour scored against simulated depth.",
+   "method_zh": "红绿立体显示，滤色片按螳螂的感光细胞选择，眼镜用蜂蜡粘贴，以出击行为对照模拟深度来评分。",
+   "images": [
+    "https://pxl-nclacuk.terminalfour.net/filters:quality(70)/filters:format(webp)/prod01/channel_8/press/mediav8/press-office/legacy/2016/wwwnclacuk/press-office/images/press-releases-legacy/mantis-on-table-standard-image.jpg",
+    "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fsrep18718/MediaObjects/41598_2016_Article_BFsrep18718_Fig1_HTML.jpg"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/srep18718",
+    "doi": "10.1038/srep18718",
+    "arxiv": "",
+    "venue": "Scientific Reports 6, 2016",
+    "title": "Insect stereopsis demonstrated using a 3D insect cinema"
+   },
+   "source_url": "https://www.ncl.ac.uk/press/articles/archive/2016/01/3dglassesformantises",
+   "video": {},
+   "xr": [
+    "animals"
+   ],
+   "added": "2026-12-22"
   },
   {
    "id": "anthony-atala--itop",
@@ -153414,6 +154749,54 @@
    "added": "2026-09-27"
   },
   {
+   "also": [],
+   "keywords": [
+    "jumping spider",
+    "Salticidae",
+    "spherical treadmill",
+    "virtual prey",
+    "arachnid cognition"
+   ],
+   "id": "tina-peckmezian--spider-vr",
+   "creator_ids": [
+    "tina-peckmezian"
+   ],
+   "title": "A virtual reality paradigm for the study of visually mediated behaviour and cognition in spiders",
+   "year": 2015,
+   "field": "aci",
+   "sub": "aci-theory",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "interface"
+   ],
+   "disciplines": [
+    "science"
+   ],
+   "description": "A virtual reality setup for jumping spiders: a tethered spider walks on a floating ball while the scene on a screen responds to its steps, making it possible to test what a spider sees and learns under controlled conditions.",
+   "description_zh": "为跳蛛搭建的虚拟现实装置：被固定的蜘蛛在漂浮球上行走，屏幕上的场景随它的步伐变化，从而可以在受控条件下测试蜘蛛看到了什么、学会了什么。",
+   "idea_en": "Even an animal with eight eyes and a tiny brain can be given a virtual world it treats as real.",
+   "idea_zh": "即便是长着八只眼、脑子很小的动物，也能获得一个它当真的虚拟世界。",
+   "method": "Tethered spider on an air-supported spherical treadmill in front of a display, with closed-loop rendering of virtual stimuli (details likely as in insect VR rigs).",
+   "method_zh": "把蜘蛛固定在气浮球形跑步机上，面对显示屏，闭环渲染虚拟刺激。",
+   "paper": {
+    "url": "https://doi.org/10.1016/j.anbehav.2015.06.018",
+    "doi": "10.1016/j.anbehav.2015.06.018",
+    "arxiv": "",
+    "venue": "Animal Behaviour 107, 2015",
+    "title": "A virtual reality paradigm for the study of visually mediated behaviour and cognition in spiders"
+   },
+   "source_url": "https://doi.org/10.1016/j.anbehav.2015.06.018",
+   "video": {},
+   "images": [],
+   "xr": [
+    "animals"
+   ],
+   "added": "2026-12-22"
+  },
+  {
    "id": "tomas-saraceno--aerocene",
    "creator_ids": [
     "tomas-saraceno"
@@ -154918,6 +156301,59 @@
     "art"
    ],
    "added": "2026-09-27"
+  },
+  {
+   "also": [
+    "hni"
+   ],
+   "keywords": [
+    "homuncular flexibility",
+    "Jaron Lanier",
+    "third arm",
+    "avatar embodiment",
+    "body schema"
+   ],
+   "id": "andrea-stevenson-won--homuncular-flexibility",
+   "creator_ids": [
+    "andrea-stevenson-won",
+    "jeremy-bailenson"
+   ],
+   "title": "Homuncular Flexibility in Virtual Reality",
+   "year": 2015,
+   "field": "mth",
+   "sub": "theory",
+   "organisms": [
+    "humans"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "interaction",
+    "science"
+   ],
+   "description": "Tests Jaron Lanier's idea that people can learn to control bodies very different from their own. Participants learned to use avatars with a third arm or with arms and legs remapped to each other, and performed well after short practice.",
+   "description_zh": "检验 Jaron Lanier 的设想：人能学会操控与自己截然不同的身体。参与者学习使用多出第三只手臂、或手臂与腿的控制被互换的化身，经过短暂练习后表现良好。",
+   "idea_en": "The body schema is plastic enough that non-human bodies are learnable, which is the premise of every animal avatar.",
+   "idea_zh": "身体图式足够可塑，非人类的身体是可以学会的——这正是所有动物化身的前提。",
+   "method": "Two experiments with full-body tracking and head-mounted displays, mapping rotations of the wrists or swapping limb control onto novel avatar limbs, measured by task performance.",
+   "method_zh": "两项实验，使用全身追踪和头显，把手腕旋转映射到新增的化身肢体上，或互换四肢控制，以任务表现来衡量。",
+   "paper": {
+    "url": "https://doi.org/10.1111/jcc4.12107",
+    "doi": "10.1111/jcc4.12107",
+    "arxiv": "",
+    "venue": "Journal of Computer-Mediated Communication 20(3), 2015",
+    "title": "Homuncular Flexibility in Virtual Reality"
+   },
+   "source_url": "https://doi.org/10.1111/jcc4.12107",
+   "video": {},
+   "images": [],
+   "xr": [
+    "embody",
+    "theory"
+   ],
+   "added": "2026-12-22"
   },
   {
    "id": "interactive-architecture-lab--hortum-machina-b",
@@ -160066,6 +161502,108 @@
    "added": "2026-11-13"
   },
   {
+   "also": [
+    "aci"
+   ],
+   "keywords": [
+    "Second Livestock",
+    "chicken",
+    "factory farming",
+    "Oculus Rift",
+    "design fiction",
+    "satire"
+   ],
+   "id": "austin-stewart--second-livestock",
+   "creator_ids": [
+    "austin-stewart"
+   ],
+   "title": "Second Livestock",
+   "year": 2014,
+   "field": "speculation",
+   "sub": "design-fiction",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "speculative",
+   "approaches": [
+    "speculate"
+   ],
+   "disciplines": [
+    "speculative",
+    "art"
+   ],
+   "description": "A satirical proposal to fit caged, factory-farmed chickens with VR headsets and omnidirectional treadmills so they could roam a shared virtual free range without leaving their cages. Stewart presented it deadpan, with a working demo for humans built from an Oculus Rift and a walking ball.",
+   "description_zh": "一个讽刺性提案：给关在笼中的工厂化养殖鸡戴上 VR 头显、装上全向跑步机，让它们足不出笼就能在共享的虚拟“散养场”里漫步。Stewart 一本正经地展示它，还为人类观众做了一个由 Oculus Rift 和行走球组成的可用演示。",
+   "idea_en": "VR built 'for' animals can expose the logic of confinement instead of fixing it.",
+   "idea_zh": "“为动物打造”的 VR 恰恰可以揭示圈养的逻辑，而不是解决它。",
+   "method": "Fictional product presentation with a functioning human prototype (Oculus Rift headset and custom omnidirectional treadmill) and a virtual pasture environment.",
+   "method_zh": "虚构的产品发布会，配一个可运行的人类原型（Oculus Rift 头显加定制全向跑步机）和一个虚拟牧场环境。",
+   "video": {
+    "url": "https://vimeo.com/104902241",
+    "platform": "vimeo",
+    "id": "104902241",
+    "thumbnail": "https://i.vimeocdn.com/video/487562777-577c8760d7d84af741f34dfeca82372acd64360de9a512e834f1c9dfea84e49a-d?f=webp&region=us",
+    "embeddable": true
+   },
+   "source_url": "https://www.cbsnews.com/news/virtual-reality-for-chickens/",
+   "images": [],
+   "paper": {},
+   "xr": [
+    "animals"
+   ],
+   "added": "2026-12-22"
+  },
+  {
+   "also": [],
+   "keywords": [
+    "virtual tree",
+    "chainsaw",
+    "embodied experience",
+    "paper use",
+    "environmental locus of control"
+   ],
+   "id": "sun-joo-grace-ahn--virtual-tree-cutting",
+   "creator_ids": [
+    "sun-joo-grace-ahn",
+    "jeremy-bailenson"
+   ],
+   "title": "Short- and long-term effects of embodied experiences in immersive virtual environments on environmental locus of control and behavior",
+   "year": 2014,
+   "field": "hni",
+   "sub": "digital-nature",
+   "organisms": [
+    "plants",
+    "humans"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "translate"
+   ],
+   "disciplines": [
+    "science"
+   ],
+   "description": "People who cut down a virtual tree in VR with a haptic chainsaw used less paper afterwards than those who read or watched a video about tree cutting, and they kept a stronger sense that their own actions affect the environment a week later.",
+   "description_zh": "在 VR 中用带触觉反馈的“电锯”亲手砍倒一棵虚拟树的人，事后用纸比只阅读或观看砍树视频的人更少，一周后仍更相信自己的行为会影响环境。",
+   "idea_en": "Felt, embodied consequences in VR change environmental behaviour more than descriptions do.",
+   "idea_zh": "在 VR 中亲身感受到的后果，比文字或视频描述更能改变环保行为。",
+   "method": "Between-subjects experiment with a head-mounted display, a vibrating joystick as chainsaw, print and video comparison conditions, and an unobtrusive paper-napkin measure of behaviour.",
+   "method_zh": "组间实验：头显加一个会振动的操纵杆充当电锯，与文字、视频条件比较，并用不显眼的纸巾用量来测量行为。",
+   "paper": {
+    "url": "https://doi.org/10.1016/j.chb.2014.07.025",
+    "doi": "10.1016/j.chb.2014.07.025",
+    "arxiv": "",
+    "venue": "Computers in Human Behavior 39, 2014",
+    "title": "Short- and long-term effects of embodied experiences in immersive virtual environments on environmental locus of control and behavior"
+   },
+   "source_url": "https://doi.org/10.1016/j.chb.2014.07.025",
+   "video": {},
+   "images": [],
+   "xr": [
+    "nature"
+   ],
+   "added": "2026-12-22"
+  },
+  {
    "id": "julian-melchiorri--silk-leaf",
    "creator_ids": [
     "julian-melchiorri"
@@ -160211,6 +161749,61 @@
     "art"
    ],
    "added": "2026-09-27"
+  },
+  {
+   "also": [],
+   "keywords": [
+    "SpiderVision",
+    "field of view",
+    "augmented human",
+    "rear vision",
+    "HMD"
+   ],
+   "id": "kevin-fan--spidervision",
+   "creator_ids": [
+    "kevin-fan"
+   ],
+   "title": "SpiderVision: Extending the Human Field of View for Augmented Awareness",
+   "year": 2014,
+   "field": "hni",
+   "sub": "umwelt",
+   "organisms": [
+    "humans",
+    "animals"
+   ],
+   "kind": "prototype",
+   "approaches": [
+    "translate"
+   ],
+   "disciplines": [
+    "interaction"
+   ],
+   "description": "A head-mounted display with front and rear cameras that lets the wearer see what is happening behind them. The rear view is blended in only when something moves there, giving a near-360-degree awareness inspired by spiders' many eyes.",
+   "description_zh": "一套装有前后摄像头的头戴显示器，让佩戴者看到身后发生的事。只有当身后有东西移动时，后方画面才会叠加进来，带来受蜘蛛多眼启发的近 360 度感知。",
+   "idea_en": "Borrow an animal's field of view, but blend it in only when it matters.",
+   "idea_zh": "借用动物的视野，但只在需要时才叠加进来。",
+   "method": "Video see-through HMD with a rear-facing camera; motion detection triggers a translucent overlay of the rear view on the front view.",
+   "method_zh": "视频透视式头显加后置摄像头；运动检测触发后方画面以半透明方式叠加到前方画面上。",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=QKqzXNQ8j8s",
+    "platform": "youtube",
+    "id": "QKqzXNQ8j8s",
+    "thumbnail": "https://i.ytimg.com/vi/QKqzXNQ8j8s/hqdefault.jpg",
+    "embeddable": true
+   },
+   "paper": {
+    "url": "https://doi.org/10.1145/2582051.2582100",
+    "doi": "10.1145/2582051.2582100",
+    "arxiv": "",
+    "venue": "Augmented Human 2014",
+    "title": "SpiderVision: Extending the Human Field of View for Augmented Awareness"
+   },
+   "source_url": "https://www.media.mit.edu/publications/spidervision-extending-the-human-field-of-view-for-augmented-awareness/",
+   "images": [],
+   "xr": [
+    "umwelt"
+   ],
+   "added": "2026-12-22"
   },
   {
    "id": "cohen-van-balen--sterile",
@@ -162787,6 +164380,56 @@
     "theory"
    ],
    "added": "2026-09-27"
+  },
+  {
+   "also": [],
+   "keywords": [
+    "tail",
+    "body ownership",
+    "extended avatar",
+    "Mel Slater",
+    "motion capture"
+   ],
+   "id": "william-steptoe--human-tails",
+   "creator_ids": [
+    "william-steptoe"
+   ],
+   "title": "Human Tails: Ownership and Control of Extended Humanoid Avatars",
+   "year": 2013,
+   "field": "hni",
+   "sub": "umwelt",
+   "organisms": [
+    "humans",
+    "animals"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "translate"
+   ],
+   "disciplines": [
+    "interaction",
+    "science"
+   ],
+   "description": "Thirty-two participants in a CAVE-like system puppeteered an avatar with a tail growing from its coccyx and used it to block objects. When the tail followed their hip movements rather than moving randomly, they controlled it better, felt more ownership, and were more anxious when virtual threats came at the tail.",
+   "description_zh": "32 名参与者在类 CAVE 系统中操控一个尾椎处长出尾巴的化身，用尾巴去挡开物体。当尾巴跟随他们的臀部动作而不是随机摆动时，他们操控得更好、拥有感更强，面对冲向尾巴的虚拟威胁时也更紧张。",
+   "idea_en": "People can come to own an animal body part they have never had.",
+   "idea_zh": "人可以“拥有”一个自己从未有过的动物身体部位。",
+   "method": "CAVE-like immersive system with full-body motion capture, a tail driven by hip movement, a goal-directed blocking task and a threat test to measure ownership.",
+   "method_zh": "类 CAVE 沉浸式系统加全身动作捕捉，尾巴由臀部运动驱动，配合有目标的阻挡任务和威胁测试来测量拥有感。",
+   "paper": {
+    "url": "https://doi.org/10.1109/TVCG.2013.32",
+    "doi": "10.1109/tvcg.2013.32",
+    "arxiv": "",
+    "venue": "IEEE TVCG 19(4), IEEE VR 2013",
+    "title": "Human Tails: Ownership and Control of Extended Humanoid Avatars"
+   },
+   "source_url": "https://doi.org/10.1109/TVCG.2013.32",
+   "video": {},
+   "images": [],
+   "xr": [
+    "embody"
+   ],
+   "added": "2026-12-22"
   },
   {
    "id": "achim-menges--hygroskin",
@@ -165985,6 +167628,57 @@
    "added": "2026-09-27"
   },
   {
+   "also": [],
+   "keywords": [
+    "FlyVIZ",
+    "360-degree vision",
+    "catadioptric camera",
+    "HMD",
+    "Inria"
+   ],
+   "id": "jerome-ardouin--flyviz",
+   "creator_ids": [
+    "jerome-ardouin"
+   ],
+   "title": "FlyVIZ: A Novel Display Device to Provide Humans with 360° Vision by Coupling Catadioptric Camera with HMD",
+   "year": 2012,
+   "field": "hni",
+   "sub": "umwelt",
+   "organisms": [
+    "humans",
+    "insects"
+   ],
+   "kind": "prototype",
+   "approaches": [
+    "translate"
+   ],
+   "disciplines": [
+    "interaction"
+   ],
+   "description": "A helmet with a panoramic mirror-lens camera on top whose image is unwrapped into a head-mounted display, so the wearer sees all around at once, much as a fly does. Early users quickly learned to reach for objects and notice people around them.",
+   "description_zh": "一顶头盔，顶上装有全景折反射摄像头，画面展开后送入头显，让佩戴者像苍蝇一样一眼看到四周。早期用户很快学会了伸手取物、察觉周围的人。",
+   "idea_en": "People can adapt quickly to a fly-like panoramic view.",
+   "idea_zh": "人能很快适应类似苍蝇的全景视野。",
+   "method": "Catadioptric panoramic camera mounted on the head, real-time image transformation to fit the HMD's screens, and informal user trials; later rebuilt with an Oculus Rift.",
+   "method_zh": "头顶装折反射全景摄像头，实时变换图像以适配头显屏幕，并做了非正式的用户试验；后来用 Oculus Rift 重制。",
+   "images": [
+    "https://history.siggraph.org/wp-content/uploads/2022/03/2016-ETech-06-Andrade_Enjoy-360-01.jpg"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/2407336.2407344",
+    "doi": "10.1145/2407336.2407344",
+    "arxiv": "",
+    "venue": "VRST 2012",
+    "title": "FlyVIZ: a novel display device to provide humans with 360° vision by coupling catadioptric camera with hmd"
+   },
+   "source_url": "https://history.siggraph.org/experience/enjoy-360-vision-with-the-flyviz-by-guillermo-nouviale-ardouin-marchand-marchal-et-al/",
+   "video": {},
+   "xr": [
+    "umwelt"
+   ],
+   "added": "2026-12-22"
+  },
+  {
    "id": "terreform-one--gen2seat",
    "creator_ids": [
     "terreform-one"
@@ -166760,6 +168454,9 @@
     "co-create",
     "interface"
    ],
+   "xr": [
+    "animals"
+   ],
    "disciplines": [
     "interaction",
     "theory"
@@ -167108,6 +168805,56 @@
     "art"
    ],
    "added": "2026-09-27"
+  },
+  {
+   "also": [],
+   "keywords": [
+    "closed-loop VR",
+    "Drosophila",
+    "mouse",
+    "Michael Reiser",
+    "neuroscience methods"
+   ],
+   "id": "daniel-dombeck--real-neuroscience-virtual-worlds",
+   "creator_ids": [
+    "daniel-dombeck"
+   ],
+   "title": "Real neuroscience in virtual worlds",
+   "year": 2012,
+   "field": "aci",
+   "sub": "aci-theory",
+   "organisms": [
+    "animals",
+    "insects"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "theorize"
+   ],
+   "disciplines": [
+    "science"
+   ],
+   "description": "A short review by Daniel Dombeck and Michael Reiser arguing that virtual reality for flies and mice lets researchers study natural behaviour while recording from neurons, and setting out what makes a virtual world convincing to an animal.",
+   "description_zh": "Daniel Dombeck 与 Michael Reiser 的简短综述，认为果蝇和小鼠的虚拟现实让研究者能在记录神经元的同时研究自然行为，并说明了什么让虚拟世界对动物来说可信。",
+   "idea_en": "For an animal, a virtual world is convincing when it closes the loop between its own movement and what it sees.",
+   "idea_zh": "对动物而言，当自身运动与所见画面形成闭环时，虚拟世界才可信。",
+   "method": "Review of closed-loop visual VR for insects and rodents combined with electrophysiology and imaging.",
+   "method_zh": "综述昆虫和啮齿类的闭环视觉 VR 及其与电生理和成像的结合。",
+   "paper": {
+    "url": "https://doi.org/10.1016/j.conb.2011.10.015",
+    "doi": "10.1016/j.conb.2011.10.015",
+    "arxiv": "",
+    "venue": "Current Opinion in Neurobiology 22(1), 2012",
+    "title": "Real neuroscience in virtual worlds"
+   },
+   "source_url": "https://doi.org/10.1016/j.conb.2011.10.015",
+   "video": {},
+   "images": [],
+   "xr": [
+    "animals",
+    "theory"
+   ],
+   "added": "2026-12-22"
   },
   {
    "id": "resorts-world-sentosa--sea-aquarium",
@@ -170140,6 +171887,10 @@
    ],
    "theory": [
     "hni"
+   ],
+   "xr": [
+    "nature",
+    "theory"
    ],
    "disciplines": [
     "interaction",
@@ -174233,6 +175984,10 @@
    "theory": [
     "hni"
    ],
+   "xr": [
+    "nature",
+    "theory"
+   ],
    "disciplines": [
     "interaction",
     "theory"
@@ -174612,6 +176367,10 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "xr": [
+    "nature",
+    "theory"
    ],
    "disciplines": [
     "interaction",
@@ -175931,6 +177690,9 @@
    ],
    "approaches": [
     "translate"
+   ],
+   "xr": [
+    "umwelt"
    ],
    "disciplines": [
     "speculative"
@@ -178483,6 +180245,54 @@
    "added": "2026-09-27"
   },
   {
+   "also": [],
+   "keywords": [
+    "rat",
+    "virtual maze",
+    "spherical treadmill",
+    "projection dome",
+    "Hanspeter Mallot"
+   ],
+   "id": "christian-holscher--rats-navigate-virtual-environments",
+   "creator_ids": [
+    "christian-holscher"
+   ],
+   "title": "Rats are able to navigate in virtual environments",
+   "year": 2005,
+   "field": "aci",
+   "sub": "aci-theory",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "approaches": [
+    "interface"
+   ],
+   "disciplines": [
+    "science"
+   ],
+   "description": "Rats running on an air-cushioned ball inside a projection dome learned to find a rewarded location in a virtual maze using visual landmarks, early evidence that rodents can treat a virtual world as a place.",
+   "description_zh": "在投影穹顶中、跑在气垫球上的大鼠，学会了借助视觉地标在虚拟迷宫里找到有奖励的位置——这是啮齿动物能把虚拟世界当作“地方”的早期证据。",
+   "idea_en": "A rodent will learn its way around a world that exists only as projected light.",
+   "idea_zh": "啮齿动物能学会在一个只由投影光构成的世界里认路。",
+   "method": "Spherical treadmill floated on air, toroidal projection screen and closed-loop rendering of a virtual arena with landmarks, with food reward.",
+   "method_zh": "气浮球形跑步机、环形投影幕和带地标的虚拟场地的闭环渲染，以食物为奖励。",
+   "paper": {
+    "url": "https://doi.org/10.1242/jeb.01371",
+    "doi": "10.1242/jeb.01371",
+    "arxiv": "",
+    "venue": "Journal of Experimental Biology 208(3), 2005",
+    "title": "Rats are able to navigate in virtual environments"
+   },
+   "source_url": "https://doi.org/10.1242/jeb.01371",
+   "video": {},
+   "images": [],
+   "xr": [
+    "animals"
+   ],
+   "added": "2026-12-22"
+  },
+  {
    "id": "jennifer-mankoff--pawsabilities",
    "creator_ids": [
     "jennifer-mankoff"
@@ -178660,6 +180470,9 @@
    "also": [],
    "approaches": [
     "translate"
+   ],
+   "xr": [
+    "umwelt"
    ],
    "disciplines": [
     "science"
@@ -181271,6 +183084,56 @@
    "added": "2026-09-27"
   },
   {
+   "also": [
+    "hni"
+   ],
+   "keywords": [
+    "Ephémère",
+    "Char Davies",
+    "immersant",
+    "seasons",
+    "National Gallery of Canada"
+   ],
+   "id": "char-davies--ephemere",
+   "creator_ids": [
+    "char-davies"
+   ],
+   "title": "Ephémère",
+   "year": 1998,
+   "field": "ecoart",
+   "sub": "installation",
+   "organisms": [
+    "plants",
+    "ecosystems",
+    "humans"
+   ],
+   "kind": "artwork",
+   "approaches": [
+    "translate"
+   ],
+   "disciplines": [
+    "art"
+   ],
+   "description": "Davies's second immersive virtual work, premiered at the National Gallery of Canada in 1998. Moving by breath and balance, the immersant passes through three stacked realms — landscape, the earth beneath and the interior of the body — where seeds germinate, streams flow and forms appear and fade with the seasons.",
+   "description_zh": "Davies 的第二件沉浸式虚拟作品，1998 年在加拿大国家美术馆首展。沉浸者以呼吸和平衡移动，穿过上下叠置的三个层次——地表景观、地下的土地和身体内部；种子发芽，溪水流动，各种形体随季节出现又消逝。",
+   "idea_en": "A virtual landscape built around transience: nothing stays, and body and land are drawn as one cycle.",
+   "idea_zh": "以“无常”为核心的虚拟景观：一切都在消逝，身体与大地被画成同一个循环。",
+   "method": "Same breath-and-balance interface as Osmose (head-mounted display plus a motion-tracking vest), with real-time graphics and sound that change across seasons and depend on where the immersant looks.",
+   "method_zh": "沿用 Osmose 的呼吸与平衡界面（头显加动作追踪背心），实时图像和声音随季节变化，也随沉浸者的目光所及而改变。",
+   "images": [
+    "https://www.immersence.com/images/ephemere/Eph_Seed_Bloom_600.jpg",
+    "https://www.immersence.com/images/ephemere/016_Ephemere_Installation_View_2.jpg"
+   ],
+   "source_url": "https://www.immersence.com/ephemere/",
+   "video": {},
+   "paper": {},
+   "xr": [
+    "art",
+    "nature"
+   ],
+   "added": "2026-12-22"
+  },
+  {
    "id": "cornell-lab-of-ornithology--great-backyard-bird-count",
    "creator_ids": [
     "cornell-lab-of-ornithology",
@@ -181460,6 +183323,63 @@
    "added": "2026-09-27"
   },
   {
+   "also": [
+    "hni"
+   ],
+   "keywords": [
+    "Osmose",
+    "Char Davies",
+    "immersant",
+    "breath interface",
+    "Immersence",
+    "1990s VR art"
+   ],
+   "id": "char-davies--osmose",
+   "creator_ids": [
+    "char-davies"
+   ],
+   "title": "Osmose",
+   "year": 1995,
+   "field": "ecoart",
+   "sub": "installation",
+   "organisms": [
+    "plants",
+    "ecosystems",
+    "humans"
+   ],
+   "kind": "artwork",
+   "approaches": [
+    "translate"
+   ],
+   "disciplines": [
+    "art"
+   ],
+   "description": "An immersive virtual environment first shown at the Musée d'art contemporain de Montréal in 1995. Wearing a head-mounted display and a vest that tracks breathing and balance, the 'immersant' floats through a forest, a pond, a clearing and the earth below, rising by breathing in and sinking by breathing out.",
+   "description_zh": "1995 年首次在蒙特利尔当代艺术馆展出的沉浸式虚拟环境。“沉浸者”戴上头显和一件监测呼吸与平衡的背心，在森林、池塘、林间空地和地下世界中漂浮：吸气上升，呼气下沉。",
+   "idea_en": "Move through virtual nature by breath and balance instead of hand controllers, so the body leads rather than the eye.",
+   "idea_zh": "用呼吸和平衡而不是手柄在虚拟自然中移动，让身体而不是眼睛来引领体验。",
+   "method": "Real-time 3D graphics and spatialised sound on an SGI system, driven by a head-mounted display and a chest vest that measures breath and body tilt; forms are semi-transparent rather than hard-edged.",
+   "method_zh": "在 SGI 系统上运行的实时三维图像与空间化声音，由头显和测量呼吸与身体倾斜的胸部背心驱动；画面中的形体半透明，没有坚硬的轮廓。",
+   "images": [
+    "https://www.immersence.com/images/osmose/Osm_Tree_Pond_600.jpg",
+    "https://www.immersence.com/images/osmose/26_Immersant-in-Osmose_600px.jpg"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/240806.240808",
+    "doi": "10.1145/240806.240808",
+    "arxiv": "",
+    "venue": "ACM SIGGRAPH Computer Graphics 30(4), 1996",
+    "title": "Osmose"
+   },
+   "source_url": "https://www.immersence.com/osmose/",
+   "video": {},
+   "xr": [
+    "art",
+    "nature"
+   ],
+   "added": "2026-12-22"
+  },
+  {
    "id": "pooktre--tree-shaping",
    "creator_ids": [
     "pooktre"
@@ -181602,6 +183522,53 @@
     "science"
    ],
    "added": "2026-09-27"
+  },
+  {
+   "also": [
+    "hni"
+   ],
+   "keywords": [
+    "Trans Plant",
+    "3D video key",
+    "virtual jungle",
+    "artificial life",
+    "Tokyo Metropolitan Museum of Photography"
+   ],
+   "id": "christa-sommerer-laurent-mignonneau--trans-plant",
+   "creator_ids": [
+    "christa-sommerer-laurent-mignonneau"
+   ],
+   "title": "Trans Plant",
+   "year": 1995,
+   "field": "ecoart",
+   "sub": "installation",
+   "organisms": [
+    "plants",
+    "humans"
+   ],
+   "kind": "artwork",
+   "approaches": [
+    "co-create"
+   ],
+   "disciplines": [
+    "art"
+   ],
+   "description": "An installation made for the Tokyo Metropolitan Museum of Photography. Visitors in a semicircular room see themselves inside a virtual jungle on a large screen: grass grows wherever they walk, trees and bushes grow where they stand still, and the species, size and colour of plants depend on their pace, body size, outstretched arms and posture.",
+   "description_zh": "为东京都写真美术馆创作的装置。观众走进半圆形的房间，在大屏幕上看到自己置身于一片虚拟丛林：走到哪里，草就长到哪里；站着不动时会长出树和灌木；植物的种类、大小和颜色取决于观众的步速、体型、张开的手臂和身体的前后倾斜。",
+   "idea_en": "The visitor's body becomes the gardener: movement is the only interface for growing a virtual forest.",
+   "idea_zh": "观众的身体就是园丁：动作是培育虚拟森林的唯一界面。",
+   "method": "The artists' patented 3D video key places the visitor's camera image into a real-time 3D plant world without any worn devices; plant growth is generated from tracked movement.",
+   "method_zh": "艺术家获得专利的“3D 视频抠像”技术，无需穿戴任何设备就把观众的摄像机影像放入实时三维植物世界；植物生长由追踪到的动作生成。",
+   "images": [
+    "https://interface.ufg.ac.at/christa-laurent/Transplant02.jpeg"
+   ],
+   "source_url": "https://interface.ufg.ac.at/christa-laurent/Transplant.html",
+   "video": {},
+   "paper": {},
+   "xr": [
+    "art"
+   ],
+   "added": "2026-12-22"
   },
   {
    "id": "eduardo-kac--essay-concerning-human-understanding",
@@ -181794,6 +183761,64 @@
     "art"
    ],
    "added": "2026-09-27"
+  },
+  {
+   "also": [
+    "hni"
+   ],
+   "keywords": [
+    "Placeholder",
+    "Banff Centre",
+    "Interval Research",
+    "smart costume",
+    "animal avatar",
+    "Rob Tow"
+   ],
+   "id": "brenda-laurel--placeholder",
+   "creator_ids": [
+    "brenda-laurel",
+    "rachel-strickland"
+   ],
+   "title": "Placeholder",
+   "year": 1993,
+   "field": "ecoart",
+   "sub": "eco-media",
+   "organisms": [
+    "animals",
+    "ecosystems"
+   ],
+   "kind": "artwork",
+   "approaches": [
+    "translate",
+    "co-create"
+   ],
+   "disciplines": [
+    "art",
+    "interaction"
+   ],
+   "description": "A two-person virtual reality work made at the Banff Centre with Interval Research. Participants explored a cave, a waterfall and a hoodoo landscape modelled on places near Banff, and by touching a petroglyph could become Spider, Snake, Fish or Crow — 'smart costumes' that changed how they looked, sounded and moved; as Crow they flew by flapping their arms.",
+   "description_zh": "在班夫艺术中心与 Interval Research 合作完成的双人虚拟现实作品。参与者探索以班夫附近真实地点为原型的洞穴、瀑布和石林景观；触碰岩画就能变成蜘蛛、蛇、鱼或乌鸦——这些“智能服装”改变他们的外形、声音和动作，化身乌鸦时要拍动手臂才能飞。",
+   "idea_en": "Inhabiting an animal in VR means changing voice and gait as well as appearance.",
+   "idea_zh": "在 VR 中化身动物，不只是换个外形，还要换掉声音和行动方式。",
+   "method": "Head-mounted displays with body tracking, real-time voice filters for each creature, video-based and sound-based scenes captured on site, and gesture-based flight for Crow.",
+   "method_zh": "头显与身体追踪，每种生物各有实时变声滤镜；场景取自现场拍摄的视频和录音；乌鸦的飞行由手势驱动。",
+   "images": [
+    "https://tauzero.com/Brenda_Laurel/Placeholder/CGQ_back_cover_collage.jpg"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/178951.178967",
+    "doi": "10.1145/178951.178967",
+    "arxiv": "",
+    "venue": "ACM SIGGRAPH Computer Graphics 28(2), 1994",
+    "title": "Placeholder: Landscape and Narrative in Virtual Environments"
+   },
+   "source_url": "https://tauzero.com/Rob_Tow/Placeholder/CGQ_Placeholder.html",
+   "video": {},
+   "xr": [
+    "embody",
+    "art"
+   ],
+   "added": "2026-12-22"
   },
   {
    "id": "diana-reiss--dolphin-underwater-keyboard",
@@ -182822,6 +184847,10 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "xr": [
+    "umwelt",
+    "theory"
    ],
    "disciplines": [
     "theory"
