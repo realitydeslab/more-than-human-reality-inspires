@@ -27,3 +27,12 @@ Amber's words about this project, verbatim, newest at the bottom. Agent notes si
 - Logged by: Claude Code (Opus 5.5), route: direct
 - RA reading (not her words): a yes to publishing what is committed; the XR column is not yet approved.
 - Action taken: published via tools/publish.sh.
+
+## 2026-12-22 20:37 SAST · Claude Code chat (more-than-human-reality-inspires)
+
+> My suggestion: add a "More-than-Human × XR" column with gallery.
+
+- Answering: my proposal for a More-than-Human × XR column (sub-themes: embodying other species, other senses / umwelt, virtual & restorative nature, AR in the field, immersive eco art, XR for animals)
+- Logged by: Claude Code (Opus 5.5), route: direct
+- RA reading (not her words): approval to build the XR column; "with gallery" = show it as an image-card gallery (not a table like Design Theory), filterable by XR sub-theme.
+- Action taken: see the commit that adds the XR tab.
