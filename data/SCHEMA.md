@@ -94,6 +94,10 @@ Applied at build after `taxonomy.aliases` (old field/sub ids → default new one
 Works shown in the Design Theory tab, with 1–3 theory areas each (ids from `taxonomy.theory_areas`: `mth`, `aci`, `hni`, `biodesign`, `biocomputing`, `bci`, `organoid`, `ai`):
 `{ "<work-id>": ["biocomputing", "mth"] }`. Only theory papers and books about designing belong here: frameworks, design spaces, conceptual models, method papers that argue a stance, critiques, manifestos, ethics and governance frameworks. Empirical studies, benchmarks and single prototypes do not. Later files win per work id.
 
+## More-than-Human × XR (`data/xr/<name>.json`)
+Works shown in the More-than-Human × XR tab (a card gallery), with 1–3 XR themes each (ids from `taxonomy.xr_themes`: `embody`, `umwelt`, `nature`, `field`, `art`, `living`, `animals`, `theory`):
+`{ "<work-id>": ["embody", "art"] }`. Only works where virtual, augmented or mixed reality (VR, AR, MR, 360° video, location-based AR games, immersive virtual worlds, living matter coupled to a virtual world) is central, plus papers that theorise or review it. Plain sound installations, haptic wearables and projection-mapped objects do not count unless they build an augmented or virtual reality. Later files win per work id.
+
 ## Extra media (`data/media/<name>.json`)
 Images or a video found later for existing works, kept out of the research batches so passes never edit each other's files:
 `{ "<work-id>": { "images": ["https://…"], "video": { "url": "https://…" } } }` — images are appended (max 4), a video is used only when the work has none.

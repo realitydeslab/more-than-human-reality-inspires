@@ -1468,6 +1468,64 @@
     "Theory and ethics where AI meets other minds: decoding animal communication, animal-friendly AI, AI as a nonhuman.",
     "AI 与其他心智相遇处的理论与伦理：解码动物交流、对动物友好的 AI、作为非人类的 AI。"
    ]
+  ],
+  "xr_themes": [
+   [
+    "embody",
+    "Embodying other beings",
+    "化身为其他生命",
+    "VR and AR that put you in the body of a tree, a pangolin, a bird, a stone or a creek, and studies of what that does.",
+    "用 VR 和 AR 让人进入一棵树、一只穿山甲、一只鸟、一块石头或一条溪流的身体，以及关于这种体验效果的研究。"
+   ],
+   [
+    "umwelt",
+    "Other senses & umwelten",
+    "其他感官与环境界",
+    "Simulating or extending how other animals sense: echolocation, animal vision, magnetoreception, the mole's touch.",
+    "模拟或延伸其他动物的感知方式：回声定位、动物视觉、磁感、星鼻鼹的触觉。"
+   ],
+   [
+    "nature",
+    "Virtual & restorative nature",
+    "虚拟自然与疗愈",
+    "Virtual nature for wellbeing, care and learning, and the evidence on whether it helps.",
+    "用于身心健康、照护和学习的虚拟自然，以及它是否有效的证据。"
+   ],
+   [
+    "field",
+    "AR & mixed reality in the field",
+    "户外 AR 与混合现实",
+    "Location-based AR, audio AR and mixed reality used outdoors: walks, gardens, games and citizen science.",
+    "在户外使用的基于位置的 AR、声音 AR 和混合现实：漫步、花园、游戏和公民科学。"
+   ],
+   [
+    "art",
+    "Immersive eco art",
+    "沉浸式生态艺术",
+    "VR films, immersive installations and online worlds by artists working with forests, oceans, rivers and extinct species.",
+    "艺术家以森林、海洋、河流和灭绝物种为题创作的 VR 影片、沉浸式装置和线上世界。"
+   ],
+   [
+    "living",
+    "Living matter in mixed reality",
+    "混合现实中的活体",
+    "Living cells, fungi and plants coupled to virtual worlds: neurons playing games, Euglena in a Pac-Man maze, mycelium driving VR.",
+    "与虚拟世界相连的活细胞、真菌和植物：玩游戏的神经元、吃豆人迷宫里的眼虫、驱动 VR 的菌丝。"
+   ],
+   [
+    "animals",
+    "XR for animals",
+    "为动物设计的 XR",
+    "Virtual and mixed realities built for nonhuman users: fish in VR tanks, pets in mixed-reality play, screens dogs control.",
+    "为非人类使用者构建的虚拟与混合现实：VR 水箱里的鱼、混合现实游戏中的宠物、狗自己控制的屏幕。"
+   ],
+   [
+    "theory",
+    "Theory & critique",
+    "理论与批判",
+    "Papers that question XR's human-centred assumptions or review the field, and the umwelt idea behind much of it.",
+    "质疑 XR 以人为中心的预设或综述该领域的论文，以及许多作品背后的环境界（umwelt）概念。"
+   ]
   ]
  },
  "updates": [
@@ -42417,6 +42475,9 @@
    "theory": [
     "hni"
    ],
+   "xr": [
+    "field"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -43151,6 +43212,9 @@
    "also": [],
    "approaches": [
     "translate"
+   ],
+   "xr": [
+    "embody"
    ],
    "disciplines": [
     "interaction"
@@ -44083,6 +44147,10 @@
    "source_url": "https://doi.org/10.55877/cc.vol35.684",
    "video": {},
    "also": [],
+   "xr": [
+    "art",
+    "theory"
+   ],
    "disciplines": [
     "art"
    ],
@@ -44480,6 +44548,9 @@
    "source_url": "https://arxiv.org/abs/2611.35823",
    "video": {},
    "also": [],
+   "xr": [
+    "nature"
+   ],
    "added": "2026-12-06"
   },
   {
@@ -45488,6 +45559,9 @@
    ],
    "video": {},
    "images": [],
+   "xr": [
+    "umwelt"
+   ],
    "disciplines": [
     "theory"
    ],
@@ -46292,6 +46366,9 @@
    ],
    "approaches": [
     "translate"
+   ],
+   "xr": [
+    "embody"
    ],
    "disciplines": [
     "interaction"
@@ -48332,6 +48409,10 @@
    "theory": [
     "hni"
    ],
+   "xr": [
+    "nature",
+    "theory"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -48832,6 +48913,9 @@
    "approaches": [
     "advocate",
     "speculate"
+   ],
+   "xr": [
+    "embody"
    ],
    "disciplines": [
     "interaction"
@@ -50748,6 +50832,9 @@
    "approaches": [
     "care"
    ],
+   "xr": [
+    "nature"
+   ],
    "disciplines": [
     "interaction",
     "product"
@@ -51305,6 +51392,9 @@
    "approaches": [
     "translate"
    ],
+   "xr": [
+    "embody"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -51353,6 +51443,9 @@
    "source_url": "https://doi.org/10.1038/s41598-026-57823-5",
    "video": {},
    "also": [],
+   "xr": [
+    "nature"
+   ],
    "added": "2026-12-19"
   },
   {
@@ -52341,6 +52434,9 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "xr": [
+    "nature"
    ],
    "disciplines": [
     "interaction"
@@ -54138,6 +54234,9 @@
    "approaches": [
     "interface"
    ],
+   "xr": [
+    "living"
+   ],
    "disciplines": [
     "science"
    ],
@@ -54277,6 +54376,10 @@
    "also": [],
    "approaches": [
     "interface"
+   ],
+   "xr": [
+    "field",
+    "nature"
    ],
    "disciplines": [
     "interaction"
@@ -54560,6 +54663,9 @@
    "also": [],
    "approaches": [
     "advocate"
+   ],
+   "xr": [
+    "nature"
    ],
    "disciplines": [
     "interaction"
@@ -56131,6 +56237,9 @@
    "also": [],
    "approaches": [
     "translate"
+   ],
+   "xr": [
+    "embody"
    ],
    "disciplines": [
     "art",
@@ -58587,6 +58696,10 @@
    ],
    "theory": [
     "hni"
+   ],
+   "xr": [
+    "nature",
+    "theory"
    ],
    "disciplines": [
     "interaction"
@@ -61110,6 +61223,10 @@
    "approaches": [
     "interface"
    ],
+   "xr": [
+    "nature",
+    "field"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -61298,6 +61415,9 @@
    "video": {},
    "images": [],
    "also": [],
+   "xr": [
+    "art"
+   ],
    "added": "2026-12-19"
   },
   {
@@ -61586,6 +61706,9 @@
    "theory": [
     "mth"
    ],
+   "xr": [
+    "theory"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -61773,6 +61896,9 @@
    "also": [],
    "approaches": [
     "translate"
+   ],
+   "xr": [
+    "embody"
    ],
    "disciplines": [
     "interaction",
@@ -62334,6 +62460,9 @@
    "approaches": [
     "theorize"
    ],
+   "xr": [
+    "nature"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -62764,6 +62893,9 @@
    "approaches": [
     "translate",
     "care"
+   ],
+   "xr": [
+    "embody"
    ],
    "disciplines": [
     "interaction"
@@ -63533,6 +63665,9 @@
    "theory": [
     "mth"
    ],
+   "xr": [
+    "theory"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -63771,6 +63906,9 @@
    "approaches": [
     "theorize",
     "advocate"
+   ],
+   "xr": [
+    "theory"
    ],
    "disciplines": [
     "interaction"
@@ -64437,6 +64575,9 @@
    "video": {},
    "images": [],
    "also": [],
+   "xr": [
+    "nature"
+   ],
    "added": "2026-12-20"
   },
   {
@@ -64710,6 +64851,10 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "xr": [
+    "nature",
+    "theory"
    ],
    "disciplines": [
     "interaction"
@@ -66390,6 +66535,9 @@
    "source_url": "https://dael.euracoustics.org/confs/landing_pages/fa2026/000287.html",
    "video": {},
    "images": [],
+   "xr": [
+    "nature"
+   ],
    "added": "2026-12-20"
   },
   {
@@ -68898,6 +69046,9 @@
    "approaches": [
     "translate"
    ],
+   "xr": [
+    "embody"
+   ],
    "disciplines": [
     "art",
     "interaction"
@@ -69524,6 +69675,10 @@
    "also": [],
    "approaches": [
     "translate"
+   ],
+   "xr": [
+    "embody",
+    "theory"
    ],
    "disciplines": [
     "interaction"
@@ -70594,6 +70749,9 @@
    "video": {},
    "images": [],
    "also": [],
+   "xr": [
+    "embody"
+   ],
    "added": "2026-12-19"
   },
   {
@@ -70681,6 +70839,9 @@
    "also": [],
    "approaches": [
     "interface"
+   ],
+   "xr": [
+    "animals"
    ],
    "disciplines": [
     "science"
@@ -71074,6 +71235,9 @@
    "video": {},
    "approaches": [
     "advocate"
+   ],
+   "xr": [
+    "embody"
    ],
    "disciplines": [
     "interaction",
@@ -73841,6 +74005,9 @@
    "approaches": [
     "care"
    ],
+   "xr": [
+    "field"
+   ],
    "disciplines": [
     "speculative"
    ],
@@ -73935,6 +74102,10 @@
    ],
    "approaches": [
     "translate"
+   ],
+   "xr": [
+    "embody",
+    "field"
    ],
    "disciplines": [
     "interaction"
@@ -75680,6 +75851,10 @@
    "approaches": [
     "translate"
    ],
+   "xr": [
+    "field",
+    "umwelt"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -77030,6 +77205,9 @@
    "approaches": [
     "translate"
    ],
+   "xr": [
+    "nature"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -77236,6 +77414,9 @@
    "also": [],
    "approaches": [
     "care"
+   ],
+   "xr": [
+    "art"
    ],
    "disciplines": [
     "art"
@@ -77993,6 +78174,9 @@
    "source_url": "https://reality.design/project/feltsight",
    "approaches": [
     "translate"
+   ],
+   "xr": [
+    "umwelt"
    ],
    "disciplines": [
     "fashion",
@@ -79071,6 +79255,9 @@
    "paper": {},
    "approaches": [
     "speculate"
+   ],
+   "xr": [
+    "art"
    ],
    "disciplines": [
     "architecture",
@@ -82693,6 +82880,9 @@
    "approaches": [
     "translate"
    ],
+   "xr": [
+    "nature"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -85511,6 +85701,10 @@
    "approaches": [
     "translate"
    ],
+   "xr": [
+    "embody",
+    "art"
+   ],
    "disciplines": [
     "art"
    ],
@@ -86777,6 +86971,9 @@
    "images": [],
    "approaches": [
     "translate"
+   ],
+   "xr": [
+    "art"
    ],
    "disciplines": [
     "art"
@@ -90526,6 +90723,9 @@
    "approaches": [
     "translate"
    ],
+   "xr": [
+    "umwelt"
+   ],
    "disciplines": [
     "art"
    ],
@@ -92046,6 +92246,10 @@
    "approaches": [
     "translate",
     "interface"
+   ],
+   "xr": [
+    "living",
+    "nature"
    ],
    "disciplines": [
     "art",
@@ -94204,6 +94408,9 @@
    "approaches": [
     "interface"
    ],
+   "xr": [
+    "living"
+   ],
    "disciplines": [
     "science"
    ],
@@ -94261,6 +94468,9 @@
    "approaches": [
     "advocate",
     "translate"
+   ],
+   "xr": [
+    "art"
    ],
    "disciplines": [
     "art"
@@ -95050,6 +95260,9 @@
    "approaches": [
     "interface"
    ],
+   "xr": [
+    "animals"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -95307,6 +95520,9 @@
    "also": [],
    "approaches": [
     "translate"
+   ],
+   "xr": [
+    "art"
    ],
    "disciplines": [
     "art"
@@ -95649,6 +95865,10 @@
    "paper": {},
    "approaches": [
     "translate"
+   ],
+   "xr": [
+    "umwelt",
+    "art"
    ],
    "disciplines": [
     "art"
@@ -96438,6 +96658,10 @@
    "approaches": [
     "interface",
     "co-create"
+   ],
+   "xr": [
+    "living",
+    "art"
    ],
    "disciplines": [
     "art"
@@ -102410,6 +102634,9 @@
    "approaches": [
     "translate"
    ],
+   "xr": [
+    "art"
+   ],
    "disciplines": [
     "art"
    ],
@@ -103790,6 +104017,10 @@
    "approaches": [
     "interface",
     "co-create"
+   ],
+   "xr": [
+    "living",
+    "art"
    ],
    "disciplines": [
     "art"
@@ -108368,6 +108599,9 @@
    "approaches": [
     "interface"
    ],
+   "xr": [
+    "living"
+   ],
    "disciplines": [
     "science"
    ],
@@ -108737,6 +108971,9 @@
    "also": [],
    "approaches": [
     "care"
+   ],
+   "xr": [
+    "field"
    ],
    "disciplines": [
     "interaction"
@@ -111736,6 +111973,9 @@
    ],
    "theory": [
     "organoid"
+   ],
+   "xr": [
+    "living"
    ],
    "disciplines": [
     "science"
@@ -115732,6 +115972,9 @@
    "approaches": [
     "translate"
    ],
+   "xr": [
+    "art"
+   ],
    "disciplines": [
     "art"
    ],
@@ -116451,6 +116694,10 @@
    "approaches": [
     "speculate",
     "interface"
+   ],
+   "xr": [
+    "art",
+    "field"
    ],
    "disciplines": [
     "art"
@@ -118357,6 +118604,10 @@
     "co-create",
     "interface"
    ],
+   "xr": [
+    "living",
+    "art"
+   ],
    "disciplines": [
     "art"
    ],
@@ -119983,6 +120234,10 @@
    ],
    "approaches": [
     "translate"
+   ],
+   "xr": [
+    "embody",
+    "art"
    ],
    "disciplines": [
     "art"
@@ -122345,6 +122600,9 @@
    "approaches": [
     "translate"
    ],
+   "xr": [
+    "nature"
+   ],
    "disciplines": [
     "science"
    ],
@@ -124208,6 +124466,9 @@
    "approaches": [
     "interface"
    ],
+   "xr": [
+    "living"
+   ],
    "disciplines": [
     "art",
     "interaction",
@@ -124890,6 +125151,9 @@
    "also": [],
    "approaches": [
     "interface"
+   ],
+   "xr": [
+    "living"
    ],
    "disciplines": [
     "interaction",
@@ -126365,6 +126629,9 @@
    "approaches": [
     "translate"
    ],
+   "xr": [
+    "umwelt"
+   ],
    "disciplines": [
     "science"
    ],
@@ -127452,6 +127719,9 @@
    "approaches": [
     "translate"
    ],
+   "xr": [
+    "art"
+   ],
    "disciplines": [
     "art"
    ],
@@ -128200,6 +128470,10 @@
    "approaches": [
     "co-create",
     "interface"
+   ],
+   "xr": [
+    "living",
+    "art"
    ],
    "disciplines": [
     "art"
@@ -132774,6 +133048,10 @@
    "approaches": [
     "translate"
    ],
+   "xr": [
+    "field",
+    "art"
+   ],
    "disciplines": [
     "art"
    ],
@@ -134577,6 +134855,9 @@
    "approaches": [
     "translate",
     "advocate"
+   ],
+   "xr": [
+    "art"
    ],
    "disciplines": [
     "art"
@@ -138214,6 +138495,9 @@
    "approaches": [
     "translate"
    ],
+   "xr": [
+    "art"
+   ],
    "disciplines": [
     "art"
    ],
@@ -139809,6 +140093,9 @@
    ],
    "approaches": [
     "translate"
+   ],
+   "xr": [
+    "art"
    ],
    "disciplines": [
     "art"
@@ -142259,6 +142546,9 @@
    "approaches": [
     "translate"
    ],
+   "xr": [
+    "nature"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -143611,6 +143901,9 @@
    "also": [],
    "approaches": [
     "translate"
+   ],
+   "xr": [
+    "nature"
    ],
    "disciplines": [
     "art"
@@ -145159,6 +145452,10 @@
    "paper": {},
    "approaches": [
     "translate"
+   ],
+   "xr": [
+    "embody",
+    "art"
    ],
    "disciplines": [
     "art"
@@ -150538,6 +150835,9 @@
    "approaches": [
     "translate"
    ],
+   "xr": [
+    "field"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -150637,6 +150937,9 @@
    "paper": {},
    "approaches": [
     "speculate"
+   ],
+   "xr": [
+    "art"
    ],
    "disciplines": [
     "art"
@@ -152470,6 +152773,9 @@
    "approaches": [
     "translate"
    ],
+   "xr": [
+    "art"
+   ],
    "disciplines": [
     "art"
    ],
@@ -152956,6 +153262,9 @@
    "approaches": [
     "translate"
    ],
+   "xr": [
+    "art"
+   ],
    "disciplines": [
     "art"
    ],
@@ -153094,6 +153403,10 @@
    "paper": {},
    "approaches": [
     "translate"
+   ],
+   "xr": [
+    "art",
+    "field"
    ],
    "disciplines": [
     "art"
@@ -154769,6 +155082,10 @@
    "approaches": [
     "translate"
    ],
+   "xr": [
+    "umwelt",
+    "art"
+   ],
    "disciplines": [
     "art"
    ],
@@ -155887,6 +156204,10 @@
    "approaches": [
     "translate"
    ],
+   "xr": [
+    "field",
+    "art"
+   ],
    "disciplines": [
     "art"
    ],
@@ -156528,6 +156849,9 @@
    "also": [],
    "approaches": [
     "translate"
+   ],
+   "xr": [
+    "art"
    ],
    "disciplines": [
     "art"
@@ -157846,6 +158170,9 @@
    "paper": {},
    "approaches": [
     "translate"
+   ],
+   "xr": [
+    "embody"
    ],
    "disciplines": [
     "art",
@@ -168154,6 +168481,9 @@
     "co-create",
     "interface"
    ],
+   "xr": [
+    "animals"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -168871,6 +169201,9 @@
    "approaches": [
     "co-create",
     "interface"
+   ],
+   "xr": [
+    "animals"
    ],
    "disciplines": [
     "interaction"
@@ -171458,6 +171791,9 @@
    "approaches": [
     "translate"
    ],
+   "xr": [
+    "field"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -172080,6 +172416,9 @@
    ],
    "approaches": [
     "interface"
+   ],
+   "xr": [
+    "living"
    ],
    "disciplines": [
     "art"
@@ -175641,6 +175980,9 @@
    "approaches": [
     "speculate"
    ],
+   "xr": [
+    "art"
+   ],
    "disciplines": [
     "art"
    ],
@@ -177401,6 +177743,9 @@
     "interface",
     "care"
    ],
+   "xr": [
+    "animals"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -177677,6 +178022,9 @@
    "also": [],
    "approaches": [
     "translate"
+   ],
+   "xr": [
+    "nature"
    ],
    "disciplines": [
     "theory"
@@ -178729,6 +179077,10 @@
    "approaches": [
     "translate"
    ],
+   "xr": [
+    "field",
+    "embody"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -179490,6 +179842,9 @@
    "approaches": [
     "translate"
    ],
+   "xr": [
+    "field"
+   ],
    "disciplines": [
     "interaction"
    ],
@@ -180205,6 +180560,9 @@
    "also": [],
    "approaches": [
     "interface"
+   ],
+   "xr": [
+    "living"
    ],
    "disciplines": [
     "art",
@@ -181570,6 +181928,10 @@
    "approaches": [
     "interface"
    ],
+   "xr": [
+    "living",
+    "art"
+   ],
    "disciplines": [
     "art"
    ],
@@ -182694,6 +183056,10 @@
    "also": [],
    "approaches": [
     "theorize"
+   ],
+   "xr": [
+    "umwelt",
+    "theory"
    ],
    "disciplines": [
     "theory"
