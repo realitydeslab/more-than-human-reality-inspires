@@ -52,3 +52,11 @@ Amber's words about this project, verbatim, newest at the bottom. Agent notes si
 - Answering: the live More-than-Human × XR tab (screenshot of the "Embodying other beings" card, 25 works)
 - Logged by: Claude Code (Opus 5.5), route: direct
 - RA reading (not her words): many of Amber's own XR works are missing from the XR column (and possibly from the gallery); check which are in the gallery but unlabelled, and which are missing entirely.
+
+## 2026-12-23 01:26 SAST · Claude Code chat (more-than-human-reality-inspires)
+
+> finding more !
+
+- Answering: my report of Amber's works added to the XR tab (and my question whether to push)
+- Logged by: Claude Code (Opus 5.5), route: direct
+- RA reading (not her words): keep searching — more of her own more-than-human / XR works, and more more-than-human XR works in general. Not yet a yes to push.
