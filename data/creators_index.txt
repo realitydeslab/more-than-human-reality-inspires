@@ -69,6 +69,7 @@ amsilk | AMSilk | 1 works
 amy-banic | Amy Ulinski Banic | 1 works
 amy-congdon | Amy Congdon | 3 works
 amy-karle | Amy Karle | 2 works
+ana-cecilia-macdowell | Ana Cecilia Mattos MacDowell | 1 works
 ana-goidea | Ana Goidea | 1 works
 ana-maria-gomez-lopez | Ana María Gómez López | 1 works
 ana-vogelfang-julieta-garcia-vazquez | Ana Vogelfang & Julieta García Vázquez | 1 works
@@ -140,6 +141,7 @@ armi-behzad | Armi Behzad | 1 works
 arnaud-tantet | Arnaud Tantet | 1 works
 arne-berger | Arne Berger | 1 works
 arne-hendriks | Arne Hendriks | 1 works
+aron-silvarolli-fernandes | Aron Silvarolli Fernandes | 1 works
 ars-electronica-futurelab | Ars Electronica Futurelab | 1 works
 art-oriente-objet | Art Orienté Objet | 1 works
 arthur-wiechula | Arthur Wiechula | 1 works
@@ -343,7 +345,7 @@ cinzia-ferrari | Cinzia Ferrari | 1 works
 circa | Circa (Ted Hunt) | 1 works
 circular-systems | Circular Systems | 1 works
 city-of-melbourne | City of Melbourne Urban Forest team | 1 works
-clara-mancini | Clara Mancini | 24 works
+clara-mancini | Clara Mancini | 25 works
 clarice-risseeuw | Clarice Risseeuw | 1 works
 clarissa-ribeiro | Clarissa Ribeiro | 1 works
 claudia-colmo | Claudia Colmo | 2 works
@@ -365,6 +367,7 @@ colleen-flanigan | Colleen Flanigan | 1 works
 colorifix | Colorifix | 1 works
 compassion-in-machine-learning | Compassion in Machine Learning (CaML) | 1 works
 con-slobodchikoff | Con Slobodchikoff | 2 works
+congrui-jin | Congrui Jin | 1 works
 conservation-international | Conservation International | 1 works
 constitutional-court-of-colombia | Constitutional Court of Colombia | 2 works
 constitutional-court-of-ecuador | Constitutional Court of Ecuador | 2 works
@@ -384,6 +387,7 @@ creme-design | Crème (Jun Aizaki) | 1 works
 cristina-gena | Cristina Gena | 1 works
 cyborg-nest | Cyborg Nest | 1 works
 cyn-liu | Szu-Yu (Cyn) Liu | 3 works
+cyril-monette | Cyril Monette | 1 works
 cyrus-clarke | Cyrus Clarke | 3 works
 da-cao | Da Cao | 1 works
 daito-manabe | Daito Manabe | 1 works
@@ -428,6 +432,7 @@ david-oreilly | David OReilly | 1 works
 david-rothenberg | David Rothenberg | 2 works
 dean-brown | Dean Brown | 1 works
 debbie-jung | Debbie Jung | 1 works
+debora-barauna | Debora Baraúna | 1 works
 deep-time-walk | Deep Time Walk | 1 works
 deepak-ganesan | Deepak Ganesan | 1 works
 dejan-todorovic | Dejan Todorović | 1 works
@@ -662,6 +667,7 @@ guy-ben-ary | Guy Ben-Ary | 10 works
 guy-theraulaz | Guy Theraulaz | 2 works
 hadas-zohar | Hadas Zohar | 1 works
 hae-young-noh | Hae Young Noh | 1 works
+haiyu-yang | Haiyu Yang | 1 works
 haleh-fotowat | Haleh Fotowat | 1 works
 halter | Halter | 3 works
 hang-su | Hang Su | 1 works
@@ -674,8 +680,9 @@ haoxiang-zhang | Haoxiang Zhang | 1 works
 haque-tan | HAQUE TAN | 1 works
 harpreet-sareen | Harpreet Sareen | 10 works
 haru-ji-graham-wakefield | Haru Ji & Graham Wakefield | 2 works
-haruka-kasuga | Haruka Kasuga | 2 works
+haruka-kasuga | Haruka Kasuga | 4 works
 hasti-valipour-goudarzi | Hasti Valipour Goudarzi | 1 works
+hayley-saul | Hayley Saul | 1 works
 hayrettin-gurkok | Hayrettin Gürkök | 1 works
 hbbe-biodesign | Hub for Biotechnology in the Built Environment Biodesign Challenge team | 1 works
 heather-barnett | Heather Barnett | 5 works
@@ -683,6 +690,7 @@ heather-dewey-hagborg | Heather Dewey-Hagborg | 5 works
 hehe | HeHe (Helen Evans & Heiko Hansen) | 1 works
 heidi-biggs | Heidi R. Biggs | 11 works
 heiko-hamann | Heiko Hamann | 1 works
+helen-arling | Helen Arling | 1 works
 helen-pynor | Helen Pynor | 1 works
 helena-nikonole | Helena Nikonole | 1 works
 helena-rong | Helena Rong | 3 works
@@ -691,13 +699,14 @@ heli-vaataja | Heli Väätäjä | 3 works
 hemal-naik | Hemal Naik | 1 works
 henk-jonkers | Henk Jonkers | 1 works
 henning-larsen | Henning Larsen | 1 works
+henry-colorado | Henry A. Colorado | 1 works
 herobeat-studios | Herobeat Studios | 1 works
 herve-glotin | Hervé Glotin | 1 works
 het-nieuwe-instituut | Het Nieuwe Instituut | 1 works
 hideaki-yamamoto | Hideaki Yamamoto | 1 works
 hideo-iwasaki | Hideo Iwasaki | 3 works
 hildegard-westerkamp | Hildegard Westerkamp | 1 works
-hill-hiroki-kobayashi | Hill Hiroki Kobayashi | 7 works
+hill-hiroki-kobayashi | Hill Hiroki Kobayashi | 8 works
 hinako-takita | Hinako Takita | 1 works
 hinemoana-halo | Hinemoana Halo Ocean Initiative | 1 works
 hirokazu-takahashi | Hirokazu Takahashi | 1 works
@@ -742,6 +751,7 @@ igem-ucl | iGEM Team UCL London | 1 works
 ileana-herrera | Ileana Herrera | 1 works
 ilhan-aslan | Ilhan Aslan | 1 works
 iliya-zhechev | Iliya Zhechev | 1 works
+ilyass-moummad | Ilyass Moummad | 1 works
 ilyena-hirskyj-douglas | Ilyena Hirskyj-Douglas | 25 works
 imageomics-institute | Imageomics Institute | 4 works
 impossible-foods | Impossible Foods | 1 works
@@ -794,6 +804,7 @@ jan-auernhammer | Jan Auernhammer | 1 works
 jan-dunnweber | Jan Dünnweber | 1 works
 jan-fell | Jan Fell | 1 works
 jan-klingler | Jan Klingler | 1 works
+jan-petermann | Jan Petermann | 1 works
 jana-winderen | Jana Winderen | 1 works
 jane-bennett | Jane Bennett | 1 works
 jane-tingley | Jane Tingley | 1 works
@@ -833,13 +844,14 @@ jian-yu | Jian Yu | 1 works
 jiaqi-wang | Jiaqi Wang | 2 works
 jie-gao | Jie Gao | 2 works
 jihan-sherman | Jihan Sherman | 1 works
-jiho-kim | Jiho Kim | 2 works
+jiho-kim | Jiho Kim | 3 works
 jill-ashley-okonji | Jill Ashley Okonji | 1 works
 jingwen-zhu | Jingwen Zhu | 1 works
 jinxing-li | Jinxing Li | 1 works
 jiwei-zhou | Jiwei Zhou | 4 works
 jiwon-woo | Jiwon Woo | 1 works
 jixiang-jiang | Jixiang Jiang | 2 works
+jj-wang | J. J. Wang | 1 works
 joachim-denzler | Joachim Denzler | 1 works
 joan-sol-roo | Joan Sol Roo | 1 works
 joana-moll | Joana Moll | 1 works
@@ -882,6 +894,7 @@ jorge-luis-siesquen-deza | Jorge Luis Siesquén Deza | 1 works
 joris-laarman | Joris Laarman | 1 works
 joseph-krahn | Joseph Krahn | 1 works
 joseph-lindley | Joseph Lindley | 4 works
+joseph-rodriguez | Joseph Rodriguez | 1 works
 joseph-samuel-johnson | Joseph Samuel Johnson | 1 works
 josh-bongard | Josh Bongard | 4 works
 josiah-hester | Josiah Hester | 3 works
@@ -925,6 +938,7 @@ karen-barad | Karen Barad | 1 works
 karen-sarkisyan | Karen Sarkisyan | 2 works
 karey-helms | Karey Helms | 1 works
 karin-strauss | Karin Strauss | 1 works
+karlina-wahyuningtyas | Karlina Wahyuningtyas | 1 works
 karola-kreitmair | Karola V. Kreitmair | 1 works
 karolina-sulich | Karolina Sulich | 1 works
 karoline-healy | Karoline Healy | 1 works
@@ -938,6 +952,7 @@ kate-scardifield | Kate Scardifield | 1 works
 katerina-cerna | Kateřina Černá | 1 works
 katerina-inglezaki | Katerina Inglezaki | 2 works
 katerina-malisova | Katerina Malisova | 1 works
+katharina-thierolf | Katharina Thierolf | 1 works
 katherine-m-nelson | Katherine M. Nelson | 1 works
 katherine-w-song | Katherine W. Song | 1 works
 kathy-high | Kathy High | 1 works
@@ -1068,6 +1083,7 @@ louis-rice | Louis Rice | 1 works
 louis-van-den-hengel | Louis van den Hengel | 1 works
 luca-alessandrini | Luca Alessandrini | 1 works
 luca-ciampi | Luca Ciampi | 1 works
+luca-lo-sapio | Luca Lo Sapio | 1 works
 lucas-ogasawara-de-oliveira | Lucas Ogasawara de Oliveira | 1 works
 lucia-giron | Lucia Giron | 1 works
 lucius-caviola | Lucius Caviola | 1 works
@@ -1135,6 +1151,7 @@ marley-townsend | Marley E. Townsend | 1 works
 marshmallow-laser-feast | Marshmallow Laser Feast | 5 works
 marta-de-menezes | Marta de Menezes | 3 works
 marta-galvao-ferreira | Marta Galvão Ferreira | 4 works
+marta-wodz | Marta Wódz | 1 works
 martin-avila | Martín Ávila | 1 works
 martin-kaltenbrunner | Martin Kaltenbrunner | 1 works
 martin-pumera | Martin Pumera | 1 works
@@ -1228,6 +1245,7 @@ mogu | Mogu | 1 works
 mohamed-elhoseiny | Mohamed Elhoseiny | 1 works
 mohammed-mostajo-radji | Mohammed A. Mostajo-Radji | 2 works
 molecular-information-systems-lab | Molecular Information Systems Lab (MISL) | 1 works
+molinolab | MolinoLab | 1 works
 mome-biodesign | Moholy-Nagy University of Art and Design Biodesign Challenge team | 1 works
 momoko-seto | Momoko Seto | 1 works
 monc | Monc | 1 works
@@ -1373,7 +1391,7 @@ patricia-flanagan | Patricia (Tricia) Flanagan | 1 works
 patricia-pons | Patricia Pons | 7 works
 patricia-reynaud-bouret | Patricia Reynaud-Bouret | 1 works
 patrick-butlin | Patrick Butlin | 2 works
-patrizia-paci | Patrizia Paci | 2 works
+patrizia-paci | Patrizia Paci | 3 works
 pattie-beerens | Pattie Beerens | 1 works
 paul-coulton | Paul Coulton | 6 works
 paul-fergus | Paul Fergus | 1 works
@@ -1394,6 +1412,7 @@ peerasin-hutaphaet | Peerasin Punxh Hutaphaet | 1 works
 pei-ying-lin | Pei-Ying Lin | 3 works
 peijing-mou | Peijing Mou | 1 works
 peng-jung-lin | Peng-Jung Lin | 1 works
+per-karlsson | Per Karlsson | 1 works
 perfect-day | Perfect Day | 1 works
 perla-armaly | Perla Armaly | 2 works
 petcube | Petcube | 1 works
@@ -1415,6 +1434,7 @@ philip-kurian | Philip Kurian | 1 works
 philip-potthast | Philip Potthast | 1 works
 philip-wijesinghe | Philip Wijesinghe | 1 works
 philipp-kellmeyer | Philipp Kellmeyer | 1 works
+philipp-schulz | Philipp Schulz | 1 works
 philipp-thayer | Philipp Thayer | 1 works
 philips-design | Philips Design | 1 works
 phillip-gough | Phillip Gough | 1 works
@@ -1521,6 +1541,7 @@ rosie-broadhead | Rosie Broadhead | 1 works
 ross-gardiner | Ross J. Gardiner | 1 works
 roya-aghighi | Roya Aghighi | 1 works
 rrreefs | rrreefs | 1 works
+rua-alshaheen | Rua Alshaheen | 1 works
 rubi-laboratories | Rubi Laboratories | 1 works
 rui-nie | Rui Nie | 1 works
 rui-trindade | Rui Trindade | 1 works
@@ -1547,7 +1568,7 @@ sandra-knecht | Sandra Knecht | 1 works
 sanergy | Sanergy | 1 works
 sankalpa-ghose | Sankalpa Ghose | 2 works
 sanne-visser | Sanne Visser | 1 works
-sara-beery | Sara Beery | 5 works
+sara-beery | Sara Beery | 7 works
 sara-heitlinger | Sara Heitlinger | 6 works
 sara-molinari | Sara Molinari | 1 works
 sarah-homewood | Sarah Homewood | 2 works
@@ -1644,9 +1665,11 @@ soren-holm | Søren Holm | 1 works
 space10 | SPACE10 | 1 works
 spela-petric | Špela Petrič | 10 works
 spiber | Spiber | 1 works
+spyros-bofylatos | Spyros Bofylatos | 1 works
 stacey-kuznetsov | Stacey Kuznetsov | 3 works
 stacey-scott | Stacey D. Scott | 1 works
 stanford-biodesign | Stanford University Biodesign Challenge team | 1 works
+stanislas-dehaene | Stanislas Dehaene | 1 works
 stanislav-roudavski | Stanislav Roudavski | 7 works
 stefan-kahl | Stefan Kahl | 1 works
 stefano-nichele | Stefano Nichele | 1 works
@@ -1719,6 +1742,7 @@ tamara-henderson | Tamara Henderson | 1 works
 tamara-orjola | Tamara Orjola | 1 works
 tamiko-thiel | Tamiko Thiel | 2 works
 tandem-repeat | Tandem Repeat | 1 works
+tanhab-hossain-sarker | Tanhab Hossain Sarker | 1 works
 tania-candiani | Tania Candiani | 1 works
 tanya-berger-wolf | Tanya Berger-Wolf | 1 works
 tao-boerstra | Tao Argue Boerstra | 1 works
@@ -1762,6 +1786,7 @@ thorsten-zander | Thorsten O. Zander | 2 works
 tian-min | Tian Min | 2 works
 tianjin-university | Tianjin University Haptics & Brain-Computer Interface Team | 1 works
 tianming-wang | Tianming Wang | 1 works
+tiberius-balaes | Tiberius Balaeş | 1 works
 tien-huynh | Tien Huynh | 1 works
 tiffany-d-do | Tiffany D. Do | 1 works
 tiffany-wun | Tiffany Wun | 2 works
@@ -1782,6 +1807,7 @@ tobie-kerridge | Tobie Kerridge | 1 works
 toledo-biodesign | University of Toledo Biodesign Challenge team | 1 works
 toledoans-for-safe-water | Toledoans for Safe Water | 1 works
 tom-ellis | Tom Ellis | 3 works
+tom-fry | Tom Fry | 1 works
 tom-mcclelland | Tom McClelland | 1 works
 tom-metcalfe | Tom Metcalfe | 1 works
 tomas-krajnik | Tomáš Krajník | 2 works
@@ -1817,6 +1843,7 @@ ustwo-games | ustwo games | 1 works
 utas-biodesign | University of Tasmania Biodesign Challenge team | 1 works
 utrecht-myvi-team | Utrecht University Myvi team | 1 works
 uts-biodesign | University of Technology Sydney Biodesign Challenge team | 1 works
+uwe-peters | Uwe Peters | 1 works
 uzbekistan-acdf | Uzbekistan Art and Culture Development Foundation | 1 works
 valentin-postl | Valentin Postl | 1 works
 valentina-caiola | Valentina Caiola | 1 works
@@ -1858,7 +1885,7 @@ wil-srubar | Wil V. Srubar III | 3 works
 wild-dolphin-project | Wild Dolphin Project | 4 works
 wild-me | Wild Me | 1 works
 wildlife-insights | Wildlife Insights | 2 works
-wilfried-weber | Wilfried Weber | 2 works
+wilfried-weber | Wilfried Weber | 3 works
 william-gaver | William Gaver | 1 works
 william-myers | William Myers | 1 works
 william-odom | William Odom | 3 works
@@ -1938,6 +1965,7 @@ yuta-sugiura | Yuta Sugiura | 1 works
 yuxi-liu | Yuxi Liu | 1 works
 yuxi-wu | Yuxi Wu | 1 works
 yuyao-lin | Yuyao Lin | 1 works
+yuzhou-wang | Yuzhou Wang | 1 works
 yvonne-gu | Yvonne Gu (3h57m) | 1 works
 yvonne-rogers | Yvonne Rogers | 3 works
 zach-patterson | Zach J. Patterson | 1 works

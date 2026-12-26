@@ -2,7 +2,7 @@
 
 A catalog of More-than-Human Design, Animal–Computer Interaction, Human–Nature Interaction, Bio Design, Biocomputing, Organoid Computing, Eco Art, Speculation & Politics and AI × Nonhuman: papers, prototypes, artworks and products, compiled by Reality Design Lab as idea material for designers and researchers. Each work lists its core idea, how it works, and links to its paper, video and images.
 
-https://more-than-human.reality.design · 2026-12-22 · 1961 creators · 2904 works
+https://more-than-human.reality.design · 2026-12-26 · 1989 creators · 2939 works
 
 ## How an AI assistant should use this file
 
@@ -26,6 +26,13 @@ Co-designing with other species and designing for their needs alongside ours.
 - How it works: FDM-printed porous geometries were compared with reed bundles by logging internal nest-tube temperatures on a southeast facade in August 2024.
 - Paper: https://doi.org/10.1017/s2977905726100079 (Biotechnology Design 2026)
 - Images: https://static.cambridge.org/binary/version/id/urn:cambridge.org:id:binary:20260420122604550-0605:S2977905726100079:S2977905726100079_fig1.png https://static.cambridge.org/binary/version/id/urn:cambridge.org:id:binary:20260420122604550-0605:S2977905726100079:S2977905726100079_fig2.png
+
+#### Animals' Resources: The Making of Fox Worlds in the Domestic Gardens of Inner-City London — Tom Fry (2026)
+- Type: Paper · Organisms: Animals
+- Idea: A garden is also designed by the fox that uses it.
+- What it is: A study of how red foxes turn the private gardens of inner London into food, daytime rest sites and breeding dens. These resources are not simply there: housing history, the gardening industry and the foxes' own knowledge and habits produce them together.
+- How it works: Collaborative etho-ethnography: local residents took part in charting the everyday practices and social lives of the foxes in their gardens.
+- Paper: https://doi.org/10.1080/24694452.2026.2756876 (Annals of the American Association of Geographers (2026))
 
 #### Assessing the Impact of Outdoor Music Festivals on Biodiversity — Marcel Kok, Timothy Van Renterghem (2026)
 - Type: Paper · Organisms: Animals, Ecosystems
@@ -154,12 +161,26 @@ Co-designing with other species and designing for their needs alongside ours.
 - Paper: https://doi.org/10.1017/s2977905726100754 (Biotechnology Design 2026)
 - Images: https://static.cambridge.org/binary/version/id/urn:cambridge.org:id:binary:20260910021030718-0870:S2977905726100754:S2977905726100754_fig1.png https://static.cambridge.org/binary/version/id/urn:cambridge.org:id:binary:20260910021030718-0870:S2977905726100754:S2977905726100754_fig2.png
 
+#### The Gravity-Gardens of Kathmandu: Multispecies Liquid Pasts and More-than-Living-Heritage Futures — Hayley Saul (2026)
+- Type: Paper · Organisms: Ecosystems, Plants, Animals
+- Idea: Living heritage is not only human: the moss, fish and birds of a water system belong to it.
+- What it is: The Hiti Pranali is a city-wide network of canals, ponds and waterspouts that Newari architects built to cope with water scarcity in the Kathmandu Valley. The essay reads it as a set of "gravity gardens", co-designed with the plants and animals that love water, and argues that heritage policy should protect those relations too.
+- How it works: Memory work with local residents and ethnographies of watery places, read through the idea of the patchy Anthropocene.
+- Paper: https://doi.org/10.1080/01426397.2026.2744650 (Landscape Research (2026))
+
 #### The More-than-Human Talking Stick — Margrete Lodahl Rolighed, Eva Eriksson (2026)
 - Type: Research prototype · Organisms: Plants, Ecosystems
 - Idea: Borrow the talking stick, a tool for whose turn it is to speak, and give a turn to the garden itself.
 - What it is: An artefact for a permaculture garden community that brings a more-than-human voice into mostly human conversations, designed from three principles (consideration, connectedness, dynamics) drawn from fieldwork in the garden.
 - How it works: Fieldwork at a permaculture garden community analysed into design principles that guided the artefact and ongoing awareness of multispecies agency.
 - Paper: https://doi.org/10.1145/3772363.3798517 (CHI 2026 Extended Abstracts)
+
+#### The Zoo as Apparatus: Rethinking Spatial Relations Between Human and Non-Human Actors — Rua Alshaheen (2026)
+- Type: Paper · Organisms: Animals, Ecosystems
+- Idea: Change the plan of the zoo and you change the relation between visitor and animal.
+- What it is: The paper treats the zoo as a spatial apparatus that organises who sees, who approaches and who controls. Four speculative scenarios (growth, discipline, collapse and transformation) replace the enclosure with distributed habitats and hybrid ecologies inside the city.
+- How it works: Scenario planning used as a design research method to generate and compare spatial models of multispecies coexistence.
+- Paper: https://journals.wisethorough.com/index.php/UXUC/article/view/1353 (UXUC – User Experience and Urban Creativity 8(1) (2026))
 
 #### Towards Biodiversity-Aware Road Traffic Noise Mitigation Measures — Timothy Van Renterghem (2026)
 - Type: Paper · Organisms: Animals
@@ -780,6 +801,13 @@ Co-designing with other species and designing for their needs alongside ours.
 ### Care & Cohabitation
 
 Designing for caring for, repairing and living alongside other beings and ecosystems.
+
+#### "The Grasses Have Ears": More-than-Human Care in the Wake of War — Philipp Schulz (2026)
+- Type: Paper · Organisms: Ecosystems, Plants
+- Idea: After a war, looking after the land is part of how people survive.
+- What it is: Research in northern Uganda on how communities displaced by a long war keep up and remake caring relations with places, trees, nature and spirits. Writing on war and ecology usually records damage; this article follows the care that helps people and land survive it.
+- How it works: Empirical fieldwork in northern Uganda, read with feminist and multispecies theories of care that keep its tensions and unequal obligations in view.
+- Paper: https://doi.org/10.1177/25148486261515572 (Environment and Planning E: Nature and Space (2026))
 
 #### Becoming Humus — Ines Weigand (2026)
 - Type: Paper · Organisms: Human body, Plants, Ecosystems
@@ -1823,6 +1851,13 @@ Participatory methods, personas, toolkits, workshops and consent mechanisms for 
 - Paper: https://doi.org/10.1145/3789492.3796416 (PDC 2026)
 - Images: https://dl.acm.org/cms/10.1145/3789492.3796416/asset/735cb765-068a-4a21-a439-f6dee5c135de/assets/images/medium/pdc2026vol2-36-fig1.jpg
 
+#### Becoming a Sens(i/a)ble Biodesigner: Cultivating More-than-human Sensibilities Within and Beyond Biological Laboratory Settings — Jiho Kim (2026)
+- Type: Book & essay · Organisms: Bacteria & microbes
+- Idea: A lab protocol can train a designer to notice microbes, not only to manage them.
+- What it is: A doctoral dissertation on how designers can keep a more-than-human attitude inside a laboratory built for sterility, containment and repeatability. It joins six design pathways for "becoming microbes", a three-year autoethnography of working with cyanobacteria, and a documentation format for biodesign labs.
+- How it works: Three studies: a design approach with six pathways, a three-year autoethnography supported by immersive digital tools, and a documentation format refined with collaborators and practitioners.
+- Paper: https://resolver.tudelft.nl/59f33a98-7274-4aaa-abcd-6ca2f686142a (PhD dissertation, Delft University of Technology (2026))
+
 #### Bio-Inclusive Design: From Control to Co-Evolution — Francesca Zeccara (2026)
 - Type: Paper · Organisms: Bacteria & microbes
 - Idea: When materials are alive, the designer's role shifts from controller to facilitator of a dialogue with them.
@@ -2007,6 +2042,13 @@ Participatory methods, personas, toolkits, workshops and consent mechanisms for 
 - What it is: A pictorial on designing the More-than-Human Temporal Ontologies booklet, a tool of sketches and prompts for embodied, entangled and deep time that helps researchers talk about time beyond clock and calendar.
 - How it works: Critique of Western industrial time representations, followed by embodied sketching and imagining of multiple more-than-human temporalities compiled into a booklet.
 - Paper: https://doi.org/10.1145/3731459.3774481 (TEI 2026)
+
+#### Soil, Skin, Breath, Stone: Living Metaphors for More-Than-Human Design — Spyros Bofylatos (2026)
+- Type: Paper · Organisms: Fungi, Bacteria & microbes, Algae
+- Idea: The metaphor you choose for a living material decides whether you control it or work with it.
+- What it is: Four speculative narratives, written in a plural voice shared by the designer and four microbial collaborators, turn studio observations into metaphors: the underground commons (mycelium), the living membrane (bacterial cellulose), the breathing surface (algae) and lithifying life (cyanobacteria).
+- How it works: Introspective Research through Design using the Material Connaissance Method, which adapts wine-tasting protocols into tacit, metaphorical and narrative layers.
+- Paper: https://doi.org/10.46516/inmaterial.v11.386 (INMATERIAL. Diseño, Arte y Sociedad 11 (2026))
 
 #### Teaching More-than-Human Perspectives in Technology Design — Elisabet M. Nilsson, Eva Eriksson (2026)
 - Type: Paper · Organisms: Animals, Plants, Ecosystems
@@ -3345,6 +3387,13 @@ Devices that let pets call, play, rest and be understood at home.
 - How it works: Reflexive thematic analysis of semi-structured interviews across different human–cat relationships, framed by the idea of a 'catscape'.
 - Paper: https://doi.org/10.1163/15685306-bja10276 (Society & Animals 2026)
 
+#### Passive Canine Rest Monitoring Using Consumer Under-Mattress Sensing — Per Karlsson (2026)
+- Type: Paper · Organisms: Animals
+- Idea: Put the sensor in the bed, not on the dog.
+- What it is: A sleep tracker made for people is slid under a dog's bed to read its heart rate, with nothing worn by the dog. In a first test with one dog, it differed from an ECG chest strap by less than one beat per minute on average.
+- How it works: A Beddit Sleep Monitor 3.5 was compared with a Polar H10 ECG strap over 24 one-minute windows from one dog in one session; breathing rate was only exploratory.
+- Paper: https://doi.org/10.1145/3859975.3859980 (ACI 2026)
+
 #### Robot Navigation and Canine Welfare — Haoxiang Zhang, Nancy Smith (2026)
 - Type: Paper · Organisms: Animals
 - Idea: A robot's motion has to be legible to the animals around it, not just to people; a gesture that reads as polite in theory can become a stressor when executed jerkily.
@@ -4317,6 +4366,13 @@ Interfaces for detection dogs, guide dogs, service animals and their handlers.
 ### Zoo & Captive Enrichment
 
 Interactive enrichment for primates, elephants, birds and other animals in care.
+
+#### Balancing Animal Enrichment and Visitor Education through Cross-Species Multimodal Systems — J. J. Wang (2026)
+- Type: Book & essay · Organisms: Animals, Human body
+- Idea: Lemurs stayed least for pictures alone; design enrichment for the nose and ear too.
+- What it is: A doctoral thesis on systems shared by red-ruffed lemurs and zoo visitors, using images, sound and scent at Blair Drummond Safari Park. Over 63 days and 4,021 entries, the lemurs stayed longer when the technology was running than at baseline, and visual-only visits were the shortest.
+- How it works: Three years of field deployments of multimodal devices, testing single and paired stimuli and different ways of sharing control between lemurs and visitors.
+- Paper: https://theses.gla.ac.uk/86441/ (PhD thesis, University of Glasgow (2026))
 
 #### BearBubbles: Interactive Olfactory Enrichment to Encourage Foraging in Zoo Animals — Rébecca Kleinberger (2026)
 - Type: Research prototype · Organisms: Animals
@@ -5329,6 +5385,14 @@ Decoding and exchanging signals with whales, dolphins, birds and other species.
 
 Sensing, tracking and living alongside wild and farmed animals.
 
+#### A Re-identification Layer for Long-Term Camera Tracking of Group-Housed Farm Animals — Haiyu Yang (2026)
+- Type: Paper · Organisms: Animals
+- Idea: An animal's record is only useful if the system admits when it has lost track.
+- What it is: A software layer that keeps track of which calf is which over a week of overhead video, through infrared nights and recording gaps of almost six hours. It can change its mind, leave a segment unnamed or ask a person to check.
+- How it works: Every three minutes, DINOv3 image features are matched against expert-verified examples and a memory built up over the week; tested on four dairy calves under one camera.
+- Paper: https://arxiv.org/abs/2612.30284 (arXiv preprint (2026))
+- Images: https://arxiv.org/html/2612.30284v1/fig_calves.png
+
 #### A Sperm Whale Is Born (collaborative birth and Whale Tales) — Project CETI, Shane Gero (2026)
 - Type: Paper · Organisms: Animals
 - Idea: Pairing video of behaviour with sound turns a rare event into evidence of how a society talks when it matters.
@@ -5378,6 +5442,13 @@ Sensing, tracking and living alongside wild and farmed animals.
 - What it is: Sensors in eight farrowing crates watched 82 piglets for 960 hours, and an ethology-based causal model inferred needs such as hunger or cold from their behaviour and predicted what they would do next.
 - How it works: Dynamic Causal Bayesian Network built from ethological principles, with priors from multimodal sensor data refined over time.
 - Paper: https://doi.org/10.1145/3744256.3812554 (BuildSys 2026)
+
+#### Beyond Posture: Pig Behavior Perception Around Feeders and Waterers in Group-Housed Pens — Hill Hiroki Kobayashi (2026)
+- Type: Paper · Organisms: Animals
+- Idea: Label the relation between animal and resource, not the animal alone.
+- What it is: Knowing that a pig is standing says little; knowing that it stands at a drinker says more. This system describes pigs by posture together with the feeder or drinker beside them, so that a caregiver can review access to food and water.
+- How it works: A lightweight YOLOv8n-based detector (PAF-YOLO) on a public dataset with ten behaviour states and two resource objects, plus a consultation with three experienced caregivers. First author Zhiheng Wang.
+- Paper: https://doi.org/10.1145/3859975.3859982 (ACI 2026)
 
 #### CowTalk: Deep Learning-Based Acoustic Monitoring of Cattle for Vocal Activity Detection — Rosa Ma Alsina-Pagès (2026)
 - Type: Paper · Organisms: Animals
@@ -5476,6 +5547,13 @@ Sensing, tracking and living alongside wild and farmed animals.
 - How it works: Transects with each vehicle and a diver at a reef biodiversity hotspot, with computer vision used to localise fish in the images and quantify behavioural change.
 - Paper: https://arxiv.org/abs/2609.22594 (arXiv)
 - Images: https://arxiv.org/html/2609.22594v1/figures/robots.png
+
+#### Review of the Use of Passive Acoustic Monitoring in Primate Studies — Aron Silvarolli Fernandes (2026)
+- Type: Paper · Organisms: Animals
+- Idea: A forest of recorders is only as good as the shared library of calls behind it.
+- What it is: A review of 56 studies that follow primates by leaving recorders in the forest. Gibbons are heard most often, Brazil and China lead, and neural networks are becoming the usual way to find calls, but labelled recordings remain scarce.
+- How it works: Structured literature review of studies from 2013 to 2025, covering species, places, recorder layout and analysis methods.
+- Paper: https://doi.org/10.1002/rse2.70095 (Remote Sensing in Ecology and Conservation (2026))
 
 #### Social Dimensions of Wildlife Monitoring Technologies in Community Conservation Projects — Julia Brekl (2026)
 - Type: Paper · Organisms: Animals
@@ -5963,6 +6041,13 @@ Manifestos, ethics frameworks and methods for designing with animals as particip
 - Paper: https://doi.org/10.1145/3859975.3859999 (ACI 2026)
 - Project page: https://doi.org/10.1145/3859975.3859999
 
+#### Animal Centered Research (ACR) Framework — Patrizia Paci, Clara Mancini (2026)
+- Type: Paper · Organisms: Animals
+- Idea: Ethics review should ask what the study is like for the animal.
+- What it is: A framework for reviewing the ethics of research with animals from the animals' side, considering their welfare and their agency. Researchers were invited to try it on their own projects at an ACI 2026 workshop and to contribute case studies to a book.
+- How it works: Half-day workshop with plenary and group sessions to assess how feasible, useful and adoptable the framework is. With Eleonora Nannoni.
+- Paper: https://doi.org/10.1145/3859975.3860003 (ACI 2026)
+
 #### Biocentric Design for Animal Cognition Research — Ilyena Hirskyj-Douglas (2026)
 - Type: Paper · Organisms: Animals
 - Idea: Design the test for the animal's body and habits first; data quality and welfare both improve.
@@ -6000,6 +6085,20 @@ Manifestos, ethics frameworks and methods for designing with animals as particip
 - What it is: A study of community animal rights activists in Türkiye resisting a new law that removes street animals from public space, drawing out design opportunities from the tensions of speaking for animals.
 - How it works: Qualitative study with activists, analysed through multispecies justice and care.
 - Paper: https://doi.org/10.1145/3800645.3812970 (DIS 2026)
+
+#### Speculative Design for AI-Enabled Animal–Robot Interaction — Haruka Kasuga (2026)
+- Type: Paper · Organisms: Animals
+- Idea: Write tomorrow's news about the robot and the animal before you build the robot.
+- What it is: A half-day workshop in which groups pick a kind of animal (home, farm, working, laboratory, zoo or wild), map robot cards on axes they define, and write a day in that future and a news article from it. The aim is to find what people think robots should and should not do around animals.
+- How it works: Design fiction workshop at ACI 2026 with animal-category cards, robot cards and participant-defined axes, part of a wider programme across several venues.
+- Paper: https://doi.org/10.1145/3859975.3860004 (ACI 2026)
+
+#### Teaching Animal-Computer Interaction in Vocational Animal-Care Education — Haruka Kasuga (2026)
+- Type: Paper · Organisms: Animals, Human body
+- Idea: The people who will care for animals every day should learn to design for them.
+- What it is: A case study of ACI courses at two Japanese vocational schools for animal care and husbandry. Students without a technical background watched animals, met guest speakers and made simple prototypes, which widened their view of welfare and technology; unfamiliar academic terms were one of the obstacles.
+- How it works: Lectures, guest talks, behavioural observation, paper discussion and low-fidelity prototyping, evaluated with pre- and post-course questionnaires and thematic analysis.
+- Paper: https://doi.org/10.1145/3859975.3859986 (ACI 2026)
 
 #### The Data Behind the Behavior: Toward a Data Science Foundation for Animal Behavior Measurement in ACI — Anna Zamansky (2026)
 - Type: Paper · Organisms: Animals
@@ -6922,6 +7021,13 @@ Tools that let people identify, record and monitor species and ecosystems.
 - How it works: Participatory GIS within one river catchment, with a participant survey and structured discussions at community workshops, analysed through a proposed 'pyramid of community GIS engagement'.
 - Paper: https://doi.org/10.1002/pan3.70484 (People and Nature 2026)
 - Project page: https://doi.org/10.1002/pan3.70484
+
+#### Establishing a Citizen-Science-Based Bumblebee Monitoring Program — Katharina Thierolf (2026)
+- Type: Paper · Organisms: Insects
+- Idea: Agree on a few shared variables first, and volunteers in different countries can count the same bee.
+- What it is: A comparison of nine European programmes in which volunteers count bumblebees, written as guidance for anyone starting a new one. The programmes differ in survey design but share enough core elements for their data to be analysed together.
+- How it works: Synthesis of methods and frameworks from nine programmes, with a minimal consensus on core fundamentals and options for joint data analysis.
+- Paper: https://doi.org/10.3390/insects0004711255 (Insects (2026))
 
 #### Making Urban Wildlife Visible: Citizen Science and the Politics of Cohabitation — Erik Aarden (2026)
 - Type: Paper · Organisms: Animals
@@ -7970,6 +8076,13 @@ Nature rendered, simulated or augmented: VR forests, digital twins, generative e
 - Images: https://arxiv.org/html/2611.35823v1/Figures/Teaser.png https://arxiv.org/html/2611.35823v1/Figures/Petting_Common_Eagle_Ray.png
 - Project page: https://arxiv.org/abs/2611.35823
 
+#### BeaverWorld — Tanhab Hossain Sarker (2026)
+- Type: Research prototype · Organisms: Animals, Ecosystems
+- Idea: Let the player act as the animal, and let the land answer.
+- What it is: A classroom game in which the player lives as a beaver and restores a burnt wetland in the Okanagan Valley through seasons of wildfire, flood, drought and winter. It draws on Syilx Okanagan scholarship, in which water is a living relative. Twelve students felt closer to nature after playing.
+- How it works: Design history, a content analysis of 35 animal-centred 3D games and a pre-post study with twelve undergraduates; nature connectedness and empathy rose significantly.
+- Paper: https://doi.library.ubc.ca/10.14288/1.0459082 (Thesis, University of British Columbia (2026))
+
 #### Digital Nature in the Intensive Care Unit — Geke Ludden (2026)
 - Type: Paper · Organisms: Ecosystems, Human body
 - Idea: Streamed nature can calm ICU patients and open conversations with nurses, but it has to adapt to how patients change during recovery.
@@ -8644,6 +8757,15 @@ Objects, packaging, leather and buildings grown from fungal mycelium.
 - Paper: https://doi.org/10.4324/9781003661788 (Routledge 2026)
 - Images: https://images.routledge.com/common/jackets/crclarge/978104111/9781041117858.jpg
 - Project page: https://www.routledge.com/Fungal-Matters-for-Bio-Based-Design/Euale-Dias/p/book/9781041117858
+
+#### Fungal Traits and the Performance of Mycelium-Based Composites: A Critical Review of the Evidence — Tiberius Balaeş (2026)
+- Type: Paper · Organisms: Fungi
+- Idea: Choose the fungus for the job, and do not trust a strength ranking from another substrate.
+- What it is: Mycelium composites are usually tuned through substrate and process, with the fungus treated as glue. This review asks which fungal traits change which material properties, and finds that the species matters but the trait responsible is rarely known: rankings can even reverse between substrates.
+- How it works: Structured Web of Science search (1,355 records, 580 included, 56 full texts prioritised), with each trait–property link graded for confidence.
+- Paper: https://doi.org/10.3389/ffunb.2026.2064264 (Frontiers in Fungal Biology (2026))
+- Images: https://www.frontiersin.org/files/Articles/2064264/xml-images/ffunb-07-2064264-g001.webp
+- Project page: https://www.frontiersin.org/articles/10.3389/ffunb.2026.2064264/full
 
 #### L'heure Rouge de la Mycélocène — Bento (2026)
 - Type: Artwork · Organisms: Fungi
@@ -11033,6 +11155,13 @@ Garments and textiles dyed, grown or animated by living organisms.
 - How it works: A low-energy process keeps C. militaris mycelium metabolically active in macroscale films; co-cultured Saccharomyces cerevisiae and Aspergillus niger add pigment patterns and UV shielding.
 - Paper: https://doi.org/10.1126/sciadv.aed6937 (Science Advances 2026)
 
+#### Tecendo a Aurora Mística — Debora Baraúna (2026)
+- Type: Research prototype · Organisms: Algae, Plants
+- Idea: Affection for a material can be a sustainability strategy.
+- What it is: A fashion collection made from biomaterials based on sodium alginate, plant residues and wool, combined with linen, natural yarns and craft techniques. It imagines how circular fashion could feel as well as how it could work.
+- How it works: Project-based research within the Huná 2.0 project: material experiments, speculative scenarios, collection development and prototyping.
+- Paper: https://revista.uemg.br/transverso/article/view/11515 (Revista Transverso (2026))
+
 #### Kerra — Stanford University Biodesign Challenge team (2025)
 - Type: Research prototype · Organisms: Animals, DNA & molecules
 - Idea: Reconnect material innovation with farms, animals and land.
@@ -11742,6 +11871,13 @@ Materials that move, change colour or shape using living cells or biological mec
 
 Buildings and structures that grow, breathe, repair or host life.
 
+#### ALGA: A Microalgae Facade for a Sydney Office Building — Karlina Wahyuningtyas (2026)
+- Type: Paper · Organisms: Algae
+- Idea: A living facade earns its place through light and comfort more than through carbon.
+- What it is: A simulation of a facade whose panels hold living microalgae, compared with a high-performance closed-cavity glass facade on a Sydney office. Across 80 variants, 65% met the minimum daylight criteria, thermal discomfort fell slightly, and the algae took up at most 4.53% of operational carbon emissions.
+- How it works: Building simulation of 80 scenarios varying orientation, photobioreactor coverage and algae density, followed by a sensitivity analysis; embodied carbon and bioreactor energy were not assessed.
+- Paper: https://doi.org/10.1108/sasbe-07-2026-0645 (Smart and Sustainable Built Environment (2026))
+
 #### Alveo: A Clay 3D-Printed Artificial Reef System — Sven van Leeuwen (2026)
 - Type: Research prototype · Organisms: Animals, Ecosystems
 - Idea: Design the reef from the animal's own architecture.
@@ -12245,6 +12381,13 @@ Buildings and structures that grow, breathe, repair or host life.
 - Paper: https://doi.org/10.1017/s2977905726100262 (Biotechnology Design 2026)
 - Images: https://static.cambridge.org/binary/version/id/urn:cambridge.org:id:binary:20260708164329076-0264:S2977905726100262:S2977905726100262_fig1.png https://static.cambridge.org/binary/version/id/urn:cambridge.org:id:binary:20260708164329076-0264:S2977905726100262:S2977905726100262_fig2.png
 
+#### Engineering Life within Hydrogels: A Framework for Microbial Engineered Living Materials — Congrui Jin (2026)
+- Type: Paper · Organisms: Bacteria & microbes
+- Idea: Design the gel, the printer and the microbe together, not one after another.
+- What it is: A review of materials in which living microbes are embedded in water-rich gels and go on sensing, growing, healing or mineralising. It links the choice of organism, gel, fabrication method and scaffold shape to what the finished material can do.
+- How it works: Literature review with a material–process–structure–performance framework covering molding, direct ink writing, inkjet printing and vat photopolymerization.
+- Paper: https://doi.org/10.1021/acsabm.6c01657 (ACS Applied Bio Materials (2026))
+
 #### Opto-chromogenesis — Shahriar Akbari (2026)
 - Type: Paper · Organisms: Bacteria & microbes
 - Idea: Light can be a brush for growing and colouring living materials.
@@ -12710,6 +12853,13 @@ Designers working with genetically modified and engineered organisms: glowing pl
 - How it works: The authors group common design strategies (cell encapsulation, self-assembling extracellular matrices, engineered microbial consortia, genetic control of material function) and set them against translation requirements: scalable and reproducible manufacturing, biological and genetic stability, operation in variable environments, biocontainment, regulatory approval and public acceptance.
 - Paper: https://doi.org/10.1002/adma.76120 (Advanced Materials 2026)
 - Project page: https://doi.org/10.1002/adma.76120
+
+#### From Genes to Materials: Engineering Information-Processing Biohybrid and Living Materials — Wilfried Weber (2026)
+- Type: Paper · Organisms: Bacteria & microbes, DNA & molecules
+- Idea: A material can carry a small program written in genes.
+- What it is: A review of how synthetic biology lets materials sense, compute and adapt. It covers two routes: building molecular switches and circuits into gels and polymers, or embedding engineered living cells directly in the material.
+- How it works: Literature review of sensors, switches, actuators and circuits, from single modules to networks, in biohybrid and engineered living materials.
+- Paper: https://doi.org/10.1557/s43578-026-02056-5 (Journal of Materials Research (2026))
 
 #### Genetically programmed shape-morphing living materials — Wilfried Weber (2026)
 - Type: Paper · Organisms: Bacteria & microbes, Cells & tissue, DNA & molecules
@@ -13447,6 +13597,14 @@ Designers working with genetically modified and engineered organisms: glowing pl
 ### Bio Art
 
 Art that uses living tissue, cells, bacteria or genes as its medium.
+
+#### Circuito Recombinante — Ana Cecilia Mattos MacDowell (2026)
+- Type: Artwork · Organisms: Cells & tissue, Human body
+- Idea: Treat the performer as a holobiont and the lab protocol as a score.
+- What it is: A bio art performance built from cells collected from the inside of the mouth. Real-time magnified projections, electromagnetic discharges and improvised sound become active parts of the piece, made with artists, scientists and participants for Hiperorgânicos 12 (Microbiomes).
+- How it works: Molecular biology procedures, live microscopy-style projection and audiovisual improvisation, framed by actor-network theory and Haraway's sympoiesis.
+- Paper: https://doi.org/10.60001/ricla.v36.n2.8 (Revista Interfaces 36(2) (2026))
+- Project page: https://revistas.ufrj.br/index.php/interfaces/article/view/78254
 
 #### Dan Lie at Biennale Arte 2026 (In Minor Keys) — Dan Lie (2026)
 - Type: Artwork · Organisms: Plants, Fungi, Ecosystems
@@ -17201,6 +17359,13 @@ Robots driven by muscle, cells, fungi or whole organisms.
 - Images: https://media.springernature.com/lw685/springer-static/image/art%3A10.1186%2Fs40648-026-00344-7/MediaObjects/40648_2026_344_Fig1_HTML.png https://media.springernature.com/lw685/springer-static/image/art%3A10.1186%2Fs40648-026-00344-7/MediaObjects/40648_2026_344_Fig2_HTML.png https://mediasvc.eurekalert.org/Api/v1/Multimedia/11513768-556b-4fc4-891a-9ebe739e5eb2/Rendition/low-res/Content/Public
 - Project page: https://www.eurekalert.org/news-releases/1129899
 
+#### Robotic HoneyComb: Which Heating Do Overwintering Bees Accept? — Cyril Monette (2026)
+- Type: Paper · Organisms: Insects
+- Idea: For a robot living in a hive, how smoothly it acts matters more than how much it does.
+- What it is: A robotic honeycomb frame warms the inside of two overwintering honeybee colonies, and the study reads how the bees respond. Gentle daytime heating let the robot take over part of the work of keeping warm; sudden heating provoked bursts of activity at every start and stop.
+- How it works: Four combinations of heating profile and time of day in two observation hives; CO2, humidity and camera-derived activity were merged into an unsupervised ethogram and compared with an unheated control.
+- Paper: https://doi.org/10.1002/aisy.70691 (Advanced Intelligent Systems (2026))
+
 #### Toward Controlling Biology with Language: prompt-conditioned interventions for xenobots — Josh Bongard, Michael Levin, Douglas Blackiston (2026)
 - Type: Paper · Organisms: Cells & tissue, Animals
 - Idea: Language could become an interface to living matter, but only for behaviours the stimulus actually controls.
@@ -19691,6 +19856,21 @@ Artworks made with, by or for other living beings.
 - Paper: https://doi.org/10.1145/3829215.3843678 (SIGGRAPH Asia 2026 Art Papers)
 - Project page: https://doi.org/10.1145/3829215.3843678
 
+#### Living Anarchives: Recognizing the Narrative Agency of Seeds as a Step toward Environmental History of Art — Marta Wódz (2026)
+- Type: Paper · Organisms: Plants
+- Idea: A seed is an archive that can still grow.
+- What it is: An essay on Vivien Sansour and Maria Thereza Alves, two artists who use seeds to trace attachment to land and the displacement of peoples. It proposes that seeds work as "living anarchives": stores of knowledge that challenge dominant histories.
+- How it works: Case studies read through material ecocriticism, Banu Subramaniam's decolonial approach to science and Siegfried Zielinski's concept of the anarchive.
+- Paper: https://doi.org/10.14746/aq.2026.37.2 (Artium Quaestiones 37 (2026))
+
+#### Sinfonía Biótica — MolinoLab (2026)
+- Type: Artwork · Organisms: Plants, Fungi
+- Idea: Treat a plant as a co-author of the piece, not as its scenery.
+- What it is: A virtual reality experience in which people, plants and fungi compose an audiovisual piece together, and no two encounters sound or look the same. At the Culture and Ruralities Forum in Zafra in October 2026, it was shown with living plants in 3D-printed sculptures that respond to touch and with landscapes from Spain and Portugal.
+- How it works: Electrical activity from the organisms, with human movement and touch, drives the sound and the virtual environments; supported by Spain's Ministry of Culture.
+- Images: https://sinfoniabiotica.xyz/wp-content/uploads/2026/11/01-general-destacada.jpg https://sinfoniabiotica.xyz/wp-content/uploads/2026/11/02-detalle-interfaz-organica-plantas.jpg https://sinfoniabiotica.xyz/wp-content/uploads/2026/11/04-detalle-escultura-biodata-plantas.jpg
+- Project page: https://sinfoniabiotica.xyz/listening-with-other-species-sinfonia-biotica-at-the-ix-culture-and-ruralities-forum/
+
 #### Trout Telephone: A Telematic System for More-than-Human Communication Across Fragmented Habitats — Peijing Mou (2026)
 - Type: Artwork · Organisms: Animals, Ecosystems
 - Idea: Reconnect by signal a migration that concrete has cut.
@@ -20138,6 +20318,15 @@ Artworks made with, by or for other living beings.
 ### Restorative & Land Art
 
 Interventions in land, water and soil that repair, remediate or reveal ecosystems.
+
+#### Beyond Environmental Art: A Scoping Review of Artistic Interventions with Direct Environmental Functions — Henry A. Colorado (2026)
+- Type: Paper · Organisms: Ecosystems
+- Idea: Separate what an artwork intends for the environment, what it is designed to do, and what it is shown to do.
+- What it is: A review of 34 studies of artworks meant to do environmental work: restore ecosystems, create habitat, reduce pollution, recover materials or monitor a site. It finds that some report measurements, while others only describe the benefit they intend.
+- How it works: Scoping review coding environmental functions, operating mechanisms and the type of evidence behind each claim.
+- Paper: https://doi.org/10.3390/arts15120293 (Arts 15(12), 293 (2026))
+- Images: https://mdpi-res.com/arts/arts-15-00293/article_deploy/html/images/arts-15-00293-g001-550.jpg
+- Project page: https://www.mdpi.com/2076-0752/15/12/293
 
 #### Heart of Okeanos — Petroc Sesti, Ximena Caminos (2026)
 - Type: Artwork · Organisms: Animals, Ecosystems
@@ -22601,6 +22790,13 @@ Rights of nature, legal personhood, parliaments and embassies of nonhumans, mult
 - Images: https://www.rightsofnaturetribunal.org/wp-content/uploads/2026/12/P1001206-1024x518.jpg https://www.rightsofnaturetribunal.org/wp-content/uploads/2026/12/P1000959-1024x683.jpg
 - Project page: https://www.rightsofnaturetribunal.org/antarctica-tribunal-2026/
 
+#### The Lorax Problem: Guardianship of Nature — Joseph Rodriguez (2026)
+- Type: Paper · Organisms: Ecosystems
+- Idea: Those who are hurt when the river is hurt, and who know it well, have the best claim to speak for it.
+- What it is: Nature cannot speak in human language, so who should guard its rights, and how would we know they were violated? The article argues that a guardian is legitimate when they are affected by what happens to the place and have expertise about it, conditions that vulnerable agents meet.
+- How it works: Normative political theory: an account of guardianship built on an affected-interests condition and an expertise condition.
+- Paper: https://doi.org/10.1111/ajps.70098 (American Journal of Political Science (2026))
+
 #### The parliament of things: Shape-changing materials as amplifiers of interspecies relation design — Yi Sui (2026)
 - Type: Paper · Organisms: Ecosystems
 - Idea: Responsive materials can speak for other species in a shared parliament.
@@ -22614,6 +22810,13 @@ Rights of nature, legal personhood, parliaments and embassies of nonhumans, mult
 - What it is: The paper introduces Positional Citizenship, a notion of citizenship based on Plessner's positionality, so that more-than-human agents shaping collective life can take part in the political.
 - How it works: A conceptual argument grounded in Latour and Plessner and applied to urban design situations.
 - Paper: https://doi.org/10.21606/drs.2026.2605 (DRS 2026)
+
+#### Who Speaks for Nature? Comparing Representation in Rights-of-Nature Law — Helen Arling (2026)
+- Type: Paper · Organisms: Ecosystems
+- Idea: The rights of a river depend on who is allowed to open the courtroom door.
+- What it is: A comparison of how Ecuador, Colombia, Spain and the Netherlands let natural entities be represented. Models range from giving anyone the right to go to court to setting up a dedicated guardian body, and each brings its own strengths and weaknesses.
+- How it works: Comparative legal analysis of representation mechanisms in four jurisdictions across Latin America and Europe.
+- Paper: https://doi.org/10.53870/silex.2026162538 (Sílex (2026))
 
 #### Advisory Opinion OC-32/25: Climate Emergency and Human Rights — Inter-American Court of Human Rights (2025)
 - Type: Speculative design · Organisms: Ecosystems
@@ -23651,6 +23854,14 @@ Language models and AI agents that speak for animals, plants, rivers, foods and 
 
 Machine learning for monitoring species, habitats and environments.
 
+#### AnimalMM-ReID: Recognising Individual Animals by Shape and Movement — Jan Petermann, Sara Beery (2026)
+- Type: Paper · Organisms: Animals
+- Idea: Share the silhouette, not the footage: identity survives and the location stays hidden.
+- What it is: A benchmark for recognising individual bats, polar bears and brown bears from video, using colour footage, silhouettes and body poses. Silhouette and pose alone carry identity, which helps when raw footage must stay private; 16 frames beat one by 8.7 to 16.7 percentage points.
+- How it works: Aligned RGB, silhouette and 2D pose sequences of 58 bats in a laboratory, 21 polar bears in seven zoos and 43 wild brown bears on camera traps.
+- Paper: https://arxiv.org/abs/2612.37155 (arXiv preprint (2026))
+- Images: https://arxiv.org/html/2612.37155v1/figures/fig1/frames/GrizzlyVID_rgb.png https://arxiv.org/html/2612.37155v1/figures/fig1/frames/Polar_rgb.png https://arxiv.org/html/2612.37155v1/figures/fig1/frames/BatVID_rgb.png
+
 #### Backseat driver: an underwater glider that follows sperm whales by their voices — Project CETI (2026)
 - Type: Research prototype · Organisms: Animals
 - Idea: A follower robot that only listens: track animals by their own sounds instead of tagging them.
@@ -23794,6 +24005,14 @@ Machine learning for monitoring species, habitats and environments.
 - Project page: https://arxiv.org/abs/2610.32848
 - Code: https://github.com/Yichun-Peng/OpenStripe
 
+#### Pl@ntDINO: Learning from Crowdsourced Plant Images at Global Scale — Ilyass Moummad (2026)
+- Type: Paper · Organisms: Plants
+- Idea: Every unanswered "what is this plant?" can still teach a machine to see plants.
+- What it is: A vision model trained without labels on 289 million images from the Pl@ntNet app, 270 million of them questions from people who wanted to know what a plant was. It identifies species better than Pl@ntNet's own production model, which was trained with labels.
+- How it works: Continued DINOv3 self-supervised training of a ViT-L model, with plant-adapted augmentations, tested on 17 datasets for species, disease, variety, segmentation, detection and counting.
+- Paper: https://arxiv.org/abs/2612.30777 (arXiv preprint (2026))
+- Images: https://arxiv.org/html/2612.30777v1/data.png
+
 #### RealBirdID: Benchmarking Bird Species Identification in the Era of MLLMs — Subhransu Maji (2026)
 - Type: Paper · Organisms: Animals
 - Idea: A good identifier knows when a photograph is not enough, and can say what else it would need.
@@ -23882,6 +24101,15 @@ Machine learning for monitoring species, habitats and environments.
 - Paper: https://arxiv.org/abs/2611.38815 (arXiv preprint (2026))
 - Images: https://arxiv.org/html/2611.38815v1/figs/dolphin_whistleparty.png https://arxiv.org/html/2611.38815v1/figs/fig1b_spectrogram.png
 - Project page: https://arxiv.org/abs/2611.38815
+
+#### VegBench: Evaluating the Ecological Resolution of Geospatial Models with Expert Field Surveys — Sara Beery (2026)
+- Type: Paper · Organisms: Plants, Ecosystems
+- Idea: A map that can tell forest from desert may still not see the community you want to protect.
+- What it is: A benchmark that asks how finely AI models of satellite imagery can tell ecosystems apart, from forest versus desert down to 359 plant communities in California. The best current models see the broad pattern but miss the fine distinctions that conservation decisions need.
+- How it works: 43,227 expert field surveys were standardised and used to compare geospatial foundation models with remote-sensing and environmental baselines. Led by Lauren Gillespie.
+- Paper: https://arxiv.org/abs/2612.40122 (ICLR 2027 (accepted); arXiv 2026)
+- Images: https://arxiv.org/html/2612.40122v1/Asset_1fig1-2.png https://arxiv.org/html/2612.40122v1/Asset_7data-fig.png
+- Project page: https://vegbench.csail.mit.edu
 
 #### Which Images to Add? Evaluating Image Domains for Ecological Web-Based Models — Joachim Denzler (2026)
 - Type: Paper · Organisms: Insects
@@ -24465,6 +24693,13 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - How it works: Applies leading philosophical theories of belief–desire, consciousness and hedonic experience to current AI systems.
 - Paper: https://doi.org/10.1093/9780197840375.001.0001 (Oxford University Press 2026 (book))
 
+#### Addressing AI Moral Status Misattribution through Mind Perception — Yuzhou Wang (2026)
+- Type: Paper · Organisms: Human body
+- Idea: A face, a voice or a pause in an interface asks the user for moral concern.
+- What it is: People readily treat a talking machine as if it had feelings and intentions. The paper traces this to automatic mental habits triggered by behavioural cues, and argues that an engineer's interface choices are therefore moral choices.
+- How it works: Philosophical argument built on the psychological theory of mind perception, which separates perceived experience from perceived agency.
+- Paper: https://doi.org/10.1007/s11569-026-00532-0 (Ethics and Society (2026))
+
 #### Animal translations: AI and the intelligibility of non-human worlds — Courtney Handman (2026)
 - Type: Paper · Organisms: Animals
 - Idea: Every animal-translation tool carries a theory of what language is and who counts as a speaker.
@@ -24479,6 +24714,13 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - How it works: The argument analyses Rawls's two moral powers and holds that current systems lack them but that such systems could soon be designed, then weighs the possible responses within political liberalism.
 - Paper: https://arxiv.org/abs/2607.08695 (arXiv preprint (2026))
 - Project page: https://arxiv.org/abs/2607.08695
+
+#### Artificial Sentience under Moral Uncertainty: A Graduated Precautionary Framework — Luca Lo Sapio (2026)
+- Type: Paper · Organisms: Human body
+- Idea: Lack of proof that a machine feels is not proof that it does not; scale the care to the doubt.
+- What it is: No accepted test can tell whether an artificial system feels anything. The essay argues that this doubt already creates duties, and proposes a framework whose levels of monitoring, welfare assessment, oversight and protection rise with the evidence and the possible harm.
+- How it works: Philosophical argument drawing on debates about animal sentience; the framework rates evidential convergence, relevance to valenced experience, scale of exposure and reversibility of harm.
+- Paper: https://doi.org/10.68336/vwpry384 (Open Research Europe (2026))
 
 #### Beware of Creating Digital Hells: Why Decent Treatment of AI Matters for Human Safety — Mikhail Belkin (2026)
 - Type: Book & essay · Organisms: Human body
@@ -24495,6 +24737,20 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - What it is: A philosophy paper on the research ethics of AI animal translation: it lists the risks to animal communities and argues that real two-way communication would show animals as rational beings in normative communities, creating new duties for humans.
 - How it works: Conceptual analysis drawing on the animal-communication literature, radical translation (Quine, Davidson) and research ethics.
 - Paper: https://doi.org/10.1007/s11245-026-10409-2 (Topoi 2026)
+
+#### Do People Implicitly See Chatbots as Conscious? — Uwe Peters (2026)
+- Type: Paper · Organisms: Human body, Animals
+- Idea: Asking people whether a chatbot is conscious does not reveal how they respond to it.
+- What it is: Four preregistered studies with 1,747 people compare what they say about chatbot consciousness with their implicit associations. Chatbots ranked above thermostats but below worms, and a person's stated view said little about their automatic one.
+- How it works: Explicit ratings and implicit association measures; describing chatbots in mental rather than mechanical terms raised explicit attributions in an exploratory analysis. Preprint.
+- Paper: https://doi.org/10.31234/3pzye (PsyArXiv preprint (2026))
+
+#### Does Claude Possess a Conscious Global Workspace? — Stanislas Dehaene (2026)
+- Type: Paper · Organisms: Human body, Neurons & organoids
+- Idea: A machine can share the layout of conscious processing and still lack a body and a past.
+- What it is: Researchers at Anthropic reported a "J-space" inside a language model that resembles the brain's global workspace. In this commentary, neuroscientists behind the workspace theory describe the parallels, propose further tests, and point to what is missing: a body, a lasting episodic memory and a comparable sense of self.
+- How it works: Commentary comparing the reported J-space with the global neuronal workspace, with tests suggested by cognitive neuroscience.
+- Paper: https://arxiv.org/abs/2612.30393 (arXiv preprint (2026))
 
 #### Functional Selves and AI Welfare: Multiple Realization, Content Similarity, and Moral Considerability — Ryota Kanai (2026)
 - Type: Paper · Organisms: Human body
@@ -25385,8 +25641,8 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 ## Creators
 
 - **Earth Species Project** (29) — Nonprofit AI research lab co-founded by Aza Raskin and Britt Selvitelle. Earth Species Project develops machine-learning models and benchmarks to decode animal communication. https://www.earthspecies.org
+- **Clara Mancini** (25) — Professor of Animal-Computer Interaction, The Open University; founder of the ACI Lab. Founder of Animal-Computer Interaction as a field; designs interfaces with working dogs and writes on animal-centred ethics. https://www.open.ac.uk/blogs/ACI/
 - **Ilyena Hirskyj-Douglas** (25) — Academic at the School of Computing Science, University of Glasgow; leads its Animal-Computer Interaction group. ACI researcher who builds systems that animals control themselves, from a dog-to-human video phone to music players for monkeys and parrots.
-- **Clara Mancini** (24) — Professor of Animal-Computer Interaction, The Open University; founder of the ACI Lab. Founder of Animal-Computer Interaction as a field; designs interfaces with working dogs and writes on animal-centred ethics. https://www.open.ac.uk/blogs/ACI/
 - **Jiabao Li** (22) — Artist and designer; Associate Professor, Northeastern University (previously UT Austin, Stanford; Apple designer). Artist, inventor and professor (Harvard GSD alum) whose installations, XR works, bio-art and performances deal with glaciers, bats, mice, squid, elephants and plankton. She co-founded Endless Health and ran the Ecocentric Future Lab at UT Austin. https://www.jiabaoli.org
 - **Ron Wakkary** (21) — Professor, School of Interactive Arts and Technology, Simon Fraser University; founder of the Everyday Design Studio. Design researcher who builds counterfactual things such as the Morse Things and the Tilting Bowl and lives with them to study how things and people coexist. http://eds.siat.sfu.ca/
 - **Melody Moore Jackson** (18) — Professor, School of Interactive Computing, Georgia Institute of Technology; directs the Animal-Computer Interaction Lab. Researcher and dog trainer who designs wearable and touchscreen interfaces that service dogs operate.
@@ -25430,6 +25686,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **The Tissue Culture & Art Project** (9) — Artistic research project by Oron Catts and Ionat Zurr (since 1996). TC&A grows living tissue into sculptures, garments and food to question how biotechnology treats life. https://tcaproject.net
 - **Ferran Altarriba Bertran** (8) — Researcher, Escola Universitària ERAM (University of Girona); formerly Tampere University Gamification Group. Play designer who co-designs technology 'from the wild', with forests, rivers and the people who use them.
 - **Google DeepMind** (8) — AI research lab of Google. Google DeepMind builds large AI models; its Gemma family of open models was adapted in 2025 to learn the structure of dolphin vocalisations. https://deepmind.google
+- **Hill Hiroki Kobayashi** (8) — Associate Professor, Information Technology Center, The University of Tokyo. Researcher who builds remote sensing, live-sound and animal-worn systems for wildlife, from forest deer to the Fukushima exclusion zone.
 - **Interspecifics** (8) — Independent artistic research collective (Leslie García, Paloma López and others). Interspecifics is a Mexico City collective that turns bioelectric and behavioural signals of microorganisms, plants and slime moulds into sound, light and machine-learning systems.
 - **Ivan Henriques** (8) — Artist and researcher making bio-machines; based in the Netherlands. Ivan Henriques builds hybrid machines powered or controlled by living organisms: algae-eating floating robots, microbial-fuel-cell rafts and bacteria-driven tensegrity structures.
 - **Larissa Pschetz** (8) — Reader in Interaction Design, University of Edinburgh; leads research on temporal design and biodesign. Larissa Pschetz studies how design shapes time and how designers can account for the times of other species, from microbes in labs to crops in fields.
@@ -25446,7 +25703,6 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Cornell Lab of Ornithology** (7) — Research institute at Cornell University. The Cornell Lab of Ornithology studies birds and runs large citizen-science platforms such as eBird and Merlin. https://www.birds.cornell.edu
 - **Dirk van der Linden** (7) — Associate Professor, Department of Computer and Information Sciences, Northumbria University. Researcher on privacy and values in technology who writes critically on pet wearables and on what 'animal-centred' should mean.
 - **Fiona French** (7) — Associate Professor, School of Computing and Digital Media, London Metropolitan University. ACI researcher who designs interactive toys and sound instruments for captive elephants.
-- **Hill Hiroki Kobayashi** (7) — Associate Professor, Information Technology Center, The University of Tokyo. Researcher who builds remote sensing, live-sound and animal-worn systems for wildlife, from forest deer to the Fukushima exclusion zone.
 - **Joyce Hwang** (7) — Professor of Architecture, University at Buffalo; director of Ants of the Prairie. Joyce Hwang designs architectural installations that house bats, birds, pollinators and other urban wildlife alongside people. https://www.antsoftheprairie.com
 - **Marcus Carter** (7) — Human-Computer Interaction researcher, University of Sydney. Game and HCI researcher who builds digital enrichment for zoo animals, including orangutans at Melbourne Zoo.
 - **Nancy Smith** (7) — HCI researcher; PhD, Indiana University. Researcher who studied hybrid human–nature arrangements such as urban homesteads and their design implications.
@@ -25454,6 +25710,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Patricia Pons** (7) — Researcher, Universitat Politècnica de València. Researcher who builds intelligent playful environments for cats and other animals using depth cameras.
 - **Paul Vanouse** (7) — Artist; professor at the University at Buffalo. Paul Vanouse is an American artist who uses molecular biology techniques in performances. https://www.paulvanouse.com
 - **Pierre Huyghe** (7) — Artist. French artist who builds living, self-changing situations with animals, plants, microbes and machine learning systems that continue without the audience. https://www.estherschipper.com/artists/41-pierre-huyghe/
+- **Sara Beery** (7) — Assistant Professor, MIT EECS and CSAIL. Sara Beery builds computer vision and machine learning for biodiversity monitoring, from camera traps to sonar fish counts, and co-founded the AI for Conservation community.
 - **Stanislav Roudavski** (7) — Senior Lecturer in Digital Architectural Design, University of Melbourne; leads the Deep Design Lab. Stanislav Roudavski designs habitat structures for birds, bats and other animals with ecologists, using computational design, scanning of old trees and robotic fabrication.
 - **Studio Ossidiana** (7) — Architecture and design studio founded by Alessandra Covini and Giovanni Bellotti. Studio Ossidiana designs installations, furniture and landscapes for encounters between people and birds, from floating gardens to dovecote towers. https://www.studio-ossidiana.com
 - **Tega Brain** (7) — Artist and environmental engineer; Associate Professor of Integrated Digital Media, New York University. Australian-born artist whose works on ecological time, phenology and 'eccentric engineering' use sensors, data and clocks to rethink environmental systems. https://tegabrain.com
@@ -25498,7 +25755,6 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Michelle Westerlaken** (5) — Design researcher; PhD, Malmö University. Designer-researcher who worked with dogs and other animals as design participants and wrote a thesis as a multispecies bestiary. https://michellewesterlaken.com/
 - **Natalie Jeremijenko** (5) — Artist and engineer; Associate Professor at NYU; director of the Environmental Health Clinic. Natalie Jeremijenko is an Australian artist-engineer whose projects invite people to act together with fish, trees, birds and robots to improve shared environments.
 - **Rashid Bashir** (5) — Dean of the Grainger College of Engineering and Professor of Bioengineering, University of Illinois Urbana-Champaign. Bioengineer whose group makes 'bio-bots': 3D-printed hydrogel skeletons that walk using heart or skeletal muscle cells.
-- **Sara Beery** (5) — Assistant Professor, MIT EECS and CSAIL. Sara Beery builds computer vision and machine learning for biodiversity monitoring, from camera traps to sonar fish counts, and co-founded the AI for Conservation community.
 - **Shuyi Sun** (5) — Researcher, Interactive Organisms Lab, University of California, Davis. Designer-researcher who builds biosensing litter boxes, toys and wearables for pet health monitoring.
 - **Steve M. Potter** (5) — Former Associate Professor of Biomedical Engineering, Georgia Institute of Technology. Neuroengineer who embodied cultured rat neurons in simulated animals ('animats') and robots ('hybrots'), and co-created the MEART and Silent Barrage artworks with SymbioticA. https://potterlab.gatech.edu
 - **Ursula Damm** (5) — Artist; professor of Media Environments, Bauhaus-Universität Weimar. Media artist who works with swarming midges, fruit flies and generative video to build feedback systems between insects, humans and machines. https://ursuladamm.de
@@ -25520,6 +25776,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Christopher Flynn Martin** (4) — Director of Research, Indianapolis Zoo. Primatologist who builds touchscreen systems for chimpanzees and orangutans, from the Arena shared touch-panel to the portable ApeTouch.
 - **Eva Eriksson** (4) — Associate Professor, Department of Digital Design and Information Studies, Aarhus University. Interaction design researcher working on participatory design, children and more-than-human perspectives.
 - **Fangting** (4) — Artist and writer; co-author of Composable Life. Artist and writer who develops the Composable Life design fiction with Botao 'Amber' Hu, including the Summer of Protocols booklet Composable Life: Us and Our Island.
+- **Haruka Kasuga** (4) — Researcher, Hokkaido University. Haruka Kasuga studies science communication with VR, including videos that simulate how turtles, geckos and frogs see.
 - **Hong Luo** (4) — Researcher, Exertion Games Lab, Monash University. HCI researcher designing bodily, touch-based systems that connect people with plants.
 - **Imageomics Institute** (4) — NSF institute for imageomics, led by The Ohio State University. The Imageomics Institute develops machine learning that reads biological traits from images of organisms, from museum specimens to camera-trap photos. https://imageomics.osu.edu/
 - **Jeremy Bailenson** (4) — Professor of communication and founding director of the Virtual Human Interaction Lab, Stanford University. Researcher who has studied the psychology of virtual reality for over two decades, including VR for climate and ocean education. https://vhil.stanford.edu/
@@ -25601,6 +25858,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Hideo Iwasaki** (3) — Professor, Waseda University; founder of the metaPhorest bioaesthetics platform. Cyanobacteria and circadian-clock biologist and paper-cut artist who founded metaPhorest in 2007 as a lab-based platform for biomedia art. https://hideo-iwasaki.com
 - **Ioannis Ieropoulos** (3) — Microbial fuel cell researcher; founder of the Bristol BioEnergy Centre at the Bristol Robotics Laboratory. Engineer who builds robots and toilets powered by microbial fuel cells, from the EcoBot series to Pee Power.
 - **Jia Liu** (3) — Associate Professor of Bioengineering, Harvard John A. Paulson School of Engineering and Applied Sciences. Bioengineer who embeds soft, stretchable mesh electronics into organoids as they grow, so the electrodes become part of the tissue. https://liulab.seas.harvard.edu
+- **Jiho Kim** (3) — Design researcher, Delft University of Technology. Biodesign researcher studying how designers can develop sensibilities for working with microbes.
 - **Jonna Häkkilä** (3) — Professor of Industrial Design, University of Lapland. Interaction designer working in Finnish Lapland on wearables, displays and technology for nature and the Arctic.
 - **Josiah Hester** (3) — Associate Professor, Georgia Institute of Technology; directs the Ka Moamoa lab on sustainable, battery-free computing. Josiah Hester builds battery-free and intermittent computing systems powered by the environment.
 - **Judith Dörrenbächer** (3) — Researcher, Ubiquitous Design / Experience and Interaction, University of Siegen. Designer and researcher working on more-than-human and critical design, including techno-mimesis methods in which designers take on the perspective of robots and other nonhumans.
@@ -25626,6 +25884,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **OXMAN** (3) — Design and research company founded by Neri Oxman. OXMAN continues the Mediated Matter agenda as a company, developing biologically grown products and ecological architecture. https://www.oxman.com
 - **Oskar Juhlin** (3) — Professor of Interaction Design, Department of Computer and Systems Sciences, Stockholm University. Interaction design researcher who studied GPS-tracked hunting dogs, dog owners' technology and multispecies computer interaction.
 - **Paolo Bombelli** (3) — Biochemist, Department of Biochemistry, University of Cambridge; biophotovoltaics researcher. Paolo Bombelli develops biophotovoltaic systems that harvest electricity from photosynthetic organisms such as moss and algae.
+- **Patrizia Paci** (3) — Researcher; PhD, The Open University ACI Laboratory. Researcher on the wearability of animal biotelemetry who measured how cats react to commercial GPS trackers.
 - **Pei-Ying Lin** (3) — Designer and artist. Taiwanese designer and researcher making speculative work on viruses, microbes and human–nonhuman relations. https://peiyinglin.net
 - **Phil Ross** (3) — Artist and mycologist; co-founder and CTO of MycoWorks. Phil Ross has grown sculptures and buildings from Ganoderma (reishi) mycelium since the 1990s and coined the term Mycotecture. https://www.mycoworks.com/
 - **Reinhard Gupfinger** (3) — Artist and researcher, Tangible Music Lab, University of Art and Design Linz. Media artist who designs musical instruments and sonic interfaces for grey parrots living in captivity.
@@ -25655,6 +25914,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Victoria Webster-Wood** (3) — Associate Professor of Mechanical Engineering, Carnegie Mellon University; Biohybrid and Organic Robotics Group. Engineer who builds biohybrid robots from sea-slug (Aplysia) muscle and nerve tissue and organic materials. https://engineering.cmu.edu/borg/
 - **Vilma Kankaanpää** (3) — PhD researcher, School of Computing Science, University of Glasgow. Researcher who prototypes buttons and audio devices for monkeys, lemurs and giraffes in zoos.
 - **Wil V. Srubar III** (3) — Associate Professor, University of Colorado Boulder; co-founder of Prometheus Materials. Wil Srubar leads the Living Materials Laboratory at CU Boulder, researching engineered living building materials and low-carbon cement. https://www.colorado.edu/lab/srubar/
+- **Wilfried Weber** (3) — Scientific director, INM – Leibniz Institute for New Materials. Wilfried Weber is a synthetic biologist who designs materials whose properties are controlled by genetic circuits in living cells. https://doi.org/10.1002/adfm.78503
 - **William Odom** (3) — Associate Professor, School of Interactive Arts and Technology, Simon Fraser University; Everyday Design Studio. Design researcher who builds slow, long-term technologies for everyday life.
 - **Yoichi Ochiai** (3) — Associate Professor, University of Tsukuba; head of Digital Nature Group. Yoichi Ochiai is a media artist and researcher whose lab works on computational fabrication, holography and insect-based interfaces. https://digitalnature.slis.tsukuba.ac.jp/
 - **Yuning Chen** (3) — Design researcher, University of Edinburgh. Yuning Chen works on biodesign ethics, using provocative methods and speculative dining to question how microbes are treated in design labs.
@@ -25749,7 +26009,6 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Hanuma Teja Maddali** (2) — HCI researcher, University of Maryland (with Amanda Lazar). Researcher who studies how older adults and novices share gardening skills, and how XR could support them.
 - **Hao Yan** (2) — Professor and director of the Biodesign Center for Molecular Design and Biomimetics, Arizona State University. Hao Yan is a DNA nanotechnology researcher who designs folded DNA structures for computing, sensing and information storage. https://news.asu.edu/20260128-science-and-technology-dna-shapes-designed-store-and-protect-information
 - **Haru Ji & Graham Wakefield** (2) — Artists; Graham Wakefield is Associate Professor at York University (Alice Lab). Artist duo who build immersive artificial ecosystems as their long-running series Artificial Nature. https://artificialnature.net/
-- **Haruka Kasuga** (2) — Researcher, Hokkaido University. Haruka Kasuga studies science communication with VR, including videos that simulate how turtles, geckos and frogs see.
 - **Hoyoung Youn** (2) — Design researcher, Yonsei University. Studies post-anthropocentric approaches to service and systems design.
 - **Hye Yeon Nam** (2) — Associate Professor of Digital Art, Louisiana State University. Hye Yeon Nam is a media artist whose recent work, including FloraWear, puts living plants on the body.
 - **Inbal Arnon** (2) — Professor of Psychology, Hebrew University of Jerusalem. Inbal Arnon studies how children learn language and how statistical structure shapes learning.
@@ -25764,7 +26023,6 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Jennifer Preece** (2) — Professor and Dean Emerita, College of Information Studies, University of Maryland. HCI pioneer who turned to biodiversity citizen science, including the NatureNet and Floracaching projects.
 - **Jiaqi Wang** (2) — PhD researcher, School of Computing Science, University of Glasgow. Researcher who designs multisensory devices that lemurs and zoo visitors can both control.
 - **Jie Gao** (2) — Researcher, Hakubi Center for Advanced Research and Wildlife Research Center, Kyoto University. Comparative cognition researcher who trains animals beyond primates, such as domestic goats at Kyoto City Zoo, to use touchscreens.
-- **Jiho Kim** (2) — Design researcher, Delft University of Technology. Biodesign researcher studying how designers can develop sensibilities for working with microbes.
 - **Jixiang Jiang** (2) — Design researcher, Politecnico di Milano. Researches pluriversal and more-than-human design; led the Hokkhi project on Daoist practice and oyster reef restoration in Quanzhou with Shu Zhang and Yizao Wu.
 - **Joel Fredericks** (2) — Senior Lecturer, Design Lab, University of Sydney. Urban interaction design researcher working on participatory planning, media architecture and more-than-human cities.
 - **Joelle Alcaidinho** (2) — Researcher, Georgia Institute of Technology (Animal–Computer Interaction). Researcher who designed collar-sensed gestures for dogs and mobile tools for police explosive-detection teams.
@@ -25842,7 +26100,6 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Ori Orisun Merhav** (2) — Artist, designer and material researcher; founder of Made by Insects. Design Academy Eindhoven graduate (2022) who researches lac, the resin secreted by the lac insect Kerria lacca, through blowing, weaving and 3D printing; Dutch Design Awards Class of 2026.
 - **Pascal Leboucq** (2) — Set designer and artist. Pascal Leboucq is a Dutch set designer who initiated the Growing Pavilion with the organisation Biobased Creations. https://thegrowingpavilion.com/
 - **Patrick Butlin** (2) — Philosopher of mind; researcher at Eleos AI Research. Patrick Butlin studies agency, consciousness and the moral status of AI systems.
-- **Patrizia Paci** (2) — Researcher; PhD, The Open University ACI Laboratory. Researcher on the wearability of animal biotelemetry who measured how cats react to commercial GPS trackers.
 - **Paulo Tavares** (2) — Architect and researcher; founder of autonoma. Brazilian architect whose spatial research maps how Indigenous peoples shaped the Amazon and argues for the rights of forests.
 - **Pedro Galvão-Ferreira** (2) — Researcher, Instituto Superior Técnico and ITI/LARSyS, Lisbon. Designs locative games and experiences about natural and cultural heritage.
 - **Pedro Lopes** (2) — Associate Professor of Computer Science, University of Chicago; director of the Human Computer Integration Lab. Pedro Lopes studies devices that integrate with the user's body, from electrical muscle stimulation and chemical haptics to devices that contain living organisms. https://lab.plopes.org/
@@ -25892,7 +26149,6 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Verena Fuchsberger** (2) — Senior Scientist, Human-Computer Interaction Division, University of Salzburg. HCI researcher working on materiality, posthumanism and responsibility in interaction design.
 - **Wenjia Sun** (2) — Design researcher, National Chung Cheng University. Design researcher working on speculative design, legal fiction and nonhuman rights.
 - **Wildlife Insights** (2) — Camera-trap data platform of Conservation International, WWF, WCS, ZSL, Smithsonian and Google. Cloud platform that uses AI to identify animals in camera-trap photos.
-- **Wilfried Weber** (2) — Scientific director, INM – Leibniz Institute for New Materials. Wilfried Weber is a synthetic biologist who designs materials whose properties are controlled by genetic circuits in living cells. https://doi.org/10.1002/adfm.78503
 - **Ximena Caminos** (2) — Art curator; leads The Reefline, Miami Beach. Curator behind The Reefline, a seven-mile underwater sculpture park and artificial reef off Miami Beach.
 - **Xin Liu** (2) — Artist and engineer; founding Arts Curator of the MIT Media Lab Space Exploration Initiative. Artist and engineer born in Xinjiang, China, whose sculptures, films and experiments deal with outer space, extraterrestrial exploration and 'cosmic metabolism'. Artist-in-residence at the SETI Institute. https://xinliu.art/
 - **Xuanhe Zhao** (2) — Professor of Mechanical Engineering, MIT; directs the Soft Active Materials Lab. Xuanhe Zhao develops hydrogel machines and bioadhesives, including hydrogels that host living engineered bacteria.
@@ -25959,6 +26215,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Amino Labs** (1) — Educational genetic engineering hardware company, founded 2015 by Julie Legault and Justin Pahara. Amino Labs designs desktop biolab appliances and kits with a product-design sensibility, letting beginners engineer pigment-producing bacteria in a few days. https://amino.bio/
 - **Amir H. Alavi** (1) — Engineering faculty at the University of Pittsburgh; director of the iSMaRT Lab. Engineer working on mechanical metamaterials that sense, harvest energy and compute through their own structure.
 - **Amy Ulinski Banic** (1) — Associate Professor of Computer Science, University of Wyoming. Virtual reality researcher working on 3D interaction and immersive learning.
+- **Ana Cecilia Mattos MacDowell** (1) — Artist-researcher. Brazilian artist-researcher working between performance and molecular biology.
 - **Ana Goidea** (1) — Architect and researcher, Lund University. Ana Goidea is an architect and researcher at Lund University who, with David Andréen, 3D-printed and grew the mycelium column Protomycokion.
 - **Ana María Gómez López** (1) — Artist. Ana María Gómez López is a Colombian artist whose self-experiments merge her body with plant life.
 - **Ana Vogelfang & Julieta García Vázquez** (1) — Artist duo; founders of the Museo Ocasional de un Paisaje Increíble (MOPI). Argentine artists working together since 2018 between painting, architecture and social practice. In 2021 they founded MOPI, a nomadic museum held in Latin American wetlands. https://mopi-museo.weebly.com
@@ -26005,6 +26262,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Arnaud Tantet** (1) — Designer; ECAL. Arnaud Tantet is a designer from ECAL whose project Brio was selected by the Green Product / Green Concept Award.
 - **Arne Berger** (1) — Professor of Human-Computer Interaction, Anhalt University of Applied Sciences. HCI researcher working on participatory design, smart homes and more-than-human design in practice.
 - **Arne Hendriks** (1) — Artist and researcher; long-term collaborator of Mediamatic. Arne Hendriks works on speculative and practical projects about living with less, including The Incredible Shrinking Man and a series of mycelium pigeon towers built with Mediamatic.
+- **Aron Silvarolli Fernandes** (1) — Ecologist, São Paulo State University (Unesp). Ecologist who studies primates through sound recordings.
 - **Ars Electronica Futurelab** (1) — Art-and-technology research lab of Ars Electronica. Interdisciplinary lab of artists, designers and engineers that has developed prototypes, installations and research projects with industry and science partners since 1996. https://ars.electronica.art/futurelab/en/
 - **Art Orienté Objet** (1) — Artist duo of Marion Laval-Jeantet and Benoît Mangin. French duo formed in 1991 by Marion Laval-Jeantet and Benoît Mangin, working between ethology, biology and transcultural psychiatry.
 - **ArtSilk** (1) — Company. ArtSilk, founded by researchers Anna Rising and Benjamin Schmuck, spins fibre from spider-silk-inspired proteins made by microorganisms.
@@ -26168,6 +26426,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Colleen Flanigan** (1) — Artist; founder of Living Sea Sculpture. American sculptor who makes electrified steel structures that grow limestone underwater and serve as coral nurseries.
 - **Colorifix** (1) — Biotechnology company dyeing textiles with engineered microbes. Founded in 2016 by synthetic biologists Orr Yarkoni and Jim Ajioka, Colorifix uses engineered bacteria to make and fix dyes on fabric. https://colorifix.com/
 - **Compassion in Machine Learning (CaML)** (1) — Nonprofit research group on how AI systems treat animals and other nonhuman beings. CaML studies and tries to improve the consideration language models give to animals, through benchmarks and training-data work. https://www.compassionml.com/
+- **Congrui Jin** (1) — Researcher in engineered living materials, Texas A&M University. Materials engineer who works on engineered living materials.
 - **Conservation International** (1) — Nonprofit conservation organisation. International nonprofit working on nature conservation with local communities; it runs a VR programme of 360° films from conservation sites. https://www.conservation.org/
 - **Cooking Sections** (1) — Spatial practice (Daniel Fernández Pascual and Alon Schwabe). Cooking Sections is a London-based duo that examines the systems that organise the world through food, using installation, performance and site-specific interventions. https://www.climavore.org
 - **Coral Vita** (1) — Company. Coral Vita, founded by Sam Teicher and Gator Halpern, runs land-based coral farms for reef restoration. https://www.coralvita.co/
@@ -26180,6 +26439,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Cristina Gena** (1) — Associate Professor of Computer Science, University of Turin. Researcher in user modelling, adaptive systems and social robotics; she leads studies of how a humanoid robot can play with domestic dogs.
 - **Crème (Jun Aizaki)** (1) — Design studio. Crème is Jun Aizaki's Brooklyn design and architecture studio, known for the gourd-grown HyO-Cup. https://www.cremedesign.com/
 - **Cyborg Nest** (1) — Sense-extension startup co-founded by Liviu Babitz and Scott Cohen. Company that sold North Sense, a body-worn device that vibrates when facing north.
+- **Cyril Monette** (1) — Robotics researcher, EPFL. Robotics researcher who, with Francesco Mondada, builds robotic honeycombs that sit inside living bee colonies.
 - **Céleste Boursier-Mougenot** (1) — Artist and composer. French artist and trained composer who builds installations where living systems, water or traffic generate music; he represented France at the 2015 Venice Biennale.
 - **DISNOVATION.ORG** (1) — Art and research collective led by Nicolas Maigret and Maria Roszkowska. Collective that mixes contemporary art, research and hacking to stage eco-social debates about energy, ecology and economics as large laboratory-like installations. Co-editors of A Bestiary of the Anthropocene. https://disnovation.org/
 - **DISPERSEED team (Universitat Politècnica de València)** (1) — Student design team. Irene Badía Madrigal, Diego Polo García, Carmen Amorós Egea and colleagues designed DISPERSEED, Spanish runner-up in the 2022 James Dyson Award.
@@ -26217,6 +26477,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **David Omer** (1) — Principal Investigator, Safra Center for Brain Sciences, Hebrew University of Jerusalem. David Omer's lab studies the neural basis of vocal communication in common marmosets.
 - **Dean Brown** (1) — Designer and researcher, Interaction Research Studio, Goldsmiths, University of London. Member of the Interaction Research Studio, which designs research products for everyday and public settings.
 - **Debbie Jung** (1) — Student designer, Cornell University. Designer who created CoCo, a tail-wagging wearable that encourages composting on campus.
+- **Debora Baraúna** (1) — Design researcher. Brazilian design researcher, co-author of biodesign experiments with biomaterials in the Huná 2.0 project.
 - **Deep Time Walk** (1) — Community interest company behind the Deep Time Walk app. A UK social enterprise, grown out of Schumacher College, that makes walking audio experiences of Earth's 4.6-billion-year history. https://www.deeptimewalk.org
 - **Deepak Ganesan** (1) — Professor, Manning College of Information & Computer Sciences, University of Massachusetts Amherst. Deepak Ganesan designs low-power sensing and edge-computing systems, including camera traps that learn at the place where they are installed.
 - **Dejan Todorović** (1) — Architect. Dejan Todorović is an architect working across architectural design, scenography and visual art; he co-authored Montenegro's pavilion at the 2025 Venice Architecture Biennale. https://ars.electronica.art/negotiatinghumanity/en/view/terram-intelligere-interstitium-38638ddb450c81b1b219d502e09179f0
@@ -26386,6 +26647,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **HHMI Janelia Research Campus** (1) — Howard Hughes Medical Institute research campus for neuroscience and imaging. Janelia is known for fly connectomics and open tools for neuroscience; Srinivas Turaga's group works on models of the fly brain and body. https://www.janelia.org/
 - **Hadas Zohar** (1) — Researcher, Architecture, Design and Media Technology, Aalborg University Copenhagen. Participatory design researcher working on time, temporality and visual mapping.
 - **Hae Young Noh** (1) — Associate Professor, Civil and Environmental Engineering, Stanford University. Engineer who turns buildings into sensors, using floor vibrations to track people and animals without cameras or wearables.
+- **Haiyu Yang** (1) — Precision livestock researcher. Researcher who builds camera tools for following individual farm animals, here with Miel Hostens.
 - **Haleh Fotowat** (1) — Neuroscientist, Wyss Institute and Allen Discovery Center at Tufts University. Haleh Fotowat studies how neural circuits produce behaviour, from zebrafish escape responses to self-organizing neurons grown inside frog-cell biobots with Michael Levin.
 - **Hang Su** (1) — Designer; Politecnico di Milano. Hang Su is a designer from Politecnico di Milano whose project Phytosphere was selected by the Green Product / Green Concept Award.
 - **Hanjing Shi** (1) — Researcher, Department of Computer Science and Engineering, Lehigh University. HCI researcher working with Dominic DiFranzo on how generative AI should behave in memorials for companion animals.
@@ -26393,14 +26655,17 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Hannah Kerner** (1) — Assistant Professor, School of Computing and Augmented Intelligence, Arizona State University. Machine-learning researcher working on remote sensing for agriculture, food security and conservation.
 - **Haoxiang Zhang** (1) — Designer and researcher, Pratt Institute. Designer at Pratt Institute working on how autonomous robots in streets and homes should behave around companion animals.
 - **Hasti Valipour Goudarzi** (1) — Independent researcher; De Vinci Research Center. Hasti Valipour Goudarzi is a design researcher working on porous, decaying habitats for soil invertebrates. https://doi.org/10.1017/s2977905726100754
+- **Hayley Saul** (1) — Researcher, University of York. Heritage researcher who works with residents and local scholars on the historic water systems of the Kathmandu Valley.
 - **Hayrettin Gürkök** (1) — HCI researcher on brain–computer interfaces and games; formerly University of Twente. HCI researcher who studied user experience and multimodal interaction with BCI games.
 - **HeHe (Helen Evans & Heiko Hansen)** (1) — Artist duo. Artists who make pollution and energy use visible in public space. http://www.hehe.org/
 - **Heiko Hamann** (1) — Professor of Computer Science, University of Konstanz; coordinator of flora robotica. Roboticist working on swarm robotics and robot–plant biohybrids.
+- **Helen Arling** (1) — Legal researcher, Universität Trier. Legal researcher who compares how rights-of-nature laws work in practice.
 - **Helen Pynor** (1) — Artist working with the body, organs and life-death thresholds. Australian artist who works with organs, tissue and medical science; she made The Body is a Big Place with Peta Clancy at SymbioticA and with transplant researchers. http://www.helenpynor.com
 - **Helena Nikonole** (1) — Artist and curator. Helena Nikonole is a new-media artist working with AI, bio art and DIY biotechnology. https://nikonole.com/
 - **Hemal Naik** (1) — Researcher in computer vision and animal behaviour, Max Planck Institute of Animal Behavior. Computer vision researcher working with Iain Couzin's department on tracking and virtual environments for animals.
 - **Henk Jonkers** (1) — Professor of Sustainable Building Materials, TU Delft. Microbiologist Henk Jonkers developed bacteria-based self-healing concrete, commercialised by the spin-off Basilisk. https://basiliskconcrete.com/en/
 - **Henning Larsen** (1) — Architecture practice. Danish architecture and landscape practice. https://henninglarsen.com/
+- **Henry A. Colorado** (1) — Researcher, Universidad de Antioquia. Researcher at Universidad de Antioquia, co-author with Jeiser Rendón of a review of art with environmental functions.
 - **Herobeat Studios** (1) — Independent video game studio. Spanish studio that developed Endling: Extinction is Forever. https://herobeatstudios.com
 - **Hervé Glotin** (1) — Professor of computer science, Université de Toulon (LIS, CNRS); bioacoustics researcher. Hervé Glotin builds hydrophone arrays and machine-listening methods to track and study whales, dolphins and other animals from their sounds. https://glotin.univ-tln.fr/
 - **Het Nieuwe Instituut** (1) — Dutch national institute for architecture, design and digital culture. Het Nieuwe Instituut is a museum and research institute whose research team, led by Klaas Kuitenbrouwer, developed the Zoöp model. https://zoop.hetnieuweinstituut.nl/en
@@ -26435,6 +26700,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Ileana Herrera** (1) — Ecologist, Universidad Espíritu Santo (UEES). Plant ecologist who studies invasive species and biodiversity in Ecuador.
 - **Ilhan Aslan** (1) — Associate Professor, Department of Computer Science, Aalborg University (formerly University of Augsburg). HCI researcher on somaesthetics, implicit interaction and human–plant interfaces.
 - **Iliya Zhechev** (1) — Artificial-life researcher and developer. Iliya Zhechev builds open artificial-life systems, including Field Life and neural cellular automata that compute digital logic. https://www.izhv.eu/field-life/
+- **Ilyass Moummad** (1) — Machine learning researcher. Machine learning researcher working with the team behind the Pl@ntNet plant identification app.
 - **Impossible Foods** (1) — Food company founded by Patrick O. Brown, 2011. Impossible Foods identified soy leghemoglobin as the molecule that makes meat taste like meat and produces it in engineered Pichia yeast for its plant-based burger. https://impossiblefoods.com/
 - **Ines Weigand** (1) — Designer and researcher, Berlin University of the Arts (UdK Berlin). Works on experiential design pedagogy that translates environmental humanities into bodily experience.
 - **Inferstudio** (1) — Digital worldbuilding and investigative design studio founded in 2017 by Bethany Edgoose and Nathan Su. Studio that makes immersive films and images of fictional futures and visualisations of environmental realities, around ecology, land and oceanscapes and extended reality. https://www.inferstudio.com/
@@ -26456,6 +26722,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Ivana Maček** (1) — Associate Professor, Department of Social Anthropology, Stockholm University. Anthropologist who, after long work on war and its aftermath, has spent nearly a decade studying migrant Pacific oysters and the marine biologists who follow them on the Swedish west coast. https://www.su.se/english/profiles/i/imace
 - **Izabela Świca** (1) — Designer; University of Warmia and Mazury. Izabela Świca is a Polish designer whose algae–fungi biofertiliser capsule was a 2021 James Dyson Award national runner-up in Poland.
 - **Izak Tait** (1) — Researcher in AI ethics and machine consciousness. Izak Tait writes on the moral status of conscious AI and on frameworks for protecting it.
+- **J. J. Wang** (1) — Animal–computer interaction researcher, University of Glasgow. Researcher who built and tested multisensory systems for lemurs and zoo visitors over three years.
 - **Jack Reed** (1) — Head of Research, Estyn (the education and training inspectorate for Wales); formerly University of Exeter. Researcher of human–nature relations and postdigital theory, with a PhD from the University of Edinburgh.
 - **Jacob Bhattacharyya** (1) — Researcher, University of Glasgow. HCI researcher in Stephen Brewster's group studying audio augmented reality.
 - **Jacqueline T. Chien** (1) — HCI researcher, Cornell University (at the time of Biogotchi!). Jacqueline T. Chien explored plants as living information displays by manipulating their growth to show personal data.
@@ -26473,6 +26740,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Jan Dünnweber** (1) — Professor of Computer Science, Ostbayerische Technische Hochschule (OTH) Regensburg. Computer scientist working on distributed systems and software agents, applied with colleagues to early warning for bears entering villages and suburbs.
 - **Jan Fell** (1) — Researcher, National Tsing Hua University. HCI researcher studying ethics and sustainability in interaction design that involves plants.
 - **Jan Klingler** (1) — Designer. Jan Klingler is a designer whose Bacteria Lamps preserve colonies of bacteria sampled from people and places in glass. https://janklingler.com/
+- **Jan Petermann** (1) — Computer vision researcher. Computer vision researcher working with ecologists on recognising individual animals from video.
 - **Jana Winderen** (1) — Sound artist working with hydrophones and ultrasonic recording. Trained in mathematics, chemistry and fish ecology, Winderen records sounds in the sea, ice and rivers that humans usually cannot hear, and composes them into multichannel installations. https://www.janawinderen.com/
 - **Jane Bennett** (1) — Professor of Political Science, Johns Hopkins University. Political theorist who develops a vital materialism in which things and materials have their own agency.
 - **Jane Tingley** (1) — Artist; Associate Professor, York University; director of SLOlab. Canadian artist who builds sensor networks and interactive installations about trees and forests. https://janetingley.com
@@ -26528,6 +26796,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Jorge Luis Siesquén Deza** (1) — Designer and researcher, University College London. Design researcher who extends inclusive design to nonhuman stakeholders.
 - **Joris Laarman** (1) — Designer; founder of Joris Laarman Lab and co-founder of MX3D. Dutch designer known for furniture generated by algorithms and robotic 3D metal printing, who has also experimented with biological materials. https://www.jorislaarman.com/
 - **Joseph Krahn** (1) — Researcher in zoo bird welfare. Researcher working with zoo partners on using RFID and other automated tools to monitor the behaviour and welfare of aviary birds.
+- **Joseph Rodriguez** (1) — Political theorist, Duke University. Political theorist who writes on who may legitimately represent nature.
 - **Joseph Samuel Johnson** (1) — Researcher, Information Technology University. Researcher who co-designs digital systems for human-wildlife cohabitation.
 - **Joycelyn Longdon** (1) — PhD researcher, University of Cambridge; environmental justice technologist. Works on ecoacoustics, AI and justice-led conservation with forest communities.
 - **João Machado** (1) — Visual artist and researcher; founder of Meliponário Villa Mandaçaia. Brazilian artist working across ceramic sculpture, sound art and bioacoustics with native stingless bees; co-founder of the Villa Mandaçaia ceramics studio.
@@ -26561,6 +26830,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Karen Barad** (1) — Distinguished Professor of Feminist Studies, Philosophy, and History of Consciousness, UC Santa Cruz. Karen Barad is a theoretical physicist and feminist theorist who developed agential realism.
 - **Karey Helms** (1) — Assistant Professor, Umeå Institute of Design, Umeå University. Interaction design researcher known for first-person design with the body, family life and everyday care. https://www.kareyhelms.com
 - **Karin Strauss** (1) — Senior Principal Research Manager, Microsoft Research; affiliate professor, University of Washington. Computer architect who leads Microsoft's DNA data storage research.
+- **Karlina Wahyuningtyas** (1) — Architecture researcher, The University of Sydney. Architecture researcher who simulates how building facades filled with living algae would perform.
 - **Karola V. Kreitmair** (1) — Assistant Professor of Medical History and Bioethics, University of Wisconsin–Madison. Bioethicist who writes on neurotechnology and on how uncertainty about consciousness should shape brain organoid research.
 - **Karolina Sulich** (1) — Designer; NYU Integrated Design & Media. Karolina Sulich is a designer whose community LAMP biosensor for heavy metals in the Gowanus Canal was a top-8 finalist at the 2025 Biodesign Challenge.
 - **Karoline Healy** (1) — Materials researcher and designer; founder of the jewellery brand H2ERǴ. Designer who works with metals recovered from polluted land by plants, in collaboration with the biomining start-up Phyona. https://www.karolinehealy.co.uk
@@ -26571,6 +26841,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Kate Scardifield** (1) — Artist and material researcher, University of Technology Sydney. Works between sculpture, textiles and material science, developing building and craft materials from algae and waste shell with marine scientists. https://www.katescardifield.com/
 - **Katerina Malisova** (1) — PhD researcher, Department of Product and Systems Design Engineering, University of the Aegean. Interaction design researcher developing speculative co-design methods for more-than-human design.
 - **Kateřina Černá** (1) — Researcher, Halmstad University. Kateřina Černá is a human-computer interaction researcher at Halmstad University and a member of the I.N.S.E.C.T. collective, which runs a yearly summer camp on more-than-human design.
+- **Katharina Thierolf** (1) — Researcher, Vienna Institute for Nature Conservation & Analyses. Bumblebee researcher who works with monitoring programmes across Europe.
 - **Katherine M. Nelson** (1) — Researcher in environmental economics, Leibniz Centre for Tropical Marine Research. Researcher who studies conservation behaviour and the effect of immersive media on donations.
 - **Katherine W. Song** (1) — Assistant Professor, Knowledge and Intelligence Design, Delft University of Technology. Katherine W. Song builds sustainable and biodegradable interactive devices and electronics, with a background in electrical engineering and HCI.
 - **Kathy High** (1) — Professor of Video and New Media, Rensselaer Polytechnic Institute. American artist and educator who works with living systems, animal sentience and biotech ethics; she coordinates the NATURE Lab at the Sanctuary for Independent Media. https://www.kathyhigh.com
@@ -26671,6 +26942,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Louis van den Hengel** (1) — Scholar of gender and cultural studies, University of Humanistic Studies, Utrecht. Cultural theorist working at the meeting point of queer theory, performance and human–animal relations.
 - **Luca Alessandrini** (1) — Designer; Royal College of Art. Luca Alessandrini is a designer who made a violin from silkworm and spider silk composites.
 - **Luca Ciampi** (1) — Researcher, Institute of Information Science and Technologies (ISTI), CNR Pisa. Luca Ciampi works on computer vision and on biological reservoir computing with cultured cortical neurons on high-density electrode arrays.
+- **Luca Lo Sapio** (1) — Philosopher, University of Turin. Philosopher who writes on ethics under uncertainty, here with Andrea Palma and Guido Perboli.
 - **Lucas Ogasawara de Oliveira** (1) — Researcher, Keio University Graduate School of Media Design. Designer-researcher combining media archaeology and more-than-human design, working with the Minamata case in Japan.
 - **Lucia Giron** (1) — Biodesigner working with the Cambridge spin-out e-Pho; MA Biodesign graduate (2023), Central Saint Martins. Designer who has worked for over two years with Chris Howe's group at the University of Cambridge Department of Biochemistry on biophotovoltaic cells. https://luciabgiron.com
 - **Lucius Caviola** (1) — Assistant Professor in the Social Science of AI, University of Cambridge; director of Cambridge Digital Minds. Lucius Caviola is an experimental psychologist who studies how people and societies will respond to AI systems that may have minds of their own, and runs surveys and forecasts on digital minds. https://www.luciuscaviola.com/
@@ -26717,6 +26989,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Markéta Dolejšová** (1) — Design researcher, Aalto University; co-founder of Open Forest. Works on speculative food futures, fermentation and more-than-human forest data through participatory events.
 - **Marley E. Townsend** (1) — Artist; CalArts alumna. Marley E. Townsend is an artist whose data and genetic portrait The Other Townsend won Outstanding Social Critique at the 2019 Biodesign Challenge.
 - **Marlène Huissoud** (1) — Designer and artist. French designer, raised by a beekeeper, who works with insect by-products such as propolis and silkworm cocoons and designs habitats for insects.
+- **Marta Wódz** (1) — Art historian, KU Leuven. Art historian who studies plants and seeds in contemporary art.
 - **Martin Kaltenbrunner** (1) — Professor, Soft Matter Physics and LIT Soft Materials Lab, Johannes Kepler University Linz. Physicist building soft, stretchable and biodegradable electronics and robots. https://www.jku.at/en/institute-of-experimental-physics/soft-matter-physics/
 - **Martin Pumera** (1) — Director, Center for Advanced Functional Nanorobots, University of Chemistry and Technology Prague. Martin Pumera's group builds micro- and nanorobots, including biobots made from magnetotactic bacteria for water cleaning.
 - **Martin Wikelski** (1) — Director, Max Planck Institute of Animal Behavior. Ornithologist who leads ICARUS and Movebank, global systems for tracking small animals from space.
@@ -26777,6 +27050,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Mohamed Elhoseiny** (1) — Associate Professor of Computer Science, KAUST; Vision-CAIR group. Mohamed Elhoseiny works on vision-language models, zero-shot learning and AI for marine biodiversity.
 - **Moholy-Nagy University of Art and Design Biodesign Challenge team** (1) — Student team, Moholy-Nagy University of Art and Design; Biodesign Challenge 2024–2025. Students at Moholy-Nagy University of Art and Design who took part in the Biodesign Challenge, the international competition that pairs art and design students with biologists. https://www.biodesignchallenge.org/
 - **Molecular Information Systems Lab (MISL)** (1) — Joint lab of the University of Washington and Microsoft Research. Lab that builds DNA data storage and molecular computing systems, from random access to fully automated storage. https://misl.cs.washington.edu/
+- **MolinoLab** (1) — Creative technology studio. Spanish studio making interactive and virtual reality works with living organisms. https://sinfoniabiotica.xyz/
 - **Momoko Seto** (1) — Filmmaker and artist. Tokyo-born filmmaker living in France whose Planet series uses macro and time-lapse filming to imagine worlds after humans.
 - **Monc** (1) — Company. Monc is a London design brand that packages its products in inserts grown from mushroom mycelium. https://www.monc.co/
 - **Monica Gagliano** (1) — Research Associate Professor in evolutionary ecology; director of the Biological Intelligence (BI) Lab, Southern Cross University. Monica Gagliano is an evolutionary ecologist known for experiments on plant learning, memory and bioacoustics.
@@ -26898,6 +27172,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Peerasin Punxh Hutaphaet** (1) — Designer; Central Saint Martins. Peerasin Punxh Hutaphaet is a designer from Central Saint Martins whose project GROWinK was selected by the Green Product / Green Concept Award.
 - **Peijing Mou** (1) — Artist; University of California, Los Angeles. Peijing Mou is an artist working with telematic and kinetic installation on the relations between infrastructure and nonhuman life.
 - **Peng-Jung Lin** (1) — Researcher, Southern University of Science and Technology. Designer-researcher weaving wearables that host living moss on the body.
+- **Per Karlsson** (1) — Researcher, Georgia Institute of Technology. Researcher who adapts consumer health sensors for dogs.
 - **Perfect Day** (1) — Precision fermentation dairy company founded by Ryan Pandya and Perumal Gandhi, 2014. Perfect Day makes cow-identical whey protein by fermenting engineered fungi, and licenses it to brands that sell ice cream, milk and protein powder made without animals. https://perfectday.com/
 - **PetPace** (1) — Pet health-monitoring company. Makes a sensor collar that monitors dogs' and cats' vital signs and reports to owners and vets. https://petpace.com
 - **Petcube** (1) — Pet technology company making interactive pet cameras. Company incorporated in Kyiv in 2013 by Alex Neskin, Yaroslav Azhnyuk and Andrey Klen; its first Kickstarter campaign raised 250,000 US dollars that year, and its cameras let owners play with a pet through a remote laser pointer. https://petcube.com
@@ -26916,6 +27191,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Philip Potthast** (1) — Designer; HTW Berlin. Philip Potthast is a German designer whose bee-centred hive HIIVE was a 2021 James Dyson Award International Top 20 project. https://www.hiive.eu
 - **Philip Wijesinghe** (1) — Researcher in optics and photonics, University of St Andrews. Philip Wijesinghe works on optical imaging and light manipulation and writes commentary on biophotonics research.
 - **Philipp Kellmeyer** (1) — Neurologist and neuroethicist; Professor at the University of Mannheim and University of Freiburg. Neurologist working on the ethics and governance of neurotechnology, brain data and AI.
+- **Philipp Schulz** (1) — Researcher on conflict and care, Universität Hamburg. Researcher who works in northern Uganda on how communities rebuild life after war.
 - **Philipp Thayer** (1) — Researcher, University of Central Florida. VR researcher who studies embodiment of non-humanoid avatars such as spiders.
 - **Philips Design** (1) — Design division of Royal Philips. Philips Design ran the Design Probes programme, which explored far-future lifestyles in speculative concepts. https://www.philips.com/
 - **Phillip Gough** (1) — Lecturer in design, The University of Sydney. Phillip Gough works on biological HCI and design with living materials such as mycelium and bacterial pigments.
@@ -26998,6 +27274,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Rosie Broadhead** (1) — Designer and researcher in probiotic textiles; Central Saint Martins graduate. Designer who studies how clothing interacts with the skin microbiome, working with microbiologist Chris Callewaert.
 - **Ross J. Gardiner** (1) — Researcher in machine learning for ecology. Ross J. Gardiner works on machine learning for biodiversity monitoring with Benno I. Simmons and Sareh Rowlands.
 - **Roya Aghighi** (1) — Designer. Roya Aghighi is an Iranian-Canadian designer who worked with University of British Columbia labs on living, photosynthetic textiles.
+- **Rua Alshaheen** (1) — Architecture researcher, Kuwait University. Architecture researcher who uses design scenarios as spatial experiments.
 - **Rubi Laboratories** (1) — Company. Rubi Laboratories, founded by twin sisters Neeka and Leila Mashouf, turns captured CO2 into cellulose with enzymes. https://rubi.earth/
 - **Rui Nie** (1) — Researcher, Harbin Institute of Technology; first author of the living mycelium actuator study. Materials researcher working on living fungal materials with colleagues at the Harbin Institute of Technology.
 - **Rui Trindade** (1) — Researcher, Madeira Interactive Technologies Institute, University of Madeira. Game designer who led Purrfect Crime, a tablet game played by a cat and a person together.
@@ -27094,8 +27371,10 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Sorawut Kittibanthorn** (1) — Designer; Design Academy Eindhoven alumnus. Sorawut Kittibanthorn is a Thai designer working on food systems and waste streams.
 - **Southern California Institute of Architecture (SCI-Arc) Biodesign Challenge team** (1) — Student team, Southern California Institute of Architecture (SCI-Arc); Biodesign Challenge 2016. Students at Southern California Institute of Architecture (SCI-Arc) who took part in the Biodesign Challenge, the international competition that pairs art and design students with biologists. https://www.biodesignchallenge.org/
 - **Spiber** (1) — Japanese company producing Brewed Protein fibres. Spiber, founded in 2007 at Keio University, ferments designed structural proteins with microbes and spins them into fibres and films. https://spiber.inc/en/
+- **Spyros Bofylatos** (1) — Design researcher, Royal College of Art. Design researcher who works with mycelium, bacterial cellulose, algae and cyanobacteria through Research through Design.
 - **Stacey D. Scott** (1) — Professor, School of Computer Science, University of Guelph. HCI researcher whose group studies collaborative interfaces and applies user-centred and animal-centred design to livestock farming.
 - **Stanford University Biodesign Challenge team** (1) — Student team, Stanford University; Biodesign Challenge 2025. Students at Stanford University who took part in the Biodesign Challenge, the international competition that pairs art and design students with biologists. Instructors include Charlotte McCurdy. https://www.biodesignchallenge.org/
+- **Stanislas Dehaene** (1) — Cognitive neuroscientist. Neuroscientist known for the global neuronal workspace theory of consciousness, here writing with Lionel Naccache.
 - **Stefan Kahl** (1) — Computer scientist; BirdNET lead, K. Lisa Yang Center for Conservation Bioacoustics (Cornell) and TU Chemnitz. Stefan Kahl develops deep-learning models that recognise bird and other animal sounds for biodiversity monitoring. https://birdnet.cornell.edu
 - **Stefano Nichele** (1) — Professor of Computer Science, Østfold University College and OsloMet. Stefano Nichele works on cellular automata, unconventional computing and collective intelligence.
 - **Steffen Steinert** (1) — Assistant Professor of Ethics and Philosophy of Technology, TU Delft. Philosopher of technology working on emotions, agency and brain–computer interfaces.
@@ -27148,6 +27427,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Tamara Henderson** (1) — Artist. Canadian-born artist (b. 1982) working with film, painting, sculpture and sound, often starting from dreams, gardens and compost. https://helsinkibiennaali.fi/en/artist/tamara-henderson/
 - **Tamara Orjola** (1) — Designer; graduate of Design Academy Eindhoven (2016). Tamara Orjola researches unused parts of plants as material; her graduation project Forest Wool turns discarded pine needles into textiles, composites and paper. https://tamaraorjola.com
 - **Tandem Repeat** (1) — Biotech textile company co-founded by Melik Demirel and Gözde Senel-Ayaz. A Penn State spin-out that produces Squitex, a protein fibre based on the tandem-repeat structure of squid ring teeth, made by microbial fermentation. https://www.tandemrepeat.com
+- **Tanhab Hossain Sarker** (1) — Game design researcher, University of British Columbia. Researcher who designs educational games about local ecosystems.
 - **Tania Candiani** (1) — Artist working with sound, translation and the politics of listening. Mexican artist (b. 1974) whose research-based, site-specific works translate between visual, sound, textual and symbolic languages, drawing on oral traditions and ancestral knowledge, and grounded in a feminist ethics of care.
 - **Tanya Berger-Wolf** (1) — Professor, Ohio State University; director of the Imageomics Institute and the Translational Data Analytics Institute. Computational ecologist who co-founded Wildbook and leads Imageomics, using images, drones and AI to study wild animals.
 - **Tao Argue Boerstra** (1) — Doctoral candidate, Michaelis School of Fine Art, University of Cape Town. Art researcher who writes on South African bioart through posthumanism, new materialism and decolonial theory.
@@ -27171,6 +27451,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Thomas Thwaites** (1) — Designer. Designer known for The Toaster Project and GoatMan.
 - **Tianjin University Haptics & Brain-Computer Interface Team** (1) — Research team at Tianjin University working with the Southern University of Science and Technology. University team that built MetaBOC, an open-source brain-on-chip system that lets a brain organoid steer a small robot.
 - **Tianming Wang** (1) — Researcher, College of Life Sciences, Beijing Normal University; studies wild Amur tigers with camera traps. Tianming Wang is a corresponding author of OpenStripe, written with Jianping Ge and colleagues at Beijing Normal University from camera-trap records of Amur tigers in the Northeast China Tiger and Leopard National Park.
+- **Tiberius Balaeş** (1) — Fungal biologist, Alexandru Ioan Cuza University of Iași. Fungal biologist who reviews what is known about fungi as builders of composite materials.
 - **Tien Huynh** (1) — Associate Professor, School of Science, RMIT University. Materials researcher who studies fungi as materials, including mycelium sheets for fireproof building cladding.
 - **Tiffany D. Do** (1) — Assistant Professor, Drexel University. VR researcher studying avatars, embodiment and social VR communities.
 - **Tiger ID Project** (1) — Project building AI re-identification tools for captive big cats in the United States. A project by Jamie McLaughlin, Noah Behrick and Jeff Kremer to help law enforcement, advocates and researchers find the same tiger across photographs taken in different places and years.
@@ -27183,6 +27464,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Tina Peckmezian** (1) — Behavioural scientist, formerly Macquarie University. Researcher of spider cognition who built one of the first virtual reality setups for jumping spiders.
 - **Tobie Kerridge** (1) — Designer and researcher, Goldsmiths, University of London. British designer who studied in the Royal College of Art Design Interactions programme and researches public engagement with science through design.
 - **Toledoans for Safe Water** (1) — Citizens' group in Toledo, Ohio. Grassroots group created in response to Toledo's 2014 water crisis; with the Community Environmental Legal Defense Fund it drafted the Lake Erie Bill of Rights and collected the signatures that put it on the ballot. https://www.michiganpublic.org/environment-science/2020-02-28/lake-erie-bill-of-rights-declared-unconstitutional
+- **Tom Fry** (1) — Geographer, University of Cambridge. Geographer who studies how wild animals live in cities, working with residents to follow urban foxes.
 - **Tom McClelland** (1) — Lecturer in Philosophy of Cognitive Science, Department of History and Philosophy of Science, University of Cambridge. Tom McClelland is a philosopher of mind who works on consciousness, attention and AI sentience.
 - **Tom Metcalfe** (1) — Researcher, School of Computer Science, University of St Andrews. Design researcher working on posthumanism, new materialism and research through design.
 - **Tomofun (Furbo)** (1) — Pet technology company; maker of the Furbo Dog Camera. Start-up founded in 2014 by Victor Chang; its first product, the Furbo Dog Camera, launched on Indiegogo in 2016. https://furbo.com
@@ -27210,6 +27492,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **University of Toledo Biodesign Challenge team** (1) — Student team, University of Toledo; Biodesign Challenge 2018. Students at University of Toledo who took part in the Biodesign Challenge, the international competition that pairs art and design students with biologists. Instructors include Eric Zeigler and Brian Carpenter. https://www.biodesignchallenge.org/
 - **Uriel Orlow** (1) — Artist. Swiss artist working across film, photography, drawing and sound, who has spent more than a decade researching plants as witnesses of colonial history, migration and climate change. https://www.urielorlow.net/
 - **Utrecht University Myvi team** (1) — Student research team, Utrecht University. Students at Utrecht University who developed the Myvi panel, a mycelium composite that lets plants grow on buildings, and built the ReGreen Hut with it. https://ddw.nl/en/programme/the-regreen-hut
+- **Uwe Peters** (1) — Researcher, Utrecht University. Researcher who studies how people judge the minds of AI systems, here with Baptist Liefooghe.
 - **Uzbekistan Art and Culture Development Foundation** (1) — State cultural foundation; commissioner of the Uzbekistan Pavilion and the Aral Culture Summit. Foundation that runs the Bukhara Biennial, the Aral Culture Summit and the Aral School, and commissioned the 2026 Uzbekistan Pavilion in Venice. https://acdf.uz/
 - **VEGEA** (1) — Company. VEGEA is an Italian company that makes leather alternatives from grape marc left over from winemaking. https://www.vegeacompany.com/
 - **Valentin Postl** (1) — Researcher, University of Applied Sciences Upper Austria (Media Interaction Lab). Valentin Postl builds fabrication tools for living media, including a 3D printer modified to print mould spores into drawings.
@@ -27309,6 +27592,7 @@ Nonhuman and digital sentience, welfare, and the ethics and law of AI for other 
 - **Yuxi Liu** (1) — Researcher, TU Delft. Design researcher who uses drifting and recipe-making as methods for noticing humans and nonhumans in the city.
 - **Yuxi Wu** (1) — Researcher, Khoury College of Computer Sciences, Northeastern University. HCI researcher using autoethnography to study outdoor recreation, technology and more-than-human encounters.
 - **Yuyao Lin** (1) — Design researcher, Royal College of Art. Design researcher working on more-than-human design and species that people find disgusting.
+- **Yuzhou Wang** (1) — Ethics researcher, Peking University. Ethics researcher who applies the psychology of mind perception to AI.
 - **Yvonne Gu (3h57m)** (1) — Founder of 3h57m, an architecture and ecology practice. Architect whose practice 3h57m works on infrastructure, dwelling and the relations between land, water and building. https://3h57m.com/
 - **ZKM | Center for Art and Media Karlsruhe** (1) — Art and media museum and research centre. ZKM is a German institution for media art that produces large thematic exhibitions on technology, science and society. https://zkm.de
 - **Zach J. Patterson** (1) — Assistant Professor, Mechanical and Aerospace Engineering, Case Western Reserve University. Roboticist who builds soft and bio-inspired underwater robots, including a sea-turtle-like flipper-driven vehicle developed at MIT CSAIL.

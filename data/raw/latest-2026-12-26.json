@@ -1,0 +1,1969 @@
+{
+ "batch": "latest-2026-12-26",
+ "creators": [
+  {
+   "id": "spyros-bofylatos",
+   "name": "Spyros Bofylatos",
+   "kind": "person",
+   "role": "Design researcher, Royal College of Art",
+   "role_zh": "皇家艺术学院设计研究者",
+   "based": "London, UK",
+   "based_zh": "伦敦，英国",
+   "bio": "Design researcher who works with mycelium, bacterial cellulose, algae and cyanobacteria through Research through Design.",
+   "bio_zh": "设计研究者，以“通过设计做研究”的方式与菌丝体、细菌纤维素、藻类和蓝细菌一起工作。",
+   "why": "Offers metaphors as working tools for designers who share a studio with microbes.",
+   "why_zh": "把隐喻变成设计师与微生物共事时可用的工具。",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "tom-fry",
+   "name": "Tom Fry",
+   "kind": "person",
+   "role": "Geographer, University of Cambridge",
+   "role_zh": "剑桥大学地理学者",
+   "based": "Cambridge, UK",
+   "based_zh": "剑桥，英国",
+   "bio": "Geographer who studies how wild animals live in cities, working with residents to follow urban foxes.",
+   "bio_zh": "地理学者，研究野生动物如何在城市中生活，并与居民一起追踪城市狐狸。",
+   "why": "This work describes the city from the point of view of what a fox needs from it.",
+   "why_zh": "这项研究从“狐狸需要什么”的角度描述城市。",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "hayley-saul",
+   "name": "Hayley Saul",
+   "kind": "person",
+   "role": "Researcher, University of York",
+   "role_zh": "约克大学研究者",
+   "based": "York, UK",
+   "based_zh": "约克，英国",
+   "bio": "Heritage researcher who works with residents and local scholars on the historic water systems of the Kathmandu Valley.",
+   "bio_zh": "遗产研究者，与当地居民和学者一起研究加德满都谷地的历史水系统。",
+   "why": "This research shows a centuries-old water network as a design made with plants and animals.",
+   "why_zh": "这项研究让人看到，一套数百年的水网是与植物和动物共同完成的设计。",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "rua-alshaheen",
+   "name": "Rua Alshaheen",
+   "kind": "person",
+   "role": "Architecture researcher, Kuwait University",
+   "role_zh": "科威特大学建筑研究者",
+   "based": "Kuwait City, Kuwait",
+   "based_zh": "科威特城，科威特",
+   "bio": "Architecture researcher who uses design scenarios as spatial experiments.",
+   "bio_zh": "建筑研究者，把设计情景当作空间实验。",
+   "why": "The paper treats the zoo as a device that arranges relations and can therefore be rearranged.",
+   "why_zh": "论文把动物园看作一种安排关系的装置，因而也可以重新安排。",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "philipp-schulz",
+   "name": "Philipp Schulz",
+   "kind": "person",
+   "role": "Researcher on conflict and care, Universität Hamburg",
+   "role_zh": "汉堡大学冲突与照护研究者",
+   "based": "Hamburg, Germany",
+   "based_zh": "汉堡，德国",
+   "bio": "Researcher who works in northern Uganda on how communities rebuild life after war.",
+   "bio_zh": "研究者，在乌干达北部研究社区如何在战后重建生活。",
+   "why": "This work brings trees, land and spirits into the study of care after violence.",
+   "why_zh": "这项研究把树木、土地与灵带入对暴力之后的照护的讨论。",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "marta-wodz",
+   "name": "Marta Wódz",
+   "kind": "person",
+   "role": "Art historian, KU Leuven",
+   "role_zh": "鲁汶大学艺术史学者",
+   "based": "Leuven, Belgium",
+   "based_zh": "鲁汶，比利时",
+   "bio": "Art historian who studies plants and seeds in contemporary art.",
+   "bio_zh": "艺术史学者，研究当代艺术中的植物与种子。",
+   "why": "The essay argues that seeds carry and tell stories within an artwork.",
+   "why_zh": "文章主张种子在艺术作品中承载并讲述故事。",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "henry-colorado",
+   "name": "Henry A. Colorado",
+   "kind": "person",
+   "role": "Researcher, Universidad de Antioquia",
+   "role_zh": "安蒂奥基亚大学研究者",
+   "based": "Medellín, Colombia",
+   "based_zh": "麦德林，哥伦比亚",
+   "bio": "Researcher at Universidad de Antioquia, co-author with Jeiser Rendón of a review of art with environmental functions.",
+   "bio_zh": "安蒂奥基亚大学研究者，与 Jeiser Rendón 合著了关于具有环境功能的艺术的综述。",
+   "why": "The review asks for evidence when an artwork claims to repair an environment.",
+   "why_zh": "这篇综述要求：当艺术作品声称修复环境时，应当拿出证据。",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "ana-cecilia-macdowell",
+   "name": "Ana Cecilia Mattos MacDowell",
+   "kind": "person",
+   "role": "Artist-researcher",
+   "role_zh": "艺术家、研究者",
+   "based": "Brazil",
+   "based_zh": "巴西",
+   "bio": "Brazilian artist-researcher working between performance and molecular biology.",
+   "bio_zh": "巴西艺术家、研究者，创作横跨表演与分子生物学。",
+   "why": "The performance turns a laboratory procedure into a shared event.",
+   "why_zh": "这场表演把实验室操作变成众人共同参与的事件。",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "debora-barauna",
+   "name": "Debora Baraúna",
+   "kind": "person",
+   "role": "Design researcher",
+   "role_zh": "设计研究者",
+   "based": "Brazil",
+   "based_zh": "巴西",
+   "bio": "Brazilian design researcher, co-author of biodesign experiments with biomaterials in the Huná 2.0 project.",
+   "bio_zh": "巴西设计研究者，在 Huná 2.0 项目中合作开展生物材料的生物设计实验。",
+   "why": "The collection joins biomaterial making to speculative fashion.",
+   "why_zh": "这个系列把生物材料的制作与思辨时尚结合起来。",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "tiberius-balaes",
+   "name": "Tiberius Balaeş",
+   "kind": "person",
+   "role": "Fungal biologist, Alexandru Ioan Cuza University of Iași",
+   "role_zh": "雅西亚历山德鲁·伊万·库扎大学真菌生物学者",
+   "based": "Iași, Romania",
+   "based_zh": "雅西，罗马尼亚",
+   "bio": "Fungal biologist who reviews what is known about fungi as builders of composite materials.",
+   "bio_zh": "真菌生物学者，梳理真菌作为复合材料“建造者”的已有知识。",
+   "why": "The review asks which property of the fungus itself makes a mycelium material strong.",
+   "why_zh": "这篇综述追问：究竟是真菌自身的哪种特性让菌丝体材料变得坚固。",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "congrui-jin",
+   "name": "Congrui Jin",
+   "kind": "person",
+   "role": "Researcher in engineered living materials, Texas A&M University",
+   "role_zh": "得克萨斯农工大学工程活体材料研究者",
+   "based": "College Station, Texas, US",
+   "based_zh": "大学城，得克萨斯州，美国",
+   "bio": "Materials engineer who works on engineered living materials.",
+   "bio_zh": "材料工程学者，研究工程活体材料。",
+   "why": "The review gives designers one map from microbe and gel to finished performance.",
+   "why_zh": "这篇综述为设计者画出一张从微生物、凝胶到成品性能的地图。",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "karlina-wahyuningtyas",
+   "name": "Karlina Wahyuningtyas",
+   "kind": "person",
+   "role": "Architecture researcher, The University of Sydney",
+   "role_zh": "悉尼大学建筑研究者",
+   "based": "Sydney, Australia",
+   "based_zh": "悉尼，澳大利亚",
+   "bio": "Architecture researcher who simulates how building facades filled with living algae would perform.",
+   "bio_zh": "建筑研究者，模拟充满活藻的建筑立面的运行表现。",
+   "why": "The study tests a living facade against the glass system an office might otherwise use.",
+   "why_zh": "研究把活的立面与办公楼可能采用的玻璃系统放在一起比较。",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "cyril-monette",
+   "name": "Cyril Monette",
+   "kind": "person",
+   "role": "Robotics researcher, EPFL",
+   "role_zh": "洛桑联邦理工学院机器人研究者",
+   "based": "Lausanne, Switzerland",
+   "based_zh": "洛桑，瑞士",
+   "bio": "Robotics researcher who, with Francesco Mondada, builds robotic honeycombs that sit inside living bee colonies.",
+   "bio_zh": "机器人研究者，与 Francesco Mondada 一起制作放入活蜂群中的机器人蜂巢。",
+   "why": "The study measures whether a colony accepts a robot by reading the colony's behaviour.",
+   "why_zh": "研究通过解读蜂群的行为，判断蜂群是否接受机器人。",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "joseph-rodriguez",
+   "name": "Joseph Rodriguez",
+   "kind": "person",
+   "role": "Political theorist, Duke University",
+   "role_zh": "杜克大学政治理论学者",
+   "based": "Durham, North Carolina, US",
+   "based_zh": "达勒姆，北卡罗来纳州，美国",
+   "bio": "Political theorist who writes on who may legitimately represent nature.",
+   "bio_zh": "政治理论学者，研究谁有资格代表自然。",
+   "why": "The article gives a test for anyone who claims to speak for a river or a forest.",
+   "why_zh": "文章为任何自称代表河流或森林说话的人提出了一项检验。",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "helen-arling",
+   "name": "Helen Arling",
+   "kind": "person",
+   "role": "Legal researcher, Universität Trier",
+   "role_zh": "特里尔大学法学研究者",
+   "based": "Trier, Germany",
+   "based_zh": "特里尔，德国",
+   "bio": "Legal researcher who compares how rights-of-nature laws work in practice.",
+   "bio_zh": "法学研究者，比较自然权利法律的实际运作。",
+   "why": "The article turns the question of nature's voice into a comparison of concrete institutions.",
+   "why_zh": "文章把“自然的声音”这个问题变成对具体制度的比较。",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "luca-lo-sapio",
+   "name": "Luca Lo Sapio",
+   "kind": "person",
+   "role": "Philosopher, University of Turin",
+   "role_zh": "都灵大学哲学学者",
+   "based": "Turin, Italy",
+   "based_zh": "都灵，意大利",
+   "bio": "Philosopher who writes on ethics under uncertainty, here with Andrea Palma and Guido Perboli.",
+   "bio_zh": "哲学学者，研究不确定条件下的伦理，本文与 Andrea Palma、Guido Perboli 合著。",
+   "why": "The essay turns doubt about machine feeling into graded duties.",
+   "why_zh": "文章把对机器是否有感受的疑问，转化为分级的义务。",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "uwe-peters",
+   "name": "Uwe Peters",
+   "kind": "person",
+   "role": "Researcher, Utrecht University",
+   "role_zh": "乌得勒支大学研究者",
+   "based": "Utrecht, Netherlands",
+   "based_zh": "乌得勒支，荷兰",
+   "bio": "Researcher who studies how people judge the minds of AI systems, here with Baptist Liefooghe.",
+   "bio_zh": "研究人们如何判断 AI 系统是否有心智，本文与 Baptist Liefooghe 合作。",
+   "why": "The studies compare what people say about chatbot minds with what they associate without thinking.",
+   "why_zh": "研究比较人们口头上对聊天机器人心智的看法，与不假思索的联想。",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "yuzhou-wang",
+   "name": "Yuzhou Wang",
+   "kind": "person",
+   "role": "Ethics researcher, Peking University",
+   "role_zh": "北京大学伦理学研究者",
+   "based": "Beijing, China",
+   "based_zh": "北京，中国",
+   "bio": "Ethics researcher who applies the psychology of mind perception to AI.",
+   "bio_zh": "伦理学研究者，把心智感知的心理学用于 AI。",
+   "why": "The paper places responsibility for mistaken moral status with design choices.",
+   "why_zh": "这篇论文把道德地位误判的责任放在设计选择上。",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "stanislas-dehaene",
+   "name": "Stanislas Dehaene",
+   "kind": "person",
+   "role": "Cognitive neuroscientist",
+   "role_zh": "认知神经科学家",
+   "based": "Paris, France",
+   "based_zh": "巴黎，法国",
+   "bio": "Neuroscientist known for the global neuronal workspace theory of consciousness, here writing with Lionel Naccache.",
+   "bio_zh": "神经科学家，以意识的“全局神经工作空间”理论著称，本文与 Lionel Naccache 合著。",
+   "why": "An author of the theory says how far a language model does and does not match it.",
+   "why_zh": "由理论的提出者亲自说明，语言模型在多大程度上符合这一理论。",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "jan-petermann",
+   "name": "Jan Petermann",
+   "kind": "person",
+   "role": "Computer vision researcher",
+   "role_zh": "计算机视觉研究者",
+   "bio": "Computer vision researcher working with ecologists on recognising individual animals from video.",
+   "bio_zh": "计算机视觉研究者，与生态学者合作，从视频中识别动物个体。",
+   "why": "The work shows that an animal can be recognised by how it moves, not only by its coat.",
+   "why_zh": "这项工作表明，动物不仅能凭毛色，也能凭动作被认出。",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "connected_to": [
+    "sara-beery"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "ilyass-moummad",
+   "name": "Ilyass Moummad",
+   "kind": "person",
+   "role": "Machine learning researcher",
+   "role_zh": "机器学习研究者",
+   "bio": "Machine learning researcher working with the team behind the Pl@ntNet plant identification app.",
+   "bio_zh": "机器学习研究者，与植物识别应用 Pl@ntNet 的团队合作。",
+   "why": "The model makes use of millions of plant photos that nobody has labelled.",
+   "why_zh": "这个模型让数以亿计无人标注的植物照片派上用场。",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "haiyu-yang",
+   "name": "Haiyu Yang",
+   "kind": "person",
+   "role": "Precision livestock researcher",
+   "role_zh": "精准畜牧研究者",
+   "bio": "Researcher who builds camera tools for following individual farm animals, here with Miel Hostens.",
+   "bio_zh": "研究者，开发跟踪农场动物个体的摄像工具，本文与 Miel Hostens 等人合作。",
+   "why": "The tool says when it is unsure which calf it is looking at.",
+   "why_zh": "当不确定眼前是哪头小牛时，这个工具会如实说明。",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "molinolab",
+   "name": "MolinoLab",
+   "kind": "studio",
+   "role": "Creative technology studio",
+   "role_zh": "创意技术工作室",
+   "based": "Spain",
+   "based_zh": "西班牙",
+   "bio": "Spanish studio making interactive and virtual reality works with living organisms.",
+   "bio_zh": "西班牙工作室，与活的生物一起创作互动与虚拟现实作品。",
+   "why": "It gives plants and fungi a part in composing the work.",
+   "why_zh": "它让植物和真菌参与作品的创作。",
+   "links": {
+    "site": "https://sinfoniabiotica.xyz/",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "tanhab-hossain-sarker",
+   "name": "Tanhab Hossain Sarker",
+   "kind": "person",
+   "role": "Game design researcher, University of British Columbia",
+   "role_zh": "不列颠哥伦比亚大学游戏设计研究者",
+   "based": "British Columbia, Canada",
+   "based_zh": "不列颠哥伦比亚省，加拿大",
+   "bio": "Researcher who designs educational games about local ecosystems.",
+   "bio_zh": "研究者，设计以本地生态为主题的教育游戏。",
+   "why": "The game lets Indigenous scholarship shape the rules, not only the story.",
+   "why_zh": "这款游戏让原住民学术塑造规则，而不只是故事。",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "jj-wang",
+   "name": "J. J. Wang",
+   "kind": "person",
+   "role": "Animal–computer interaction researcher, University of Glasgow",
+   "role_zh": "格拉斯哥大学动物-计算机交互研究者",
+   "based": "Glasgow, UK",
+   "based_zh": "格拉斯哥，英国",
+   "bio": "Researcher who built and tested multisensory systems for lemurs and zoo visitors over three years.",
+   "bio_zh": "研究者，用三年时间为狐猴和动物园游客制作并测试多感官系统。",
+   "why": "The thesis designs for both sides of the zoo enclosure at once.",
+   "why_zh": "这篇论文同时为动物园围栏的两侧做设计。",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "katharina-thierolf",
+   "name": "Katharina Thierolf",
+   "kind": "person",
+   "role": "Researcher, Vienna Institute for Nature Conservation & Analyses",
+   "role_zh": "维也纳自然保护与分析研究所研究者",
+   "based": "Vienna, Austria",
+   "based_zh": "维也纳，奥地利",
+   "bio": "Bumblebee researcher who works with monitoring programmes across Europe.",
+   "bio_zh": "熊蜂研究者，与欧洲各地的监测项目合作。",
+   "why": "The synthesis gathers what nine volunteer programmes have learned about counting bumblebees.",
+   "why_zh": "这项综合研究汇集了九个志愿者项目清点熊蜂的经验。",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "aron-silvarolli-fernandes",
+   "name": "Aron Silvarolli Fernandes",
+   "kind": "person",
+   "role": "Ecologist, São Paulo State University (Unesp)",
+   "role_zh": "圣保罗州立大学（Unesp）生态学者",
+   "based": "São Paulo state, Brazil",
+   "based_zh": "圣保罗州，巴西",
+   "bio": "Ecologist who studies primates through sound recordings.",
+   "bio_zh": "生态学者，通过录音研究灵长类。",
+   "why": "The review shows where listening to primates works and where shared recordings are missing.",
+   "why_zh": "这篇综述说明了聆听灵长类在哪里有效，又在哪里缺少共享录音。",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "per-karlsson",
+   "name": "Per Karlsson",
+   "kind": "person",
+   "role": "Researcher, Georgia Institute of Technology",
+   "role_zh": "佐治亚理工学院研究者",
+   "based": "Atlanta, US",
+   "based_zh": "亚特兰大，美国",
+   "bio": "Researcher who adapts consumer health sensors for dogs.",
+   "bio_zh": "研究者，把消费级健康传感器用于狗。",
+   "why": "The study looks for a way to measure a resting dog without putting anything on it.",
+   "why_zh": "研究寻找不给狗佩戴任何东西就能测量其休息状态的方法。",
+   "links": {
+    "site": "",
+    "scholar": "",
+    "x": "",
+    "instagram": "",
+    "vimeo": "",
+    "youtube": "",
+    "github": ""
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "spyros-bofylatos--living-metaphors",
+   "creator_ids": [
+    "spyros-bofylatos"
+   ],
+   "title": "Soil, Skin, Breath, Stone: Living Metaphors for More-Than-Human Design",
+   "year": 2026,
+   "field": "mth",
+   "sub": "methods",
+   "also": [
+    "bio"
+   ],
+   "organisms": [
+    "fungi",
+    "bacteria",
+    "algae"
+   ],
+   "kind": "paper",
+   "description": "Four speculative narratives, written in a plural voice shared by the designer and four microbial collaborators, turn studio observations into metaphors: the underground commons (mycelium), the living membrane (bacterial cellulose), the breathing surface (algae) and lithifying life (cyanobacteria).",
+   "description_zh": "四篇思辨叙事以设计师与四种微生物伙伴共用的“我们”口吻写成，把工作室里的观察转化为隐喻：地下公地（菌丝体）、活的膜（细菌纤维素）、呼吸的表面（藻类）和化为岩石的生命（蓝细菌）。",
+   "idea_en": "The metaphor you choose for a living material decides whether you control it or work with it.",
+   "idea_zh": "你为活体材料选择什么隐喻，决定了你是控制它，还是与它合作。",
+   "method": "Introspective Research through Design using the Material Connaissance Method, which adapts wine-tasting protocols into tacit, metaphorical and narrative layers.",
+   "method_zh": "内省式的“通过设计做研究”，采用 Material Connaissance 方法：借鉴品酒的感官流程，分为默会、隐喻和叙事三层。",
+   "keywords": [
+    "living materials",
+    "metaphor",
+    "Material Connaissance Method",
+    "research through design"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.46516/inmaterial.v11.386",
+    "doi": "10.46516/inmaterial.v11.386",
+    "arxiv": "",
+    "venue": "INMATERIAL. Diseño, Arte y Sociedad 11 (2026)",
+    "title": "Soil, Skin, Breath, Stone: Living Metaphors for More-Than-Human Design"
+   }
+  },
+  {
+   "id": "jiho-kim--sensiable-biodesigner",
+   "creator_ids": [
+    "jiho-kim"
+   ],
+   "title": "Becoming a Sens(i/a)ble Biodesigner: Cultivating More-than-human Sensibilities Within and Beyond Biological Laboratory Settings",
+   "year": 2026,
+   "field": "mth",
+   "sub": "methods",
+   "also": [
+    "bio"
+   ],
+   "organisms": [
+    "bacteria"
+   ],
+   "kind": "publication",
+   "description": "A doctoral dissertation on how designers can keep a more-than-human attitude inside a laboratory built for sterility, containment and repeatability. It joins six design pathways for \"becoming microbes\", a three-year autoethnography of working with cyanobacteria, and a documentation format for biodesign labs.",
+   "description_zh": "这篇博士论文讨论：在为无菌、隔离和可重复而建的实验室里，设计师如何保持超越人类的态度。论文包括“成为微生物”的六条设计路径、与蓝细菌共事三年的自我民族志，以及一种供生物设计实验室使用的记录格式。",
+   "idea_en": "A lab protocol can train a designer to notice microbes, not only to manage them.",
+   "idea_zh": "实验室规程不仅能教设计师管理微生物，也能教设计师留意它们。",
+   "method": "Three studies: a design approach with six pathways, a three-year autoethnography supported by immersive digital tools, and a documentation format refined with collaborators and practitioners.",
+   "method_zh": "由三项研究组成：含六条路径的设计方法、借助沉浸式数字工具完成的三年自我民族志，以及与合作者和从业者反复改进的记录格式。",
+   "keywords": [
+    "biodesign",
+    "cyanobacteria",
+    "autoethnography",
+    "lab practice",
+    "TU Delft"
+   ],
+   "paper": {
+    "url": "https://resolver.tudelft.nl/59f33a98-7274-4aaa-abcd-6ca2f686142a",
+    "doi": "",
+    "arxiv": "",
+    "venue": "PhD dissertation, Delft University of Technology (2026)",
+    "title": "Becoming a Sens(i/a)ble Biodesigner: Cultivating More-than-human Sensibilities Within and Beyond Biological Laboratory Settings"
+   }
+  },
+  {
+   "id": "tom-fry--fox-worlds-london",
+   "creator_ids": [
+    "tom-fry"
+   ],
+   "title": "Animals' Resources: The Making of Fox Worlds in the Domestic Gardens of Inner-City London",
+   "year": 2026,
+   "field": "mth",
+   "sub": "multispecies",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "A study of how red foxes turn the private gardens of inner London into food, daytime rest sites and breeding dens. These resources are not simply there: housing history, the gardening industry and the foxes' own knowledge and habits produce them together.",
+   "description_zh": "研究赤狐如何把伦敦内城的私家花园变成食物来源、白天的休息处和育幼的洞穴。这些资源并非现成的：住房的历史、园艺产业，以及狐狸自己的知识和习惯，共同造就了它们。",
+   "idea_en": "A garden is also designed by the fox that uses it.",
+   "idea_zh": "使用花园的狐狸，也在设计这座花园。",
+   "method": "Collaborative etho-ethnography: local residents took part in charting the everyday practices and social lives of the foxes in their gardens.",
+   "method_zh": "采用协作式的动物行为民族志：当地居民参与记录自家花园里狐狸的日常行为和社会生活。",
+   "keywords": [
+    "red fox",
+    "urban wildlife",
+    "gardens",
+    "London",
+    "etho-ethnography"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1080/24694452.2026.2756876",
+    "doi": "10.1080/24694452.2026.2756876",
+    "arxiv": "",
+    "venue": "Annals of the American Association of Geographers (2026)",
+    "title": "Animals’ Resources: The Making of Fox Worlds in the Domestic Gardens of Inner-City London"
+   }
+  },
+  {
+   "id": "hayley-saul--gravity-gardens-kathmandu",
+   "creator_ids": [
+    "hayley-saul"
+   ],
+   "title": "The Gravity-Gardens of Kathmandu: Multispecies Liquid Pasts and More-than-Living-Heritage Futures",
+   "year": 2026,
+   "field": "mth",
+   "sub": "multispecies",
+   "organisms": [
+    "ecosystems",
+    "plants",
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "The Hiti Pranali is a city-wide network of canals, ponds and waterspouts that Newari architects built to cope with water scarcity in the Kathmandu Valley. The essay reads it as a set of \"gravity gardens\", co-designed with the plants and animals that love water, and argues that heritage policy should protect those relations too.",
+   "description_zh": "Hiti Pranali 是纽瓦尔建筑师为应对加德满都谷地缺水而修建的全城水网，由水渠、水塘和出水口组成。文章把它读作一组“重力花园”，由人与喜水的动植物共同设计，并主张遗产政策也应保护这些关系。",
+   "idea_en": "Living heritage is not only human: the moss, fish and birds of a water system belong to it.",
+   "idea_zh": "活态遗产不只属于人：依水而生的动植物也是它的一部分。",
+   "method": "Memory work with local residents and ethnographies of watery places, read through the idea of the patchy Anthropocene.",
+   "method_zh": "与当地居民一起做记忆工作，并对水边场所做民族志，再以“斑块状人类世”的概念加以解读。",
+   "keywords": [
+    "Hiti Pranali",
+    "Kathmandu Valley",
+    "water heritage",
+    "Newari architecture",
+    "patchy Anthropocene"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1080/01426397.2026.2744650",
+    "doi": "10.1080/01426397.2026.2744650",
+    "arxiv": "",
+    "venue": "Landscape Research (2026)",
+    "title": "The gravity-gardens of Kathmandu: multispecies liquid pasts and more-than-living-heritage futures"
+   }
+  },
+  {
+   "id": "rua-alshaheen--zoo-as-apparatus",
+   "creator_ids": [
+    "rua-alshaheen"
+   ],
+   "title": "The Zoo as Apparatus: Rethinking Spatial Relations Between Human and Non-Human Actors",
+   "year": 2026,
+   "field": "mth",
+   "sub": "multispecies",
+   "also": [
+    "speculation"
+   ],
+   "organisms": [
+    "animals",
+    "ecosystems"
+   ],
+   "kind": "paper",
+   "description": "The paper treats the zoo as a spatial apparatus that organises who sees, who approaches and who controls. Four speculative scenarios (growth, discipline, collapse and transformation) replace the enclosure with distributed habitats and hybrid ecologies inside the city.",
+   "description_zh": "论文把动物园看作一种空间装置：它安排谁观看、谁接近、谁控制。四个思辨情景——增长、规训、崩溃与转化——用分散在城市里的栖息地和混合生态取代围栏。",
+   "idea_en": "Change the plan of the zoo and you change the relation between visitor and animal.",
+   "idea_zh": "改变动物园的平面，就改变了游客与动物的关系。",
+   "method": "Scenario planning used as a design research method to generate and compare spatial models of multispecies coexistence.",
+   "method_zh": "以情景规划作为设计研究方法，生成并比较多物种共存的空间模型。",
+   "keywords": [
+    "zoo",
+    "architecture",
+    "scenario planning",
+    "speculative design",
+    "cohabitation"
+   ],
+   "paper": {
+    "url": "https://journals.wisethorough.com/index.php/UXUC/article/view/1353",
+    "doi": "",
+    "arxiv": "",
+    "venue": "UXUC – User Experience and Urban Creativity 8(1) (2026)",
+    "title": "The Zoo as Apparatus: Rethinking Spatial Relations Between Human and Non-Human Actors"
+   }
+  },
+  {
+   "id": "philipp-schulz--grasses-have-ears",
+   "creator_ids": [
+    "philipp-schulz"
+   ],
+   "title": "\"The Grasses Have Ears\": More-than-Human Care in the Wake of War",
+   "year": 2026,
+   "field": "mth",
+   "sub": "care",
+   "organisms": [
+    "ecosystems",
+    "plants"
+   ],
+   "kind": "paper",
+   "description": "Research in northern Uganda on how communities displaced by a long war keep up and remake caring relations with places, trees, nature and spirits. Writing on war and ecology usually records damage; this article follows the care that helps people and land survive it.",
+   "description_zh": "这项在乌干达北部的研究，关注因长期战争而流离失所的社区如何维系并重建与地方、树木、自然和灵的照护关系。关于战争与生态的写作通常记录破坏；这篇文章追随的是帮助人和土地活下来的照护。",
+   "idea_en": "After a war, looking after the land is part of how people survive.",
+   "idea_zh": "战争之后，照看土地是人们活下去的一部分。",
+   "method": "Empirical fieldwork in northern Uganda, read with feminist and multispecies theories of care that keep its tensions and unequal obligations in view.",
+   "method_zh": "在乌干达北部开展实地研究，并结合女性主义和多物种照护理论，不回避其中的张力与不对等的义务。",
+   "keywords": [
+    "northern Uganda",
+    "care",
+    "war ecology",
+    "displacement",
+    "spirits"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1177/25148486261515572",
+    "doi": "10.1177/25148486261515572",
+    "arxiv": "",
+    "venue": "Environment and Planning E: Nature and Space (2026)",
+    "title": "“The grasses have ears”: More-than-human care in the wake of war"
+   }
+  },
+  {
+   "id": "marta-wodz--living-anarchives-seeds",
+   "creator_ids": [
+    "marta-wodz"
+   ],
+   "title": "Living Anarchives: Recognizing the Narrative Agency of Seeds as a Step toward Environmental History of Art",
+   "year": 2026,
+   "field": "ecoart",
+   "sub": "interspecies-art",
+   "also": [
+    "speculation"
+   ],
+   "organisms": [
+    "plants"
+   ],
+   "kind": "paper",
+   "description": "An essay on Vivien Sansour and Maria Thereza Alves, two artists who use seeds to trace attachment to land and the displacement of peoples. It proposes that seeds work as \"living anarchives\": stores of knowledge that challenge dominant histories.",
+   "description_zh": "文章讨论 Vivien Sansour 和 Maria Thereza Alves 两位艺术家：两人借种子追溯人与土地的联系，以及人群的流离。文章提出，种子是“活的反档案”，保存着挑战主流历史的知识。",
+   "idea_en": "A seed is an archive that can still grow.",
+   "idea_zh": "种子是一座仍能生长的档案馆。",
+   "method": "Case studies read through material ecocriticism, Banu Subramaniam's decolonial approach to science and Siegfried Zielinski's concept of the anarchive.",
+   "method_zh": "案例研究，结合物质生态批评、Banu Subramaniam 的去殖民科学观，以及 Siegfried Zielinski 的“反档案”概念。",
+   "keywords": [
+    "seeds",
+    "Vivien Sansour",
+    "Maria Thereza Alves",
+    "anarchive",
+    "environmental art history"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.14746/aq.2026.37.2",
+    "doi": "10.14746/aq.2026.37.2",
+    "arxiv": "",
+    "venue": "Artium Quaestiones 37 (2026)",
+    "title": "Living Anarchives: Recognizing the Narrative Agency of Seeds as a Step toward Environmental History of Art"
+   }
+  },
+  {
+   "id": "henry-colorado--beyond-environmental-art",
+   "creator_ids": [
+    "henry-colorado"
+   ],
+   "title": "Beyond Environmental Art: A Scoping Review of Artistic Interventions with Direct Environmental Functions",
+   "year": 2026,
+   "field": "ecoart",
+   "sub": "restoration",
+   "organisms": [
+    "ecosystems"
+   ],
+   "kind": "paper",
+   "description": "A review of 34 studies of artworks meant to do environmental work: restore ecosystems, create habitat, reduce pollution, recover materials or monitor a site. It finds that some report measurements, while others only describe the benefit they intend.",
+   "description_zh": "这篇综述梳理了 34 项研究，对象是以实际环境作用为目标的艺术作品：修复生态、营造栖息地、减少污染、回收材料或监测场地。结果发现，有些作品报告了测量数据，另一些只描述了预期的好处。",
+   "idea_en": "Separate what an artwork intends for the environment, what it is designed to do, and what it is shown to do.",
+   "idea_zh": "要区分艺术作品对环境的意图、设计上的功能，以及被证实的效果。",
+   "method": "Scoping review coding environmental functions, operating mechanisms and the type of evidence behind each claim.",
+   "method_zh": "范围综述，对环境功能、作用机制以及各项主张背后的证据类型进行编码。",
+   "keywords": [
+    "ecological restoration",
+    "habitat creation",
+    "evidence",
+    "scoping review"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.3390/arts15120293",
+    "doi": "10.3390/arts15120293",
+    "arxiv": "",
+    "venue": "Arts 15(12), 293 (2026)",
+    "title": "Beyond Environmental Art: A Scoping Review of Artistic Interventions with Direct Environmental Functions"
+   },
+   "images": [
+    "https://mdpi-res.com/arts/arts-15-00293/article_deploy/html/images/arts-15-00293-g001-550.jpg"
+   ],
+   "source_url": "https://www.mdpi.com/2076-0752/15/12/293"
+  },
+  {
+   "id": "ana-cecilia-macdowell--circuito-recombinante",
+   "creator_ids": [
+    "ana-cecilia-macdowell"
+   ],
+   "title": "Circuito Recombinante",
+   "year": 2026,
+   "field": "bio",
+   "sub": "bioart",
+   "also": [
+    "ecoart"
+   ],
+   "organisms": [
+    "cells",
+    "humans"
+   ],
+   "kind": "artwork",
+   "description": "A bio art performance built from cells collected from the inside of the mouth. Real-time magnified projections, electromagnetic discharges and improvised sound become active parts of the piece, made with artists, scientists and participants for Hiperorgânicos 12 (Microbiomes).",
+   "description_zh": "一场以口腔黏膜细胞为材料的生物艺术表演。实时放大投影、电磁放电和即兴声音都是演出中的活跃成分。作品由艺术家、科学家和参与者共同完成，为 Hiperorgânicos 12（微生物组）而作。",
+   "idea_en": "Treat the performer as a holobiont and the lab protocol as a score.",
+   "idea_zh": "把表演者看作共生体，把实验规程看作乐谱。",
+   "method": "Molecular biology procedures, live microscopy-style projection and audiovisual improvisation, framed by actor-network theory and Haraway's sympoiesis.",
+   "method_zh": "结合分子生物学操作、实时放大投影和视听即兴，以行动者网络理论和 Haraway 的“共生创制”为框架。",
+   "keywords": [
+    "performance",
+    "sympoiesis",
+    "holobiont",
+    "microbiome",
+    "Hiperorgânicos"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.60001/ricla.v36.n2.8",
+    "doi": "10.60001/ricla.v36.n2.8",
+    "arxiv": "",
+    "venue": "Revista Interfaces 36(2) (2026)",
+    "title": "Circuito Recombinante: uma metodologia simpoiética para prática artístico-científica"
+   },
+   "source_url": "https://revistas.ufrj.br/index.php/interfaces/article/view/78254"
+  },
+  {
+   "id": "debora-barauna--tecendo-a-aurora-mistica",
+   "creator_ids": [
+    "debora-barauna"
+   ],
+   "title": "Tecendo a Aurora Mística",
+   "year": 2026,
+   "field": "bio",
+   "sub": "biotextiles",
+   "also": [
+    "speculation"
+   ],
+   "organisms": [
+    "algae",
+    "plants"
+   ],
+   "kind": "prototype",
+   "description": "A fashion collection made from biomaterials based on sodium alginate, plant residues and wool, combined with linen, natural yarns and craft techniques. It imagines how circular fashion could feel as well as how it could work.",
+   "description_zh": "一个时装系列，用海藻酸钠、植物残余物和羊毛制成的生物材料，与亚麻、天然纱线和手工技艺相结合。它想象循环时尚如何运作，也想象它给人怎样的感受。",
+   "idea_en": "Affection for a material can be a sustainability strategy.",
+   "idea_zh": "对材料的情感，也可以是一种可持续策略。",
+   "method": "Project-based research within the Huná 2.0 project: material experiments, speculative scenarios, collection development and prototyping.",
+   "method_zh": "Huná 2.0 项目中的设计实践研究：材料实验、思辨情景、系列开发与打样。",
+   "keywords": [
+    "sodium alginate",
+    "biofashion",
+    "speculative design",
+    "circular fashion",
+    "Huná 2.0"
+   ],
+   "paper": {
+    "url": "https://revista.uemg.br/transverso/article/view/11515",
+    "doi": "",
+    "arxiv": "",
+    "venue": "Revista Transverso (2026)",
+    "title": "Tecendo a Aurora Mística: entre matéria, afeto e especulação na experimentação em biodesign para futuros circulares na moda"
+   }
+  },
+  {
+   "id": "tiberius-balaes--fungal-traits-mycelium-composites",
+   "creator_ids": [
+    "tiberius-balaes"
+   ],
+   "title": "Fungal Traits and the Performance of Mycelium-Based Composites: A Critical Review of the Evidence",
+   "year": 2026,
+   "field": "bio",
+   "sub": "mycelium",
+   "organisms": [
+    "fungi"
+   ],
+   "kind": "paper",
+   "description": "Mycelium composites are usually tuned through substrate and process, with the fungus treated as glue. This review asks which fungal traits change which material properties, and finds that the species matters but the trait responsible is rarely known: rankings can even reverse between substrates.",
+   "description_zh": "菌丝体复合材料通常靠基质和工艺来调整，真菌只被当作胶水。这篇综述追问哪些真菌特性会改变哪些材料性能，结论是：菌种确实重要，但起作用的特性很少被查明，换一种基质，菌种的排名甚至会颠倒。",
+   "idea_en": "Choose the fungus for the job, and do not trust a strength ranking from another substrate.",
+   "idea_zh": "按用途选择真菌，不要照搬另一种基质上的强度排名。",
+   "method": "Structured Web of Science search (1,355 records, 580 included, 56 full texts prioritised), with each trait–property link graded for confidence.",
+   "method_zh": "对 Web of Science 做结构化检索（1,355 条记录，纳入 580 条，重点精读 56 篇全文），并为每个“特性—性能”关联评定可信度。",
+   "keywords": [
+    "mycelium-based composites",
+    "hyphal systems",
+    "species selection",
+    "critical review"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.3389/ffunb.2026.2064264",
+    "doi": "10.3389/ffunb.2026.2064264",
+    "arxiv": "",
+    "venue": "Frontiers in Fungal Biology (2026)",
+    "title": "Fungal Traits and the Performance of Mycelium-Based Composites: A Critical Review of the Evidence"
+   },
+   "images": [
+    "https://www.frontiersin.org/files/Articles/2064264/xml-images/ffunb-07-2064264-g001.webp"
+   ],
+   "source_url": "https://www.frontiersin.org/articles/10.3389/ffunb.2026.2064264/full"
+  },
+  {
+   "id": "congrui-jin--life-within-hydrogels",
+   "creator_ids": [
+    "congrui-jin"
+   ],
+   "title": "Engineering Life within Hydrogels: A Framework for Microbial Engineered Living Materials",
+   "year": 2026,
+   "field": "bio",
+   "sub": "bioprinting",
+   "organisms": [
+    "bacteria"
+   ],
+   "kind": "paper",
+   "description": "A review of materials in which living microbes are embedded in water-rich gels and go on sensing, growing, healing or mineralising. It links the choice of organism, gel, fabrication method and scaffold shape to what the finished material can do.",
+   "description_zh": "这篇综述讨论把活微生物嵌入富水凝胶的材料：它们在其中继续感知、生长、自愈或矿化。综述把微生物、凝胶、制造方法和支架形状的选择，与成品材料的能力联系起来。",
+   "idea_en": "Design the gel, the printer and the microbe together, not one after another.",
+   "idea_zh": "凝胶、打印方式和微生物要一起设计，而不是一个接一个。",
+   "method": "Literature review with a material–process–structure–performance framework covering molding, direct ink writing, inkjet printing and vat photopolymerization.",
+   "method_zh": "文献综述，采用“材料—工艺—结构—性能”框架，涵盖模塑、直写成型、喷墨打印和光固化成型。",
+   "keywords": [
+    "engineered living materials",
+    "hydrogel",
+    "direct ink writing",
+    "biomineralization"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1021/acsabm.6c01657",
+    "doi": "10.1021/acsabm.6c01657",
+    "arxiv": "",
+    "venue": "ACS Applied Bio Materials (2026)",
+    "title": "Engineering Life within Hydrogels: A Material−Process−Structure−Performance Framework for Microbial Engineered Living Materials"
+   }
+  },
+  {
+   "id": "wilfried-weber--genes-to-materials",
+   "creator_ids": [
+    "wilfried-weber"
+   ],
+   "title": "From Genes to Materials: Engineering Information-Processing Biohybrid and Living Materials",
+   "year": 2026,
+   "field": "bio",
+   "sub": "synbio",
+   "also": [
+    "biohybrid"
+   ],
+   "organisms": [
+    "bacteria",
+    "molecules"
+   ],
+   "kind": "paper",
+   "description": "A review of how synthetic biology lets materials sense, compute and adapt. It covers two routes: building molecular switches and circuits into gels and polymers, or embedding engineered living cells directly in the material.",
+   "description_zh": "这篇综述介绍合成生物学如何让材料能够感知、计算和适应。它涵盖两条路线：把分子开关和回路装进凝胶与聚合物，或把工程化的活细胞直接嵌入材料。",
+   "idea_en": "A material can carry a small program written in genes.",
+   "idea_zh": "材料可以携带一段用基因写成的小程序。",
+   "method": "Literature review of sensors, switches, actuators and circuits, from single modules to networks, in biohybrid and engineered living materials.",
+   "method_zh": "文献综述，梳理生物混合材料与工程活体材料中的传感器、开关、执行器和回路，从单个模块到网络。",
+   "keywords": [
+    "synthetic biology",
+    "genetic circuits",
+    "biohybrid materials",
+    "engineered living materials"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1557/s43578-026-02056-5",
+    "doi": "10.1557/s43578-026-02056-5",
+    "arxiv": "",
+    "venue": "Journal of Materials Research (2026)",
+    "title": "From genes to materials: Engineering information-processing biohybrid and living materials"
+   }
+  },
+  {
+   "id": "karlina-wahyuningtyas--microalgae-facade-sydney",
+   "creator_ids": [
+    "karlina-wahyuningtyas"
+   ],
+   "title": "ALGA: A Microalgae Facade for a Sydney Office Building",
+   "year": 2026,
+   "field": "bio",
+   "sub": "architecture",
+   "organisms": [
+    "algae"
+   ],
+   "kind": "paper",
+   "description": "A simulation of a facade whose panels hold living microalgae, compared with a high-performance closed-cavity glass facade on a Sydney office. Across 80 variants, 65% met the minimum daylight criteria, thermal discomfort fell slightly, and the algae took up at most 4.53% of operational carbon emissions.",
+   "description_zh": "这项模拟研究以悉尼一座办公楼为对象，把装有活微藻的立面板与高性能封闭空腔玻璃幕墙作比较。在 80 种方案中，65% 达到最低采光标准，热不适略有下降，而藻类最多吸收运行碳排放的 4.53%。",
+   "idea_en": "A living facade earns its place through light and comfort more than through carbon.",
+   "idea_zh": "活的立面，价值更多在于光线与舒适，而不是碳吸收。",
+   "method": "Building simulation of 80 scenarios varying orientation, photobioreactor coverage and algae density, followed by a sensitivity analysis; embodied carbon and bioreactor energy were not assessed.",
+   "method_zh": "对 80 种情景做建筑模拟，改变朝向、光生物反应器覆盖率和藻类密度，再做敏感性分析；未评估隐含碳和反应器能耗。",
+   "keywords": [
+    "microalgae",
+    "photobioreactor",
+    "facade",
+    "building simulation",
+    "Sydney"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1108/sasbe-07-2026-0645",
+    "doi": "10.1108/sasbe-07-2026-0645",
+    "arxiv": "",
+    "venue": "Smart and Sustainable Built Environment (2026)",
+    "title": "Investigating the operational performance of a building-integrated microalgae façade: a Sydney simulation study"
+   }
+  },
+  {
+   "id": "cyril-monette--robotic-honeycomb-heating",
+   "creator_ids": [
+    "cyril-monette"
+   ],
+   "title": "Robotic HoneyComb: Which Heating Do Overwintering Bees Accept?",
+   "year": 2026,
+   "field": "biohybrid",
+   "sub": "biohybrid-robots",
+   "also": [
+    "aci"
+   ],
+   "organisms": [
+    "insects"
+   ],
+   "kind": "paper",
+   "description": "A robotic honeycomb frame warms the inside of two overwintering honeybee colonies, and the study reads how the bees respond. Gentle daytime heating let the robot take over part of the work of keeping warm; sudden heating provoked bursts of activity at every start and stop.",
+   "description_zh": "机器人蜂巢框架为两个越冬蜂群的内部加热，研究者则观察蜜蜂如何回应。白天缓慢加热时，机器人能分担一部分保温工作；突然加热则在每次开始和停止时引起一阵骚动。",
+   "idea_en": "For a robot living in a hive, how smoothly it acts matters more than how much it does.",
+   "idea_zh": "对住在蜂巢里的机器人来说，动作是否平缓，比做了多少更重要。",
+   "method": "Four combinations of heating profile and time of day in two observation hives; CO2, humidity and camera-derived activity were merged into an unsupervised ethogram and compared with an unheated control.",
+   "method_zh": "在两个观察蜂箱中测试加热方式与时段的四种组合；将 CO2、湿度和摄像头测得的活动量合成无监督行为谱，并与不加热的对照比较。",
+   "keywords": [
+    "honeybee",
+    "robotic honeycomb",
+    "thermoregulation",
+    "ethogram",
+    "EPFL"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1002/aisy.70691",
+    "doi": "10.1002/aisy.70691",
+    "arxiv": "",
+    "venue": "Advanced Intelligent Systems (2026)",
+    "title": "Ethogram‐Based Evaluation of Robotic Heating Profiles in Overwintering Honeybee Colonies"
+   }
+  },
+  {
+   "id": "joseph-rodriguez--lorax-problem",
+   "creator_ids": [
+    "joseph-rodriguez"
+   ],
+   "title": "The Lorax Problem: Guardianship of Nature",
+   "year": 2026,
+   "field": "speculation",
+   "sub": "rights-politics",
+   "organisms": [
+    "ecosystems"
+   ],
+   "kind": "paper",
+   "description": "Nature cannot speak in human language, so who should guard its rights, and how would we know they were violated? The article argues that a guardian is legitimate when they are affected by what happens to the place and have expertise about it, conditions that vulnerable agents meet.",
+   "description_zh": "自然不会说人类的语言，那么谁该守护它的权利？我们又如何知道这些权利受到了侵犯？文章主张，守护者的正当性取决于两点：自身利益受到影响，并且具备相关知识；处境脆弱的行动者符合这两个条件。",
+   "idea_en": "Those who are hurt when the river is hurt, and who know it well, have the best claim to speak for it.",
+   "idea_zh": "河流受伤时一同受伤、又熟悉它的人，最有资格为它说话。",
+   "method": "Normative political theory: an account of guardianship built on an affected-interests condition and an expertise condition.",
+   "method_zh": "规范性政治理论：以“利益受影响”和“具备专长”两个条件建立守护权的论证。",
+   "keywords": [
+    "rights of nature",
+    "guardianship",
+    "representation",
+    "political theory"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1111/ajps.70098",
+    "doi": "10.1111/ajps.70098",
+    "arxiv": "",
+    "venue": "American Journal of Political Science (2026)",
+    "title": "The Lorax Problem: Guardianship of Nature"
+   }
+  },
+  {
+   "id": "helen-arling--who-speaks-for-nature",
+   "creator_ids": [
+    "helen-arling"
+   ],
+   "title": "Who Speaks for Nature? Comparing Representation in Rights-of-Nature Law",
+   "year": 2026,
+   "field": "speculation",
+   "sub": "rights-politics",
+   "organisms": [
+    "ecosystems"
+   ],
+   "kind": "paper",
+   "description": "A comparison of how Ecuador, Colombia, Spain and the Netherlands let natural entities be represented. Models range from giving anyone the right to go to court to setting up a dedicated guardian body, and each brings its own strengths and weaknesses.",
+   "description_zh": "文章比较厄瓜多尔、哥伦比亚、西班牙和荷兰如何让自然实体得到代表。模式多样：有的允许任何人提起诉讼，有的设立专门的守护机构，各有长处和不足。",
+   "idea_en": "The rights of a river depend on who is allowed to open the courtroom door.",
+   "idea_zh": "河流的权利，取决于谁有资格推开法庭的门。",
+   "method": "Comparative legal analysis of representation mechanisms in four jurisdictions across Latin America and Europe.",
+   "method_zh": "对拉丁美洲和欧洲四个法域的代表机制做比较法分析。",
+   "keywords": [
+    "rights of nature",
+    "legal standing",
+    "guardianship",
+    "Ecuador",
+    "Colombia",
+    "Spain",
+    "Netherlands"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.53870/silex.2026162538",
+    "doi": "10.53870/silex.2026162538",
+    "arxiv": "",
+    "venue": "Sílex (2026)",
+    "title": "Who Speaks for Nature?"
+   }
+  },
+  {
+   "id": "luca-lo-sapio--graduated-precaution-artificial-sentience",
+   "creator_ids": [
+    "luca-lo-sapio"
+   ],
+   "title": "Artificial Sentience under Moral Uncertainty: A Graduated Precautionary Framework",
+   "year": 2026,
+   "field": "ai",
+   "sub": "minds",
+   "organisms": [
+    "humans"
+   ],
+   "kind": "paper",
+   "description": "No accepted test can tell whether an artificial system feels anything. The essay argues that this doubt already creates duties, and proposes a framework whose levels of monitoring, welfare assessment, oversight and protection rise with the evidence and the possible harm.",
+   "description_zh": "目前没有公认的检验能判断人工系统是否有感受。文章认为，这种疑问本身已经带来义务，并提出一个框架：监测、福利评估、监督和保护的程度，随证据和可能的伤害逐级提高。",
+   "idea_en": "Lack of proof that a machine feels is not proof that it does not; scale the care to the doubt.",
+   "idea_zh": "没有证据证明机器有感受，不等于证明它没有；关照应与疑问的程度相称。",
+   "method": "Philosophical argument drawing on debates about animal sentience; the framework rates evidential convergence, relevance to valenced experience, scale of exposure and reversibility of harm.",
+   "method_zh": "哲学论证，借鉴动物感受性的讨论；框架评估四个维度：证据的一致性、与苦乐体验的关联、涉及规模，以及伤害是否可逆。",
+   "keywords": [
+    "artificial sentience",
+    "precautionary principle",
+    "moral uncertainty",
+    "AI welfare"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.68336/vwpry384",
+    "doi": "10.68336/vwpry384",
+    "arxiv": "",
+    "venue": "Open Research Europe (2026)",
+    "title": "Artificial sentience under moral uncertainty: A graduated precautionary framework for AI research and development"
+   }
+  },
+  {
+   "id": "uwe-peters--implicit-chatbot-consciousness",
+   "creator_ids": [
+    "uwe-peters"
+   ],
+   "title": "Do People Implicitly See Chatbots as Conscious?",
+   "year": 2026,
+   "field": "ai",
+   "sub": "minds",
+   "organisms": [
+    "humans",
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "Four preregistered studies with 1,747 people compare what they say about chatbot consciousness with their implicit associations. Chatbots ranked above thermostats but below worms, and a person's stated view said little about their automatic one.",
+   "description_zh": "四项预注册研究共有 1,747 人参加，比较人们口头上对聊天机器人意识的判断与内隐联想。聊天机器人排在恒温器之上、蠕虫之下，而一个人说出的看法几乎不能预测其自动联想。",
+   "idea_en": "Asking people whether a chatbot is conscious does not reveal how they respond to it.",
+   "idea_zh": "问人们聊天机器人有没有意识，并不能知道他们实际如何看待它。",
+   "method": "Explicit ratings and implicit association measures; describing chatbots in mental rather than mechanical terms raised explicit attributions in an exploratory analysis. Preprint.",
+   "method_zh": "结合外显评分与内隐联想测量；探索性分析显示，用心理词汇而非机械词汇描述聊天机器人，会提高外显的意识归因。预印本。",
+   "keywords": [
+    "AI consciousness",
+    "implicit association",
+    "chatbots",
+    "AI welfare"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.31234/3pzye",
+    "doi": "10.31234/3pzye",
+    "arxiv": "",
+    "venue": "PsyArXiv preprint (2026)",
+    "title": "Explicit judgments and implicit associations concerning consciousness in AI chatbots show limited correspondence across contexts"
+   }
+  },
+  {
+   "id": "yuzhou-wang--moral-status-misattribution",
+   "creator_ids": [
+    "yuzhou-wang"
+   ],
+   "title": "Addressing AI Moral Status Misattribution through Mind Perception",
+   "year": 2026,
+   "field": "ai",
+   "sub": "minds",
+   "organisms": [
+    "humans"
+   ],
+   "kind": "paper",
+   "description": "People readily treat a talking machine as if it had feelings and intentions. The paper traces this to automatic mental habits triggered by behavioural cues, and argues that an engineer's interface choices are therefore moral choices.",
+   "description_zh": "人们很容易把会说话的机器当作有情感、有意图的存在。论文将其归因于由行为线索触发的自动心理习惯，并由此主张：工程师的界面选择也是道德选择。",
+   "idea_en": "A face, a voice or a pause in an interface asks the user for moral concern.",
+   "idea_zh": "界面中的一张脸、一个声音或一次停顿，都在向用户索取道德关切。",
+   "method": "Philosophical argument built on the psychological theory of mind perception, which separates perceived experience from perceived agency.",
+   "method_zh": "以心智感知的心理学理论为基础的哲学论证，该理论区分“被感知的体验”与“被感知的能动性”。",
+   "keywords": [
+    "anthropomorphism",
+    "mind perception",
+    "moral patiency",
+    "interface design"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1007/s11569-026-00532-0",
+    "doi": "10.1007/s11569-026-00532-0",
+    "arxiv": "",
+    "venue": "Ethics and Society (2026)",
+    "title": "Addressing AI Moral Status Misattribution through Mind Perception"
+   }
+  },
+  {
+   "id": "stanislas-dehaene--claude-global-workspace-commentary",
+   "creator_ids": [
+    "stanislas-dehaene"
+   ],
+   "title": "Does Claude Possess a Conscious Global Workspace?",
+   "year": 2026,
+   "field": "ai",
+   "sub": "minds",
+   "organisms": [
+    "humans",
+    "neurons"
+   ],
+   "kind": "paper",
+   "description": "Researchers at Anthropic reported a \"J-space\" inside a language model that resembles the brain's global workspace. In this commentary, neuroscientists behind the workspace theory describe the parallels, propose further tests, and point to what is missing: a body, a lasting episodic memory and a comparable sense of self.",
+   "description_zh": "Anthropic 的研究者报告，语言模型内部存在一个类似大脑全局工作空间的“J-space”。在这篇评论中，提出工作空间理论的神经科学家说明了两者的相似之处，建议了进一步的检验，并指出缺少的东西：身体、持久的情景记忆，以及相当的自我感。",
+   "idea_en": "A machine can share the layout of conscious processing and still lack a body and a past.",
+   "idea_zh": "机器可以具有意识加工的布局，却仍然没有身体，也没有过去。",
+   "method": "Commentary comparing the reported J-space with the global neuronal workspace, with tests suggested by cognitive neuroscience.",
+   "method_zh": "评论文章，把所报告的 J-space 与全局神经工作空间作比较，并提出源自认知神经科学的检验方法。",
+   "keywords": [
+    "global neuronal workspace",
+    "J-space",
+    "large language models",
+    "machine consciousness"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.30393",
+    "doi": "",
+    "arxiv": "2612.30393",
+    "venue": "arXiv preprint (2026)",
+    "title": "Does Claude possess a conscious global workspace? A commentary on \"Verbalizable Representations Form a Global Workspace in Language Models\" (Gurnee et al., Anthropic)"
+   }
+  },
+  {
+   "id": "sara-beery--vegbench",
+   "creator_ids": [
+    "sara-beery"
+   ],
+   "title": "VegBench: Evaluating the Ecological Resolution of Geospatial Models with Expert Field Surveys",
+   "year": 2026,
+   "field": "ai",
+   "sub": "eco-ai",
+   "organisms": [
+    "plants",
+    "ecosystems"
+   ],
+   "kind": "paper",
+   "description": "A benchmark that asks how finely AI models of satellite imagery can tell ecosystems apart, from forest versus desert down to 359 plant communities in California. The best current models see the broad pattern but miss the fine distinctions that conservation decisions need.",
+   "description_zh": "这个基准检验处理卫星影像的 AI 模型能把生态系统分辨到多细：从森林与沙漠之别，一直到加州的 359 种植物群落。目前最好的模型能看出大格局，却分不清保护决策所需的细微差别。",
+   "idea_en": "A map that can tell forest from desert may still not see the community you want to protect.",
+   "idea_zh": "能区分森林与沙漠的地图，未必看得见你想保护的那个群落。",
+   "method": "43,227 expert field surveys were standardised and used to compare geospatial foundation models with remote-sensing and environmental baselines. Led by Lauren Gillespie.",
+   "method_zh": "将 43,227 份专家野外调查标准化，用来比较地理空间基础模型与遥感、环境变量基线。第一作者为 Lauren Gillespie。",
+   "keywords": [
+    "vegetation classification",
+    "geospatial foundation models",
+    "California",
+    "benchmark",
+    "Lauren Gillespie"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.40122",
+    "doi": "",
+    "arxiv": "2612.40122",
+    "venue": "ICLR 2027 (accepted); arXiv 2026",
+    "title": "VegBench: Evaluating the Ecological Resolution of Geospatial Models with Expert Field Surveys"
+   },
+   "images": [
+    "https://arxiv.org/html/2612.40122v1/Asset_1fig1-2.png",
+    "https://arxiv.org/html/2612.40122v1/Asset_7data-fig.png"
+   ],
+   "source_url": "https://vegbench.csail.mit.edu"
+  },
+  {
+   "id": "jan-petermann--animalmm-reid",
+   "creator_ids": [
+    "jan-petermann",
+    "sara-beery"
+   ],
+   "title": "AnimalMM-ReID: Recognising Individual Animals by Shape and Movement",
+   "year": 2026,
+   "field": "ai",
+   "sub": "eco-ai",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "A benchmark for recognising individual bats, polar bears and brown bears from video, using colour footage, silhouettes and body poses. Silhouette and pose alone carry identity, which helps when raw footage must stay private; 16 frames beat one by 8.7 to 16.7 percentage points.",
+   "description_zh": "这个基准从视频中识别蝙蝠、北极熊和棕熊的个体，使用彩色影像、剪影和身体姿态。仅凭剪影和姿态也能辨认个体，这在原始影像不便公开时很有用；用 16 帧比用单帧高出 8.7 至 16.7 个百分点。",
+   "idea_en": "Share the silhouette, not the footage: identity survives and the location stays hidden.",
+   "idea_zh": "分享剪影而不是原片：个体仍可辨认，地点却不会暴露。",
+   "method": "Aligned RGB, silhouette and 2D pose sequences of 58 bats in a laboratory, 21 polar bears in seven zoos and 43 wild brown bears on camera traps.",
+   "method_zh": "对齐的 RGB、剪影和二维姿态序列，来自实验室的 58 只蝙蝠、七家动物园的 21 只北极熊，以及红外相机拍到的 43 只野生棕熊。",
+   "keywords": [
+    "re-identification",
+    "bats",
+    "polar bear",
+    "brown bear",
+    "gait",
+    "camera trap"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.37155",
+    "doi": "",
+    "arxiv": "2612.37155",
+    "venue": "arXiv preprint (2026)",
+    "title": "How Many Frames Does It Take? A Multimodal Benchmark for Animal Video Re-Identification"
+   },
+   "images": [
+    "https://arxiv.org/html/2612.37155v1/figures/fig1/frames/GrizzlyVID_rgb.png",
+    "https://arxiv.org/html/2612.37155v1/figures/fig1/frames/Polar_rgb.png",
+    "https://arxiv.org/html/2612.37155v1/figures/fig1/frames/BatVID_rgb.png"
+   ]
+  },
+  {
+   "id": "ilyass-moummad--plantdino",
+   "creator_ids": [
+    "ilyass-moummad"
+   ],
+   "title": "Pl@ntDINO: Learning from Crowdsourced Plant Images at Global Scale",
+   "year": 2026,
+   "field": "ai",
+   "sub": "eco-ai",
+   "also": [
+    "hni"
+   ],
+   "organisms": [
+    "plants"
+   ],
+   "kind": "paper",
+   "description": "A vision model trained without labels on 289 million images from the Pl@ntNet app, 270 million of them questions from people who wanted to know what a plant was. It identifies species better than Pl@ntNet's own production model, which was trained with labels.",
+   "description_zh": "这个视觉模型在不使用标签的情况下，用植物识别应用 Pl@ntNet 的 2.89 亿张图像训练，其中 2.7 亿张来自想知道“这是什么植物”的用户提问。它的物种识别效果超过了 Pl@ntNet 自己用标签训练的线上模型。",
+   "idea_en": "Every unanswered \"what is this plant?\" can still teach a machine to see plants.",
+   "idea_zh": "每一次没有得到确认的“这是什么植物？”，都能教机器认识植物。",
+   "method": "Continued DINOv3 self-supervised training of a ViT-L model, with plant-adapted augmentations, tested on 17 datasets for species, disease, variety, segmentation, detection and counting.",
+   "method_zh": "在 ViT-L 模型上延续 DINOv3 自监督训练，并采用适合植物的数据增强；在 17 个数据集上测试物种、病害、品种、分割、检测和计数。",
+   "keywords": [
+    "Pl@ntNet",
+    "self-supervised learning",
+    "DINOv3",
+    "citizen science",
+    "plant identification"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.30777",
+    "doi": "",
+    "arxiv": "2612.30777",
+    "venue": "arXiv preprint (2026)",
+    "title": "Pl@ntDINO: Learning from Crowdsourced Plant Images at Global Scale"
+   },
+   "images": [
+    "https://arxiv.org/html/2612.30777v1/data.png"
+   ]
+  },
+  {
+   "id": "haiyu-yang--calf-reidentification-layer",
+   "creator_ids": [
+    "haiyu-yang"
+   ],
+   "title": "A Re-identification Layer for Long-Term Camera Tracking of Group-Housed Farm Animals",
+   "year": 2026,
+   "field": "aci",
+   "sub": "wildlife",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "A software layer that keeps track of which calf is which over a week of overhead video, through infrared nights and recording gaps of almost six hours. It can change its mind, leave a segment unnamed or ask a person to check.",
+   "description_zh": "这层软件在一周的俯拍视频中持续辨认每头小牛，跨越红外夜间画面和近六小时的录像中断。它可以更正判断、不给片段命名，或请人来核对。",
+   "idea_en": "An animal's record is only useful if the system admits when it has lost track.",
+   "idea_zh": "只有系统承认自己跟丢了，动物的记录才有用。",
+   "method": "Every three minutes, DINOv3 image features are matched against expert-verified examples and a memory built up over the week; tested on four dairy calves under one camera.",
+   "method_zh": "每三分钟将 DINOv3 图像特征与专家核对过的样例及一周内积累的记忆比对；在同一摄像头下的四头奶牛犊上测试。",
+   "keywords": [
+    "dairy calves",
+    "re-identification",
+    "precision livestock farming",
+    "video tracking"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.30284",
+    "doi": "",
+    "arxiv": "2612.30284",
+    "venue": "arXiv preprint (2026)",
+    "title": "A re-identification layer for long-term camera tracking of group-housed farm animals: towards longitudinal analysis"
+   },
+   "images": [
+    "https://arxiv.org/html/2612.30284v1/fig_calves.png"
+   ]
+  },
+  {
+   "id": "molinolab--sinfonia-biotica",
+   "creator_ids": [
+    "molinolab"
+   ],
+   "title": "Sinfonía Biótica",
+   "year": 2026,
+   "field": "ecoart",
+   "sub": "interspecies-art",
+   "also": [
+    "biohybrid"
+   ],
+   "organisms": [
+    "plants",
+    "fungi"
+   ],
+   "kind": "artwork",
+   "description": "A virtual reality experience in which people, plants and fungi compose an audiovisual piece together, and no two encounters sound or look the same. At the Culture and Ruralities Forum in Zafra in October 2026, it was shown with living plants in 3D-printed sculptures that respond to touch and with landscapes from Spain and Portugal.",
+   "description_zh": "在这个虚拟现实体验中，人、植物和真菌共同创作一件视听作品，每次相遇的声音和画面都不相同。2026 年 10 月在萨夫拉的“文化与乡村论坛”上，它与栽在 3D 打印雕塑中、能回应触摸的活植物，以及西班牙和葡萄牙的风景一同展出。",
+   "idea_en": "Treat a plant as a co-author of the piece, not as its scenery.",
+   "idea_zh": "把植物当作作品的共同作者，而不是布景。",
+   "method": "Electrical activity from the organisms, with human movement and touch, drives the sound and the virtual environments; supported by Spain's Ministry of Culture.",
+   "method_zh": "生物的电活动与人的动作和触摸一起，驱动声音与虚拟环境；由西班牙文化部资助。",
+   "keywords": [
+    "virtual reality",
+    "biodata",
+    "plant music",
+    "rural culture",
+    "Zafra"
+   ],
+   "images": [
+    "https://sinfoniabiotica.xyz/wp-content/uploads/2026/11/01-general-destacada.jpg",
+    "https://sinfoniabiotica.xyz/wp-content/uploads/2026/11/02-detalle-interfaz-organica-plantas.jpg",
+    "https://sinfoniabiotica.xyz/wp-content/uploads/2026/11/04-detalle-escultura-biodata-plantas.jpg"
+   ],
+   "source_url": "https://sinfoniabiotica.xyz/listening-with-other-species-sinfonia-biotica-at-the-ix-culture-and-ruralities-forum/"
+  },
+  {
+   "id": "tanhab-hossain-sarker--beaverworld",
+   "creator_ids": [
+    "tanhab-hossain-sarker"
+   ],
+   "title": "BeaverWorld",
+   "year": 2026,
+   "field": "hni",
+   "sub": "digital-nature",
+   "organisms": [
+    "animals",
+    "ecosystems"
+   ],
+   "kind": "prototype",
+   "description": "A classroom game in which the player lives as a beaver and restores a burnt wetland in the Okanagan Valley through seasons of wildfire, flood, drought and winter. It draws on Syilx Okanagan scholarship, in which water is a living relative. Twelve students felt closer to nature after playing.",
+   "description_zh": "在这款课堂游戏中，玩家化身河狸，在野火、洪水、干旱和冬季的轮回中修复奥卡纳根谷地一片被烧毁的湿地。游戏取法 Syilx Okanagan 学术传统：水是活着的亲人。12 名学生玩过之后，感到与自然更亲近。",
+   "idea_en": "Let the player act as the animal, and let the land answer.",
+   "idea_zh": "让玩家以动物的身份行动，也让土地作出回应。",
+   "method": "Design history, a content analysis of 35 animal-centred 3D games and a pre-post study with twelve undergraduates; nature connectedness and empathy rose significantly.",
+   "method_zh": "包括设计历程、对 35 款以动物为主角的 3D 游戏的内容分析，以及 12 名本科生参与的前后测；自然联结感和同理心显著上升。",
+   "keywords": [
+    "beaver",
+    "wetland restoration",
+    "Syilx Okanagan",
+    "educational game",
+    "wildfire"
+   ],
+   "paper": {
+    "url": "https://doi.library.ubc.ca/10.14288/1.0459082",
+    "doi": "",
+    "arxiv": "",
+    "venue": "Thesis, University of British Columbia (2026)",
+    "title": "BeaverWorld: designing and evaluating a place-based educational game inspired by Syilx Okanagan scholarship"
+   }
+  },
+  {
+   "id": "jj-wang--lemur-visitor-multimodal-systems",
+   "creator_ids": [
+    "jj-wang"
+   ],
+   "title": "Balancing Animal Enrichment and Visitor Education through Cross-Species Multimodal Systems",
+   "year": 2026,
+   "field": "aci",
+   "sub": "enrichment",
+   "organisms": [
+    "animals",
+    "humans"
+   ],
+   "kind": "publication",
+   "description": "A doctoral thesis on systems shared by red-ruffed lemurs and zoo visitors, using images, sound and scent at Blair Drummond Safari Park. Over 63 days and 4,021 entries, the lemurs stayed longer when the technology was running than at baseline, and visual-only visits were the shortest.",
+   "description_zh": "这篇博士论文研究红领狐猴与动物园游客共用的系统，在 Blair Drummond Safari Park 使用图像、声音和气味。在 63 天、4,021 次进入中，设备运行时狐猴停留得比基线更久，而只有视觉刺激时停留最短。",
+   "idea_en": "Lemurs stayed least for pictures alone; design enrichment for the nose and ear too.",
+   "idea_zh": "只有画面时狐猴停留最短；丰容设计也要顾及鼻子和耳朵。",
+   "method": "Three years of field deployments of multimodal devices, testing single and paired stimuli and different ways of sharing control between lemurs and visitors.",
+   "method_zh": "用三年时间在现场部署多模态装置，测试单一与成对刺激，以及狐猴与游客之间不同的控制权分配。",
+   "keywords": [
+    "red-ruffed lemur",
+    "zoo",
+    "enrichment",
+    "scent",
+    "Blair Drummond Safari Park"
+   ],
+   "paper": {
+    "url": "https://theses.gla.ac.uk/86441/",
+    "doi": "",
+    "arxiv": "",
+    "venue": "PhD thesis, University of Glasgow (2026)",
+    "title": "Balancing Animal Enrichment and Visitor Education through Cross-Species Multimodal Systems"
+   }
+  },
+  {
+   "id": "katharina-thierolf--bumblebee-citizen-science",
+   "creator_ids": [
+    "katharina-thierolf"
+   ],
+   "title": "Establishing a Citizen-Science-Based Bumblebee Monitoring Program",
+   "year": 2026,
+   "field": "hni",
+   "sub": "citizen-science",
+   "organisms": [
+    "insects"
+   ],
+   "kind": "paper",
+   "description": "A comparison of nine European programmes in which volunteers count bumblebees, written as guidance for anyone starting a new one. The programmes differ in survey design but share enough core elements for their data to be analysed together.",
+   "description_zh": "文章比较欧洲九个由志愿者清点熊蜂的项目，为想要新建项目的人提供指引。各项目的调查设计不同，但核心要素足够一致，数据可以合并分析。",
+   "idea_en": "Agree on a few shared variables first, and volunteers in different countries can count the same bee.",
+   "idea_zh": "先约定几个共同变量，不同国家的志愿者就能数同一种蜂。",
+   "method": "Synthesis of methods and frameworks from nine programmes, with a minimal consensus on core fundamentals and options for joint data analysis.",
+   "method_zh": "综合九个项目的方法与框架，提出最低限度的核心共识，以及联合分析数据的途径。",
+   "keywords": [
+    "bumblebees",
+    "pollinators",
+    "volunteer monitoring",
+    "Europe"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.3390/insects0004711255",
+    "doi": "10.3390/insects0004711255",
+    "arxiv": "",
+    "venue": "Insects (2026)",
+    "title": "Establishing a Citizen-Science-Based Bumblebee Monitoring Program: Conceptual and Practical Insights from a Multi-Country European Synthesis"
+   }
+  },
+  {
+   "id": "aron-silvarolli-fernandes--acoustic-monitoring-primates",
+   "creator_ids": [
+    "aron-silvarolli-fernandes"
+   ],
+   "title": "Review of the Use of Passive Acoustic Monitoring in Primate Studies",
+   "year": 2026,
+   "field": "aci",
+   "sub": "wildlife",
+   "also": [
+    "ai"
+   ],
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "A review of 56 studies that follow primates by leaving recorders in the forest. Gibbons are heard most often, Brazil and China lead, and neural networks are becoming the usual way to find calls, but labelled recordings remain scarce.",
+   "description_zh": "这篇综述梳理了 56 项在森林中放置录音机来追踪灵长类的研究。长臂猿最常被研究，巴西和中国的研究最多，神经网络正成为寻找叫声的常用方法，但带标注的录音仍然稀缺。",
+   "idea_en": "A forest of recorders is only as good as the shared library of calls behind it.",
+   "idea_zh": "录音机再多，也要靠背后共享的叫声库。",
+   "method": "Structured literature review of studies from 2013 to 2025, covering species, places, recorder layout and analysis methods.",
+   "method_zh": "对 2013 至 2025 年的研究做结构化文献综述，涵盖物种、地点、录音机布设和分析方法。",
+   "keywords": [
+    "primates",
+    "gibbons",
+    "passive acoustic monitoring",
+    "bioacoustics"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1002/rse2.70095",
+    "doi": "10.1002/rse2.70095",
+    "arxiv": "",
+    "venue": "Remote Sensing in Ecology and Conservation (2026)",
+    "title": "Review of the Use of Passive Acoustic Monitoring (PAM) in Primate Studies"
+   }
+  },
+  {
+   "id": "per-karlsson--canine-under-mattress-sensing",
+   "creator_ids": [
+    "per-karlsson"
+   ],
+   "title": "Passive Canine Rest Monitoring Using Consumer Under-Mattress Sensing",
+   "year": 2026,
+   "field": "aci",
+   "sub": "companion",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "A sleep tracker made for people is slid under a dog's bed to read its heart rate, with nothing worn by the dog. In a first test with one dog, it differed from an ECG chest strap by less than one beat per minute on average.",
+   "description_zh": "把为人设计的睡眠监测器塞到狗床下面读取心率，狗身上什么都不用戴。在只有一只狗的初步测试中，它与心电胸带的平均误差不到每分钟一次。",
+   "idea_en": "Put the sensor in the bed, not on the dog.",
+   "idea_zh": "把传感器放在床上，而不是狗身上。",
+   "method": "A Beddit Sleep Monitor 3.5 was compared with a Polar H10 ECG strap over 24 one-minute windows from one dog in one session; breathing rate was only exploratory.",
+   "method_zh": "将 Beddit Sleep Monitor 3.5 与 Polar H10 心电胸带比较，数据来自一只狗一次测试中的 24 个一分钟时段；呼吸频率仅作探索性分析。",
+   "keywords": [
+    "dog",
+    "heart rate",
+    "sleep",
+    "unobtrusive sensing",
+    "ACI 2026"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3859975.3859980",
+    "doi": "10.1145/3859975.3859980",
+    "arxiv": "",
+    "venue": "ACI 2026",
+    "title": "Passive Canine Rest Monitoring Using Consumer Under-Mattress Sensing: A Feasibility Study"
+   }
+  },
+  {
+   "id": "hill-hiroki-kobayashi--pig-feeder-waterer-perception",
+   "creator_ids": [
+    "hill-hiroki-kobayashi"
+   ],
+   "title": "Beyond Posture: Pig Behavior Perception Around Feeders and Waterers in Group-Housed Pens",
+   "year": 2026,
+   "field": "aci",
+   "sub": "wildlife",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "Knowing that a pig is standing says little; knowing that it stands at a drinker says more. This system describes pigs by posture together with the feeder or drinker beside them, so that a caregiver can review access to food and water.",
+   "description_zh": "知道一头猪站着，意义不大；知道它站在饮水器旁，意义就大得多。这个系统把猪的姿态与旁边的食槽或饮水器一起描述，方便饲养员核查它们能否吃到、喝到。",
+   "idea_en": "Label the relation between animal and resource, not the animal alone.",
+   "idea_zh": "标注动物与资源的关系，而不只是动物本身。",
+   "method": "A lightweight YOLOv8n-based detector (PAF-YOLO) on a public dataset with ten behaviour states and two resource objects, plus a consultation with three experienced caregivers. First author Zhiheng Wang.",
+   "method_zh": "基于 YOLOv8n 的轻量检测器（PAF-YOLO），使用含十种行为状态和两类资源物体的公开数据集，并咨询了三位有经验的饲养员。第一作者为 Zhiheng Wang。",
+   "keywords": [
+    "pigs",
+    "computer vision",
+    "feeding and drinking",
+    "caregivers",
+    "ACI 2026"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3859975.3859982",
+    "doi": "10.1145/3859975.3859982",
+    "arxiv": "",
+    "venue": "ACI 2026",
+    "title": "Beyond Posture: Pig Behavior Perception Around Feeders and Waterers in Group-Housed Pens"
+   }
+  },
+  {
+   "id": "haruka-kasuga--teaching-aci-vocational",
+   "creator_ids": [
+    "haruka-kasuga"
+   ],
+   "title": "Teaching Animal-Computer Interaction in Vocational Animal-Care Education",
+   "year": 2026,
+   "field": "aci",
+   "sub": "aci-theory",
+   "organisms": [
+    "animals",
+    "humans"
+   ],
+   "kind": "paper",
+   "description": "A case study of ACI courses at two Japanese vocational schools for animal care and husbandry. Students without a technical background watched animals, met guest speakers and made simple prototypes, which widened their view of welfare and technology; unfamiliar academic terms were one of the obstacles.",
+   "description_zh": "这项案例研究介绍了在日本两所动物护理与畜牧职业学校开设的 ACI 课程。没有技术背景的学生观察动物、听嘉宾讲座、制作简单原型，对动物福利和技术有了更宽的认识；陌生的学术概念是主要障碍之一。",
+   "idea_en": "The people who will care for animals every day should learn to design for them.",
+   "idea_zh": "每天照顾动物的人，也应该学习为动物做设计。",
+   "method": "Lectures, guest talks, behavioural observation, paper discussion and low-fidelity prototyping, evaluated with pre- and post-course questionnaires and thematic analysis.",
+   "method_zh": "课程包括讲授、嘉宾讲座、行为观察、论文讨论和低保真原型，并以课前课后问卷和主题分析评估。",
+   "keywords": [
+    "ACI education",
+    "vocational school",
+    "Japan",
+    "low-fidelity prototyping",
+    "ACI 2026"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3859975.3859986",
+    "doi": "10.1145/3859975.3859986",
+    "arxiv": "",
+    "venue": "ACI 2026",
+    "title": "Teaching Animal-Computer Interaction in Vocational Animal-Care Education: An Exploratory Case Study"
+   }
+  },
+  {
+   "id": "haruka-kasuga--speculative-animal-robot-futures",
+   "creator_ids": [
+    "haruka-kasuga"
+   ],
+   "title": "Speculative Design for AI-Enabled Animal–Robot Interaction",
+   "year": 2026,
+   "field": "aci",
+   "sub": "aci-theory",
+   "also": [
+    "speculation"
+   ],
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "A half-day workshop in which groups pick a kind of animal (home, farm, working, laboratory, zoo or wild), map robot cards on axes they define, and write a day in that future and a news article from it. The aim is to find what people think robots should and should not do around animals.",
+   "description_zh": "这场半天的工作坊让小组选择一类动物——家养、农场、工作、实验室、动物园或野生——在自定的坐标轴上排布机器人卡片，再写出那个未来的一天和一篇新闻报道。目的是弄清人们认为机器人在动物身边该做什么、不该做什么。",
+   "idea_en": "Write tomorrow's news about the robot and the animal before you build the robot.",
+   "idea_zh": "在制造机器人之前，先写一篇关于它与动物的明日新闻。",
+   "method": "Design fiction workshop at ACI 2026 with animal-category cards, robot cards and participant-defined axes, part of a wider programme across several venues.",
+   "method_zh": "ACI 2026 上的设计虚构工作坊，使用动物类别卡、机器人卡和参与者自定的坐标轴；属于在多个场合开展的更大研究计划。",
+   "keywords": [
+    "animal–robot interaction",
+    "design fiction",
+    "workshop",
+    "ACI 2026"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3859975.3860004",
+    "doi": "10.1145/3859975.3860004",
+    "arxiv": "",
+    "venue": "ACI 2026",
+    "title": "Speculative Design for AI-Enabled Animal--Robot Interaction: Exploring Cross-Category Design Dimensions in Multispecies Futures"
+   }
+  },
+  {
+   "id": "patrizia-paci--animal-centered-research-framework",
+   "creator_ids": [
+    "patrizia-paci",
+    "clara-mancini"
+   ],
+   "title": "Animal Centered Research (ACR) Framework",
+   "year": 2026,
+   "field": "aci",
+   "sub": "aci-theory",
+   "organisms": [
+    "animals"
+   ],
+   "kind": "paper",
+   "description": "A framework for reviewing the ethics of research with animals from the animals' side, considering their welfare and their agency. Researchers were invited to try it on their own projects at an ACI 2026 workshop and to contribute case studies to a book.",
+   "description_zh": "这个框架从动物的立场审查涉及动物的研究伦理，考虑它们的福利和能动性。研究者受邀在 ACI 2026 工作坊上用自己的项目试用它，并为一本案例集供稿。",
+   "idea_en": "Ethics review should ask what the study is like for the animal.",
+   "idea_zh": "伦理审查应当追问：对动物来说，参与这项研究是什么感受。",
+   "method": "Half-day workshop with plenary and group sessions to assess how feasible, useful and adoptable the framework is. With Eleonora Nannoni.",
+   "method_zh": "半天的工作坊，通过全体讨论和分组讨论评估框架是否可行、有用、便于采用。合作者为 Eleonora Nannoni。",
+   "keywords": [
+    "research ethics",
+    "animal agency",
+    "animal welfare",
+    "ethical review",
+    "ACI 2026"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3859975.3860003",
+    "doi": "10.1145/3859975.3860003",
+    "arxiv": "",
+    "venue": "ACI 2026",
+    "title": "Animal Centered Research (ACR) framework: Integrating animal-centered principles into the ethical review of animal research"
+   }
+  }
+ ],
+ "leads": [
+  {
+   "name": "ArtScience Museum Singapore – 'More than Human: Making With the Living World' regional works",
+   "why": "The Singapore edition (28 November 2026 – 16 May 2027) adds about 24 works by Bewilder, Lêna Bùi, Ines Katamso, Khvay Samnang, Zarina Muhammad, Isa Pengskul, Citra Sasmita, Studio SKLIM, Superlative Futures and others; no work titles or images found yet.",
+   "link": "https://www.designboom.com/design/artscience-museum-singapore-more-than-human-exhibition/",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Haxvig, Paludo, Bosco et al. – 'More-Than-Human Simulated Interactions as Hybrid Intelligence' (HHAI 2026)",
+   "why": "Workshop where participants made non-human personas with language models; strong fit for ai / nonhuman-agents, but the Aalborg portal blocks access and no DOI was found.",
+   "link": "https://vbn.aau.dk/da/publications/4f1b42a2-7fb4-4b97-bc52-abe2435f10e9",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Rodriguez-Vergara, Rostowski & Husbands – 'Bits of Life: Cognition, Computation, and Artificial Life' (Artificial Life, 2027)",
+   "why": "Theory paper on whether life-based and computational views of mind conflict; issue dated 4 January 2027, add once published.",
+   "link": "https://doi.org/10.1162/artl.a.509",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Azucena Castro – 'Multispecies Resistance under Chemical Colonialism: Stories from South America' (Cambridge, 2026)",
+   "why": "Cambridge book published 22 December 2026; no description reachable yet.",
+   "link": "https://doi.org/10.1017/9781009585071",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Listening Fields: Concert for Plants (SP/N Gallery, UT Dallas, 11–19 December 2026)",
+   "why": "Sound works and performances among living plants; no page for the individual pieces found.",
+   "link": "https://glasstire.com/events/2026/12/09/listening-fields-concert-for-plants/",
+   "found_via": "seed",
+   "status": "open"
+  }
+ ]
+}

@@ -1976,6 +1976,46 @@
   "batch": "latest-2026-12-20"
  },
  {
+  "name": "ArtScience Museum Singapore – 'More than Human: Making With the Living World' regional works",
+  "why": "The Singapore edition (28 November 2026 – 16 May 2027) adds about 24 works by Bewilder, Lêna Bùi, Ines Katamso, Khvay Samnang, Zarina Muhammad, Isa Pengskul, Citra Sasmita, Studio SKLIM, Superlative Futures and others; no work titles or images found yet.",
+  "link": "https://www.designboom.com/design/artscience-museum-singapore-more-than-human-exhibition/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12-26"
+ },
+ {
+  "name": "Haxvig, Paludo, Bosco et al. – 'More-Than-Human Simulated Interactions as Hybrid Intelligence' (HHAI 2026)",
+  "why": "Workshop where participants made non-human personas with language models; strong fit for ai / nonhuman-agents, but the Aalborg portal blocks access and no DOI was found.",
+  "link": "https://vbn.aau.dk/da/publications/4f1b42a2-7fb4-4b97-bc52-abe2435f10e9",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12-26"
+ },
+ {
+  "name": "Rodriguez-Vergara, Rostowski & Husbands – 'Bits of Life: Cognition, Computation, and Artificial Life' (Artificial Life, 2027)",
+  "why": "Theory paper on whether life-based and computational views of mind conflict; issue dated 4 January 2027, add once published.",
+  "link": "https://doi.org/10.1162/artl.a.509",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12-26"
+ },
+ {
+  "name": "Azucena Castro – 'Multispecies Resistance under Chemical Colonialism: Stories from South America' (Cambridge, 2026)",
+  "why": "Cambridge book published 22 December 2026; no description reachable yet.",
+  "link": "https://doi.org/10.1017/9781009585071",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12-26"
+ },
+ {
+  "name": "Listening Fields: Concert for Plants (SP/N Gallery, UT Dallas, 11–19 December 2026)",
+  "why": "Sound works and performances among living plants; no page for the individual pieces found.",
+  "link": "https://glasstire.com/events/2026/12/09/listening-fields-concert-for-plants/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12-26"
+ },
+ {
   "name": "ACI 2026 — papers not written up",
   "why": "Dog rehoming profiles (10.1145/3859975.3859976), under-mattress canine rest monitoring (…3859980), pig behaviour near feeders (…3859982), agentic video–IMU alignment (…3859983), ACI teaching in vocational schools (…3859986), dog wearable data challenges (…3859995) and two workshops (…3860002, …3860003, …3860004).",
   "link": "https://doi.org/10.1145/3859975",
